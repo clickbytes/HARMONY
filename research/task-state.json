@@ -365,6 +365,44 @@
         "tests/events/playback.py",
         "tests/events/ties.py"
       ]
+    },
+    "G03.04": {
+      "status": "accepted",
+      "outcome": "engineering_only",
+      "review_ref": "research/reviews/G03.04.md",
+      "reviewer": "/root/review_baseline",
+      "reviewed_revision": "sha256:bc3e313b1cab28e41119396547ecb9de33248ac503c10533ee09a37f22eba490",
+      "evidence_refs": [
+        "research/authority.json",
+        "knowledge/models/electrical/.gitignore",
+        "knowledge/models/electrical/Cargo.toml",
+        "knowledge/models/electrical/README.md",
+        "knowledge/models/electrical/divider.json",
+        "knowledge/models/electrical/series.schema.json",
+        "knowledge/models/electrical/src/lib.rs",
+        "knowledge/models/mechanics/.gitignore",
+        "knowledge/models/mechanics/Cargo.toml",
+        "knowledge/models/mechanics/README.md",
+        "knowledge/models/mechanics/displaced.json",
+        "knowledge/models/mechanics/moving.json",
+        "knowledge/models/mechanics/spring.schema.json",
+        "knowledge/models/mechanics/src/lib.rs",
+        "research/evidence/G03.04/audit.json",
+        "research/evidence/G03.04/checks.jsonl",
+        "research/evidence/G03.04/families.html",
+        "research/evidence/G03.04/limits.json",
+        "research/protocols/families.md",
+        "tests/families/.gitignore",
+        "tests/families/Cargo.lock",
+        "tests/families/Cargo.toml",
+        "tests/families/README.md",
+        "tests/families/audit.py",
+        "tests/families/browser.py",
+        "tests/families/candidate.py",
+        "tests/families/limits.py",
+        "tests/families/src/main.rs",
+        "tests/families/tests/contracts.rs"
+      ]
     }
   }
 }

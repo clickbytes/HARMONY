@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'">
+<title>Testing the clock · HARMONY</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f4f6f1;color:#122f38;font:16px/1.5 system-ui,sans-serif}
+main{max-width:1070px;margin:auto;padding:28px 30px}
+header,.spread,.toolbar,.times,.line{display:flex;align-items:center;justify-content:space-between;gap:12px}
+header{padding-bottom:18px;border-bottom:1px solid #c7d7d4;font-size:.88rem;color:#465e64}
+header b,small{font:700 .8rem/1.4 ui-monospace,monospace;text-transform:uppercase;letter-spacing:.1em;color:#006956}
+header b{font-size:.92rem;color:#122f38;letter-spacing:.14em}
+h1,h2,p{margin:0}
+h1{font:500 clamp(2.15rem,4.7vw,3.8rem)/1.07 Georgia,serif;letter-spacing:-.04em;margin:28px 0 12px}
+h2{font-size:1.18rem;letter-spacing:-.025em;margin:4px 0}
+p,footer{max-width:82ch;color:#465e64}
+.box{background:white;border:1px solid #c7d7d4;border-radius:16px;margin-top:22px;overflow:hidden}
+.toolbar{padding:14px 22px;background:#e6eeea}
+select,input{font:inherit;cursor:pointer;color:inherit;accent-color:#006956}
+select{background:white;border:1px solid #c7d7d4;border-radius:8px;padding:8px 12px;font-size:.94rem;font-weight:600;max-width:100%}
+select:focus-visible,input:focus-visible{outline:3px solid #b85a28;outline-offset:3px}
+.grid{display:grid;grid-template-columns:1.65fr 1fr;gap:28px;padding:20px 24px}
+svg{display:block;width:100%;margin:12px 0 0;overflow:visible}
+svg text{font:13px system-ui,sans-serif;fill:#465e64;font-variant-numeric:tabular-nums}
+svg line{stroke:#dbe4e0}
+polyline{fill:none;stroke-width:2.5}
+.key{display:flex;gap:18px;font-size:.9rem;font-weight:650;flex-wrap:wrap}
+.teal{color:#006956}.orange{color:#a8491c}
+.times{margin-top:10px;font-size:.94rem}
+#rate{width:100%;min-width:30px}
+#caption{min-width:11ch;text-align:right;font-weight:650}
+.note{background:#f5f8f6;padding:14px 24px;color:#405860;font-size:.93rem;border-top:1px solid #c7d7d4}
+.line{gap:10px;padding:8px 0;border-bottom:1px solid #dfe8e3;font-size:.93rem;font-variant-numeric:tabular-nums}
+.line b{text-align:right}
+#verdict{font-size:.99rem;font-weight:650;margin:10px 0 0}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;text-align:right;font-size:.94rem}
+td,th{border-bottom:1px solid #dfe8e3;padding:6px 0}
+th:first-child{text-align:left}
+footer{margin-top:22px;font-size:.87rem}
+a{color:#006956}
+@media(max-width:740px){
+main{padding:18px 14px 26px}.toolbar{flex-wrap:wrap;padding:12px}
+.grid{display:block;padding:16px}.grid>div+div{margin-top:16px}
+.note{padding:14px}select,table{font-size:.87rem}.key{gap:10px}
+}
+</style>
+<main>
+<header><b>HARMONY</b><span>G03.04 &nbsp; / &nbsp; Model checks</span></header>
+<h1>Can energy hide a clock error?</h1>
+<p>Yes. Sample the 2 rad/s spring along its exact orbit with a clock running 1% fast. Its energy stays constant, yet after 32 seconds the phase is 0.64 radians ahead. Explore how the native solver performs as you change the step size.</p>
+<section class="box">
+<div class="toolbar">
+<div><small>01 &nbsp; Dynamics</small><h2>Spring error over 32 seconds</h2></div>
+<select id="spring" aria-label="Initial spring conditions">
+<option value="displaced">Displaced · 2 rad/s</option>
+<option value="moving">Moving · 1 rad/s</option>
+</select></div>
+<div class="grid">
+<div>
+<div class="key"><span class="teal">● &nbsp;Phase error</span><span class="orange">◆ &nbsp;Energy error</span></div>
+<svg id="plot" role="img" aria-label="Peak errors as multiples of their limits on a logarithmic scale against steps per second"></svg>
+<div class="times"><label for="rate">Resolution</label><input id="rate" type="range" min="0" max="5" value="5" step="1"><output id="caption" for="rate"></output></div>
+</div>
+<div aria-live="polite">
+<small>Selected run</small>
+<div class="line"><span>Peak phase error</span><b id="phase" class="teal"></b></div>
+<div class="line"><span>Peak relative energy error</span><b id="energy" class="orange"></b></div>
+<div class="line"><span>Force evaluations</span><b id="cost"></b></div>
+<div class="line"><span>Output bytes</span><b id="size"></b></div>
+<p id="verdict"></p>
+</div></div>
+<div class="note">Each line shows the peak absolute error divided by its target. The targets are 0.25 mrad for phase and 20 parts per million for relative energy. The protocol evaluates accuracy at 256 steps/s. A separate 4 rad/s spring exceeded both targets at that resolution.</div>
+</section>
+<section class="box">
+<div class="toolbar"><div><small>02 &nbsp; Static constraints</small><h2>Where does the power go?</h2></div>
+<select id="divider" aria-label="Circuit configuration">
+<option value="0">12 V · 2 Ω then 4 Ω</option>
+<option value="1">−12 V · Reverse polarity</option>
+<option value="2">0 V · No drive</option>
+<option value="3">12 V · 4 Ω then 2 Ω</option>
+<option value="4">5 V · 47 Ω then 68 Ω</option>
+</select></div>
+<div class="grid">
+<table aria-label="Signed voltage drops and power"><thead><tr><th>Element</th><th>Drop</th><th>Absorbed</th></tr></thead>
+<tbody><tr><th id="r1"></th><td id="d1"></td><td id="p1"></td></tr>
+<tr><th id="r2"></th><td id="d2"></td><td id="p2"></td></tr>
+<tr><th>Source</th><td id="d3"></td><td id="p3"></td></tr></tbody></table>
+<div aria-live="polite">
+<div class="line"><span>Loop current</span><b id="current"></b></div>
+<div class="line"><span>Junction potential</span><b id="node"></b></div>
+<div class="line"><span>Signed power sum</span><b id="sum"></b></div>
+</div></div>
+<div class="note">Reverse the source to flip the current and both resistor drops. The resistors still absorb power. Swap the resistors to move the junction potential while keeping the same total resistance.</div>
+</section>
+<footer>Local review of synthetic inputs · <a href="audit.json">Archived measurements</a> · <a href="limits.json">Higher-frequency control</a> · <a href="../../protocols/families.md">Frozen criteria</a>. Values are rounded for display. No empirical claim.</footer>
+</main>
+<script type="application/json" id="data">{"spring":{"displaced":[[8,257,0.16643208953332614,0.015624998472732415,36650],[16,513,0.04146786998315935,0.0039062158958164494,72870],[32,1025,0.010359277711159603,0.0009765619627031676,145348],[64,2049,0.0025893133959170047,0.0002441406182970513,291290],[128,4097,0.0006472948517274435,0.0000610351550416901,583226],[256,8193,0.00016182161129452334,0.000015258788408730891,1167126]],"moving":[[8,257,0.02178579334296132,0.003921534389526458,36752],[16,513,0.0054363552788936845,0.000977498252180951,73110],[32,1025,0.0013584506385701464,0.00024420023749231154,145853],[64,2049,0.0003395726598809868,0.00006103888056074693,292222],[128,4097,0.00008489066322063623,0.00001525902008858619,585159],[256,8193,0.00002122250941650213,0.000003814711230587102,1170555]]},"circuit":[[{"source_mv":12000,"resistance_ohm":[2,4]},{"current_a":2,"drops_v":[4,8],"junction_v":8,"resistor_absorption_w":[8,16],"source_absorption_w":-24}],[{"source_mv":-12000,"resistance_ohm":[2,4]},{"current_a":-2,"drops_v":[-4,-8],"junction_v":-8,"resistor_absorption_w":[8,16],"source_absorption_w":-24}],[{"source_mv":0,"resistance_ohm":[2,4]},{"current_a":0,"drops_v":[0,0],"junction_v":0,"resistor_absorption_w":[0,0],"source_absorption_w":0}],[{"source_mv":12000,"resistance_ohm":[4,2]},{"current_a":2,"drops_v":[8,4],"junction_v":4,"resistor_absorption_w":[16,8],"source_absorption_w":-24}],[{"source_mv":5000,"resistance_ohm":[47,68]},{"current_a":0.04347826086956522,"drops_v":[2.0434782608695654,2.956521739130435],"junction_v":2.956521739130435,"resistor_absorption_w":[0.08884688090737242,0.12854442344045372],"source_absorption_w":-0.2173913043478261}]]}</script>
+<script>
+"use strict";
+const el=id=>document.getElementById(id);
+const data=JSON.parse(el("data").textContent);
+const put=(id,t)=>{el(id).textContent=t};
+const fmt=x=>String(Number(x.toPrecision(6)));
+function render(){
+  const rows=data.spring[el("spring").value], index=Number(el("rate").value);
+  const [n,c,p,e,b]=rows[index];
+  put("caption",n+" steps/s");
+  el("rate").setAttribute("aria-valuetext",n+" steps per second");
+  put("phase",fmt(p*1000)+" mrad");
+  put("energy",fmt(e*1e6)+" ppm");
+  put("cost",c.toLocaleString("en-US"));put("size",b.toLocaleString("en-US"));
+  const ok=p<=.00025&&e<=.00002;
+  put("verdict",ok?"Both peak errors meet the targets.":"At least one peak error exceeds its target.");
+  el("verdict").className=ok?"teal":"orange";
+  const plot=el("plot"), w=Math.max(270,Math.round(plot.clientWidth));
+  const x=i=>52+(w-74)*i/5, y=v=>14+(3-Math.log10(v))*43;
+  plot.setAttribute("viewBox","0 0 "+w+" 236");
+  let svg='<rect x="'+(x(index)-14)+'" y="6" width="28" height="198" rx="6" fill="#eff3ed"/>';
+  for(const z of [1000,100,10,1,.1]){
+    svg+='<text x="44" y="'+(y(z)+4)+'" text-anchor="end">'+z+'×</text>';
+    svg+='<line x1="52" x2="'+(w-22)+'" y1="'+y(z)+'" y2="'+y(z)+'" '+(z===1?'style="stroke:#122f38;stroke-dasharray:4 4"':'')+'/>';
+  }
+  rows.forEach((v,i)=>{svg+='<text x="'+x(i)+'" y="226" text-anchor="middle" '+(i===index?'style="font-weight:bold;fill:#122f38"':'')+'>'+v[0]+'</text>'});
+  for(const [key,limit,color] of [[3,2e-5,"#b65320"],[2,2.5e-4,"#007863"]]){
+    const points=rows.map((r,i)=>[x(i),y(r[key]/limit)]);
+    svg+='<polyline stroke="'+color+'" '+(key===3?'stroke-dasharray="6 3"':'')+' points="'+points.map(a=>a.join(",")).join(" ")+'"/>';
+    points.forEach(([a,b],i)=>{
+      const r=i===index?6:4.5;
+      svg+='<g transform="translate('+a+' '+b+')" stroke="white" fill="'+color+'">'+(key===2?'<circle r="'+r+'"/>':'<rect transform="rotate(45)" x="'+(-r)+'" y="'+(-r)+'" width="'+(r*2)+'" height="'+(r*2)+'"/>')+'</g>';
+    });
+  }
+  plot.innerHTML=svg;
+}
+function circuit(){
+  const [params,s]=data.circuit[el("divider").value];
+  const p=s.resistor_absorption_w;
+  for(let i=0;i<2;i++){
+    put("r"+(i+1),"R"+(i+1)+" · "+params.resistance_ohm[i]+" Ω");
+    put("d"+(i+1),fmt(s.drops_v[i])+" V");put("p"+(i+1),fmt(p[i])+" W");
+  }
+  put("d3",fmt(-params.source_mv/1000)+" V");put("p3",fmt(s.source_absorption_w)+" W");
+  put("current",fmt(s.current_a)+" A");put("node",fmt(s.junction_v)+" V");
+  const sum=p[0]+p[1]+s.source_absorption_w;
+  put("sum",sum===0?"0 W":sum.toExponential(2)+" W");
+}
+el("rate").oninput=render;el("spring").onchange=render;el("divider").onchange=circuit;
+window.addEventListener("resize",render);render();circuit();
+</script></html>

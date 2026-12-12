@@ -20,6 +20,8 @@ HARMONY is a long-term application and research ecosystem, not a finished univer
 
 [Replay a cutoff between samples](research/evidence/G03.03/events.html) and switch the priority of two simultaneous queue actions. The [event model](knowledge/models/queue/README.md) separates physical time, sampling and playback.
 
+**[Test the spring clock and circuit signs](research/evidence/G03.04/families.html)** offline. Compare six step sizes and reverse the voltage source. See [the Rust runner and independent checks](tests/families/README.md) for reproduction.
+
 [Follow the iteration tree](docs/ITERATIONS.md) for the routes from the first transfer test to shared physical chemistry, the application and the independent research branches. The live queue comes from the [reviewed state](research/task-state.json).
 
 ## One framework, three connected products

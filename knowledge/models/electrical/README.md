@@ -1,0 +1,11 @@
+# Ideal series circuit · series_resistors/1
+
+HARMONY local model, crate harmony-electrical 0.1.0. The [divider](divider.json) is a synthetic laboratory case. See the [schema](series.schema.json), [execution guide](../../../tests/families/README.md) and [checks](../../../research/protocols/families.md).
+
+An ideal voltage source sets node V relative to the 0 V return. R₁ connects V to the unknown junction U. R₂ connects U to return. Take positive I from V through both resistors toward return. The [series law](https://openstax.org/books/university-physics-volume-2/pages/10-2-resistors-in-series-and-parallel) and [junction and loop rules](https://openstax.org/books/college-physics/pages/21-3-kirchhoffs-rules) assume a steady lumped circuit. There is no integration clock, dependent load, temperature response, internal resistance or stored energy. The [AMPERES inspection](../../../research/protocols/families.md#reuse-and-scope) did not supply a fitted parameter, observation or code.
+
+The source is an integer between −24000 and +24000 mV, divided by 1000 for volts. Each resistance is an integer 1–10000 Ω. With Gᵢ = 1/Rᵢ in siemens the single nodal solve is U = VG₁/(G₁ + G₂). The solver uses both conductance fractions to avoid cancellation for small drops. I = UG₂ in amperes. Both signed drops dᵢ are in volts. Passive elements absorb dᵢI W and the source absorbs −VI W. Reversing the source changes current and drop signs while preserving dissipations. Swapping the resistors can change U without changing I.
+
+The checker compares each field independently with a series solution based on the input voltage and both resistances. It also checks local signs and equations. The signed current mismatch d₁/R₁ − d₂/R₂, loop mismatch d₁ + d₂ − V and absorbed power sum must each agree with zero. The absolute tolerance in each SI quantity is 2e−12 + 2e−12 |reference|, evaluated in binary64. The CLI rejects nonzero candidate numbers outside the normal binary64 range. Exact zeros of either sign are allowed.
+
+[Independent rational comparisons](../../../research/evidence/G03.04/audit.json) measure numerical discrepancy. The acceptance tolerance is a software criterion. Physical measurement uncertainty is unknown. This model provides no empirical battery prediction or general network solver.

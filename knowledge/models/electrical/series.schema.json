@@ -1,0 +1,53 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:harmony:family:series:1",
+  "description": "The native reader additionally checks exact integer tokens, unique keys, UTF-8 and the 64 KiB input budget.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "format",
+    "model",
+    "provenance",
+    "frame",
+    "parameters"
+  ],
+  "properties": {
+    "format": {
+      "const": "harmony.family/1"
+    },
+    "model": {
+      "const": "series_resistors/1"
+    },
+    "provenance": {
+      "const": "synthetic"
+    },
+    "frame": {
+      "const": "laboratory"
+    },
+    "parameters": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "source_mv",
+        "resistance_ohm"
+      ],
+      "properties": {
+        "source_mv": {
+          "type": "integer",
+          "minimum": -24000,
+          "maximum": 24000
+        },
+        "resistance_ohm": {
+          "type": "array",
+          "minItems": 2,
+          "maxItems": 2,
+          "items": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 10000
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "parameters": {
+    "mass_g": 1000,
+    "stiffness_n_per_m": 16,
+    "displacement_mm": -1000,
+    "velocity_mm_per_s": 999,
+    "duration_s": 32,
+    "steps_per_s": 256
+  },
+  "input_sha256": "df07870206ff5574429dff46e101550a032e58b51cc9e2c586f70937c824cf20",
+  "output_sha256": "2726d2333a74cd9b7cf189ff7f34f24f9060609511ba7f62e65c95dd0875fd88",
+  "peak_phase_rad": 0.0013231069969042145,
+  "peak_relative_energy": 5.745160834534559e-05,
+  "scope": "outside the two accuracy fixtures"
+}

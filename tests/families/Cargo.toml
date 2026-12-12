@@ -1,0 +1,12 @@
+[package]
+name = "harmony-families"
+version = "0.1.0"
+edition = "2024"
+publish = false
+
+[dependencies]
+harmony-mechanics = { path = "../../knowledge/models/mechanics" }
+harmony-electrical = { path = "../../knowledge/models/electrical" }
+serde = { version = "1", features = ["derive"] }
+serde_json = { version = "1", features = ["float_roundtrip", "raw_value"] }
+sha2 = "0.10"

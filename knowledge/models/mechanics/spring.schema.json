@@ -1,0 +1,77 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:harmony:family:spring:1",
+  "description": "The native reader additionally checks exact integer tokens, unique keys, UTF-8 and the 64 KiB input budget.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "format",
+    "model",
+    "provenance",
+    "frame",
+    "parameters"
+  ],
+  "properties": {
+    "format": {
+      "const": "harmony.family/1"
+    },
+    "model": {
+      "const": "harmonic_spring/1"
+    },
+    "provenance": {
+      "const": "synthetic"
+    },
+    "frame": {
+      "const": "laboratory"
+    },
+    "parameters": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "mass_g",
+        "stiffness_n_per_m",
+        "displacement_mm",
+        "velocity_mm_per_s",
+        "duration_s",
+        "steps_per_s"
+      ],
+      "properties": {
+        "mass_g": {
+          "type": "integer",
+          "minimum": 1000,
+          "maximum": 5000
+        },
+        "stiffness_n_per_m": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 16
+        },
+        "displacement_mm": {
+          "type": "integer",
+          "minimum": -1000,
+          "maximum": 1000
+        },
+        "velocity_mm_per_s": {
+          "type": "integer",
+          "minimum": -1000,
+          "maximum": 1000
+        },
+        "duration_s": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 32
+        },
+        "steps_per_s": {
+          "enum": [
+            8,
+            16,
+            32,
+            64,
+            128,
+            256
+          ]
+        }
+      }
+    }
+  }
+}

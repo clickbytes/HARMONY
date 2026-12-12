@@ -1,0 +1,14 @@
+{
+  "format": "harmony.family/1",
+  "model": "harmonic_spring/1",
+  "provenance": "synthetic",
+  "frame": "laboratory",
+  "parameters": {
+    "mass_g": 2000,
+    "stiffness_n_per_m": 8,
+    "displacement_mm": 125,
+    "velocity_mm_per_s": 0,
+    "duration_s": 32,
+    "steps_per_s": 256
+  }
+}

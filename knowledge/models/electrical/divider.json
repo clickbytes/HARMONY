@@ -1,0 +1,13 @@
+{
+  "format": "harmony.family/1",
+  "model": "series_resistors/1",
+  "provenance": "synthetic",
+  "frame": "laboratory",
+  "parameters": {
+    "source_mv": 12000,
+    "resistance_ohm": [
+      2,
+      4
+    ]
+  }
+}
