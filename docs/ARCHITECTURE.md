@@ -1,5 +1,7 @@
 # Architecture and ownership
 
+**Direction note:** see [VISION](VISION.md), [APPLICATION](APPLICATION.md), [KNOWLEDGE_CONTRACT](KNOWLEDGE_CONTRACT.md) and [ECOSYSTEM_MAP](ECOSYSTEM_MAP.md) for the extended framework. Research repositories are candidate sources, not mandatory software modules; the runtime and knowledge library co-evolve through bounded vertical slices. Keep reference and experimental providers separate. This specification preserves the existing runtime boundaries and is not superseded by a conceptual component diagram.
+
 [Home](../README.md) · [Interaction model](INTERACTIONS.md) · [CLI proposal](CLI.md) · [AMPERES integration](AMPERES.md)
 
 ## Current implementation

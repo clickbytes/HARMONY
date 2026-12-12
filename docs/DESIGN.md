@@ -1,5 +1,7 @@
 # Project brief
 
+**Direction note:** the broader project charter is [VISION](VISION.md) and the [application requirements](APPLICATION.md). This brief retains the original minimal practical target. HARMONY is intended to co-develop a runtime, SDK, executable scientific knowledge library and reviewed research-feedback loop through the [capability path](DEVELOPMENT_PATH.md). It is not limited to the initial two-state example; equally, the larger intent is not a current capability.
+
 [Home](../README.md) · [Hypotheses](../HYPOTHESIS.md) · [Interaction model](INTERACTIONS.md) · [Delivery plan](ROADMAP.md)
 
 **Design proposal.** The current implementation is described in the [exchange model](MODEL.md). This document defines the intended tool and the choices that should guide its development.

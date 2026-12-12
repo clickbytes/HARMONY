@@ -41,7 +41,7 @@ Choose one primary category for the next discriminating check. Separate multiple
 | `physical` | Is there an uncounted transfer, invalid constitutive law or domain violation? | Domain owner, HARMONY |
 | `validation` | What independent observation or implementation could disconfirm the result? | TRUTH, domain reviewer |
 
-Read the local [capability directory](spec/feedback/capabilities.json) for possible matches. Filter by category, check the project scope and source revision, then choose a primary recipient and optional advisers. If none fits, retain the question locally. The directory describes HARMONY's assessment of possible expertise. It does not declare support by another team.
+Read the local [capability directory](spec/feedback/capabilities.json) for possible matches. Filter by category, check the project scope and source revision, then choose a primary recipient and optional advisers. If none fits, retain the question locally. Consult the [ecosystem map](ECOSYSTEM_MAP.md) for provisional source roles. GERG is a historical reference only: never suggest it as a primary recipient or adviser, assign work to it, or mutate it. The directory describes HARMONY's assessment of possible expertise. It does not declare support by another team.
 
 For the [triaged example](spec/feedback/gap-0001.json), the primary category is `scale`. FRACTALS can assess the projection. PRISM can advise on a later measurement, and SEED-G can check dependency leakage. Advisers may cover a different category when their specific role is recorded. Keep the primary question narrow enough to admit one decision.
 

@@ -1,4 +1,4 @@
-# HARMONY status — roadmap adoption, 2026-12-12
+# HARMONY status — roadmap and direction adoption, 2026-12-12
 
 ## Actual baseline
 
@@ -21,6 +21,12 @@
 ## Checked in the adoption preparation
 
 The supplied graph and full master plan were compared by Git blob hash to their local source artifacts. Local staged repository layout: graph validation passed (84/166); 10/10 Python unit tests passed; generated Mermaid output matched the supplied graph byte-for-byte; only G00.01 was ready. These are structural checks, not scientific validation or CI results. Cargo is unavailable in the preparation environment; no Rust run/test is claimed. Next agent must rerun the checks on its actual checkout, run Cargo where available, and record command outputs/exit codes.
+
+## Direction clarification
+
+The prior roadmap adoption is at `0aec8d7a39cdc0edb249d8f716005cc941d267c9`. The new [direction decision](research/decisions/DIR-0001.md), [charter](docs/VISION.md), [development path](docs/DEVELOPMENT_PATH.md), [research strategy](docs/RESEARCH_STRATEGY.md), [product requirements](docs/APPLICATION.md) and [ecosystem map](docs/ECOSYSTEM_MAP.md) explain the intended framework without changing H1–H4 or any graph acceptance condition. The expanded candidate routing directory excludes GERG from active suggestions. Candidate references are not integrated models. No task is accepted by this clarification.
+
+Rechecked the existing graph and test files against Git blob hashes: 84 nodes, 166 edges; all 10 Python graph tests passed again in the local copy; G00.01 remains the only ready task. These are structural checks. Cargo is not installed here and no physical simulation or independent scientific review was performed.
 
 ## Next bounded task
 

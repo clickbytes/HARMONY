@@ -2,21 +2,290 @@
   "format": "harmony.capabilities/1-draft",
   "authority": "local_suggestions",
   "projects": [
-    {"id":"HARMONY","categories":["numerical","representation","physical","validation"],"scope":"Check equations, numerical domains, balances and reproducibility first."},
-    {"id":"AMPERES","categories":["physical","knowledge","validation"],"scope":"Own the electrical service, chemical interpretation and decision gates."},
-    {"id":"MATTER","categories":["representation","knowledge"],"scope":"Specify context, units, missing values and evidence lineage."},
-    {"id":"SEED","categories":["representation","identifiability"],"scope":"Ask which inputs are independently needed and how a proposed reduction can be tested."},
-    {"id":"SEED-G","categories":["representation","identifiability"],"scope":"Check hidden inputs, shared dependencies and relation types."},
-    {"id":"FRACTALS","categories":["scale","physical"],"scope":"Check whether restriction, reconstruction and flux transfer preserve the output."},
-    {"id":"origins-of-organization","categories":["scale","representation"],"scope":"Test lost history and changes in behavior across resolutions."},
-    {"id":"PRISM","categories":["identifiability","observation"],"scope":"Find measurements that distinguish competing explanations."},
-    {"id":"ASAP","categories":["observation","identifiability"],"scope":"Check measurement order, grouping, sampling cost and selection effects."},
-    {"id":"TRUTH","categories":["observation","validation"],"scope":"Independently reconstruct a quantity or diagnose a readout."},
-    {"id":"NOVA","categories":["computational","representation"],"scope":"Check whether a reusable description preserves declared outputs."},
-    {"id":"NOVA-X","categories":["computational","scale"],"scope":"Compare cheaper representations for a fixed observable."},
-    {"id":"MOSAIC","categories":["computational"],"scope":"Count communication and integration overhead across partitions."},
-    {"id":"research-boilerplate","categories":["validation"],"scope":"Review record completeness and replay lineage."},
-    {"id":"GERG","categories":["identifiability","observation"],"scope":"Assess whether a signature survives observation."},
-    {"id":"DFID","categories":["observation","representation"],"scope":"Distinguish acquisition time from the epoch of an inferred state."}
+    {
+      "id": "HARMONY",
+      "categories": [
+        "numerical",
+        "representation",
+        "physical",
+        "validation"
+      ],
+      "scope": "Check equations, numerical domains, balances and reproducibility first."
+    },
+    {
+      "id": "AMPERES",
+      "categories": [
+        "physical",
+        "knowledge",
+        "validation"
+      ],
+      "scope": "Own the electrical service, chemical interpretation and decision gates."
+    },
+    {
+      "id": "MATTER",
+      "categories": [
+        "representation",
+        "knowledge"
+      ],
+      "scope": "Specify context, units, missing values and evidence lineage."
+    },
+    {
+      "id": "SEED",
+      "categories": [
+        "representation",
+        "identifiability"
+      ],
+      "scope": "Ask which inputs are independently needed and how a proposed reduction can be tested."
+    },
+    {
+      "id": "SEED-G",
+      "categories": [
+        "representation",
+        "identifiability"
+      ],
+      "scope": "Check hidden inputs, shared dependencies and relation types."
+    },
+    {
+      "id": "FRACTALS",
+      "categories": [
+        "scale",
+        "physical"
+      ],
+      "scope": "Check whether restriction, reconstruction and flux transfer preserve the output."
+    },
+    {
+      "id": "origins-of-organization",
+      "categories": [
+        "scale",
+        "representation"
+      ],
+      "scope": "Test lost history and changes in behavior across resolutions."
+    },
+    {
+      "id": "PRISM",
+      "categories": [
+        "identifiability",
+        "observation"
+      ],
+      "scope": "Find measurements that distinguish competing explanations."
+    },
+    {
+      "id": "ASAP",
+      "categories": [
+        "observation",
+        "identifiability"
+      ],
+      "scope": "Check measurement order, grouping, sampling cost and selection effects."
+    },
+    {
+      "id": "TRUTH",
+      "categories": [
+        "observation",
+        "validation"
+      ],
+      "scope": "Independently reconstruct a quantity or diagnose a readout."
+    },
+    {
+      "id": "NOVA",
+      "categories": [
+        "computational",
+        "representation"
+      ],
+      "scope": "Check whether a reusable description preserves declared outputs."
+    },
+    {
+      "id": "NOVA-X",
+      "categories": [
+        "computational",
+        "scale"
+      ],
+      "scope": "Compare cheaper representations for a fixed observable."
+    },
+    {
+      "id": "MOSAIC",
+      "categories": [
+        "computational"
+      ],
+      "scope": "Count communication and integration overhead across partitions."
+    },
+    {
+      "id": "research-boilerplate",
+      "categories": [
+        "validation"
+      ],
+      "scope": "Review record completeness and replay lineage."
+    },
+    {
+      "id": "DFID",
+      "categories": [
+        "observation",
+        "representation"
+      ],
+      "scope": "Distinguish acquisition time from the epoch of an inferred state."
+    },
+    {
+      "id": "BABE",
+      "categories": [
+        "physical",
+        "scale",
+        "knowledge"
+      ],
+      "scope": "Candidate weighted matter population, reaction/decay, thermal and gravitational controls; separate instrument from primordial hypothesis."
+    },
+    {
+      "id": "NICEIL",
+      "categories": [
+        "physical",
+        "knowledge",
+        "validation"
+      ],
+      "scope": "Candidate nuclear mass-model and separation-energy reference comparisons; inspect fit lineage and independent controls."
+    },
+    {
+      "id": "AVED",
+      "categories": [
+        "physical",
+        "knowledge",
+        "identifiability"
+      ],
+      "scope": "Candidate high-energy threshold and scalar-sector models; experimental profile, explicit assumptions."
+    },
+    {
+      "id": "dessert",
+      "categories": [
+        "physical",
+        "knowledge",
+        "identifiability"
+      ],
+      "scope": "Candidate coupling running and high-energy threshold comparisons; conditional model, not reference axiom."
+    },
+    {
+      "id": "SPECIAL-THEORY-OF-OBJECTIVITY",
+      "categories": [
+        "representation",
+        "physical",
+        "validation"
+      ],
+      "scope": "Candidate invariance and equivalent-description checks; separate reformulation from new prediction."
+    },
+    {
+      "id": "time-matters",
+      "categories": [
+        "physical",
+        "representation",
+        "validation"
+      ],
+      "scope": "Candidate clock and relational dynamics comparisons, exact restrictions and negative controls."
+    },
+    {
+      "id": "mass-confusion",
+      "categories": [
+        "physical",
+        "identifiability"
+      ],
+      "scope": "Candidate alternative matter-clock comparisons; not reference physics."
+    },
+    {
+      "id": "time-will-tell",
+      "categories": [
+        "physical",
+        "identifiability"
+      ],
+      "scope": "Early research candidate for quantum alternatives; verify actual available artifacts first."
+    },
+    {
+      "id": "time-matters-paradox-studies",
+      "categories": [
+        "observation",
+        "validation"
+      ],
+      "scope": "Timing measurement and instrument error controls."
+    },
+    {
+      "id": "FORMULA-OF-LIFE",
+      "categories": [
+        "physical",
+        "identifiability",
+        "validation"
+      ],
+      "scope": "Candidate organization threshold and null-model tests; not a life creation rule."
+    },
+    {
+      "id": "lifeform-wannabies",
+      "categories": [
+        "physical",
+        "observation",
+        "validation"
+      ],
+      "scope": "Candidate scoped nonliving organization simulations and observation controls."
+    },
+    {
+      "id": "recurrent-abiogenesis",
+      "categories": [
+        "knowledge",
+        "observation",
+        "validation"
+      ],
+      "scope": "Candidate evidence taxonomy and competing origin explanations; do not imply established new life."
+    },
+    {
+      "id": "recurrent-abiogenesis-supplement",
+      "categories": [
+        "observation",
+        "validation"
+      ],
+      "scope": "Candidate fragment and recovery observation controls."
+    },
+    {
+      "id": "fate-of-carbon",
+      "categories": [
+        "knowledge",
+        "observation"
+      ],
+      "scope": "Candidate carbon provenance and organization context."
+    },
+    {
+      "id": "half-life-3",
+      "categories": [
+        "knowledge",
+        "observation",
+        "identifiability"
+      ],
+      "scope": "Candidate isotope and tracer provenance comparisons; no proof of life."
+    },
+    {
+      "id": "quasars",
+      "categories": [
+        "observation",
+        "knowledge",
+        "physical"
+      ],
+      "scope": "Candidate astrophysical catalogue and model comparison with stated provenance."
+    },
+    {
+      "id": "LINKZ",
+      "categories": [
+        "representation",
+        "computational",
+        "validation"
+      ],
+      "scope": "Candidate reviewed exchange and selective-revision interoperability; no autonomous write authority."
+    },
+    {
+      "id": "omnithreads",
+      "categories": [
+        "representation",
+        "computational"
+      ],
+      "scope": "Optional research task/context interface candidate; evaluate only if needed."
+    },
+    {
+      "id": "LAMB",
+      "categories": [
+        "representation",
+        "computational"
+      ],
+      "scope": "Optional typed agent task-language candidate; no dependency until evaluated."
+    }
   ]
 }

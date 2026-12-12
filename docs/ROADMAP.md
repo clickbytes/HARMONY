@@ -1,5 +1,7 @@
 # Delivery plan — original prototype milestones
 
+**Strategic reading:** [VISION](VISION.md) and [DEVELOPMENT_PATH](DEVELOPMENT_PATH.md) explain the working DAG's vertical slices, independent optional domains and research feedback; the original acceptance conditions below remain preserved. See [DIR-0001](../research/decisions/DIR-0001.md). No task ID, prerequisite or acceptance gate is changed by the strategic update.
+
 **Coordination note (2026-12-12):** this document is retained as the original engineering roadmap and acceptance context. The working task ordering is now [MASTER_GRAPH_PLAN.md](MASTER_GRAPH_PLAN.md) and its [canonical JSON](../research/graph-plan.json). See [MIGRATION.md](MIGRATION.md) for a provisional crosswalk. Do not silently drop a previous acceptance condition or treat an unreviewed task as accepted. G00.01 reconciles any differences; the mathematical, model, research and validation specifications remain authoritative within their present scope.
 
 [Project brief](DESIGN.md) · [CLI proposal](CLI.md) · [Research cases](PROJECTS.md) · [Experiment workflow](EXPERIMENTS.md) · [Hypotheses](../HYPOTHESIS.md)
