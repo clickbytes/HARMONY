@@ -38,6 +38,8 @@ HARMONY is a long-term application and research ecosystem, not a finished univer
 
 [Compare two transport clocks](research/evidence/G05.02/clocks.html) and inspect how exchange frequency changes accuracy and work. [Replay the controls](tests/coupling/README.md).
 
+**[Explore equilibrium](research/evidence/G06.01/equilibrium.html)** in two synthetic reactions. Compare forward and reverse rates, heat into the solution and the bath, and the changes in composition. [Model and commands](knowledge/models/chemistry/README.md) · [Independent review](research/reviews/G06.01.md)
+
 [Follow the iteration tree](docs/ITERATIONS.md) for the routes from the first transfer test to shared physical chemistry, the application and the independent research branches. The live queue comes from the [reviewed state](research/task-state.json).
 
 ## One framework, three connected products

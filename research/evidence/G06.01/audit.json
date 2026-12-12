@@ -1,0 +1,2331 @@
+{
+  "binary_sha256": "96d320fdededb7f4c37b8b2e1b5c54f410a48833dfbdc6e5725336eb9810a83e",
+  "bytes": 1223552,
+  "gas_constant_j_mol_k": "8.31446261815324",
+  "profiles": {
+    "association": {
+      "delta_g_standard_j_mol": "-18842.3105834039294681212465362241394562647994449560921323943021921356522897668898563885751",
+      "delta_h_j_mol": "-4957.9140592047770120",
+      "equilibrium_product_ppm": 500000,
+      "errors": {
+        "charge_mol": "0",
+        "concentration_mol_m3": "1.86507580933073778331174244896903200634453852457736340090811963686687759702E-16",
+        "extent_mol": "1.88006384069433540938295937962353724828104595832915169716430848219032422000E-16",
+        "heat_j": "1.02059235322582209044616957313737814880007442728965827293469347270812065026E-12",
+        "inventory_mol": "1.1102230246251565404236316680908203125E-16",
+        "mass_g": "7.10542735760100185871124267578125E-15",
+        "potential_j_mol": "1.41645248542557727799706566195795982553924527635201014320006956653460350331E-11",
+        "rates_mol_m3_s": "6.44554137284692664958773019173906718586602705143085865083767670937477313078E-17",
+        "reaction_gibbs_j_mol": "2.81605598424998075336597883596842690403861625673630469732080108087839973500E-11"
+      },
+      "examples": [
+        {
+          "initial_product_ppm": 0,
+          "samples": [
+            {
+              "chemical_potentials_j_mol": [
+                {
+                  "finite": -17124.028507605773
+                },
+                {
+                  "finite": -17124.028507605773
+                },
+                "negative_infinity"
+              ],
+              "concentration_mol_m3": [
+                1.0,
+                1.0,
+                0.0
+              ],
+              "elapsed_ms": 0,
+              "extent_mol": 0.0,
+              "heat_into_bath_j": 0.0,
+              "heat_into_solution_j": -0.0,
+              "mass_g": 30.0,
+              "rates_mol_m3_s": {
+                "forward": 0.25,
+                "net": 0.25,
+                "reverse": 0.0
+              },
+              "reaction_gibbs_j_mol": "negative_infinity",
+              "signed_charge_mol": 0.0,
+              "xy_inventory_mol": [
+                1.0,
+                1.0
+              ]
+            },
+            {
+              "chemical_potentials_j_mol": [
+                {
+                  "finite": -17124.648130679812
+                },
+                {
+                  "finite": -17124.648130679812
+                },
+                {
+                  "finite": -56527.70633230712
+                }
+              ],
+              "concentration_mol_m3": [
+                0.9997500781035215,
+                0.9997500781035215,
+                0.0002499218964785782
+              ],
+              "elapsed_ms": 1,
+              "extent_mol": 0.0002499218964785782,
+              "heat_into_bath_j": 1.2390912842542634,
+              "heat_into_solution_j": -1.2390912842542634,
+              "mass_g": 30.0,
+              "rates_mol_m3_s": {
+                "forward": 0.2498750546669993,
+                "net": 0.24984381442993947,
+                "reverse": 3.124023705982227e-05
+              },
+              "reaction_gibbs_j_mol": {
+                "finite": -22278.410070947495
+              },
+              "signed_charge_mol": 0.0,
+              "xy_inventory_mol": [
+                1.0,
+                1.0
+              ]
+            },
+            {
+              "chemical_potentials_j_mol": [
+                {
+                  "finite": -17184.857864287333
+                },
+                {
+                  "finite": -17184.857864287333
+                },
+                {
+                  "finite": -45187.47604176238
+                }
+              ],
+              "concentration_mol_m3": [
+                0.9757603302009509,
+                0.9757603302009509,
+                0.02423966979904915
+              ],
+              "elapsed_ms": 100,
+              "extent_mol": 0.02423966979904915,
+              "heat_into_bath_j": 120.1781996871872,
+              "heat_into_solution_j": -120.1781996871872,
+              "mass_g": 30.000000000000004,
+              "rates_mol_m3_s": {
+                "forward": 0.23802705549846717,
+                "net": 0.23499709677358602,
+                "reverse": 0.003029958724881144
+              },
+              "reaction_gibbs_j_mol": {
+                "finite": -10817.760313187711
+              },
+              "signed_charge_mol": 0.0,
+              "xy_inventory_mol": [
+                1.0,
+                1.0
+              ]
+            },
+            {
+              "chemical_potentials_j_mol": [
+                {
+                  "finite": -17406.88798534625
+                },
+                {
+                  "finite": -17406.88798534625
+                },
+                {
+                  "finite": -41487.35481130479
+                }
+              ],
+              "concentration_mol_m3": [
+                0.892164962598779,
+                0.892164962598779,
+                0.10783503740122101
+              ],
+              "elapsed_ms": 500,
+              "extent_mol": 0.10783503740122101,
+              "heat_into_bath_j": 534.6368480063865,
+              "heat_into_solution_j": -534.6368480063865,
+              "mass_g": 30.0,
+              "rates_mol_m3_s": {
+                "forward": 0.19898958012222018,
+                "net": 0.18551020044706756,
+                "reverse": 0.013479379675152626
+              },
+              "reaction_gibbs_j_mol": {
+                "finite": -6673.578840612288
+              },
+              "signed_charge_mol": 0.0,
+              "xy_inventory_mol": [
+                1.0,
+                1.0
+              ]
+            },
+            {
+              "chemical_potentials_j_mol": [
+                {
+                  "finite": -17642.71015838694
+                },
+                {
+                  "finite": -17642.71015838694
+                },
+                {
+                  "finite": -40098.99931147557
+                }
+              ],
+              "concentration_mol_m3": [
+                0.8112055367787147,
+                0.8112055367787147,
+                0.18879446322128537
+              ],
+              "elapsed_ms": 1000,
+              "extent_mol": 0.18879446322128537,
+              "heat_into_bath_j": 936.0267235048298,
+              "heat_into_solution_j": -936.0267235048298,
+              "mass_g": 30.0,
+              "rates_mol_m3_s": {
+                "forward": 0.16451360572511065,
+                "net": 0.14091429782244996,
+                "reverse": 0.023599307902660672
+              },
+              "reaction_gibbs_j_mol": {
+                "finite": -4813.578994701689
+              },
+              "signed_charge_mol": 0.0,
+              "xy_inventory_mol": [
+                1.0,
+                1.0
+              ]
+            },
+            {
+              "chemical_potentials_j_mol": [
+                {
+                  "finite": -18005.177314114182
+                },
+                {
+                  "finite": -18005.177314114182
+                },
+                {
+                  "finite": -38958.02752663817
+                }
+              ],
+              "concentration_mol_m3": [
+                0.7008569880360087,
+                0.7008569880360087,
+                0.2991430119639913
+              ],
+              "elapsed_ms": 2000,
+              "extent_mol": 0.2991430119639913,
+              "heat_into_bath_j": 1483.125344729135,
+              "heat_into_solution_j": -1483.125344729135,
+              "mass_g": 30.0,
+              "rates_mol_m3_s": {
+                "forward": 0.12280012941972651,
+                "net": 0.0854072529242276,
+                "reverse": 0.03739287649549891
+              },
+              "reaction_gibbs_j_mol": {
+                "finite": -2947.672898409808
+              },
+              "signed_charge_mol": 0.0,
+              "xy_inventory_mol": [
+                1.0,
+                1.0
+              ]
+            },
+            {
+              "chemical_potentials_j_mol": [
+                {
+                  "finite": -18562.25559964338
+                },
+                {
+                  "finite": -18562.25559964338
+                },
+                {
+                  "finite": -38000.39256419833
+                }
+              ],
+              "concentration_mol_m3": [
+                0.5598007999918613,
+                0.5598007999918613,
+                0.4401992000081388
+              ],
+              "elapsed_ms": 5000,
+              "extent_mol": 0.4401992000081388,
+              "heat_into_bath_j": 2182.4698025710463,
+              "heat_into_solution_j": -2182.4698025710463,
+              "mass_g": 30.0,
+              "rates_mol_m3_s": {
+                "forward": 0.07834423391788196,
+                "net": 0.023319333916864617,
+                "reverse": 0.05502490000101735
+              },
+              "reaction_gibbs_j_mol": {
+                "finite": -875.8813649115691
+              },
+              "signed_charge_mol": 0.0,
+              "xy_inventory_mol": [
+                1.0,
+                1.0
+              ]
+            },
+            {
+              "chemical_potentials_j_mol": [
+                {
+                  "finite": -18798.71300991449
+                },
+                {
+                  "finite": -18798.71300991449
+                },
+                {
+                  "finite": -37728.99924075785
+                }
+              ],
+              "concentration_mol_m3": [
+                0.5088713130172406,
+                0.5088713130172406,
+                0.4911286869827594
+              ],
+              "elapsed_ms": 10000,
+              "extent_mol": 0.4911286869827594,
+              "heat_into_bath_j": 2434.9738220706045,
+              "heat_into_solution_j": -2434.9738220706045,
+              "mass_g": 30.0,
+              "rates_mol_m3_s": {
+                "forward": 0.06473750330297262,
+                "net": 0.0033464174301276947,
+                "reverse": 0.061391085872844926
+              },
+              "reaction_gibbs_j_mol": {
+                "finite": -131.57322092886898
+              },
+              "signed_charge_mol": 0.0,
+              "xy_inventory_mol": [
+                1.0,
+                1.0
+              ]
+            },
+            {
+              "chemical_potentials_j_mol": [
+                {
+                  "finite": -18841.282350186142
+                },
+                {
+                  "finite": -18841.282350186142
+                },
+                {
+                  "finite": -37685.64982669793
+                }
+              ],
+              "concentration_mol_m3": [
+                0.5002074353211139,
+                0.5002074353211139,
+                0.4997925646788861
+              ],
+              "elapsed_ms": 20000,
+              "extent_mol": 0.4997925646788861,
+              "heat_into_bath_j": 2477.9285831074617,
+              "heat_into_solution_j": -2477.9285831074617,
+              "mass_g": 30.0,
+              "rates_mol_m3_s": {
+                "forward": 0.06255186958763158,
+                "net": 7.779900277081475e-05,
+                "reverse": 0.062474070584860764
+              },
+              "reaction_gibbs_j_mol": {
+                "finite": -3.0851263256481616
+              },
+              "signed_charge_mol": 0.0,
+              "xy_inventory_mol": [
+                1.0,
+                1.0
+              ]
+            },
+            {
+              "chemical_potentials_j_mol": [
+                {
+                  "finite": -18842.28640004428
+                },
+                {
+                  "finite": -18842.28640004428
+                },
+                {
+                  "finite": -37684.64535040342
+                }
+              ],
+              "concentration_mol_m3": [
+                0.5000048777524819,
+                0.5000048777524819,
+                0.49999512224751813
+              ],
+              "elapsed_ms": 30000,
+              "extent_mol": 0.49999512224751813,
+              "heat_into_bath_j": 2478.932846124781,
+              "heat_into_solution_j": -2478.932846124781,
+              "mass_g": 30.0,
+              "rates_mol_m3_s": {
+                "forward": 0.0625012194440686,
+                "net": 1.82916312883169e-06,
+                "reverse": 0.062499390280939766
+              },
+              "reaction_gibbs_j_mol": {
+                "finite": -0.07255031486420194
+              },
+              "signed_charge_mol": 0.0,
+              "xy_inventory_mol": [
+                1.0,
+                1.0
+              ]
+            },
+            {
+              "chemical_potentials_j_mol": [
+                {
+                  "finite": -18842.310583089366
+                },
+                {
+                  "finite": -18842.310583089366
+                },
+                {
+                  "finite": -37684.621167122415
+                }
+              ],
+              "concentration_mol_m3": [
+                0.5000000000634462,
+                0.5000000000634462,
+                0.49999999993655375
+              ],
+              "elapsed_ms": 60000,
+              "extent_mol": 0.49999999993655375,
+              "heat_into_bath_j": 2478.957029287827,
+              "heat_into_solution_j": -2478.957029287827,
+              "mass_g": 30.0,
+              "rates_mol_m3_s": {
+                "forward": 0.06250000001586156,
+                "net": 2.3792343095685453e-11,
+                "reverse": 0.06249999999206922
+              },
+              "reaction_gibbs_j_mol": {
+                "finite": -9.436844266019762e-07
+              },
+              "signed_charge_mol": 0.0,
+              "xy_inventory_mol": [
+                1.0,
+                1.0
+              ]
+            }
+          ]
+        },
+        {
+          "initial_product_ppm": 500000,
+          "samples": [
+            {
+              "chemical_potentials_j_mol": [
+                {
+                  "finite": -18842.310583403927
+                },
+                {
+                  "finite": -18842.310583403927
+                },
+                {
+                  "finite": -37684.621166807854
+                }
+              ],
+              "concentration_mol_m3": [
+                0.5,
+                0.5,
+                0.5
+              ],
+              "elapsed_ms": 0,
+              "extent_mol": 0.0,
+              "heat_into_bath_j": 0.0,
+              "heat_into_solution_j": -0.0,
+              "mass_g": 30.0,
+              "rates_mol_m3_s": {
+                "forward": 0.0625,
+                "net": 0.0,
+                "reverse": 0.0625
+              },
+              "reaction_gibbs_j_mol": {
+                "finite": 0.0
+              },
+              "signed_charge_mol": 0.0,
+              "xy_inventory_mol": [
+                1.0,
+                1.0
+              ]
+            },
+            {
+              "chemical_potentials_j_mol": [
+                {
+                  "finite": -18842.310583403927
+                },
+                {
+                  "finite": -18842.310583403927
+                },
+                {
+                  "finite": -37684.621166807854
+                }
+              ],
+              "concentration_mol_m3": [
+                0.5,
+                0.5,
+                0.5
+              ],
+              "elapsed_ms": 1,
+              "extent_mol": 0.0,
+              "heat_into_bath_j": 0.0,
+              "heat_into_solution_j": -0.0,
+              "mass_g": 30.0,
+              "rates_mol_m3_s": {
+                "forward": 0.0625,
+                "net": 0.0,
+                "reverse": 0.0625
+              },
+              "reaction_gibbs_j_mol": {
+                "finite": 0.0
+              },
+              "signed_charge_mol": 0.0,
+              "xy_inventory_mol": [
+                1.0,
+                1.0
+              ]
+            },
+            {
+              "chemical_potentials_j_mol": [
+                {
+                  "finite": -18842.310583403927
+                },
+                {
+                  "finite": -18842.310583403927
+                },
+                {
+                  "finite": -37684.621166807854
+                }
+              ],
+              "concentration_mol_m3": [
+                0.5,
+                0.5,
+                0.5
+              ],
+              "elapsed_ms": 100,
+              "extent_mol": 0.0,
+              "heat_into_bath_j": 0.0,
+              "heat_into_solution_j": -0.0,
+              "mass_g": 30.0,
+              "rates_mol_m3_s": {
+                "forward": 0.0625,
+                "net": 0.0,
+                "reverse": 0.0625
+              },
+              "reaction_gibbs_j_mol": {
+                "finite": 0.0
+              },
+              "signed_charge_mol": 0.0,
+              "xy_inventory_mol": [
+                1.0,
+                1.0
+              ]
+            },
+            {
+              "chemical_potentials_j_mol": [
+                {
+                  "finite": -18842.310583403927
+                },
+                {
+                  "finite": -18842.310583403927
+                },
+                {
+                  "finite": -37684.621166807854
+                }
+              ],
+              "concentration_mol_m3": [
+                0.5,
+                0.5,
+                0.5
+              ],
+              "elapsed_ms": 500,
+              "extent_mol": 0.0,
+              "heat_into_bath_j": 0.0,
+              "heat_into_solution_j": -0.0,
+              "mass_g": 30.0,
+              "rates_mol_m3_s": {
+                "forward": 0.0625,
+                "net": 0.0,
+                "reverse": 0.0625
+              },
+              "reaction_gibbs_j_mol": {
+                "finite": 0.0
+              },
+              "signed_charge_mol": 0.0,
+              "xy_inventory_mol": [
+                1.0,
+                1.0
+              ]
+            },
+            {
+              "chemical_potentials_j_mol": [
+                {
+                  "finite": -18842.310583403927
+                },
+                {
+                  "finite": -18842.310583403927
+                },
+                {
+                  "finite": -37684.621166807854
+                }
+              ],
+              "concentration_mol_m3": [
+                0.5,
+                0.5,
+                0.5
+              ],
+              "elapsed_ms": 1000,
+              "extent_mol": 0.0,
+              "heat_into_bath_j": 0.0,
+              "heat_into_solution_j": -0.0,
+              "mass_g": 30.0,
+              "rates_mol_m3_s": {
+                "forward": 0.0625,
+                "net": 0.0,
+                "reverse": 0.0625
+              },
+              "reaction_gibbs_j_mol": {
+                "finite": 0.0
+              },
+              "signed_charge_mol": 0.0,
+              "xy_inventory_mol": [
+                1.0,
+                1.0
+              ]
+            },
+            {
+              "chemical_potentials_j_mol": [
+                {
+                  "finite": -18842.310583403927
+                },
+                {
+                  "finite": -18842.310583403927
+                },
+                {
+                  "finite": -37684.621166807854
+                }
+              ],
+              "concentration_mol_m3": [
+                0.5,
+                0.5,
+                0.5
+              ],
+              "elapsed_ms": 2000,
+              "extent_mol": 0.0,
+              "heat_into_bath_j": 0.0,
+              "heat_into_solution_j": -0.0,
+              "mass_g": 30.0,
+              "rates_mol_m3_s": {
+                "forward": 0.0625,
+                "net": 0.0,
+                "reverse": 0.0625
+              },
+              "reaction_gibbs_j_mol": {
+                "finite": 0.0
+              },
+              "signed_charge_mol": 0.0,
+              "xy_inventory_mol": [
+                1.0,
+                1.0
+              ]
+            },
+            {
+              "chemical_potentials_j_mol": [
+                {
+                  "finite": -18842.310583403927
+                },
+                {
+                  "finite": -18842.310583403927
+                },
+                {
+                  "finite": -37684.621166807854
+                }
+              ],
+              "concentration_mol_m3": [
+                0.5,
+                0.5,
+                0.5
+              ],
+              "elapsed_ms": 5000,
+              "extent_mol": 0.0,
+              "heat_into_bath_j": 0.0,
+              "heat_into_solution_j": -0.0,
+              "mass_g": 30.0,
+              "rates_mol_m3_s": {
+                "forward": 0.0625,
+                "net": 0.0,
+                "reverse": 0.0625
+              },
+              "reaction_gibbs_j_mol": {
+                "finite": 0.0
+              },
+              "signed_charge_mol": 0.0,
+              "xy_inventory_mol": [
+                1.0,
+                1.0
+              ]
+            },
+            {
+              "chemical_potentials_j_mol": [
+                {
+                  "finite": -18842.310583403927
+                },
+                {
+                  "finite": -18842.310583403927
+                },
+                {
+                  "finite": -37684.621166807854
+                }
+              ],
+              "concentration_mol_m3": [
+                0.5,
+                0.5,
+                0.5
+              ],
+              "elapsed_ms": 10000,
+              "extent_mol": 0.0,
+              "heat_into_bath_j": 0.0,
+              "heat_into_solution_j": -0.0,
+              "mass_g": 30.0,
+              "rates_mol_m3_s": {
+                "forward": 0.0625,
+                "net": 0.0,
+                "reverse": 0.0625
+              },
+              "reaction_gibbs_j_mol": {
+                "finite": 0.0
+              },
+              "signed_charge_mol": 0.0,
+              "xy_inventory_mol": [
+                1.0,
+                1.0
+              ]
+            },
+            {
+              "chemical_potentials_j_mol": [
+                {
+                  "finite": -18842.310583403927
+                },
+                {
+                  "finite": -18842.310583403927
+                },
+                {
+                  "finite": -37684.621166807854
+                }
+              ],
+              "concentration_mol_m3": [
+                0.5,
+                0.5,
+                0.5
+              ],
+              "elapsed_ms": 20000,
+              "extent_mol": 0.0,
+              "heat_into_bath_j": 0.0,
+              "heat_into_solution_j": -0.0,
+              "mass_g": 30.0,
+              "rates_mol_m3_s": {
+                "forward": 0.0625,
+                "net": 0.0,
+                "reverse": 0.0625
+              },
+              "reaction_gibbs_j_mol": {
+                "finite": 0.0
+              },
+              "signed_charge_mol": 0.0,
+              "xy_inventory_mol": [
+                1.0,
+                1.0
+              ]
+            },
+            {
+              "chemical_potentials_j_mol": [
+                {
+                  "finite": -18842.310583403927
+                },
+                {
+                  "finite": -18842.310583403927
+                },
+                {
+                  "finite": -37684.621166807854
+                }
+              ],
+              "concentration_mol_m3": [
+                0.5,
+                0.5,
+                0.5
+              ],
+              "elapsed_ms": 30000,
+              "extent_mol": 0.0,
+              "heat_into_bath_j": 0.0,
+              "heat_into_solution_j": -0.0,
+              "mass_g": 30.0,
+              "rates_mol_m3_s": {
+                "forward": 0.0625,
+                "net": 0.0,
+                "reverse": 0.0625
+              },
+              "reaction_gibbs_j_mol": {
+                "finite": 0.0
+              },
+              "signed_charge_mol": 0.0,
+              "xy_inventory_mol": [
+                1.0,
+                1.0
+              ]
+            },
+            {
+              "chemical_potentials_j_mol": [
+                {
+                  "finite": -18842.310583403927
+                },
+                {
+                  "finite": -18842.310583403927
+                },
+                {
+                  "finite": -37684.621166807854
+                }
+              ],
+              "concentration_mol_m3": [
+                0.5,
+                0.5,
+                0.5
+              ],
+              "elapsed_ms": 60000,
+              "extent_mol": 0.0,
+              "heat_into_bath_j": 0.0,
+              "heat_into_solution_j": -0.0,
+              "mass_g": 30.0,
+              "rates_mol_m3_s": {
+                "forward": 0.0625,
+                "net": 0.0,
+                "reverse": 0.0625
+              },
+              "reaction_gibbs_j_mol": {
+                "finite": 0.0
+              },
+              "signed_charge_mol": 0.0,
+              "xy_inventory_mol": [
+                1.0,
+                1.0
+              ]
+            }
+          ]
+        },
+        {
+          "initial_product_ppm": 1000000,
+          "samples": [
+            {
+              "chemical_potentials_j_mol": [
+                "negative_infinity",
+                "negative_infinity",
+                {
+                  "finite": -35966.3390910097
+                }
+              ],
+              "concentration_mol_m3": [
+                0.0,
+                0.0,
+                1.0
+              ],
+              "elapsed_ms": 0,
+              "extent_mol": 0.0,
+              "heat_into_bath_j": 0.0,
+              "heat_into_solution_j": -0.0,
+              "mass_g": 30.0,
+              "rates_mol_m3_s": {
+                "forward": 0.0,
+                "net": -0.125,
+                "reverse": 0.125
+              },
+              "reaction_gibbs_j_mol": "positive_infinity",
+              "signed_charge_mol": 0.0,
+              "xy_inventory_mol": [
+                1.0,
+                1.0
+              ]
+            },
+            {
+              "chemical_potentials_j_mol": [
+                {
+                  "finite": -39403.058201627304
+                },
+                {
+                  "finite": -39403.058201627304
+                },
+                {
+                  "finite": -35966.648960635175
+                }
+              ],
+              "concentration_mol_m3": [
+                0.0001249921865235901,
+                0.0001249921865235901,
+                0.9998750078134764
+              ],
+              "elapsed_ms": 1,
+              "extent_mol": -0.00012499218652362032,
+              "heat_into_bath_j": -0.6197005188562029,
+              "heat_into_solution_j": 0.6197005188562029,
+              "mass_g": 30.0,
+              "rates_mol_m3_s": {
+                "forward": 3.905761672986984e-09,
+                "net": -0.12498437207092288,
+                "reverse": 0.12498437597668455
+              },
+              "reaction_gibbs_j_mol": {
+                "finite": 42839.46744261943
+              },
+              "signed_charge_mol": 0.0,
+              "xy_inventory_mol": [
+                1.0,
+                1.0
+              ]
+            },
+            {
+              "chemical_potentials_j_mol": [
+                {
+                  "finite": -28002.61817747504
+                },
+                {
+                  "finite": -28002.61817747504
+                },
+                {
+                  "finite": -35997.322826449315
+                }
+              ],
+              "concentration_mol_m3": [
+                0.01242091374736313,
+                0.01242091374736313,
+                0.9875790862526369
+              ],
+              "elapsed_ms": 100,
+              "extent_mol": -0.012420913747363094,
+              "heat_into_bath_j": -61.58182289622136,
+              "heat_into_solution_j": 61.58182289622136,
+              "mass_g": 30.0,
+              "rates_mol_m3_s": {
+                "forward": 3.8569774579858596e-05,
+                "net": -0.12340881600699975,
+                "reverse": 0.12344738578157961
+              },
+              "reaction_gibbs_j_mol": {
+                "finite": 20007.913528500765
+              },
+              "signed_charge_mol": 0.0,
+              "xy_inventory_mol": [
+                1.0,
+                1.0
+              ]
+            },
+            {
+              "chemical_potentials_j_mol": [
+                {
+                  "finite": -24080.466825958534
+                },
+                {
+                  "finite": -24080.466825958534
+                },
+                {
+                  "finite": -36120.871608115354
+                }
+              ],
+              "concentration_mol_m3": [
+                0.060434472279156395,
+                0.060434472279156395,
+                0.9395655277208436
+              ],
+              "elapsed_ms": 500,
+              "extent_mol": -0.06043447227915644,
+              "heat_into_bath_j": -299.628919773451,
+              "heat_into_solution_j": 299.628919773451,
+              "mass_g": 30.0,
+              "rates_mol_m3_s": {
+                "forward": 0.0009130813599150307,
+                "net": -0.11653260960519042,
+                "reverse": 0.11744569096510545
+              },
+              "reaction_gibbs_j_mol": {
+                "finite": 12040.062043801714
+              },
+              "signed_charge_mol": 0.0,
+              "xy_inventory_mol": [
+                1.0,
+                1.0
+              ]
+            },
+            {
+              "chemical_potentials_j_mol": [
+                {
+                  "finite": -22456.289153088623
+                },
+                {
+                  "finite": -22456.289153088623
+                },
+                {
+                  "finite": -36273.018327264996
+                }
+              ],
+              "concentration_mol_m3": [
+                0.11636660171908188,
+                0.11636660171908188,
+                0.8836333982809181
+              ],
+              "elapsed_ms": 1000,
+              "extent_mol": -0.11636660171908186,
+              "heat_into_bath_j": -576.9356106849186,
+              "heat_into_solution_j": 576.9356106849186,
+              "mass_g": 30.000000000000004,
+              "rates_mol_m3_s": {
+                "forward": 0.0033852964989118575,
+                "net": -0.10706887828620291,
+                "reverse": 0.11045417478511477
+              },
+              "reaction_gibbs_j_mol": {
+                "finite": 8639.55997891225
+              },
+              "signed_charge_mol": 0.0,
+              "xy_inventory_mol": [
+                1.0,
+                1.0
+              ]
+            },
+            {
+              "chemical_potentials_j_mol": [
+                {
+                  "finite": -20952.850212523987
+                },
+                {
+                  "finite": -20952.850212523987
+                },
+                {
+                  "finite": -36561.41536266633
+                }
+              ],
+              "concentration_mol_m3": [
+                0.2134123059843287,
+                0.2134123059843287,
+                0.7865876940156713
+              ],
+              "elapsed_ms": 2000,
+              "extent_mol": -0.2134123059843287,
+              "heat_into_bath_j": -1058.079872247015,
+              "heat_into_solution_j": 1058.079872247015,
+              "mass_g": 30.0,
+              "rates_mol_m3_s": {
+                "forward": 0.011386203086387185,
+                "net": -0.08693725866557173,
+                "reverse": 0.09832346175195891
+              },
+              "reaction_gibbs_j_mol": {
+                "finite": 5344.285062381641
+              },
+              "signed_charge_mol": 0.0,
+              "xy_inventory_mol": [
+                1.0,
+                1.0
+              ]
+            },
+            {
+              "chemical_potentials_j_mol": [
+                {
+                  "finite": -19438.136964554942
+                },
+                {
+                  "finite": -19438.136964554942
+                },
+                {
+                  "finite": -37204.61431633677
+                }
+              ],
+              "concentration_mol_m3": [
+                0.39317485792672935,
+                0.39317485792672935,
+                0.6068251420732707
+              ],
+              "elapsed_ms": 5000,
+              "extent_mol": -0.39317485792672935,
+              "heat_into_bath_j": -1949.3271558407719,
+              "heat_into_solution_j": 1949.3271558407719,
+              "mass_g": 30.0,
+              "rates_mol_m3_s": {
+                "forward": 0.03864661722642595,
+                "net": -0.03720652553273288,
+                "reverse": 0.07585314275915883
+              },
+              "reaction_gibbs_j_mol": {
+                "finite": 1671.6596127731173
+              },
+              "signed_charge_mol": 0.0,
+              "xy_inventory_mol": [
+                1.0,
+                1.0
+              ]
+            },
+            {
+              "chemical_potentials_j_mol": [
+                {
+                  "finite": -18930.286230843354
+                },
+                {
+                  "finite": -18930.286230843354
+                },
+                {
+                  "finite": -37599.660975222236
+                }
+              ],
+              "concentration_mol_m3": [
+                0.48256668672352543,
+                0.48256668672352543,
+                0.5174333132764746
+              ],
+              "elapsed_ms": 10000,
+              "extent_mol": -0.48256668672352543,
+              "heat_into_bath_j": -2392.5241606104337,
+              "heat_into_solution_j": 2392.5241606104337,
+              "mass_g": 30.0,
+              "rates_mol_m3_s": {
+                "forward": 0.05821765178383028,
+                "net": -0.006461512375729041,
+                "reverse": 0.06467916415955932
+              },
+              "reaction_gibbs_j_mol": {
+                "finite": 260.91148646447255
+              },
+              "signed_charge_mol": 0.0,
+              "xy_inventory_mol": [
+                1.0,
+                1.0
+              ]
+            },
+            {
+              "chemical_potentials_j_mol": [
+                {
+                  "finite": -18844.367476511787
+                },
+                {
+                  "finite": -18844.367476511787
+                },
+                {
+                  "finite": -37682.56597897438
+                }
+              ],
+              "concentration_mol_m3": [
+                0.4995853014040451,
+                0.4995853014040451,
+                0.5004146985959549
+              ],
+              "elapsed_ms": 20000,
+              "extent_mol": -0.4995853014040451,
+              "heat_into_bath_j": -2476.9009896031707,
+              "heat_into_solution_j": 2476.9009896031707,
+              "mass_g": 30.0,
+              "rates_mol_m3_s": {
+                "forward": 0.06239636834474265,
+                "net": -0.0001554689797517092,
+                "reverse": 0.06255183732449436
+              },
+              "reaction_gibbs_j_mol": {
+                "finite": 6.1689740491929115
+              },
+              "signed_charge_mol": 0.0,
+              "xy_inventory_mol": [
+                1.0,
+                1.0
+              ]
+            },
+            {
+              "chemical_potentials_j_mol": [
+                {
+                  "finite": -18842.35895035914
+                },
+                {
+                  "finite": -18842.35895035914
+                },
+                {
+                  "finite": -37684.572800796304
+                }
+              ],
+              "concentration_mol_m3": [
+                0.4999902445902052,
+                0.4999902445902052,
+                0.5000097554097949
+              ],
+              "elapsed_ms": 30000,
+              "extent_mol": -0.49999024459020514,
+              "heat_into_bath_j": -2478.908663119013,
+              "heat_into_solution_j": 2478.908663119013,
+              "mass_g": 30.0,
+              "rates_mol_m3_s": {
+                "forward": 0.0624975611713433,
+                "net": -3.6582548810573656e-06,
+                "reverse": 0.06250121942622436
+              },
+              "reaction_gibbs_j_mol": {
+                "finite": 0.14509992197417887
+              },
+              "signed_charge_mol": 0.0,
+              "xy_inventory_mol": [
+                1.0,
+                1.0
+              ]
+            },
+            {
+              "chemical_potentials_j_mol": [
+                {
+                  "finite": -18842.310584033046
+                },
+                {
+                  "finite": -18842.310584033046
+                },
+                {
+                  "finite": -37684.62116617873
+                }
+              ],
+              "concentration_mol_m3": [
+                0.49999999987310767,
+                0.49999999987310767,
+                0.5000000001268923
+              ],
+              "elapsed_ms": 60000,
+              "extent_mol": -0.4999999998731077,
+              "heat_into_bath_j": -2478.957028973267,
+              "heat_into_solution_j": 2478.957028973267,
+              "mass_g": 29.999999999999996,
+              "rates_mol_m3_s": {
+                "forward": 0.06249999996827692,
+                "net": -4.758461680243187e-11,
+                "reverse": 0.06250000001586153
+              },
+              "reaction_gibbs_j_mol": {
+                "finite": 1.8873615772463381e-06
+              },
+              "signed_charge_mol": 0.0,
+              "xy_inventory_mol": [
+                1.0,
+                1.0
+              ]
+            }
+          ]
+        }
+      ],
+      "independent_integration": {
+        "evaluations": 2680,
+        "peak_mol_m3": "9.45837272683683241465723432195939422252853250437751798111839559605781566361192E-13",
+        "preparations": 5,
+        "samples": 55
+      },
+      "k_standard": "2000",
+      "largest_net_rate_times_delta_g_j_m3_s": "0",
+      "observations": 1133,
+      "preparations": 103,
+      "zero_activity_limits": 3
+    },
+    "isomer": {
+      "delta_g_standard_j_mol": "-2723.41265580137898287128732409156825774245098249503478325956941657991924412821346490926171",
+      "delta_h_j_mol": "2478.9570296023885060",
+      "equilibrium_product_ppm": 750000,
+      "errors": {
+        "charge_mol": "0",
+        "concentration_mol_m3": "2.06029548194585541987713373205914091885276595832957112950654984764516107629E-16",
+        "extent_mol": "2.51312725011370172879541213068148481577914893749435669425982477146774161443E-16",
+        "heat_j": "9.3156542926611590422858404972849775973126656996661271591334295721072380649E-13",
+        "inventory_mol": "2.220446049250313080847263336181640625E-16",
+        "mass_g": "3.552713678800500929355621337890625E-15",
+        "potential_j_mol": "1.41645248542557727799706566195795982553924527635201014320006956653460350331E-11",
+        "rates_mol_m3_s": "3.8199828990074012518697779624957918052284413334144358916049244313155425392E-17",
+        "reaction_gibbs_j_mol": "1.15269445938480359161962478385671318423428445366185012742529538198294416302E-11"
+      },
+      "examples": [
+        {
+          "initial_product_ppm": 0,
+          "samples": [
+            {
+              "chemical_potentials_j_mol": [
+                {
+                  "finite": -17124.028507605773
+                },
+                "negative_infinity"
+              ],
+              "concentration_mol_m3": [
+                1.0,
+                0.0
+              ],
+              "elapsed_ms": 0,
+              "extent_mol": 0.0,
+              "heat_into_bath_j": -0.0,
+              "heat_into_solution_j": 0.0,
+              "mass_g": 10.0,
+              "rates_mol_m3_s": {
+                "forward": 0.15,
+                "net": 0.15,
+                "reverse": 0.0
+              },
+              "reaction_gibbs_j_mol": "negative_infinity",
+              "signed_charge_mol": 0.0,
+              "xy_inventory_mol": [
+                1.0,
+                0.0
+              ]
+            },
+            {
+              "chemical_potentials_j_mol": [
+                {
+                  "finite": -17124.400341863813
+                },
+                {
+                  "finite": -41674.59648511632
+                }
+              ],
+              "concentration_mol_m3": [
+                0.9998500149990001,
+                0.00014998500099994998
+              ],
+              "elapsed_ms": 1,
+              "extent_mol": 0.00014998500099994998,
+              "heat_into_bath_j": -0.3718063725637472,
+              "heat_into_solution_j": 0.3718063725637472,
+              "mass_g": 10.0,
+              "rates_mol_m3_s": {
+                "forward": 0.14997750224985001,
+                "net": 0.1499700029998,
+                "reverse": 7.4992500499975e-06
+              },
+              "reaction_gibbs_j_mol": {
+                "finite": -24550.19614325251
+              },
+              "signed_charge_mol": 0.0,
+              "xy_inventory_mol": [
+                1.0,
+                0.0
+              ]
+            },
+            {
+              "chemical_potentials_j_mol": [
+                {
+                  "finite": -17161.11959268667
+                },
+                {
+                  "finite": -30283.07784295769
+                }
+              ],
+              "concentration_mol_m3": [
+                0.9851490049800664,
+                0.014850995019933524
+              ],
+              "elapsed_ms": 100,
+              "extent_mol": 0.014850995019933524,
+              "heat_into_bath_j": -36.81497850125427,
+              "heat_into_solution_j": 36.81497850125427,
+              "mass_g": 9.999999999999998,
+              "rates_mol_m3_s": {
+                "forward": 0.14777235074700995,
+                "net": 0.1470298009960133,
+                "reverse": 0.0007425497509966762
+              },
+              "reaction_gibbs_j_mol": {
+                "finite": -13121.958250271018
+              },
+              "signed_charge_mol": 0.0,
+              "xy_inventory_mol": [
+                0.9999999999999999,
+                0.0
+              ]
+            },
+            {
+              "chemical_potentials_j_mol": [
+                {
+                  "finite": -17307.58779545212
+                },
+                {
+                  "finite": -26391.51720051636
+                }
+              ],
+              "concentration_mol_m3": [
+                0.9286280635269696,
+                0.0713719364730303
+              ],
+              "elapsed_ms": 500,
+              "extent_mol": 0.0713719364730303,
+              "heat_into_bath_j": -176.92796363615355,
+              "heat_into_solution_j": 176.92796363615355,
+              "mass_g": 10.0,
+              "rates_mol_m3_s": {
+                "forward": 0.13929420952904542,
+                "net": 0.1357256127053939,
+                "reverse": 0.0035685968236515153
+              },
+              "reaction_gibbs_j_mol": {
+                "finite": -9083.929405064238
+              },
+              "signed_charge_mol": 0.0,
+              "xy_inventory_mol": [
+                0.9999999999999999,
+                0.0
+              ]
+            },
+            {
+              "chemical_potentials_j_mol": [
+                {
+                  "finite": -17486.270766871294
+                },
+                {
+                  "finite": -24794.08557017468
+                }
+              ],
+              "concentration_mol_m3": [
+                0.8640480648084864,
+                0.13595193519151358
+              ],
+              "elapsed_ms": 1000,
+              "extent_mol": 0.13595193519151358,
+              "heat_into_bath_j": -337.01900543105086,
+              "heat_into_solution_j": 337.01900543105086,
+              "mass_g": 10.0,
+              "rates_mol_m3_s": {
+                "forward": 0.12960720972127296,
+                "net": 0.12280961296169728,
+                "reverse": 0.00679759675957568
+              },
+              "reaction_gibbs_j_mol": {
+                "finite": -7307.814803303387
+              },
+              "signed_charge_mol": 0.0,
+              "xy_inventory_mol": [
+                1.0,
+                0.0
+              ]
+            },
+            {
+              "chemical_potentials_j_mol": [
+                {
+                  "finite": -17828.139936292886
+                },
+                {
+                  "finite": -23311.325015242757
+                }
+              ],
+              "concentration_mol_m3": [
+                0.7527400345267294,
+                0.24725996547327048
+              ],
+              "elapsed_ms": 2000,
+              "extent_mol": 0.24725996547327048,
+              "heat_into_bath_j": -612.9468295492076,
+              "heat_into_solution_j": 612.9468295492076,
+              "mass_g": 9.999999999999998,
+              "rates_mol_m3_s": {
+                "forward": 0.11291100517900941,
+                "net": 0.10054800690534589,
+                "reverse": 0.012362998273663524
+              },
+              "reaction_gibbs_j_mol": {
+                "finite": -5483.185078949871
+              },
+              "signed_charge_mol": 0.0,
+              "xy_inventory_mol": [
+                0.9999999999999999,
+                0.0
+              ]
+            },
+            {
+              "chemical_potentials_j_mol": [
+                {
+                  "finite": -18717.070699349588
+                },
+                {
+                  "finite": -21697.62863516328
+                }
+              ],
+              "concentration_mol_m3": [
+                0.5259095808785818,
+                0.4740904191214182
+              ],
+              "elapsed_ms": 5000,
+              "extent_mol": 0.4740904191214182,
+              "heat_into_bath_j": -1175.2497771481821,
+              "heat_into_solution_j": 1175.2497771481821,
+              "mass_g": 10.0,
+              "rates_mol_m3_s": {
+                "forward": 0.07888643713178727,
+                "net": 0.055181916175716356,
+                "reverse": 0.02370452095607091
+              },
+              "reaction_gibbs_j_mol": {
+                "finite": -2980.557935813693
+              },
+              "signed_charge_mol": 0.0,
+              "xy_inventory_mol": [
+                1.0,
+                0.0
+              ]
+            },
+            {
+              "chemical_potentials_j_mol": [
+                {
+                  "finite": -19715.88072874134
+                },
+                {
+                  "finite": -20921.066372784877
+                }
+              ],
+              "concentration_mol_m3": [
+                0.3515014624274595,
+                0.6484985375725404
+              ],
+              "elapsed_ms": 10000,
+              "extent_mol": 0.6484985375725404,
+              "heat_into_bath_j": -1607.6000084023174,
+              "heat_into_solution_j": 1607.6000084023174,
+              "mass_g": 9.999999999999998,
+              "rates_mol_m3_s": {
+                "forward": 0.052725219364118926,
+                "net": 0.020300292485491908,
+                "reverse": 0.03242492687862702
+              },
+              "reaction_gibbs_j_mol": {
+                "finite": -1205.1856440435367
+              },
+              "signed_charge_mol": 0.0,
+              "xy_inventory_mol": [
+                0.9999999999999999,
+                0.0
+              ]
+            },
+            {
+              "chemical_potentials_j_mol": [
+                {
+                  "finite": -20427.992132886964
+                },
+                {
+                  "finite": -20606.41728755645
+                }
+              ],
+              "concentration_mol_m3": [
+                0.2637367291665506,
+                0.7362632708334492
+              ],
+              "elapsed_ms": 20000,
+              "extent_mol": 0.7362632708334492,
+              "heat_into_bath_j": -1825.1650108706258,
+              "heat_into_solution_j": 1825.1650108706258,
+              "mass_g": 9.999999999999998,
+              "rates_mol_m3_s": {
+                "forward": 0.03956050937498259,
+                "net": 0.0027473458333101275,
+                "reverse": 0.03681316354167246
+              },
+              "reaction_gibbs_j_mol": {
+                "finite": -178.4251546694868
+              },
+              "signed_charge_mol": 0.0,
+              "xy_inventory_mol": [
+                0.9999999999999998,
+                0.0
+              ]
+            },
+            {
+              "chemical_potentials_j_mol": [
+                {
+                  "finite": -20542.22670146961
+                },
+                {
+                  "finite": -20566.745007562535
+                }
+              ],
+              "concentration_mol_m3": [
+                0.25185906413249975,
+                0.7481409358675001
+              ],
+              "elapsed_ms": 30000,
+              "extent_mol": 0.7481409358675001,
+              "heat_into_bath_j": -1854.6092321020487,
+              "heat_into_solution_j": 1854.6092321020487,
+              "mass_g": 9.999999999999998,
+              "rates_mol_m3_s": {
+                "forward": 0.03777885961987496,
+                "net": 0.0003718128264999579,
+                "reverse": 0.037407046793375004
+              },
+              "reaction_gibbs_j_mol": {
+                "finite": -24.518306092923012
+              },
+              "signed_charge_mol": 0.0,
+              "xy_inventory_mol": [
+                0.9999999999999998,
+                0.0
+              ]
+            },
+            {
+              "chemical_potentials_j_mol": [
+                {
+                  "finite": -20560.546965907986
+                },
+                {
+                  "finite": -20560.607890487274
+                }
+              ],
+              "concentration_mol_m3": [
+                0.250004608159265,
+                0.7499953918407349
+              ],
+              "elapsed_ms": 60000,
+              "extent_mol": 0.7499953918407349,
+              "heat_into_bath_j": -1859.2063487729874,
+              "heat_into_solution_j": 1859.2063487729874,
+              "mass_g": 10.0,
+              "rates_mol_m3_s": {
+                "forward": 0.03750069122388975,
+                "net": 9.216318530014256e-07,
+                "reverse": 0.03749976959203675
+              },
+              "reaction_gibbs_j_mol": {
+                "finite": -0.06092457928752992
+              },
+              "signed_charge_mol": 0.0,
+              "xy_inventory_mol": [
+                1.0,
+                0.0
+              ]
+            }
+          ]
+        },
+        {
+          "initial_product_ppm": 750000,
+          "samples": [
+            {
+              "chemical_potentials_j_mol": [
+                {
+                  "finite": -20560.592659202077
+                },
+                {
+                  "finite": -20560.592659202077
+                }
+              ],
+              "concentration_mol_m3": [
+                0.25,
+                0.75
+              ],
+              "elapsed_ms": 0,
+              "extent_mol": 0.0,
+              "heat_into_bath_j": -0.0,
+              "heat_into_solution_j": 0.0,
+              "mass_g": 10.0,
+              "rates_mol_m3_s": {
+                "forward": 0.0375,
+                "net": -6.938893903907228e-18,
+                "reverse": 0.037500000000000006
+              },
+              "reaction_gibbs_j_mol": {
+                "finite": 0.0
+              },
+              "signed_charge_mol": 0.0,
+              "xy_inventory_mol": [
+                1.0,
+                0.0
+              ]
+            },
+            {
+              "chemical_potentials_j_mol": [
+                {
+                  "finite": -20560.592659202077
+                },
+                {
+                  "finite": -20560.592659202077
+                }
+              ],
+              "concentration_mol_m3": [
+                0.25,
+                0.75
+              ],
+              "elapsed_ms": 1,
+              "extent_mol": 0.0,
+              "heat_into_bath_j": -0.0,
+              "heat_into_solution_j": 0.0,
+              "mass_g": 10.0,
+              "rates_mol_m3_s": {
+                "forward": 0.0375,
+                "net": -6.938893903907228e-18,
+                "reverse": 0.037500000000000006
+              },
+              "reaction_gibbs_j_mol": {
+                "finite": 0.0
+              },
+              "signed_charge_mol": 0.0,
+              "xy_inventory_mol": [
+                1.0,
+                0.0
+              ]
+            },
+            {
+              "chemical_potentials_j_mol": [
+                {
+                  "finite": -20560.592659202077
+                },
+                {
+                  "finite": -20560.592659202077
+                }
+              ],
+              "concentration_mol_m3": [
+                0.25,
+                0.75
+              ],
+              "elapsed_ms": 100,
+              "extent_mol": 0.0,
+              "heat_into_bath_j": -0.0,
+              "heat_into_solution_j": 0.0,
+              "mass_g": 10.0,
+              "rates_mol_m3_s": {
+                "forward": 0.0375,
+                "net": -6.938893903907228e-18,
+                "reverse": 0.037500000000000006
+              },
+              "reaction_gibbs_j_mol": {
+                "finite": 0.0
+              },
+              "signed_charge_mol": 0.0,
+              "xy_inventory_mol": [
+                1.0,
+                0.0
+              ]
+            },
+            {
+              "chemical_potentials_j_mol": [
+                {
+                  "finite": -20560.592659202077
+                },
+                {
+                  "finite": -20560.592659202077
+                }
+              ],
+              "concentration_mol_m3": [
+                0.25,
+                0.75
+              ],
+              "elapsed_ms": 500,
+              "extent_mol": 0.0,
+              "heat_into_bath_j": -0.0,
+              "heat_into_solution_j": 0.0,
+              "mass_g": 10.0,
+              "rates_mol_m3_s": {
+                "forward": 0.0375,
+                "net": -6.938893903907228e-18,
+                "reverse": 0.037500000000000006
+              },
+              "reaction_gibbs_j_mol": {
+                "finite": 0.0
+              },
+              "signed_charge_mol": 0.0,
+              "xy_inventory_mol": [
+                1.0,
+                0.0
+              ]
+            },
+            {
+              "chemical_potentials_j_mol": [
+                {
+                  "finite": -20560.592659202077
+                },
+                {
+                  "finite": -20560.592659202077
+                }
+              ],
+              "concentration_mol_m3": [
+                0.25,
+                0.75
+              ],
+              "elapsed_ms": 1000,
+              "extent_mol": 0.0,
+              "heat_into_bath_j": -0.0,
+              "heat_into_solution_j": 0.0,
+              "mass_g": 10.0,
+              "rates_mol_m3_s": {
+                "forward": 0.0375,
+                "net": -6.938893903907228e-18,
+                "reverse": 0.037500000000000006
+              },
+              "reaction_gibbs_j_mol": {
+                "finite": 0.0
+              },
+              "signed_charge_mol": 0.0,
+              "xy_inventory_mol": [
+                1.0,
+                0.0
+              ]
+            },
+            {
+              "chemical_potentials_j_mol": [
+                {
+                  "finite": -20560.592659202077
+                },
+                {
+                  "finite": -20560.592659202077
+                }
+              ],
+              "concentration_mol_m3": [
+                0.25,
+                0.75
+              ],
+              "elapsed_ms": 2000,
+              "extent_mol": 0.0,
+              "heat_into_bath_j": -0.0,
+              "heat_into_solution_j": 0.0,
+              "mass_g": 10.0,
+              "rates_mol_m3_s": {
+                "forward": 0.0375,
+                "net": -6.938893903907228e-18,
+                "reverse": 0.037500000000000006
+              },
+              "reaction_gibbs_j_mol": {
+                "finite": 0.0
+              },
+              "signed_charge_mol": 0.0,
+              "xy_inventory_mol": [
+                1.0,
+                0.0
+              ]
+            },
+            {
+              "chemical_potentials_j_mol": [
+                {
+                  "finite": -20560.592659202077
+                },
+                {
+                  "finite": -20560.592659202077
+                }
+              ],
+              "concentration_mol_m3": [
+                0.25,
+                0.7499999999999999
+              ],
+              "elapsed_ms": 5000,
+              "extent_mol": -1.1102230246251565e-16,
+              "heat_into_bath_j": 2.752195171320957e-13,
+              "heat_into_solution_j": -2.752195171320957e-13,
+              "mass_g": 10.0,
+              "rates_mol_m3_s": {
+                "forward": 0.0375,
+                "net": 0.0,
+                "reverse": 0.0375
+              },
+              "reaction_gibbs_j_mol": {
+                "finite": 0.0
+              },
+              "signed_charge_mol": 0.0,
+              "xy_inventory_mol": [
+                0.9999999999999999,
+                0.0
+              ]
+            },
+            {
+              "chemical_potentials_j_mol": [
+                {
+                  "finite": -20560.592659202077
+                },
+                {
+                  "finite": -20560.592659202077
+                }
+              ],
+              "concentration_mol_m3": [
+                0.25,
+                0.7499999999999999
+              ],
+              "elapsed_ms": 10000,
+              "extent_mol": -1.1102230246251565e-16,
+              "heat_into_bath_j": 2.752195171320957e-13,
+              "heat_into_solution_j": -2.752195171320957e-13,
+              "mass_g": 10.0,
+              "rates_mol_m3_s": {
+                "forward": 0.0375,
+                "net": 0.0,
+                "reverse": 0.0375
+              },
+              "reaction_gibbs_j_mol": {
+                "finite": 0.0
+              },
+              "signed_charge_mol": 0.0,
+              "xy_inventory_mol": [
+                0.9999999999999999,
+                0.0
+              ]
+            },
+            {
+              "chemical_potentials_j_mol": [
+                {
+                  "finite": -20560.592659202077
+                },
+                {
+                  "finite": -20560.592659202077
+                }
+              ],
+              "concentration_mol_m3": [
+                0.25,
+                0.7499999999999999
+              ],
+              "elapsed_ms": 20000,
+              "extent_mol": -1.1102230246251565e-16,
+              "heat_into_bath_j": 2.752195171320957e-13,
+              "heat_into_solution_j": -2.752195171320957e-13,
+              "mass_g": 10.0,
+              "rates_mol_m3_s": {
+                "forward": 0.0375,
+                "net": 0.0,
+                "reverse": 0.0375
+              },
+              "reaction_gibbs_j_mol": {
+                "finite": 0.0
+              },
+              "signed_charge_mol": 0.0,
+              "xy_inventory_mol": [
+                0.9999999999999999,
+                0.0
+              ]
+            },
+            {
+              "chemical_potentials_j_mol": [
+                {
+                  "finite": -20560.592659202077
+                },
+                {
+                  "finite": -20560.592659202077
+                }
+              ],
+              "concentration_mol_m3": [
+                0.25,
+                0.7499999999999999
+              ],
+              "elapsed_ms": 30000,
+              "extent_mol": -1.1102230246251565e-16,
+              "heat_into_bath_j": 2.752195171320957e-13,
+              "heat_into_solution_j": -2.752195171320957e-13,
+              "mass_g": 10.0,
+              "rates_mol_m3_s": {
+                "forward": 0.0375,
+                "net": 0.0,
+                "reverse": 0.0375
+              },
+              "reaction_gibbs_j_mol": {
+                "finite": 0.0
+              },
+              "signed_charge_mol": 0.0,
+              "xy_inventory_mol": [
+                0.9999999999999999,
+                0.0
+              ]
+            },
+            {
+              "chemical_potentials_j_mol": [
+                {
+                  "finite": -20560.592659202077
+                },
+                {
+                  "finite": -20560.592659202077
+                }
+              ],
+              "concentration_mol_m3": [
+                0.25,
+                0.7499999999999999
+              ],
+              "elapsed_ms": 60000,
+              "extent_mol": -1.1102230246251565e-16,
+              "heat_into_bath_j": 2.752195171320957e-13,
+              "heat_into_solution_j": -2.752195171320957e-13,
+              "mass_g": 10.0,
+              "rates_mol_m3_s": {
+                "forward": 0.0375,
+                "net": 0.0,
+                "reverse": 0.0375
+              },
+              "reaction_gibbs_j_mol": {
+                "finite": 0.0
+              },
+              "signed_charge_mol": 0.0,
+              "xy_inventory_mol": [
+                0.9999999999999999,
+                0.0
+              ]
+            }
+          ]
+        },
+        {
+          "initial_product_ppm": 1000000,
+          "samples": [
+            {
+              "chemical_potentials_j_mol": [
+                "negative_infinity",
+                {
+                  "finite": -19847.44116340715
+                }
+              ],
+              "concentration_mol_m3": [
+                0.0,
+                1.0
+              ],
+              "elapsed_ms": 0,
+              "extent_mol": 0.0,
+              "heat_into_bath_j": -0.0,
+              "heat_into_solution_j": 0.0,
+              "mass_g": 10.0,
+              "rates_mol_m3_s": {
+                "forward": 0.0,
+                "net": -0.05,
+                "reverse": 0.05
+              },
+              "reaction_gibbs_j_mol": "positive_infinity",
+              "signed_charge_mol": 0.0,
+              "xy_inventory_mol": [
+                1.0,
+                0.0
+              ]
+            },
+            {
+              "chemical_potentials_j_mol": [
+                {
+                  "finite": -41674.59648511632
+                },
+                {
+                  "finite": -19847.565101962853
+                }
+              ],
+              "concentration_mol_m3": [
+                4.9995000333316665e-05,
+                0.9999500049996667
+              ],
+              "elapsed_ms": 1,
+              "extent_mol": -4.999500033331383e-05,
+              "heat_into_bath_j": 0.12393545752124206,
+              "heat_into_solution_j": -0.12393545752124206,
+              "mass_g": 10.0,
+              "rates_mol_m3_s": {
+                "forward": 7.4992500499975e-06,
+                "net": -0.049990000999933344,
+                "reverse": 0.04999750024998334
+              },
+              "reaction_gibbs_j_mol": {
+                "finite": 21827.03138315347
+              },
+              "signed_charge_mol": 0.0,
+              "xy_inventory_mol": [
+                1.0,
+                0.0
+              ]
+            },
+            {
+              "chemical_potentials_j_mol": [
+                {
+                  "finite": -30283.07784295769
+                },
+                {
+                  "finite": -19859.74329791579
+                }
+              ],
+              "concentration_mol_m3": [
+                0.0049503316733111756,
+                0.9950496683266888
+              ],
+              "elapsed_ms": 100,
+              "extent_mol": -0.004950331673311159,
+              "heat_into_bath_j": 12.27165950041805,
+              "heat_into_solution_j": -12.27165950041805,
+              "mass_g": 10.0,
+              "rates_mol_m3_s": {
+                "forward": 0.0007425497509966763,
+                "net": -0.04900993366533777,
+                "reverse": 0.049752483416334446
+              },
+              "reaction_gibbs_j_mol": {
+                "finite": 10423.3345450419
+              },
+              "signed_charge_mol": 0.0,
+              "xy_inventory_mol": [
+                1.0,
+                0.0
+              ]
+            },
+            {
+              "chemical_potentials_j_mol": [
+                {
+                  "finite": -26391.51720051636
+                },
+                {
+                  "finite": -19907.130018785614
+                }
+              ],
+              "concentration_mol_m3": [
+                0.023790645491010107,
+                0.9762093545089899
+              ],
+              "elapsed_ms": 500,
+              "extent_mol": -0.023790645491010065,
+              "heat_into_bath_j": 58.97598787871776,
+              "heat_into_solution_j": -58.97598787871776,
+              "mass_g": 10.0,
+              "rates_mol_m3_s": {
+                "forward": 0.0035685968236515157,
+                "net": -0.04524187090179799,
+                "reverse": 0.0488104677254495
+              },
+              "reaction_gibbs_j_mol": {
+                "finite": 6484.3871817307445
+              },
+              "signed_charge_mol": 0.0,
+              "xy_inventory_mol": [
+                1.0,
+                0.0
+              ]
+            },
+            {
+              "chemical_potentials_j_mol": [
+                {
+                  "finite": -24794.085570174677
+                },
+                {
+                  "finite": -19962.40591246086
+                }
+              ],
+              "concentration_mol_m3": [
+                0.04531731173050453,
+                0.9546826882694954
+              ],
+              "elapsed_ms": 1000,
+              "extent_mol": -0.04531731173050457,
+              "heat_into_bath_j": 112.33966847701707,
+              "heat_into_solution_j": -112.33966847701707,
+              "mass_g": 10.0,
+              "rates_mol_m3_s": {
+                "forward": 0.00679759675957568,
+                "net": -0.0409365376538991,
+                "reverse": 0.04773413441347477
+              },
+              "reaction_gibbs_j_mol": {
+                "finite": 4831.679657713816
+              },
+              "signed_charge_mol": 0.0,
+              "xy_inventory_mol": [
+                1.0,
+                0.0
+              ]
+            },
+            {
+              "chemical_potentials_j_mol": [
+                {
+                  "finite": -23311.325015242757
+                },
+                {
+                  "finite": -20060.669883981605
+                }
+              ],
+              "concentration_mol_m3": [
+                0.08241998849109017,
+                0.9175800115089098
+              ],
+              "elapsed_ms": 2000,
+              "extent_mol": -0.08241998849109022,
+              "heat_into_bath_j": 204.31560984973603,
+              "heat_into_solution_j": -204.31560984973603,
+              "mass_g": 10.0,
+              "rates_mol_m3_s": {
+                "forward": 0.012362998273663524,
+                "net": -0.03351600230178197,
+                "reverse": 0.04587900057544549
+              },
+              "reaction_gibbs_j_mol": {
+                "finite": 3250.655131261152
+              },
+              "signed_charge_mol": 0.0,
+              "xy_inventory_mol": [
+                1.0,
+                0.0
+              ]
+            },
+            {
+              "chemical_potentials_j_mol": [
+                {
+                  "finite": -21697.62863516328
+                },
+                {
+                  "finite": -20273.849191640402
+                }
+              ],
+              "concentration_mol_m3": [
+                0.15803013970713942,
+                0.8419698602928605
+              ],
+              "elapsed_ms": 5000,
+              "extent_mol": -0.15803013970713953,
+              "heat_into_bath_j": 391.749925716061,
+              "heat_into_solution_j": -391.749925716061,
+              "mass_g": 10.0,
+              "rates_mol_m3_s": {
+                "forward": 0.023704520956070913,
+                "net": -0.01839397205857211,
+                "reverse": 0.042098493014643024
+              },
+              "reaction_gibbs_j_mol": {
+                "finite": 1423.7794435228789
+              },
+              "signed_charge_mol": 0.0,
+              "xy_inventory_mol": [
+                0.9999999999999999,
+                0.0
+              ]
+            },
+            {
+              "chemical_potentials_j_mol": [
+                {
+                  "finite": -20921.066372784877
+                },
+                {
+                  "finite": -20451.21158536301
+                }
+              ],
+              "concentration_mol_m3": [
+                0.21616617919084682,
+                0.7838338208091531
+              ],
+              "elapsed_ms": 10000,
+              "extent_mol": -0.2161661791908469,
+              "heat_into_bath_j": 535.8666694674394,
+              "heat_into_solution_j": -535.8666694674394,
+              "mass_g": 10.0,
+              "rates_mol_m3_s": {
+                "forward": 0.032424926878627025,
+                "net": -0.006766764161830634,
+                "reverse": 0.03919169104045766
+              },
+              "reaction_gibbs_j_mol": {
+                "finite": 469.8547874218675
+              },
+              "signed_charge_mol": 0.0,
+              "xy_inventory_mol": [
+                0.9999999999999999,
+                0.0
+              ]
+            },
+            {
+              "chemical_potentials_j_mol": [
+                {
+                  "finite": -20606.41728755645
+                },
+                {
+                  "finite": -20545.50411128506
+                }
+              ],
+              "concentration_mol_m3": [
+                0.24542109027781644,
+                0.7545789097221834
+              ],
+              "elapsed_ms": 20000,
+              "extent_mol": -0.24542109027781656,
+              "heat_into_bath_j": 608.3883369568756,
+              "heat_into_solution_j": -608.3883369568756,
+              "mass_g": 9.999999999999998,
+              "rates_mol_m3_s": {
+                "forward": 0.03681316354167247,
+                "net": -0.0009157819444367069,
+                "reverse": 0.037728945486109174
+              },
+              "reaction_gibbs_j_mol": {
+                "finite": 60.91317627139142
+              },
+              "signed_charge_mol": 0.0,
+              "xy_inventory_mol": [
+                0.9999999999999999,
+                0.0
+              ]
+            },
+            {
+              "chemical_potentials_j_mol": [
+                {
+                  "finite": -20566.74500756253
+                },
+                {
+                  "finite": -20558.545264871842
+                }
+              ],
+              "concentration_mol_m3": [
+                0.2493803119558334,
+                0.7506196880441665
+              ],
+              "elapsed_ms": 30000,
+              "extent_mol": -0.24938031195583354,
+              "heat_into_bath_j": 618.20307736735,
+              "heat_into_solution_j": -618.20307736735,
+              "mass_g": 9.999999999999998,
+              "rates_mol_m3_s": {
+                "forward": 0.03740704679337501,
+                "net": -0.00012393760883331467,
+                "reverse": 0.037530984402208326
+              },
+              "reaction_gibbs_j_mol": {
+                "finite": 8.199742690689163
+              },
+              "signed_charge_mol": 0.0,
+              "xy_inventory_mol": [
+                0.9999999999999999,
+                0.0
+              ]
+            },
+            {
+              "chemical_potentials_j_mol": [
+                {
+                  "finite": -20560.607890487274
+                },
+                {
+                  "finite": -20560.58758212781
+                }
+              ],
+              "concentration_mol_m3": [
+                0.24999846394691166,
+                0.7500015360530883
+              ],
+              "elapsed_ms": 60000,
+              "extent_mol": -0.24999846394691172,
+              "heat_into_bath_j": 619.7354495909959,
+              "heat_into_solution_j": -619.7354495909959,
+              "mass_g": 10.0,
+              "rates_mol_m3_s": {
+                "forward": 0.03749976959203675,
+                "net": -3.0721061766714186e-07,
+                "reverse": 0.037500076802654415
+              },
+              "reaction_gibbs_j_mol": {
+                "finite": 0.020308359464252135
+              },
+              "signed_charge_mol": 0.0,
+              "xy_inventory_mol": [
+                1.0,
+                0.0
+              ]
+            }
+          ]
+        }
+      ],
+      "independent_integration": {
+        "evaluations": 2194,
+        "peak_mol_m3": "4.46013765424315669102387651499315532097668119507190404127194350622774655864301E-13",
+        "preparations": 5,
+        "samples": 55
+      },
+      "k_standard": "3",
+      "largest_net_rate_times_delta_g_j_m3_s": "-0E-57",
+      "observations": 1133,
+      "preparations": 103,
+      "zero_activity_limits": 2
+    }
+  },
+  "python": "3.14.7",
+  "refused_cli": 25,
+  "replay_sha256": "a3782a614e318b185e4f9ce0b1d617979aa7c413b68640466048f3e95f5bfa32",
+  "rt_j_mol": "2478.9570296023885060",
+  "scipy": "1.18.1",
+  "single_case_checks": 18,
+  "suite_wall_ns": [
+    31326100,
+    31072700
+  ]
+}

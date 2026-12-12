@@ -1,0 +1,50 @@
+{
+  "binary_sha256": "b4c6b8e77a4219c74bf0a687257f5c4e9f91fc1ba2a99a5735565863bf5e5709",
+  "checks": [
+    {
+      "delta_g": -18842.310583403927,
+      "error": null,
+      "forward": 0.2500000000002502,
+      "order": "association",
+      "reference": "1.00033948186279394708856028603888294116150695511400514326367232311170654036586E-12",
+      "returned": 9.992007221626409e-13,
+      "reverse": 0.125
+    },
+    {
+      "delta_g": 0.0,
+      "error": null,
+      "forward": 9.9999999999898e+204,
+      "order": "first",
+      "reference": "1.01997726405243523840402568204254040062041696316059993282509810049851268633407426223668906E-12",
+      "returned": 9.663381206337363e-13,
+      "reverse": 1e+205
+    },
+    {
+      "delta_g": -18842.310583403927,
+      "error": null,
+      "forward": 0.25,
+      "order": "association",
+      "reference": "4.1555253382140312986604714734209828136400393630288972427493054473414729821E-16",
+      "returned": 8.881784197001252e-16,
+      "reverse": 0.125
+    },
+    {
+      "delta_g": 0.0,
+      "error": null,
+      "forward": 1e+205,
+      "order": "first",
+      "reference": "0",
+      "returned": 0.0,
+      "reverse": 1e+205
+    }
+  ],
+  "passed": false,
+  "rt": 2478.957029602388,
+  "source_sha256_lf": "c0660404b0e535132000011575aafd9cb8daa59e0d1e20ea7a227614ed2f6515",
+  "tiny_error": null,
+  "tiny_log_k": -0.0,
+  "uncertified_results": [
+    1,
+    2
+  ]
+}

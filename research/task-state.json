@@ -663,6 +663,43 @@
         "tests/coupling/protocol.md",
         "tests/coupling/residuals.py"
       ]
+    },
+    "G06.01": {
+      "status": "accepted",
+      "outcome": "engineering_only",
+      "review_ref": "research/reviews/G06.01.md",
+      "reviewer": "/root/review_baseline",
+      "reviewed_revision": "sha256:4ed9fb254ad452eddbaca29ae81f156261b54d2e665f77bdda270b5798defb84",
+      "evidence_refs": [
+        "research/authority.json",
+        "knowledge/models/chemistry/.gitignore",
+        "knowledge/models/chemistry/Cargo.lock",
+        "knowledge/models/chemistry/Cargo.toml",
+        "knowledge/models/chemistry/README.md",
+        "knowledge/models/chemistry/src/lib.rs",
+        "knowledge/models/chemistry/src/main.rs",
+        "knowledge/thermo/.gitignore",
+        "knowledge/thermo/Cargo.lock",
+        "knowledge/thermo/Cargo.toml",
+        "knowledge/thermo/README.md",
+        "knowledge/thermo/examples/edge.rs",
+        "knowledge/thermo/src/lib.rs",
+        "research/evidence/G06.01/audit.json",
+        "research/evidence/G06.01/checks.jsonl",
+        "research/evidence/G06.01/edges.json",
+        "research/evidence/G06.01/equilibrium.html",
+        "research/evidence/G06.01/initial-edges.json",
+        "research/evidence/G06.01/initial.diff",
+        "tests/chemistry/.gitignore",
+        "tests/chemistry/README.md",
+        "tests/chemistry/audit.py",
+        "tests/chemistry/browser.py",
+        "tests/chemistry/contract.rs",
+        "tests/chemistry/controls.py",
+        "tests/chemistry/edges.py",
+        "tests/chemistry/oracle.py",
+        "tests/chemistry/protocol.md"
+      ]
     }
   }
 }

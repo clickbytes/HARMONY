@@ -1,0 +1,147 @@
+--- a/knowledge/thermo/src/lib.rs
++++ b/knowledge/thermo/src/lib.rs
+@@ -73,64 +72,0 @@
+-// Outward enclosures used only for the detailed-balance decision. Operate
+-// on the stored binary64 inputs, including RT. Avoid assuming a libm ln ULP bound.
+-#[derive(Clone, Copy)]
+-struct Bounds(f64, f64);
+-
+-impl Bounds {
+-    fn plus(self, b: Self) -> Self {
+-        Self((self.0 + b.0).next_down(), (self.1 + b.1).next_up())
+-    }
+-    fn neg(self) -> Self {
+-        Self(-self.1, -self.0)
+-    }
+-    fn positive_product(self, b: Self) -> Self {
+-        debug_assert!(self.0 >= 0. && b.0 >= 0.);
+-        Self((self.0 * b.0).next_down(), (self.1 * b.1).next_up())
+-    }
+-}
+-
+-fn log_mantissa(m: f64) -> Bounds {
+-    debug_assert!((1.0..=2.0).contains(&m));
+-    if m == 1. {
+-        return Bounds(0., 0.);
+-    }
+-    // m−1 is exact on this interval. Use ln m = 2 atanh(z), 0 < z ≤ 1/3.
+-    let z = Bounds(
+-        ((m - 1.) / (m + 1.).next_up()).next_down(),
+-        ((m - 1.) / (m + 1.).next_down()).next_up(),
+-    );
+-    let square = z.positive_product(z);
+-    let leading = 1f64 / 35.;
+-    let mut sum = Bounds(leading.next_down(), leading.next_up());
+-    for n in (0..17).rev() {
+-        let c = 1. / f64::from(2 * n + 1);
+-        sum = Bounds(c.next_down(), c.next_up()).plus(square.positive_product(sum));
+-    }
+-    // Remaining positive tail ≤ 2 (1/3)^37 * (9/8) / 37 < 2e-18.
+-    let value = z.positive_product(sum);
+-    Bounds(2. * value.0, (2. * value.1 + 2e-18).next_up())
+-}
+-
+-fn log_parts(x: f64) -> (i32, Bounds) {
+-    debug_assert!(x.is_normal() && x > 0.);
+-    let bits = x.to_bits();
+-    let mantissa = f64::from_bits((bits & ((1u64 << 52) - 1)) | (1023u64 << 52));
+-    ((bits >> 52) as i32 - 1023, log_mantissa(mantissa))
+-}
+-
+-fn log_ratio(forward: f64, reverse: f64, standard_factor: f64) -> Bounds {
+-    let (a, f) = log_parts(forward);
+-    let (b, r) = log_parts(reverse);
+-    let (c, s) = log_parts(standard_factor);
+-    // Cancel binary exponents exactly, even when the ratio would overflow.
+-    let e = a - b + c;
+-    let n = f64::from(e.abs());
+-    let shift = if e == 0 {
+-        Bounds(0., 0.)
+-    } else {
+-        log_mantissa(2.).positive_product(Bounds(n, n))
+-    };
+-    f.plus(r.neg())
+-        .plus(s)
+-        .plus(if e < 0 { shift.neg() } else { shift })
+-}
+-
+@@ -163,5 +99 @@
+-        let value = -delta_g_standard_j_mol / self.rt_j_mol;
+-        if delta_g_standard_j_mol != 0. && !value.is_normal() {
+-            return Err(Error::Numerical);
+-        }
+-        Ok(value)
++        Ok(-delta_g_standard_j_mol / self.rt_j_mol)
+@@ -171,3 +103 @@
+-    /// The kinetic order specifies the standard-state factor. Returns a
+-    /// conservative upper bound on the absolute logarithmic residual.
+-    /// A bound straddling the acceptance threshold gives Error::Numerical.
++    /// The kinetic order specifies the standard-state factor.
+@@ -187,3 +117,3 @@
+-        let factor = match order {
+-            Order::First => 1.,
+-            Order::Association => self.standard_mol_m3,
++        let adjustment = match order {
++            Order::First => 0.,
++            Order::Association => self.standard_mol_m3.ln(),
+@@ -191,11 +121,7 @@
+-        let log_k = self.log_k(delta_g_standard_j_mol)?;
+-        let residual = log_ratio(forward, reverse_per_s, factor)
+-            .plus(Bounds(log_k.next_down(), log_k.next_up()).neg());
+-        let upper = residual.0.abs().max(residual.1.abs());
+-        if upper <= LOG_TOLERANCE.next_down() {
+-            Ok(upper)
+-        } else if residual.0 > LOG_TOLERANCE.next_up() || residual.1 < -LOG_TOLERANCE.next_up() {
+-            Err(Error::DetailedBalance)
+-        } else {
+-            Err(Error::Numerical)
+-        }
++        let residual = (forward.ln() - reverse_per_s.ln() + adjustment
++            - self.log_k(delta_g_standard_j_mol)?)
++        .abs();
++        if residual > LOG_TOLERANCE {
++            return Err(Error::DetailedBalance);
++        }
++        Ok(residual)
+@@ -274,24 +199,0 @@
+-    fn ambiguous_residuals_and_underflow_are_refused() {
+-        let s = Ideal::new(KELVIN, STANDARD_MOL_M3).unwrap();
+-        assert_eq!(s.log_k(f64::from_bits(1)), Err(Error::Numerical));
+-        assert_eq!(s.log_k(-f64::from_bits(1)), Err(Error::Numerical));
+-        assert_eq!(s.log_k(0.), Ok(0.));
+-        assert!(
+-            s.check_rates(
+-                0.2500000000002502,
+-                0.125,
+-                Order::Association,
+-                -18842.310583403927
+-            )
+-            .is_err()
+-        );
+-        assert!(
+-            s.check_rates(9.9999999999898e204, 1e205, Order::First, 0.)
+-                .is_err()
+-        );
+-        for v in [f64::MIN_POSITIVE, 1., 1e205, f64::MAX] {
+-            assert!(s.check_rates(v, v, Order::First, 0.).unwrap() <= LOG_TOLERANCE);
+-        }
+-    }
+-
+-    #[test]
+--- a/knowledge/models/chemistry/src/lib.rs
++++ b/knowledge/models/chemistry/src/lib.rs
+@@ -109 +109 @@
+-    log_balance_upper: f64,
++    log_balance_residual: f64,
+@@ -143 +143 @@
+-        let log_balance_upper = ideal.check_rates(
++        let log_balance_residual = ideal.check_rates(
+@@ -159 +159 @@
+-            log_balance_upper,
++            log_balance_residual,
+--- a/tests/chemistry/audit.py
++++ b/tests/chemistry/audit.py
+@@ -41,2 +41 @@
+-    stored = abs(kin.ln()+D(law["standard_gibbs_j_mol"])/D(law["ideal"]["rt_j_mol"]))
+-    require(abs((kin/k).ln()) <= TOL and stored <= D(law["log_balance_upper"]) <= TOL, "K")
++    require(abs((kin/k).ln()) <= TOL and 0 <= D(law["log_balance_residual"]) <= TOL, "K")
