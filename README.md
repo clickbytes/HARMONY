@@ -22,6 +22,8 @@ HARMONY is a long-term application and research ecosystem, not a finished univer
 
 **[Test the spring clock and circuit signs](research/evidence/G03.04/families.html)** offline. Compare six step sizes and reverse the voltage source. See [the Rust runner and independent checks](tests/families/README.md) for reproduction.
 
+[Plan an exchange run](tests/budgets/README.md) with explicit limits on model memory, computation, elapsed time and trace size. [See the measured costs](research/benchmarks/README.md) including verification and failed attempts.
+
 [Follow the iteration tree](docs/ITERATIONS.md) for the routes from the first transfer test to shared physical chemistry, the application and the independent research branches. The live queue comes from the [reviewed state](research/task-state.json).
 
 ## One framework, three connected products

@@ -1,0 +1,15 @@
+{
+  "format": "harmony.budget/1",
+  "workload": "switch",
+  "method": "anchored",
+  "sample_ms": 1000,
+  "limits": {
+    "state_bytes": 16,
+    "interactions": 1,
+    "workspace_bytes": 4096,
+    "steps": 30,
+    "evaluations": 60,
+    "output_bytes": 660,
+    "wall_ms": 10000
+  }
+}

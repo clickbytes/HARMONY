@@ -403,6 +403,35 @@
         "tests/families/src/main.rs",
         "tests/families/tests/contracts.rs"
       ]
+    },
+    "G03.05": {
+      "status": "accepted",
+      "outcome": "engineering_only",
+      "review_ref": "research/reviews/G03.05.md",
+      "reviewer": "/root/review_baseline",
+      "reviewed_revision": "sha256:3d2c8703cb97e2ffbf39ee0e3b33fef5785e2836ba7f75a6994fa735b80b3acf",
+      "evidence_refs": [
+        "research/authority.json",
+        "crates/harmony-runtime/budget/.gitignore",
+        "crates/harmony-runtime/budget/Cargo.lock",
+        "crates/harmony-runtime/budget/Cargo.toml",
+        "crates/harmony-runtime/budget/README.md",
+        "crates/harmony-runtime/budget/src/engine.rs",
+        "crates/harmony-runtime/budget/src/lib.rs",
+        "crates/harmony-runtime/budget/src/main.rs",
+        "crates/harmony-runtime/budget/src/plan.rs",
+        "research/benchmarks/README.md",
+        "research/benchmarks/pair.json",
+        "research/benchmarks/protocol.md",
+        "research/benchmarks/switch.json",
+        "research/evidence/G03.05/benchmark.json",
+        "research/evidence/G03.05/checks.jsonl",
+        "research/evidence/G03.05/controls.json",
+        "tests/budgets/README.md",
+        "tests/budgets/audit.py",
+        "tests/budgets/benchmark.py",
+        "tests/budgets/guards.rs"
+      ]
     }
   }
 }

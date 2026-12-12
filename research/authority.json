@@ -25,6 +25,7 @@
     "G04.01": ["crates/harmony-research/", "schemas/gap/", "research/gaps/"],
     "G04.03": ["crates/harmony-observe/", "tests/observability/", "research/uncertainty.md"],
     "G03.03": ["crates/harmony-runtime/", "tests/events/", "knowledge/models/queue/"],
-    "G03.04": ["knowledge/models/mechanics/", "knowledge/models/electrical/", "tests/families/"]
+    "G03.04": ["knowledge/models/mechanics/", "knowledge/models/electrical/", "tests/families/"],
+    "G03.05": ["crates/harmony-runtime/budget/", "tests/budgets/", "research/benchmarks/"]
   }
 }

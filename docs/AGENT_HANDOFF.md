@@ -31,6 +31,7 @@ cargo test --manifest-path crates/harmony-research/Cargo.toml --locked --offline
 cargo test --manifest-path crates/harmony-observe/Cargo.toml --locked --offline
 cargo test --manifest-path crates/harmony-runtime/Cargo.toml --locked --offline
 cargo test --manifest-path tests/families/Cargo.toml --locked --offline
+cargo test --manifest-path crates/harmony-runtime/budget/Cargo.toml --locked --offline
 cargo test --manifest-path knowledge/decoders/reference/Cargo.toml --locked --offline
 cargo test --locked --offline
 cargo run --locked --offline --example exchange
