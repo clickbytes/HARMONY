@@ -1,0 +1,506 @@
+{
+  "Q-0005": {
+    "canonical": [
+      {
+        "E": "UNKNOWN:0,1/2,1,2,4",
+        "m": "UNKNOWN:1,2",
+        "p": "INAPPLICABLE",
+        "q": "UNKNOWN:-1,0,1",
+        "r": "ABSENT",
+        "v": "UNKNOWN:0,1,2",
+        "worlds": 18
+      },
+      {
+        "E": "UNKNOWN:2,4",
+        "m": "UNKNOWN:1,2",
+        "p": "INAPPLICABLE",
+        "q": "UNKNOWN:-1,0,1",
+        "r": "ABSENT",
+        "v": "EXACT:2",
+        "worlds": 6
+      },
+      {
+        "E": "EXACT:4",
+        "m": "EXACT:2",
+        "p": "INAPPLICABLE",
+        "q": "UNKNOWN:-1,0,1",
+        "r": "ABSENT",
+        "v": "EXACT:2",
+        "worlds": 3
+      },
+      {
+        "E": "EXACT:4",
+        "m": "EXACT:2",
+        "p": "INAPPLICABLE",
+        "q": "EXACT:0",
+        "r": "ABSENT",
+        "v": "EXACT:2",
+        "worlds": 1
+      },
+      {
+        "E": "CONTRADICTION",
+        "m": "CONTRADICTION",
+        "p": "INAPPLICABLE",
+        "q": "CONTRADICTION",
+        "r": "ABSENT",
+        "v": "CONTRADICTION",
+        "worlds": 0
+      }
+    ],
+    "label_errors": 0,
+    "permutation_prefixes": 120,
+    "subsets": {
+      "0000": {
+        "E": "UNKNOWN:0,1/2,1,2,4",
+        "m": "UNKNOWN:1,2",
+        "p": "INAPPLICABLE",
+        "q": "UNKNOWN:-1,0,1",
+        "r": "ABSENT",
+        "v": "UNKNOWN:0,1,2",
+        "worlds": 18
+      },
+      "0001": {
+        "E": "UNKNOWN:0,1/2,2",
+        "m": "EXACT:1",
+        "p": "INAPPLICABLE",
+        "q": "UNKNOWN:-1,0,1",
+        "r": "ABSENT",
+        "v": "UNKNOWN:0,1,2",
+        "worlds": 9
+      },
+      "0010": {
+        "E": "UNKNOWN:0,1/2,1,2,4",
+        "m": "UNKNOWN:1,2",
+        "p": "INAPPLICABLE",
+        "q": "EXACT:0",
+        "r": "ABSENT",
+        "v": "UNKNOWN:0,1,2",
+        "worlds": 6
+      },
+      "0011": {
+        "E": "UNKNOWN:0,1/2,2",
+        "m": "EXACT:1",
+        "p": "INAPPLICABLE",
+        "q": "EXACT:0",
+        "r": "ABSENT",
+        "v": "UNKNOWN:0,1,2",
+        "worlds": 3
+      },
+      "0100": {
+        "E": "EXACT:4",
+        "m": "EXACT:2",
+        "p": "INAPPLICABLE",
+        "q": "UNKNOWN:-1,0,1",
+        "r": "ABSENT",
+        "v": "EXACT:2",
+        "worlds": 3
+      },
+      "0101": {
+        "E": "CONTRADICTION",
+        "m": "CONTRADICTION",
+        "p": "INAPPLICABLE",
+        "q": "CONTRADICTION",
+        "r": "ABSENT",
+        "v": "CONTRADICTION",
+        "worlds": 0
+      },
+      "0110": {
+        "E": "EXACT:4",
+        "m": "EXACT:2",
+        "p": "INAPPLICABLE",
+        "q": "EXACT:0",
+        "r": "ABSENT",
+        "v": "EXACT:2",
+        "worlds": 1
+      },
+      "0111": {
+        "E": "CONTRADICTION",
+        "m": "CONTRADICTION",
+        "p": "INAPPLICABLE",
+        "q": "CONTRADICTION",
+        "r": "ABSENT",
+        "v": "CONTRADICTION",
+        "worlds": 0
+      },
+      "1000": {
+        "E": "UNKNOWN:2,4",
+        "m": "UNKNOWN:1,2",
+        "p": "INAPPLICABLE",
+        "q": "UNKNOWN:-1,0,1",
+        "r": "ABSENT",
+        "v": "EXACT:2",
+        "worlds": 6
+      },
+      "1001": {
+        "E": "EXACT:2",
+        "m": "EXACT:1",
+        "p": "INAPPLICABLE",
+        "q": "UNKNOWN:-1,0,1",
+        "r": "ABSENT",
+        "v": "EXACT:2",
+        "worlds": 3
+      },
+      "1010": {
+        "E": "UNKNOWN:2,4",
+        "m": "UNKNOWN:1,2",
+        "p": "INAPPLICABLE",
+        "q": "EXACT:0",
+        "r": "ABSENT",
+        "v": "EXACT:2",
+        "worlds": 2
+      },
+      "1011": {
+        "E": "EXACT:2",
+        "m": "EXACT:1",
+        "p": "INAPPLICABLE",
+        "q": "EXACT:0",
+        "r": "ABSENT",
+        "v": "EXACT:2",
+        "worlds": 1
+      },
+      "1100": {
+        "E": "EXACT:4",
+        "m": "EXACT:2",
+        "p": "INAPPLICABLE",
+        "q": "UNKNOWN:-1,0,1",
+        "r": "ABSENT",
+        "v": "EXACT:2",
+        "worlds": 3
+      },
+      "1101": {
+        "E": "CONTRADICTION",
+        "m": "CONTRADICTION",
+        "p": "INAPPLICABLE",
+        "q": "CONTRADICTION",
+        "r": "ABSENT",
+        "v": "CONTRADICTION",
+        "worlds": 0
+      },
+      "1110": {
+        "E": "EXACT:4",
+        "m": "EXACT:2",
+        "p": "INAPPLICABLE",
+        "q": "EXACT:0",
+        "r": "ABSENT",
+        "v": "EXACT:2",
+        "worlds": 1
+      },
+      "1111": {
+        "E": "CONTRADICTION",
+        "m": "CONTRADICTION",
+        "p": "INAPPLICABLE",
+        "q": "CONTRADICTION",
+        "r": "ABSENT",
+        "v": "CONTRADICTION",
+        "worlds": 0
+      }
+    },
+    "worlds": 18
+  },
+  "Q-0006": {
+    "operands": 42,
+    "outcome_errors": 0,
+    "refusals": {
+      "DIM": 4,
+      "FRAME": 1,
+      "KIND": 1,
+      "MISSING_FRAME": 3,
+      "ZERO": 1
+    },
+    "roles": [
+      {
+        "bound": false,
+        "kind": "temperature",
+        "port": "reference",
+        "reason": "no kelvin scale or reference convention for U",
+        "unit": "U"
+      },
+      {
+        "bound": false,
+        "kind": "temperature_interval",
+        "port": "excess/capacity",
+        "reason": "no kelvin scale or reference convention for U",
+        "unit": "U"
+      }
+    ]
+  },
+  "T50": {
+    "flags": {
+      "shared_A_B": true,
+      "shared_A_C": false,
+      "shared_A_E": false,
+      "shared_B_D": false,
+      "shared_C_D": true,
+      "shared_D_E": false
+    },
+    "pair_errors": 0
+  },
+  "archive_core": "5e6eeb9bd3b2f26028be299f1eb59fb1355a8975",
+  "host_work": {
+    "Q-0005": "exact enumeration and classification",
+    "Q-0006": "21 reference calls",
+    "T50": "two transitive closures"
+  },
+  "native_vm_executions": 0,
+  "packet_bytes": 9168,
+  "packet_sha256": "2885376e8b8ffa6d1de5353cb5a81bc1c62aa8ded0588ede763295ebb3db21c2",
+  "replay": {
+    "classifications": {
+      "prefix 0: E": "UNKNOWN:0,1/2,1,2,4",
+      "prefix 0: m": "UNKNOWN:1,2",
+      "prefix 0: p": "INAPPLICABLE",
+      "prefix 0: q": "UNKNOWN:-1,0,1",
+      "prefix 0: r": "ABSENT",
+      "prefix 0: v": "UNKNOWN:0,1,2",
+      "prefix 0: worlds": 18,
+      "prefix 1: E": "UNKNOWN:2,4",
+      "prefix 1: m": "UNKNOWN:1,2",
+      "prefix 1: p": "INAPPLICABLE",
+      "prefix 1: q": "UNKNOWN:-1,0,1",
+      "prefix 1: r": "ABSENT",
+      "prefix 1: v": "EXACT:2",
+      "prefix 1: worlds": 6,
+      "prefix 2: E": "EXACT:4",
+      "prefix 2: m": "EXACT:2",
+      "prefix 2: p": "INAPPLICABLE",
+      "prefix 2: q": "UNKNOWN:-1,0,1",
+      "prefix 2: r": "ABSENT",
+      "prefix 2: v": "EXACT:2",
+      "prefix 2: worlds": 3,
+      "prefix 3: E": "EXACT:4",
+      "prefix 3: m": "EXACT:2",
+      "prefix 3: p": "INAPPLICABLE",
+      "prefix 3: q": "EXACT:0",
+      "prefix 3: r": "ABSENT",
+      "prefix 3: v": "EXACT:2",
+      "prefix 3: worlds": 1,
+      "prefix 4: E": "CONTRADICTION",
+      "prefix 4: m": "CONTRADICTION",
+      "prefix 4: p": "INAPPLICABLE",
+      "prefix 4: q": "CONTRADICTION",
+      "prefix 4: r": "ABSENT",
+      "prefix 4: v": "CONTRADICTION",
+      "prefix 4: worlds": 0
+    },
+    "common_sources": {
+      "shared_A_A": [
+        "A",
+        "X"
+      ],
+      "shared_A_B": [
+        "A",
+        "X"
+      ],
+      "shared_A_C": [],
+      "shared_A_D": [],
+      "shared_A_E": [],
+      "shared_A_X": [
+        "X"
+      ],
+      "shared_A_Y": [],
+      "shared_A_Z": [],
+      "shared_B_A": [
+        "A",
+        "X"
+      ],
+      "shared_B_B": [
+        "A",
+        "B",
+        "X"
+      ],
+      "shared_B_C": [],
+      "shared_B_D": [],
+      "shared_B_E": [],
+      "shared_B_X": [
+        "X"
+      ],
+      "shared_B_Y": [],
+      "shared_B_Z": [],
+      "shared_C_A": [],
+      "shared_C_B": [],
+      "shared_C_C": [
+        "C",
+        "Y"
+      ],
+      "shared_C_D": [
+        "Y"
+      ],
+      "shared_C_E": [],
+      "shared_C_X": [],
+      "shared_C_Y": [
+        "Y"
+      ],
+      "shared_C_Z": [],
+      "shared_D_A": [],
+      "shared_D_B": [],
+      "shared_D_C": [
+        "Y"
+      ],
+      "shared_D_D": [
+        "D",
+        "Y",
+        "Z"
+      ],
+      "shared_D_E": [],
+      "shared_D_X": [],
+      "shared_D_Y": [
+        "Y"
+      ],
+      "shared_D_Z": [
+        "Z"
+      ],
+      "shared_E_A": [],
+      "shared_E_B": [],
+      "shared_E_C": [],
+      "shared_E_D": [],
+      "shared_E_E": [
+        "E"
+      ],
+      "shared_E_X": [],
+      "shared_E_Y": [],
+      "shared_E_Z": [],
+      "shared_X_A": [
+        "X"
+      ],
+      "shared_X_B": [
+        "X"
+      ],
+      "shared_X_C": [],
+      "shared_X_D": [],
+      "shared_X_E": [],
+      "shared_X_X": [
+        "X"
+      ],
+      "shared_X_Y": [],
+      "shared_X_Z": [],
+      "shared_Y_A": [],
+      "shared_Y_B": [],
+      "shared_Y_C": [
+        "Y"
+      ],
+      "shared_Y_D": [
+        "Y"
+      ],
+      "shared_Y_E": [],
+      "shared_Y_X": [],
+      "shared_Y_Y": [
+        "Y"
+      ],
+      "shared_Y_Z": [],
+      "shared_Z_A": [],
+      "shared_Z_B": [],
+      "shared_Z_C": [],
+      "shared_Z_D": [
+        "Z"
+      ],
+      "shared_Z_E": [],
+      "shared_Z_X": [],
+      "shared_Z_Y": [],
+      "shared_Z_Z": [
+        "Z"
+      ]
+    },
+    "conversion": {
+      "applied_to": [
+        "add 2 yd + 3 ft",
+        "add 3 ft + 2 yd",
+        "eq 2 yd = 5 ft",
+        "eq 2 yd = 6 ft",
+        "eq 6 ft = 2 yd"
+      ],
+      "factor": 3,
+      "from": "YD",
+      "to": "FT"
+    },
+    "host": "HARMONY Python calling the MATTER Q-0006 host reference, no VM or solver",
+    "outcomes": {
+      "add 2 yd + 1 yd": {
+        "dim": "LEN",
+        "frame": "F1",
+        "unit": "YD",
+        "value": 3
+      },
+      "add 2 yd + 3 ft": {
+        "dim": "LEN",
+        "frame": "F1",
+        "unit": "FT",
+        "value": 9
+      },
+      "add 3 ft + 2 yd": {
+        "dim": "LEN",
+        "frame": "F1",
+        "unit": "FT",
+        "value": 9
+      },
+      "add absolute + absolute": {
+        "refused": "KIND"
+      },
+      "add absolute + difference": {
+        "dim": "TABS",
+        "frame": "F1",
+        "unit": "U",
+        "value": 3
+      },
+      "add difference + absolute": {
+        "dim": "TABS",
+        "frame": "F1",
+        "unit": "U",
+        "value": 3
+      },
+      "add difference + difference": {
+        "dim": "TDIF",
+        "frame": "F1",
+        "unit": "U",
+        "value": 3
+      },
+      "add frame missing in both": {
+        "refused": "MISSING_FRAME"
+      },
+      "add frame missing in one": {
+        "refused": "MISSING_FRAME"
+      },
+      "add length + time": {
+        "refused": "DIM"
+      },
+      "add other frames": {
+        "refused": "FRAME"
+      },
+      "div 6 ft / 2 time": {
+        "dim": "SPEED",
+        "frame": "F1",
+        "ratio": [
+          6,
+          2
+        ]
+      },
+      "div by zero": {
+        "refused": "ZERO"
+      },
+      "div length / length": {
+        "refused": "DIM"
+      },
+      "div time / length": {
+        "refused": "DIM"
+      },
+      "eq 2 time = 2 time": {
+        "bool": true
+      },
+      "eq 2 yd = 5 ft": {
+        "bool": false
+      },
+      "eq 2 yd = 6 ft": {
+        "bool": true
+      },
+      "eq 6 ft = 2 yd": {
+        "bool": true
+      },
+      "eq frame missing": {
+        "refused": "MISSING_FRAME"
+      },
+      "eq length = time": {
+        "refused": "DIM"
+      }
+    },
+    "revision": "4c7fbd0b5ddc7f50d860aff07a456f9bc0b302e7"
+  }
+}

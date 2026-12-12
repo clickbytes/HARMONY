@@ -1,0 +1,12 @@
+[package]
+name = "harmony-context-check"
+version = "0.1.0"
+edition = "2024"
+publish = false
+
+[dependencies]
+harmony-knowledge = { path = "../../crates/harmony-knowledge" }
+
+[[test]]
+name = "temperature"
+path = "temperature.rs"

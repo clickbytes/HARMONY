@@ -470,6 +470,41 @@
         "tests/seed_g/src/main.rs",
         "tests/seed_g/test_interchange.py"
       ]
+    },
+    "G02.07": {
+      "status": "accepted",
+      "outcome": "engineering_only",
+      "review_ref": "research/reviews/G02.07.md",
+      "reviewer": "/root/review_baseline",
+      "reviewed_revision": "sha256:b7593c1a9311bb79f3433b7f8c9624c8ba2b6758a006ae3db9f262ee5220c77a",
+      "evidence_refs": [
+        "research/authority.json",
+        "adapters/matter/.gitignore",
+        "adapters/matter/README.md",
+        "adapters/matter/__init__.py",
+        "adapters/matter/__main__.py",
+        "adapters/matter/upstream/LICENSE",
+        "adapters/matter/upstream/REUSE.toml",
+        "adapters/matter/upstream/analysis/q0005/manifest.json",
+        "adapters/matter/upstream/analysis/q0006/manifest.json",
+        "adapters/matter/upstream/analysis/q0006/predict.py",
+        "adapters/matter/upstream/analysis/results/q0005.json",
+        "adapters/matter/upstream/analysis/results/q0006.json",
+        "adapters/matter/upstream/playground/lang/tasks/T50.json",
+        "research/evidence/G02.07/audit.json",
+        "research/evidence/G02.07/checks.jsonl",
+        "research/evidence/G02.07/context.html",
+        "research/interop/matter.md",
+        "research/protocols/matter.md",
+        "tests/matter/.gitignore",
+        "tests/matter/Cargo.lock",
+        "tests/matter/Cargo.toml",
+        "tests/matter/README.md",
+        "tests/matter/audit.py",
+        "tests/matter/browser.py",
+        "tests/matter/temperature.rs",
+        "tests/matter/test_context.py"
+      ]
     }
   }
 }

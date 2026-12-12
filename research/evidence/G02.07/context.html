@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'">
+<title>What is still possible? · HARMONY</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f4f6f1;color:#122f38;font:16px/1.48 system-ui,sans-serif}
+main{max-width:1070px;margin:auto;padding:28px 30px}
+header,.spread,.toolbar,.line,label{display:flex;align-items:center;justify-content:space-between;gap:12px}
+header{padding-bottom:18px;border-bottom:1px solid #c7d7d4;font-size:.88rem;color:#465e64}
+header b,small{font:700 .8rem/1.4 ui-monospace,monospace;text-transform:uppercase;letter-spacing:.1em;color:#006956}
+header b{font-size:.92rem;color:#122f38;letter-spacing:.14em}
+h1,h2,p{margin:0}
+h1{font:500 clamp(2.15rem,4.7vw,3.8rem)/1.07 Georgia,serif;letter-spacing:-.04em;margin:28px 0 12px}
+h2{font-size:1.2rem;letter-spacing:-.025em;margin:5px 0}
+p,footer{max-width:82ch;color:#465e64}
+section{background:white;border:1px solid #c7d7d4;border-radius:16px;margin-top:22px;overflow:hidden}
+.toolbar{padding:14px 22px;background:#e6eeea}
+select,input,button{font:inherit;cursor:pointer;color:inherit;accent-color:#006956}
+button,select{background:white;border:1px solid #b1c8c0;border-radius:8px;padding:8px 12px;font-size:.94rem;font-weight:600;max-width:100%}
+button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid #b85a28;outline-offset:3px}
+.grid{display:grid;grid-template-columns:1fr 1.15fr;gap:30px;padding:22px}
+.line,label{border-bottom:1px solid #dfe8e3;font-variant-numeric:tabular-nums;padding:9px 0}
+.line b{text-align:right}
+label{cursor:pointer;justify-content:flex-start}label:last-child,.line:last-child{border:0}
+input{width:18px;height:18px;margin:0}
+.result{border-radius:11px;background:#eff6f2;padding:18px 22px}
+.result[data-blocked=true]{background:#fff4ea}
+.result[data-blocked=true] small,.result[data-blocked=true] strong{color:#934210}
+strong{font:500 1.7rem/1.2 Georgia,serif;display:block;margin:10px 0;color:#006956}
+.note{background:#f5f8f6;padding:14px 22px;color:#405860;font-size:.93rem;border-top:1px solid #c7d7d4}
+
+footer{margin-top:22px;font-size:.87rem}a{color:#006956}
+@media(max-width:740px){main{padding:18px 14px 26px}.toolbar{flex-wrap:wrap;padding:12px}
+.grid{display:block;padding:14px}.grid>div+div{margin-top:16px}
+.note{padding:14px}.result{padding:16px}select,button{font-size:.89rem}.line{font-size:.92rem}}
+#counts{display:grid;grid-template-columns:repeat(6,1fr);gap:5px;margin:12px 0}
+#counts span{background:#d9e3dd;height:13px;border-radius:4px}
+#counts .on{background:#006956}
+#status{font-size:.93rem;margin:10px 0}
+#lineage select{min-width:60px}
+.pair{display:flex;align-items:center;gap:12px;margin:14px 0}
+#fields b{text-align:right;font-size:.95rem;overflow-wrap:anywhere}
+</style>
+<main>
+<header><b>HARMONY</b><span>G02.07 &nbsp; / &nbsp; MATTER</span></header>
+<h1>What is still possible?</h1>
+<p>One particle, 18 possible states. Choose observations to see what they tell you about the particle. Each state has a mass, a speed and an electric charge. Its kinetic energy is ½mv².</p>
+<section>
+<div class="toolbar"><h2>Which observations do you have?</h2><button id="reset">Clear all</button></div>
+<div class="grid">
+<div id="facts">
+<small>Q-0005 · One inertial frame</small>
+<label><input type="checkbox" checked> Speed is 2 m/s</label>
+<label><input type="checkbox" checked> Energy is 4 J</label>
+<label><input type="checkbox"> Charge is 0 e</label>
+<label><input type="checkbox"> Mass is 1 kg</label>
+<div id="counts" aria-hidden="true"></div>
+<p id="count"></p>
+</div>
+<div class="result" aria-live="polite" id="panel">
+<small>Charge</small><strong id="answer"></strong>
+<p id="status"></p>
+<div id="fields">
+<div class="line"><span>Mass · kg</span><b id="m"></b></div>
+<div class="line"><span>Speed · m/s</span><b id="v"></b></div>
+<div class="line"><span>Energy · J</span><b id="E"></b></div>
+<div class="line"><span>Pressure</span><b id="p"></b></div>
+<div class="line"><span>Unrecorded field</span><b id="r"></b></div>
+</div></div></div>
+<div class="note">Try adding the charge measurement, then the mass. Even if the observations contradict each other, pressure remains undefined for this model and the unrecorded field remains absent.</div>
+</section>
+<section id="lineage">
+<div class="toolbar"><h2>Can these sources count twice?</h2><small>T50 · Declared lineage</small></div>
+<div class="grid">
+<div>
+<div class="pair"><select id="left" aria-label="First source"></select> and <select id="right" aria-label="Second source"></select></div>
+<p>B draws on A, which draws on X. C draws on Y. D draws on Z and Y. E stands alone.</p></div>
+<div class="result" aria-live="polite"><small>Common sources, including self</small><strong id="common"></strong><p id="reason"></p></div>
+</div></section>
+<footer>Engineering replay · Synthetic finite cases checked against the MATTER archive and a separate exact enumeration. This page reads stored results. It performs no measurements. <a href="audit.json">Inspect the evidence</a></footer>
+</main>
+<script type="application/json" id="data">{"states":{"1000":{"E":"UNKNOWN:2,4","m":"UNKNOWN:1,2","p":"INAPPLICABLE","q":"UNKNOWN:-1,0,1","r":"ABSENT","v":"EXACT:2","worlds":6},"1001":{"E":"EXACT:2","m":"EXACT:1","p":"INAPPLICABLE","q":"UNKNOWN:-1,0,1","r":"ABSENT","v":"EXACT:2","worlds":3},"1010":{"E":"UNKNOWN:2,4","m":"UNKNOWN:1,2","p":"INAPPLICABLE","q":"EXACT:0","r":"ABSENT","v":"EXACT:2","worlds":2},"1011":{"E":"EXACT:2","m":"EXACT:1","p":"INAPPLICABLE","q":"EXACT:0","r":"ABSENT","v":"EXACT:2","worlds":1},"1100":{"E":"EXACT:4","m":"EXACT:2","p":"INAPPLICABLE","q":"UNKNOWN:-1,0,1","r":"ABSENT","v":"EXACT:2","worlds":3},"1101":{"E":"CONTRADICTION","m":"CONTRADICTION","p":"INAPPLICABLE","q":"CONTRADICTION","r":"ABSENT","v":"CONTRADICTION","worlds":0},"1110":{"E":"EXACT:4","m":"EXACT:2","p":"INAPPLICABLE","q":"EXACT:0","r":"ABSENT","v":"EXACT:2","worlds":1},"1111":{"E":"CONTRADICTION","m":"CONTRADICTION","p":"INAPPLICABLE","q":"CONTRADICTION","r":"ABSENT","v":"CONTRADICTION","worlds":0},"0000":{"E":"UNKNOWN:0,1/2,1,2,4","m":"UNKNOWN:1,2","p":"INAPPLICABLE","q":"UNKNOWN:-1,0,1","r":"ABSENT","v":"UNKNOWN:0,1,2","worlds":18},"0001":{"E":"UNKNOWN:0,1/2,2","m":"EXACT:1","p":"INAPPLICABLE","q":"UNKNOWN:-1,0,1","r":"ABSENT","v":"UNKNOWN:0,1,2","worlds":9},"0010":{"E":"UNKNOWN:0,1/2,1,2,4","m":"UNKNOWN:1,2","p":"INAPPLICABLE","q":"EXACT:0","r":"ABSENT","v":"UNKNOWN:0,1,2","worlds":6},"0011":{"E":"UNKNOWN:0,1/2,2","m":"EXACT:1","p":"INAPPLICABLE","q":"EXACT:0","r":"ABSENT","v":"UNKNOWN:0,1,2","worlds":3},"0100":{"E":"EXACT:4","m":"EXACT:2","p":"INAPPLICABLE","q":"UNKNOWN:-1,0,1","r":"ABSENT","v":"EXACT:2","worlds":3},"0101":{"E":"CONTRADICTION","m":"CONTRADICTION","p":"INAPPLICABLE","q":"CONTRADICTION","r":"ABSENT","v":"CONTRADICTION","worlds":0},"0110":{"E":"EXACT:4","m":"EXACT:2","p":"INAPPLICABLE","q":"EXACT:0","r":"ABSENT","v":"EXACT:2","worlds":1},"0111":{"E":"CONTRADICTION","m":"CONTRADICTION","p":"INAPPLICABLE","q":"CONTRADICTION","r":"ABSENT","v":"CONTRADICTION","worlds":0}},"links":{"shared_A_A":["A","X"],"shared_A_B":["A","X"],"shared_A_C":[],"shared_A_D":[],"shared_A_E":[],"shared_A_X":["X"],"shared_A_Y":[],"shared_A_Z":[],"shared_B_A":["A","X"],"shared_B_B":["A","B","X"],"shared_B_C":[],"shared_B_D":[],"shared_B_E":[],"shared_B_X":["X"],"shared_B_Y":[],"shared_B_Z":[],"shared_C_A":[],"shared_C_B":[],"shared_C_C":["C","Y"],"shared_C_D":["Y"],"shared_C_E":[],"shared_C_X":[],"shared_C_Y":["Y"],"shared_C_Z":[],"shared_D_A":[],"shared_D_B":[],"shared_D_C":["Y"],"shared_D_D":["D","Y","Z"],"shared_D_E":[],"shared_D_X":[],"shared_D_Y":["Y"],"shared_D_Z":["Z"],"shared_E_A":[],"shared_E_B":[],"shared_E_C":[],"shared_E_D":[],"shared_E_E":["E"],"shared_E_X":[],"shared_E_Y":[],"shared_E_Z":[],"shared_X_A":["X"],"shared_X_B":["X"],"shared_X_C":[],"shared_X_D":[],"shared_X_E":[],"shared_X_X":["X"],"shared_X_Y":[],"shared_X_Z":[],"shared_Y_A":[],"shared_Y_B":[],"shared_Y_C":["Y"],"shared_Y_D":["Y"],"shared_Y_E":[],"shared_Y_X":[],"shared_Y_Y":["Y"],"shared_Y_Z":[],"shared_Z_A":[],"shared_Z_B":[],"shared_Z_C":[],"shared_Z_D":["Z"],"shared_Z_E":[],"shared_Z_X":[],"shared_Z_Y":[],"shared_Z_Z":["Z"]}}</script>
+<script>
+const el=id=>document.getElementById(id);
+const show=(id,text)=>{el(id).textContent=text};
+const data=JSON.parse(el("data").textContent);
+const checks=Array.from(document.querySelectorAll("#facts input"));
+for(let i=0;i<18;i++)el("counts").append(document.createElement("span"));
+function describe(s){
+ const [state,values]=s.split(":");
+ const name=state[0]+state.slice(1).toLowerCase();
+ return values ? name+" · "+values.replaceAll(",",", ") : name;
+}
+function update(){
+ const row=data.states[checks.map(box=>Number(box.checked)).join("")];
+ show("count",row.worlds+" of 18 states remain");
+ show("answer",describe(row.q)+(row.worlds?" e":""));
+ show("status",!row.worlds?"No state fits these observations.":row.q.startsWith("EXACT")?"The charge is known exactly in this example.":"Zero is one possibility. The data also allow a positive or negative charge.");
+ for(const key of ["m","v","E","p","r"])show(key,describe(row[key]));
+ el("panel").dataset.blocked=String(!row.worlds);
+ Array.from(el("counts").children).forEach((node,i)=>node.classList.toggle("on",i<row.worlds));
+}
+function compare(){
+ const common=data.links["shared_"+el("left").value+"_"+el("right").value];
+ show("common",common.length?common.join(", "):"None recorded");
+ show("reason",common.length?"The two records draw on shared evidence. Count that evidence once.":"The recorded sources have no overlap. Other dependencies could still exist.");
+}
+for(const id of ["left","right"]){
+ for(const name of "ABCDEXYZ")el(id).add(new Option(name,name));
+ el(id).value=id==="left"?"C":"D";el(id).onchange=compare;
+}
+for(const box of checks)box.onchange=update;
+el("reset").onclick=()=>{checks.forEach(box=>box.checked=false);update()};
+update();compare();
+</script></html>

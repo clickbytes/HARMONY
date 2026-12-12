@@ -26,6 +26,8 @@ HARMONY is a long-term application and research ecosystem, not a finished univer
 
 **[Remove a diffusion premise](research/evidence/G02.06/premises.html)** and inspect the resulting decision. The [SEED-G adapter](adapters/seed_g/README.md) preserves the graph and shows which values the Rust programs still need.
 
+**[See how evidence changes what is known](research/evidence/G02.07/context.html)** in a finite particle model. Try conflicting observations and trace shared sources with [the pinned MATTER adapter](adapters/matter/README.md).
+
 [Follow the iteration tree](docs/ITERATIONS.md) for the routes from the first transfer test to shared physical chemistry, the application and the independent research branches. The live queue comes from the [reviewed state](research/task-state.json).
 
 ## One framework, three connected products

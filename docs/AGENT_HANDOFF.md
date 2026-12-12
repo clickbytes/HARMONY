@@ -33,6 +33,8 @@ cargo test --manifest-path crates/harmony-runtime/Cargo.toml --locked --offline
 cargo test --manifest-path tests/families/Cargo.toml --locked --offline
 cargo test --manifest-path crates/harmony-runtime/budget/Cargo.toml --locked --offline
 python -B -m unittest discover -s tests/seed_g -v
+python -B -m unittest discover -s tests/matter -v
+cargo test --manifest-path tests/matter/Cargo.toml --locked --offline
 cargo test --manifest-path knowledge/decoders/reference/Cargo.toml --locked --offline
 cargo test --locked --offline
 cargo run --locked --offline --example exchange
