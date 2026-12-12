@@ -34,6 +34,7 @@
     "G04.04": ["research/ecosystem/EI-0001/", "knowledge/scale/reduction-pair/", "research/replay-index.json"],
     "G05.01": ["sdk/scale_bridge/", "knowledge/scale/", "tests/scale/"],
     "G05.02": ["crates/harmony-coupling/", "tests/coupling/"],
-    "G06.01": ["knowledge/models/chemistry/", "knowledge/thermo/", "tests/chemistry/"]
+    "G06.01": ["knowledge/models/chemistry/", "knowledge/thermo/", "tests/chemistry/"],
+    "G05.04": ["adapters/external/", "docs/EXTERNAL_SOLVERS.md", "tests/external/"]
   }
 }

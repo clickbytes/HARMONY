@@ -1,0 +1,38 @@
+{
+  "checks": [
+    {
+      "actual": 0,
+      "changed_sha256": "066f11e6c2c90bfbee4a4a4c7bc39293ae76a09fe860ca1f624cd035f4b4c288",
+      "expected": 2,
+      "first": "1e-9999",
+      "passed": false,
+      "second": "0.1"
+    },
+    {
+      "actual": 2,
+      "changed_sha256": "074813debfbd43b816f483123de9b6b16ee38ccf8829aa33912939c5c53bc77f",
+      "expected": 2,
+      "first": "1e-280",
+      "passed": true,
+      "second": "0.1"
+    },
+    {
+      "actual": 0,
+      "changed_sha256": "0d5bb1743ed79098ef3f6ed0fd48ba9d43ee288a5b643020af92838699972b08",
+      "expected": 2,
+      "first": "0.0",
+      "passed": false,
+      "second": "0.10000000000000000001"
+    },
+    {
+      "actual": 0,
+      "changed_sha256": "7a2cb8bf0be947a5a9012386ed53ac8ec6c482147829d11aa2a31525cf3dcbca",
+      "expected": 0,
+      "first": "0.00",
+      "passed": true,
+      "second": "1.00e-1"
+    }
+  ],
+  "record_sha256": "9e56014e42643dcbe4d9d11f759881162a25a148a047bd83cf5e99328022f674",
+  "source_sha256_lf": "2f35cc18a849c33e77a3f14a50d1abc555edaf29e7d12b66cd0593bf9a20fef7"
+}

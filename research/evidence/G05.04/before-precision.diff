@@ -1,0 +1,20 @@
+--- a/adapters/external/adapter.py
++++ b/adapters/external/adapter.py
+@@ -2 +1,0 @@
+-from decimal import Decimal, InvalidOperation
+@@ -73,12 +71,0 @@
+-def _number(token):
+-    # Compare decimal values, allowing only equivalent spellings of the
+-    # shortest round-trip decimal. Check before canonicalization and hashing.
+-    value = float(token)
+-    require(math.isfinite(value), "nonfinite number")
+-    try:
+-        require(Decimal(token) == Decimal(repr(value)), "decimal precision loss")
+-    except InvalidOperation as exc:
+-        raise Refused("invalid decimal exponent") from exc
+-    return value
+-
+-
+@@ -88 +75 @@
+-        value = json.loads(raw.decode("utf-8"), object_pairs_hook=_unique, parse_float=_number)
++        value = json.loads(raw.decode("utf-8"), object_pairs_hook=_unique)

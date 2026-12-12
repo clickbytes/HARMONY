@@ -700,6 +700,39 @@
         "tests/chemistry/oracle.py",
         "tests/chemistry/protocol.md"
       ]
+    },
+    "G05.04": {
+      "status": "accepted",
+      "outcome": "engineering_only",
+      "review_ref": "research/reviews/G05.04.md",
+      "reviewer": "/root/review_baseline",
+      "reviewed_revision": "sha256:eab30f58e79642bb31aaa257b61b1d7afd5c094bf722d8ebac21728b8bd14d64",
+      "evidence_refs": [
+        "research/authority.json",
+        "adapters/external/.gitignore",
+        "adapters/external/README.md",
+        "adapters/external/adapter.py",
+        "adapters/external/coupled.json",
+        "docs/EXTERNAL_SOLVERS.md",
+        "research/evidence/G05.04/audit.json",
+        "research/evidence/G05.04/before-precision.diff",
+        "research/evidence/G05.04/bounded.json",
+        "research/evidence/G05.04/checks.jsonl",
+        "research/evidence/G05.04/initial.diff",
+        "research/evidence/G05.04/initial.json",
+        "research/evidence/G05.04/precision-initial.json",
+        "research/evidence/G05.04/precision.json",
+        "research/evidence/G05.04/rechecked.json",
+        "research/evidence/G05.04/verified.json",
+        "tests/external/.gitignore",
+        "tests/external/README.md",
+        "tests/external/audit.py",
+        "tests/external/precision.py",
+        "tests/external/protocol.md",
+        "tests/external/second-attempt.md",
+        "tests/external/stability.py",
+        "tests/external/test_adapter.py"
+      ]
     }
   }
 }

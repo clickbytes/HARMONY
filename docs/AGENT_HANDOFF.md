@@ -42,6 +42,7 @@ cargo test --manifest-path sdk/scale_bridge/Cargo.toml --offline --locked
 cargo test --manifest-path crates/harmony-coupling/Cargo.toml --offline --locked
 cargo test --manifest-path knowledge/thermo/Cargo.toml --offline --locked
 cargo test --manifest-path knowledge/models/chemistry/Cargo.toml --offline --locked
+python -I -B tests/external/test_adapter.py -v
 cargo test --manifest-path knowledge/decoders/reference/Cargo.toml --locked --offline
 cargo test --locked --offline
 cargo run --locked --offline --example exchange

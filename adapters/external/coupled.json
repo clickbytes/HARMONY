@@ -1,0 +1,10 @@
+{
+  "format": "harmony.external.column/1",
+  "profile": "coupled",
+  "cells": 16,
+  "units": {
+    "length": "m",
+    "time": "s",
+    "concentration": "mol/m3"
+  }
+}
