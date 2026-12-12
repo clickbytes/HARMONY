@@ -1,0 +1,113 @@
+{
+  "format": "harmony.replay-index/1",
+  "entries": [
+    {
+      "id": "research:HARMONY/EI-0001",
+      "version": 1,
+      "task": "G04.04",
+      "baseline": "8c6e889627409f9ea997e17d275492353b9d0441",
+      "source": {
+        "id": "example:HARMONY/GAP-0001",
+        "revision": "tutorial-1",
+        "status": "triaged",
+        "live": false
+      },
+      "inputs_sha256_lf": {
+        "docs/GAP_EXAMPLE.md": "c0ede685d95717891b9d5cc9c3f5548fefcf0bc0d2f52ed99bd71f4e04433a93",
+        "docs/spec/feedback/gap-0001.json": "f2027bea3bcf93fdd55fc9568590dd5553d354b1979c8c379d96c2ed14ac9a49",
+        "docs/spec/feedback/gap-v1.schema.json": "3f5770423c2a7f6bc3f0b1cbcea3bf274d2c0dca07661c99bbb97e52a3be42cc",
+        "docs/spec/feedback/capabilities.json": "aea472d0435237fa899d39a927e090d53a96f82e4c7fbc2e763d3215b8944473",
+        "registry/capabilities.json": "ad1d2e2a5d3ea1215f4f6b4f0666323f1ddfb78e9f7a98d9c79f1ba8c68eb7ec",
+        "registry/sources.lock.json": "fe4758e594638af29b3c1613f294d3533ef5f7f0dfa6de1d9358087ec7a6964f",
+        "src/exchange.rs": "70228121fa69488de10d50cf9befab5297580ca12d0a423f0df387b027e56ca5",
+        "crates/harmony-research/src/tutorial.rs": "348829910e6872d5102b4237a4dc2a6bb3633f96ae4753a81e41fa4120ea2471",
+        "tools/packet.py": "d24216d213e2118d193e64d8047691bea9be8dd369babf00a4abbffdc3b00a4a",
+        "schemas/knowledge/artifact-v1.schema.json": "96542a9bb03c64c72ec06f50b3286ded9723cac1eea00efbe40fed33ceb1abdd",
+        "research/ecosystem/EI-0001/protocol.md": "83778f4cba652c3c3b3ec6fb978cd7f57c4dd15560e6453c2ec36c2b9fe57329",
+        "research/ecosystem/EI-0001/routing.json": "4319e0f4f3d201dedcff57e3c4de7b6ed3b8cae29cb258cca7c9a4c900acbe22",
+        "research/ecosystem/EI-0001/audit.py": "e2294354359a7564466e0e007655c9a3cb91ce89790640a49f343fbd4f081e68",
+        "knowledge/scale/reduction-pair/interval.json": "648f9acb27a04cf94e6f8fad59b19589be9e2eca9cd96beb05dd7c3736902f75",
+        "knowledge/scale/reduction-pair/src/lib.rs": "c60e5737b61e532a19dfc5fd6360cb06e333348274c27d5360d0592da90a5d2d",
+        "knowledge/scale/reduction-pair/src/main.rs": "3ab1688b2721b329c401b707530d053045a066e9d7f22dcb83a8024835083925",
+        "knowledge/scale/reduction-pair/Cargo.toml": "58ce0818e8f342adda0e5e7d27853109c621c21fc012e65b97575a30a0e89f66",
+        "knowledge/scale/reduction-pair/Cargo.lock": "ea797c8f2cb10bb85b73bc2c70cef7c28cb3d70a686f0d461602d736259d8710"
+      },
+      "artifact": {
+        "id": "knowledge:HARMONY/reduction-pair",
+        "version": "0.1.0",
+        "status": "candidate",
+        "study": "I"
+      },
+      "studies": [
+        {
+          "id": "P",
+          "given": "totals_rates_time",
+          "required": "point",
+          "limit_mol": "0.01",
+          "outcome": "excluded",
+          "minimax_fmol": [
+            159046186401789,
+            159046186401790
+          ]
+        },
+        {
+          "id": "I",
+          "given": "totals_rates_time",
+          "required": "range",
+          "endpoint_rounding_limit_mol": "3e-15",
+          "outcome": "enclosed",
+          "interval_fmol": [
+            49787068367863,
+            367879441171443
+          ]
+        },
+        {
+          "id": "M",
+          "given": "totals_rates_time_and_hypothetical_reading",
+          "required": "point",
+          "limit_mol": "0.01",
+          "outcome": "conditional",
+          "center_ppm": 500000,
+          "last_supported_radius_ppm": 31437,
+          "first_excluded_radius_ppm": 31438,
+          "reading_observed": false
+        },
+        {
+          "id": "equal_control",
+          "given": "total_time_and_equal_rates",
+          "required": "point",
+          "limit_mol": "0.01",
+          "outcome": "within_limit"
+        }
+      ],
+      "original_replayed": true,
+      "original_supported": false,
+      "external_response": null,
+      "output_sha256_lf": {
+        "research/evidence/G04.04/audit.json": "2af8d3157cf51a1b3431b63a34893ab939fb052a65177b17e89764fea940f130",
+        "research/evidence/G04.04/split.html": "ca79c3ba02700fc0d4ac75563bab8a2f8ccb582f15aabf70d7f8744acbc667e5"
+      },
+      "consumers": [
+        {
+          "path": "research/ecosystem/EI-0001/audit.py",
+          "uses": "Rust CLI and frozen original",
+          "on_change": "Recompute all four checks and repeat P last."
+        },
+        {
+          "path": "research/evidence/G04.04/split.html",
+          "uses": "research/evidence/G04.04/audit.json",
+          "on_change": "Regenerate the embedded seven results and verify browser readouts."
+        }
+      ],
+      "proposed_consumers": [
+        "G05.01"
+      ],
+      "unaffected": [
+        "Original single-cell exchange with known state",
+        "Pooled conservation of A plus B",
+        "Separate H1 execution pilot"
+      ],
+      "review": "research/reviews/G04.04.md"
+    }
+  ]
+}

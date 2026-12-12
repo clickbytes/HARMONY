@@ -1,0 +1,60 @@
+{
+  "id": "research:HARMONY/EI-0001",
+  "version": 1,
+  "owner": "HARMONY",
+  "task": "G04.04",
+  "source_revision": "8c6e889627409f9ea997e17d275492353b9d0441",
+  "source": "example:HARMONY/GAP-0001",
+  "revision": "tutorial-1",
+  "protocol": "research/ecosystem/EI-0001/protocol.md",
+  "protocol_sha256_lf": "83778f4cba652c3c3b3ec6fb978cd7f57c4dd15560e6453c2ec36c2b9fe57329",
+  "disclosure": "local_only",
+  "authorized_upstream_paths": [],
+  "transmitted": false,
+  "partner_response": null,
+  "external_budget_s": 0,
+  "inventory": "registry/capabilities.json",
+  "source_lock": "registry/sources.lock.json",
+  "prior_inspection": {
+    "FRACTALS": "f59bb59a7b71c535f92929d85f6b4ef9fb8d7293",
+    "PRISM": "0e1f9429df6359a77e59238c7598cd3512f067af",
+    "MATTER": "4c7fbd0b5ddc7f50d860aff07a456f9bc0b302e7",
+    "SEED-G": "c0584e7f0e127f667127c2bdbb1712d8582d86e6"
+  },
+  "local_questions": [
+    {
+      "study": "P",
+      "classification": "representation_loss",
+      "suggested_owner": "FRACTALS",
+      "capability": "scale_loss",
+      "related_task": "G14.03",
+      "question": "Can total-only restriction support a uniform 0.01 mol prediction of A at 1 s under both extreme allocations?",
+      "expected": "A construction over every allocation or an impossibility bound with the equal-rate control.",
+      "local_result": "The endpoints alone exclude the pooled point. Study I retains the full range."
+    },
+    {
+      "study": "M",
+      "classification": "structural_nonidentifiability",
+      "suggested_owner": "PRISM",
+      "capability": "identifiability",
+      "related_task": "G14.04",
+      "question": "What absolute error in a central reading of the slow fraction allows a uniform 0.01 mol forecast at 1 s?",
+      "expected": "A kernel witness and a bound that accounts for clipped readings. Keep rates, totals and time exact.",
+      "local_result": "The threshold is 0.01 divided by the difference in retentions. There is no supplied reading."
+    }
+  ],
+  "context_advisers": [
+    {
+      "source": "MATTER",
+      "capability": "property_context",
+      "purpose": "Distinguish the projected state from a particular preparation."
+    },
+    {
+      "source": "SEED-G",
+      "capability": "derivation_input",
+      "purpose": "Expose the observation as an additional independent input."
+    }
+  ],
+  "disposition": "Local answers only. Keep the triaged source unchanged. No external route, referral count or delegation.",
+  "stop": "Recheck original and negative controls at the frozen limits. Stop after local review. A new approved disclosure and separate permission would be necessary for any partner task."
+}

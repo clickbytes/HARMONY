@@ -1,0 +1,130 @@
+{
+  "format": "harmony.knowledge/1-draft",
+  "id": "knowledge:HARMONY/reduction-pair",
+  "version": "0.1.0",
+  "kind": "closure",
+  "owner": "HARMONY",
+  "status": "candidate",
+  "profile": "reference",
+  "source_refs": [
+    {
+      "path": "docs/GAP_EXAMPLE.md",
+      "sha256_lf": "c0ede685d95717891b9d5cc9c3f5548fefcf0bc0d2f52ed99bd71f4e04433a93",
+      "license": "unspecified-local-only"
+    },
+    {
+      "path": "docs/spec/feedback/gap-0001.json",
+      "sha256_lf": "f2027bea3bcf93fdd55fc9568590dd5553d354b1979c8c379d96c2ed14ac9a49",
+      "license": "unspecified-local-only"
+    },
+    {
+      "path": "research/ecosystem/EI-0001/protocol.md",
+      "sha256_lf": "83778f4cba652c3c3b3ec6fb978cd7f57c4dd15560e6453c2ec36c2b9fe57329",
+      "license": "unspecified-local-only"
+    },
+    {
+      "path": "knowledge/scale/reduction-pair/Cargo.toml",
+      "sha256_lf": "58ce0818e8f342adda0e5e7d27853109c621c21fc012e65b97575a30a0e89f66",
+      "license": "unspecified-local-only"
+    },
+    {
+      "path": "knowledge/scale/reduction-pair/Cargo.lock",
+      "sha256_lf": "ea797c8f2cb10bb85b73bc2c70cef7c28cb3d70a686f0d461602d736259d8710",
+      "license": "unspecified-local-only"
+    }
+  ],
+  "implementation": {
+    "entry": "harmony_reduction_pair::Experiment::assess",
+    "path": "knowledge/scale/reduction-pair/src/lib.rs",
+    "sha256_lf": "c60e5737b61e532a19dfc5fd6360cb06e333348274c27d5360d0592da90a5d2d"
+  },
+  "context": {
+    "scenario": "EI-0001/I",
+    "frame": "elapsed_seconds_from_initial_state",
+    "representation": "pooled_amount_range_for_two_isolated_portions"
+  },
+  "inputs": [
+    {
+      "id": "total_a",
+      "unit": "mol",
+      "information": "assumed",
+      "binding": "fixture.initial_a_mol"
+    },
+    {
+      "id": "total_b",
+      "unit": "mol",
+      "information": "assumed",
+      "binding": "fixture.initial_b_mol"
+    },
+    {
+      "id": "slow",
+      "unit": "s^-1",
+      "information": "assumed",
+      "binding": "fixture.slow_per_s"
+    },
+    {
+      "id": "fast",
+      "unit": "s^-1",
+      "information": "assumed",
+      "binding": "fixture.fast_per_s"
+    },
+    {
+      "id": "elapsed",
+      "unit": "s",
+      "information": "assumed",
+      "binding": "fixture.time_s"
+    },
+    {
+      "id": "slow_initial_a",
+      "unit": "mol",
+      "information": "unknown"
+    }
+  ],
+  "outputs": [
+    {
+      "id": "lower_a",
+      "unit": "mol",
+      "information": "derived"
+    },
+    {
+      "id": "upper_a",
+      "unit": "mol",
+      "information": "derived"
+    }
+  ],
+  "assumptions": [
+    "irreversible_first_order",
+    "isolated_cells",
+    "nonnegative_amounts",
+    "fixed_volumes",
+    "continuous_hidden_split",
+    "known_rates_and_exact_time",
+    "synthetic"
+  ],
+  "validity": {
+    "predicate": "Pooled only. Initially 1 mol A and zero B. Rates 1 and 3 per second. Elapsed time 1 s. Each bound in mol is an integer fmol count divided by 10^15.",
+    "on_failure": "reject"
+  },
+  "dependencies": [],
+  "uncertainty": {
+    "kind": "bounded_set",
+    "scope": "Admit every allocation of the 1 mol between the two cells. The error below limits outward rounding per endpoint only."
+  },
+  "error": {
+    "metric": "absolute_per_stock",
+    "max": "3e-15",
+    "unit": "mol"
+  },
+  "checks": {
+    "structural": "draft_schema_only",
+    "symbolic": "affine_extrema",
+    "numerical": "synthetic_controls_only",
+    "empirical": "untested",
+    "independent_prediction": "untested",
+    "evidence": [
+      "research/evidence/G04.04/audit.json",
+      "research/ecosystem/EI-0001/README.md"
+    ]
+  },
+  "supersedes": null
+}

@@ -32,6 +32,8 @@ HARMONY is a long-term application and research ecosystem, not a finished univer
 
 **[Check a research handoff offline](research/handoffs/README.md)**. The two examples show why measuring an extra quantity changes the question. [Read the evidence and permission boundaries](docs/EXCHANGE.md).
 
+[Change the hidden split](research/evidence/G04.04/split.html) and inspect why a conserved total cannot always predict the amount left. [See the proof and replay](research/ecosystem/EI-0001/README.md).
+
 [Follow the iteration tree](docs/ITERATIONS.md) for the routes from the first transfer test to shared physical chemistry, the application and the independent research branches. The live queue comes from the [reviewed state](research/task-state.json).
 
 ## One framework, three connected products

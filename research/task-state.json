@@ -568,6 +568,36 @@
         "research/handoffs/test_packet.py",
         "tools/packet.py"
       ]
+    },
+    "G04.04": {
+      "status": "accepted",
+      "outcome": "engineering_only",
+      "review_ref": "research/reviews/G04.04.md",
+      "reviewer": "/root/review_baseline",
+      "reviewed_revision": "sha256:c60e5737b61e532a19dfc5fd6360cb06e333348274c27d5360d0592da90a5d2d",
+      "evidence_refs": [
+        "research/authority.json",
+        "knowledge/scale/reduction-pair/.gitignore",
+        "knowledge/scale/reduction-pair/Cargo.lock",
+        "knowledge/scale/reduction-pair/Cargo.toml",
+        "knowledge/scale/reduction-pair/README.md",
+        "knowledge/scale/reduction-pair/interval.json",
+        "knowledge/scale/reduction-pair/src/lib.rs",
+        "knowledge/scale/reduction-pair/src/main.rs",
+        "knowledge/scale/reduction-pair/tests/reduction.rs",
+        "research/ecosystem/EI-0001/.gitignore",
+        "research/ecosystem/EI-0001/README.md",
+        "research/ecosystem/EI-0001/audit.py",
+        "research/ecosystem/EI-0001/browser.py",
+        "research/ecosystem/EI-0001/protocol.md",
+        "research/ecosystem/EI-0001/routing.json",
+        "research/ecosystem/EI-0001/test_audit.py",
+        "research/ecosystem/EI-0001/test_record.py",
+        "research/evidence/G04.04/audit.json",
+        "research/evidence/G04.04/checks.jsonl",
+        "research/evidence/G04.04/split.html",
+        "research/replay-index.json"
+      ]
     }
   }
 }

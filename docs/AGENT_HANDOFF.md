@@ -37,6 +37,7 @@ python -B -m unittest discover -s tests/matter -v
 cargo test --manifest-path tests/matter/Cargo.toml --locked --offline
 cargo test --manifest-path research/experiments/R-H1/Cargo.toml --locked --offline
 python -B -m unittest discover -s research/handoffs -v
+cargo test --manifest-path knowledge/scale/reduction-pair/Cargo.toml --offline --locked
 cargo test --manifest-path knowledge/decoders/reference/Cargo.toml --locked --offline
 cargo test --locked --offline
 cargo run --locked --offline --example exchange
