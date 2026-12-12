@@ -10,6 +10,8 @@ HARMONY is a long-term application and research ecosystem, not a finished univer
 
 **[Explore the two simulations offline](research/runs/report.html)** by opening the file locally in a browser. Move the time slider to see the amounts and temperatures side by side. The [run index](research/runs/manifest-index.json) and [comparison code](tools/compare_consumers.py) provide the data and numerical checks.
 
+[Run the two-process example](docs/COMPOSITION.md) to see why moving an additional 0.3 mol over 30 seconds changes the final amount in the receiving store by only 0.049876 mol. The [review](research/reviews/G03.01.md) records the independent tests and numerical limits.
+
 [Follow the iteration tree](docs/ITERATIONS.md) for the routes from the first transfer test to shared physical chemistry, the application and the independent research branches. The live queue comes from the [reviewed state](research/task-state.json).
 
 ## One framework, three connected products

@@ -1,0 +1,15 @@
+[package]
+name = "harmony-composer"
+version = "0.1.0"
+edition = "2024"
+publish = false
+
+[dependencies]
+harmony-interactions = { path = "../harmony-core" }
+
+[dev-dependencies]
+harmony-core = { path = "../.." }
+harmony-knowledge = { path = "../harmony-knowledge" }
+harmony-registry = { path = "../harmony-registry" }
+serde_json = { version = "1", features = ["float_roundtrip"] }
+sha2 = "0.10"

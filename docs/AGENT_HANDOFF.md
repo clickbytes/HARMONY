@@ -24,6 +24,8 @@ python -m unittest discover -s tools
 python tools/compare_consumers.py
 cargo test --manifest-path crates/harmony-knowledge/Cargo.toml --locked --offline
 cargo test --manifest-path crates/harmony-registry/Cargo.toml --locked --offline
+cargo test --manifest-path crates/harmony-core/Cargo.toml --locked --offline
+cargo test --manifest-path crates/harmony-composer/Cargo.toml --locked --offline
 cargo test --manifest-path knowledge/decoders/reference/Cargo.toml --locked --offline
 cargo test --locked --offline
 cargo run --locked --offline --example exchange

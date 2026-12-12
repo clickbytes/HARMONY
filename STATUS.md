@@ -6,7 +6,7 @@ Branch main, graph `0.2-proposed`. The [initial cycle](research/iterations/2026-
 
 | Scope | Accepted | Frozen total | Meaning |
 |---|---:|---:|---|
-| Core | 13 | 38 | G00.01–04, G01.01–04 and G02.01–05, engineering only |
+| Core | 14 | 38 | G00.01–04, G01.01–04, G02.01–05 and G03.01, engineering only |
 | Extension | 0 | 28 | No acceptance |
 | Partner | 0 | 18 | No upstream modification or permission |
 
@@ -21,11 +21,13 @@ The [reviewed state](research/task-state.json) replays against [task events](res
 
 - The [offline resolver](crates/harmony-registry/README.md) checks exact versions, all selected inputs and evidence, and explains unsuccessful choices for three targets. [Independent review](research/reviews/G02.05.md) confirmed 11 registry tests per profile and 260 process checks, including 146 expected failures. The previous missing-evidence defect and its correction are retained.
 
+- [Compose two processes](docs/COMPOSITION.md) on a closed pair with shared accounting. Both earlier scenarios and one metered example passed 93 numerical checks of sampled states. The [review](research/reviews/G03.01.md) found and resolved a rounding defect near depletion. The corrected engine can decline valid near-boundary inputs. See the [iteration log](research/iterations/2026-12-12-G03.01.md).
+
 ### Verification and next task
 
 The [integration log](research/evidence/integration-2026-12-12/checks.jsonl) records 24 successful commands. The [clean replay](research/evidence/integration-2026-12-12/clean-replay.jsonl) covered 11 commands in a new directory with cached packages. See [startup](docs/AGENT_HANDOFF.md) and [ledger instructions](research/LEDGER.md).
 
-Recompute readiness with `python tools/graph_plan.py --state research/task-state.json --ready`. G02.06, G02.07, G03.01 and G04.01 are eligible. Prioritize G03.01 to test whether independently registered components can share a transfer with one owner and a verifiable balance. SEED-G and MATTER interchange and the gap registry remain separate tasks. Review local scope before proceeding. No upstream writes are authorized by readiness. GERG remains immutable.
+Recompute readiness with `python tools/graph_plan.py --state research/task-state.json --ready`. G02.06, G02.07, G03.02, G03.03 and G04.01 are eligible. Prioritize G03.02 for independent checks of a three-compartment system with variable external inflow. Review local scope before proceeding. No upstream writes are authorized by readiness. GERG remains immutable.
 
 General composition, cross-family execution, automatic scale changes, measured biochemical systems, prediction of emergence, an interactive scenario editor and accelerator backends remain open. No repository-wide license was found. Check rights before redistribution.
 

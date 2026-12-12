@@ -209,6 +209,35 @@
         "research/evidence/G02.05/audit.json",
         "research/evidence/G02.05-integration/checks.jsonl"
       ]
+    },
+    "G03.01": {
+      "status": "accepted",
+      "outcome": "engineering_only",
+      "review_ref": "research/reviews/G03.01.md",
+      "reviewer": "/root/review_numeric",
+      "reviewed_revision": "sha256:23a8635633a81ffc817fe2def8892e1816e6f6b7f95b3169312fd3e955e677bc",
+      "evidence_refs": [
+        "crates/harmony-core/Cargo.toml",
+        "crates/harmony-core/Cargo.lock",
+        "crates/harmony-core/src/lib.rs",
+        "crates/harmony-core/.gitignore",
+        "crates/harmony-composer/Cargo.toml",
+        "crates/harmony-composer/Cargo.lock",
+        "crates/harmony-composer/src/lib.rs",
+        "crates/harmony-composer/src/evolution.rs",
+        "crates/harmony-composer/examples/compose.rs",
+        "crates/harmony-composer/tests/contract.rs",
+        "crates/harmony-composer/tests/audit.py",
+        "crates/harmony-composer/.gitignore",
+        "docs/COMPOSITION.md",
+        "research/protocols/composition.md",
+        "research/authority.json",
+        "research/evidence/G03.01/checks.jsonl",
+        "research/evidence/G03.01/audit.json",
+        "research/evidence/G03.01/oracle.py",
+        "research/evidence/G03.01/probe.rs",
+        "research/evidence/G03.01-integration/checks.jsonl"
+      ]
     }
   }
 }

@@ -1,0 +1,106 @@
+{
+  "exchange": {
+    "endpoint": {
+      "kelvin": null,
+      "postings": [
+        {
+          "changes": [
+            -0.7481409358675002,
+            0.7481409358675002
+          ],
+          "law": "harmony.exchange/1"
+        }
+      ],
+      "residual": 0.0,
+      "seconds": 30,
+      "stocks": [
+        0.2518590641324998,
+        0.7481409358675002
+      ],
+      "total": 1.0
+    },
+    "max_absolute_errors": {
+      "archive_mol": "2.198930880903E-16",
+      "balance_mol": "5.551115123126E-17",
+      "exchange_mol": "1.594301639231E-16",
+      "reported_residual_mol": "0",
+      "reported_total_mol": "0",
+      "stock_mol": "1.594301639231E-16"
+    },
+    "samples": 31,
+    "stdout_sha256": "6c61c39b998fb7574c084ae47724c7259a708b164df9f86355a6b7395d01a8f1"
+  },
+  "metered": {
+    "endpoint": {
+      "kelvin": null,
+      "postings": [
+        {
+          "changes": [
+            -0.49801699825866685,
+            0.49801699825866685
+          ],
+          "law": "harmony.exchange/1"
+        },
+        {
+          "changes": [
+            -0.3,
+            0.3
+          ],
+          "law": "harmony.meter/1"
+        }
+      ],
+      "residual": 0.0,
+      "seconds": 30,
+      "stocks": [
+        0.2019830017413331,
+        0.7980169982586669
+      ],
+      "total": 1.0
+    },
+    "max_absolute_errors": {
+      "balance_mol": "5.551115123126E-17",
+      "exchange_mol": "9.679904697995E-17",
+      "meter_mol": "2.602085213965E-17",
+      "reported_residual_mol": "0",
+      "reported_total_mol": "0",
+      "stock_mol": "1.101206904728E-16"
+    },
+    "samples": 31,
+    "stdout_sha256": "15b0801efb3d2229129ec47cb63f3364b0825cc76be0481b99b84cf9143837bb"
+  },
+  "thermal": {
+    "endpoint": {
+      "kelvin": [
+        302.518590641325,
+        302.4938031195583
+      ],
+      "postings": [
+        {
+          "changes": [
+            -14.962818717350004,
+            14.962818717350004
+          ],
+          "law": "harmony.exchange/1"
+        }
+      ],
+      "residual": 0.0,
+      "seconds": 30,
+      "stocks": [
+        5.037181282649996,
+        14.962818717350004
+      ],
+      "total": 20.0
+    },
+    "max_absolute_errors": {
+      "archive_J": "2.833198005334E-15",
+      "balance_J": "0",
+      "exchange_J": "2.520915148680E-15",
+      "reported_residual_J": "0",
+      "reported_total_J": "0",
+      "stock_J": "2.520915148680E-15",
+      "temperature_K": "2.773733230532E-14"
+    },
+    "samples": 31,
+    "stdout_sha256": "cebe11ff3f62e5e05fdc0a6f5c8328069823474202579a210c517b55992e1a34"
+  }
+}
