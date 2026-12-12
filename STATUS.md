@@ -6,7 +6,7 @@ Branch main, graph `0.2-proposed`. The [initial cycle](research/iterations/2026-
 
 | Scope | Accepted | Frozen total | Meaning |
 |---|---:|---:|---|
-| Core | 25 | 38 | G00.01–04, G01.01–04, G02.01–07, G03.01–06 and G04.01–04, engineering only |
+| Core | 26 | 38 | G00.01–04, G01.01–04, G02.01–07, G03.01–06, G04.01–04 and G05.01, engineering only |
 | Extension | 0 | 28 | No acceptance |
 | Partner | 0 | 18 | No upstream modification or permission |
 
@@ -33,13 +33,14 @@ The [reviewed state](research/task-state.json) replays against [task events](res
 - [H1 representation pilot](research/results/H1.md) passed 11 frozen synthetic assignments across five known classes. Three share one time integrator. A circuit needs a scalar solve and the queue needs ordered events. General transfer remains open.
 - [Offline handoffs](docs/EXCHANGE.md) bind a question to its original inputs, source and threshold. Two example packets can be checked locally. Unmatched, denied, duplicate and live cases cannot be exported. A receipt does not accept a scientific claim.
 - [Two-cell reduction](research/ecosystem/EI-0001/README.md) establishes a 0.159046 mol lower bound for a pooled point forecast. The [interactive experiment](research/evidence/G04.04/split.html) shows when an additional reading suffices. The interval stays a local candidate.
+- [Two-cell scale bridge](sdk/scale_bridge/README.md) preserves stock totals, enumerates possible preparations and tests which chemical and thermal outputs remain predictable. The [comparisons](tests/scale/README.md) cover synthetic initial grids only.
 - [Three-compartment transport](knowledge/models/networks/README.md) includes two internal edges and a changing source. The [offline report](research/evidence/G03.02/network.html) shows six resolutions. Both fixtures meet the stock error target at 16 and 32 steps per second. A larger control fails even at 32. See the [iteration log](research/iterations/2026-12-12-G03.02.md).
 
 ### Verification and next task
 
 The [integration log](research/evidence/integration-2026-12-12/checks.jsonl) records 24 successful commands. The [clean replay](research/evidence/integration-2026-12-12/clean-replay.jsonl) covered 11 commands in a new directory with cached packages. See [startup](docs/AGENT_HANDOFF.md) and [ledger instructions](research/LEDGER.md).
 
-Recompute readiness with `python tools/graph_plan.py --state research/task-state.json --ready`. G05.01, G04.05 and G12.01 are eligible core tasks. Five extensions and four conditional partner tasks are also listed. Review local scope before proceeding. No upstream writes are authorized by readiness. GERG remains immutable.
+Recompute readiness with `python tools/graph_plan.py --state research/task-state.json --ready`. G05.02, G04.05 and G12.01 are eligible core tasks. Five extensions and four conditional partner tasks are also listed. Review local scope before proceeding. No upstream writes are authorized by readiness. GERG remains immutable.
 
 General composition, cross-family execution, automatic scale changes, measured biochemical systems, prediction of emergence, an interactive scenario editor and accelerator backends remain open. No repository-wide license was found. Check rights before redistribution.
 

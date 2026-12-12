@@ -1,0 +1,21 @@
+[package]
+name = "harmony-scale-bridge"
+version = "0.1.0"
+edition = "2024"
+publish = false
+
+[dependencies]
+harmony-reduction-pair = { path = "../../knowledge/scale/reduction-pair" }
+harmony-knowledge = { path = "../../crates/harmony-knowledge" }
+
+[dev-dependencies]
+harmony-core = { path = "../.." }
+serde_json = { version = "1", features = ["float_roundtrip"] }
+
+[[test]]
+name = "round_trip"
+path = "../../tests/scale/round_trip.rs"
+
+[[example]]
+name = "compare"
+path = "../../tests/scale/compare.rs"

@@ -1,0 +1,197 @@
+{
+  "allocations": {
+    "chemical": 4356,
+    "conditional_members": 10626,
+    "conditional_sets": 1771,
+    "thermal": 231
+  },
+  "binary_sha256": "0f97665c879e1374d3bd860eac3be8c88812e2922b84dbc73e322276fb26c2db",
+  "equal": {
+    "conditional_sets": 21,
+    "endpoint_excess_mol": "6.78404476229838539132554188868968232165492163198302538504255100196642852726E-16",
+    "largest_coarse_discrepancy_mol": "5.5511151231257827021181583404541015625E-17",
+    "peak_balance_mol": "2.220446049250313080847263336181640625E-16",
+    "peak_stock_mol": "1.23451056135304017210085049769847138415492163198302538504255100196642852726E-16",
+    "point_supported": true,
+    "pooled_rate_per_s": 1,
+    "preparations": 1001,
+    "row_determinant_per_s": 0
+  },
+  "inputs_sha256_lf": {
+    "crates/harmony-knowledge/src/lib.rs": "717c6a1ad0046bf4f750e7d573e8d9ead55f54b7b84306d83938317540f076c0",
+    "docs/spec/thermal.json": "301b19f7a0b17a4f6b36c3cc2fc49ec6446e47746eab62a919c289960f842e75",
+    "examples/thermal/context.json": "11ad2380889b35b126ab5a20ee38619b93cfb86e3ef4e7d348cba8157c3a47bf",
+    "knowledge/scale/reduction-pair/.gitignore": "02e7b40893c74a993a139de7b0f85d8cf2eaea57d544effd576920a514872af4",
+    "knowledge/scale/reduction-pair/Cargo.lock": "ea797c8f2cb10bb85b73bc2c70cef7c28cb3d70a686f0d461602d736259d8710",
+    "knowledge/scale/reduction-pair/Cargo.toml": "58ce0818e8f342adda0e5e7d27853109c621c21fc012e65b97575a30a0e89f66",
+    "knowledge/scale/reduction-pair/README.md": "5d33f3e01f9dc928c82a4f4196c97ef15efafac253daabca853e1f2a13a55c16",
+    "knowledge/scale/reduction-pair/interval.json": "648f9acb27a04cf94e6f8fad59b19589be9e2eca9cd96beb05dd7c3736902f75",
+    "knowledge/scale/reduction-pair/src/lib.rs": "c60e5737b61e532a19dfc5fd6360cb06e333348274c27d5360d0592da90a5d2d",
+    "knowledge/scale/reduction-pair/src/main.rs": "3ab1688b2721b329c401b707530d053045a066e9d7f22dcb83a8024835083925",
+    "knowledge/scale/reduction-pair/tests/reduction.rs": "3a53f79e5b27dbcf8e2e364021a0f017f617a67625f41c7def7fc67ac338c0c6",
+    "research/evidence/G04.04/audit.json": "2af8d3157cf51a1b3431b63a34893ab939fb052a65177b17e89764fea940f130",
+    "research/runs/thermal/trace.csv": "dde7d79ea84194830b8ce3b1546492860e45cbcce0712e1b2e07c9ddd1271c05",
+    "src/exchange.rs": "70228121fa69488de10d50cf9befab5297580ca12d0a423f0df387b027e56ca5"
+  },
+  "replay_bytes": 347094,
+  "replay_stdout_sha256": "f706b23d8c064ef8148b3a33d21e200622b7d82e9d28b8d093cfaf30839604f7",
+  "thermal": {
+    "archive_discrepancy_j": "3.037689610453381263852825332838081683379049407577539289041715371177586346E-15",
+    "archived_samples": 31,
+    "peak_balance_j": "2.66453525910037569701671600341796875E-15",
+    "peak_stock_j": "2.435607418941925245126519021961311632171722426039800729221740294352907632E-15",
+    "peak_temperature_k": "2.9399846131213284920183128893060918908500833172512805793686597346921302468E-14",
+    "peak_weighted_k": "1.42108547152020037174224853515625E-14",
+    "preparations": 21,
+    "samples": 651,
+    "samples_for_inspection": [
+      {
+        "capacity_weighted_k": 302.5,
+        "cell_k": [
+          300.0,
+          303.3333333333333
+        ],
+        "elapsed_s": 0,
+        "first_initial_j": 0
+      },
+      {
+        "capacity_weighted_k": 302.5,
+        "cell_k": [
+          300.453173117305,
+          303.182275627565
+        ],
+        "elapsed_s": 1,
+        "first_initial_j": 0
+      },
+      {
+        "capacity_weighted_k": 302.5,
+        "cell_k": [
+          301.58030139707137,
+          302.8065662009762
+        ],
+        "elapsed_s": 5,
+        "first_initial_j": 0
+      },
+      {
+        "capacity_weighted_k": 302.5,
+        "cell_k": [
+          302.16166179190844,
+          302.6127794026972
+        ],
+        "elapsed_s": 10,
+        "first_initial_j": 0
+      },
+      {
+        "capacity_weighted_k": 302.5,
+        "cell_k": [
+          302.4938031195583,
+          302.5020656268139
+        ],
+        "elapsed_s": 30,
+        "first_initial_j": 0
+      },
+      {
+        "capacity_weighted_k": 302.5,
+        "cell_k": [
+          302.5,
+          302.5
+        ],
+        "elapsed_s": 0,
+        "first_initial_j": 5
+      },
+      {
+        "capacity_weighted_k": 302.5,
+        "cell_k": [
+          302.5,
+          302.5
+        ],
+        "elapsed_s": 1,
+        "first_initial_j": 5
+      },
+      {
+        "capacity_weighted_k": 302.5,
+        "cell_k": [
+          302.5,
+          302.5
+        ],
+        "elapsed_s": 5,
+        "first_initial_j": 5
+      },
+      {
+        "capacity_weighted_k": 302.5,
+        "cell_k": [
+          302.5,
+          302.5
+        ],
+        "elapsed_s": 10,
+        "first_initial_j": 5
+      },
+      {
+        "capacity_weighted_k": 302.5,
+        "cell_k": [
+          302.5,
+          302.5
+        ],
+        "elapsed_s": 30,
+        "first_initial_j": 5
+      },
+      {
+        "capacity_weighted_k": 302.5,
+        "cell_k": [
+          310.0,
+          300.0
+        ],
+        "elapsed_s": 0,
+        "first_initial_j": 20
+      },
+      {
+        "capacity_weighted_k": 302.5,
+        "cell_k": [
+          308.64048064808486,
+          300.453173117305
+        ],
+        "elapsed_s": 1,
+        "first_initial_j": 20
+      },
+      {
+        "capacity_weighted_k": 302.5,
+        "cell_k": [
+          305.25909580878584,
+          301.58030139707137
+        ],
+        "elapsed_s": 5,
+        "first_initial_j": 20
+      },
+      {
+        "capacity_weighted_k": 302.5,
+        "cell_k": [
+          303.5150146242746,
+          302.16166179190844
+        ],
+        "elapsed_s": 10,
+        "first_initial_j": 20
+      },
+      {
+        "capacity_weighted_k": 302.5,
+        "cell_k": [
+          302.518590641325,
+          302.4938031195583
+        ],
+        "elapsed_s": 30,
+        "first_initial_j": 20
+      }
+    ],
+    "unweighted_initial_error_k": "2.5"
+  },
+  "unequal": {
+    "conditional_sets": 21,
+    "endpoint_excess_mol": "1.331040031367496556649610873868026992541591971156163964668683475524937002800E-15",
+    "largest_coarse_discrepancy_mol": "0.23254415793482963170646371509064920246601104736328125",
+    "peak_balance_mol": "2.220446049250313080847263336181640625E-16",
+    "peak_stock_mol": "1.62780555098895911033831217188373467821382783415905093980363552842234631219E-16",
+    "point_supported": false,
+    "pooled_rate_per_s": 2,
+    "preparations": 1001,
+    "row_determinant_per_s": -2
+  }
+}

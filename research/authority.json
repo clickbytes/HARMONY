@@ -31,6 +31,7 @@
     "G02.07": ["adapters/matter/", "tests/matter/", "research/interop/matter.md"],
     "G03.06": ["research/experiments/R-H1/", "research/results/H1.md"],
     "G04.02": ["research/handoffs/", "docs/EXCHANGE.md", "tools/packet.py"],
-    "G04.04": ["research/ecosystem/EI-0001/", "knowledge/scale/reduction-pair/", "research/replay-index.json"]
+    "G04.04": ["research/ecosystem/EI-0001/", "knowledge/scale/reduction-pair/", "research/replay-index.json"],
+    "G05.01": ["sdk/scale_bridge/", "knowledge/scale/", "tests/scale/"]
   }
 }

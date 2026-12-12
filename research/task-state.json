@@ -598,6 +598,35 @@
         "research/evidence/G04.04/split.html",
         "research/replay-index.json"
       ]
+    },
+    "G05.01": {
+      "status": "accepted",
+      "outcome": "engineering_only",
+      "review_ref": "research/reviews/G05.01.md",
+      "reviewer": "/root/review_baseline",
+      "reviewed_revision": "sha256:725cf537f0eb579116c4fec3c772f47116e70118f7bddfd0daacaf7df07919c6",
+      "evidence_refs": [
+        "research/authority.json",
+        "knowledge/scale/README.md",
+        "research/evidence/G05.01/audit.json",
+        "research/evidence/G05.01/checks.jsonl",
+        "research/evidence/G05.01/controls.json",
+        "sdk/scale_bridge/.gitignore",
+        "sdk/scale_bridge/Cargo.lock",
+        "sdk/scale_bridge/Cargo.toml",
+        "sdk/scale_bridge/README.md",
+        "sdk/scale_bridge/examples/archive.rs",
+        "sdk/scale_bridge/examples/interpret.rs",
+        "sdk/scale_bridge/src/closure.rs",
+        "sdk/scale_bridge/src/lib.rs",
+        "tests/scale/.gitignore",
+        "tests/scale/README.md",
+        "tests/scale/audit.py",
+        "tests/scale/compare.rs",
+        "tests/scale/controls.py",
+        "tests/scale/protocol.md",
+        "tests/scale/round_trip.rs"
+      ]
     }
   }
 }
