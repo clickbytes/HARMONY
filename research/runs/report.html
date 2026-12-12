@@ -1,9 +1,9 @@
 <!doctype html>
-<html lang="pl">
+<html lang="en">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'">
-<title>HARMONY · Wymiana i ciepło</title>
+<title>HARMONY · Exchange and heat flow</title>
 <style>
 *{box-sizing:border-box}
 :root{--ink:#122f38;--muted:#49626b;--green:#00675e;--red:#af4228;--rule:#d3deda;--paper:#f4f6f1;--mono:ui-monospace,Consolas,monospace}
@@ -52,45 +52,45 @@ footer{padding-top:18px;flex-wrap:wrap}
 <main>
 <header>
  <div class="brand"><svg width="32" height="25" viewBox="0 0 32 25" aria-hidden="true"><path d="M1 3Q10 3 16 13T31 22" fill="none" stroke="#00675e" stroke-width="3"/><path d="M1 22Q10 22 16 13T31 3" fill="none" stroke="#af4228" stroke-width="3"/></svg>HARMONY</div>
- <span class="badge">G01.04 &nbsp; / &nbsp; DANE SYNTETYCZNE</span>
+ <span class="badge">G01.04 &nbsp; / &nbsp; SYNTHETIC DATA</span>
 </header>
 <section class="intro">
- <h1>Jedno równanie, dwa doświadczenia</h1>
- <p>Porównaj wymianę substancji z przepływem ciepła. Przesuń suwak, żeby odczytać oba wyniki w tej samej sekundzie. Każdy wykres pokazuje 31 próbek zapisanych przez program.</p>
+ <h1>One equation, two experiments</h1>
+ <p>Compare the exchange of two substances with heat flow between two bodies. Move the slider to read both systems at the same time. Each chart shows 31 samples from a saved simulation.</p>
 </section>
-<noscript>Włącz JavaScript, aby zobaczyć wykresy. Tabele CSV są dostępne poniżej.</noscript>
-<section class="controls" aria-label="Wspólny czas">
- <label for="time">Czas <output for="time" id="clock">5 s</output></label>
- <div class="track"><input type="range" min="0" max="30" step="1" value="5" id="time" aria-label="Czas w sekundach"><div class="ticks" aria-hidden="true"><span>0</span><span>5</span><span>10</span><span>15</span><span>20</span><span>25</span><span>30 s</span></div></div>
- <button type="button" id="play">▶ Odtwórz</button>
+<noscript>Enable JavaScript to see the charts or use the CSV links below.</noscript>
+<section class="controls" aria-label="Shared simulation time">
+ <label for="time">Time <output for="time" id="clock">5 s</output></label>
+ <div class="track"><input type="range" min="0" max="30" step="1" value="5" id="time" aria-label="Time in seconds"><div class="ticks" aria-hidden="true"><span>0</span><span>5</span><span>10</span><span>15</span><span>20</span><span>25</span><span>30 s</span></div></div>
+ <button type="button" id="play">▶ Play</button>
 </section>
 <section class="cards">
  <article>
-  <div class="eyebrow">01 &nbsp; / &nbsp; LICZBA MOLI</div>
-  <h2>Wymiana A ⇄ B</h2>
+  <div class="eyebrow">01 &nbsp; / &nbsp; AMOUNT OF SUBSTANCE</div>
+  <h2>Exchange between A and B</h2>
   <div class="readouts"><div>● &nbsp; A<b id="a"></b></div><div>◆ &nbsp; B<b id="b"></b></div></div>
-  <svg class="plot" viewBox="0 0 504 222" id="mol" role="img" aria-label="Ilość A maleje od 1 do około 0,25 mola. Ilość B rośnie od zera do około 0,75 mola."></svg>
-  <div class="row"><span>Suma A + B</span><strong id="sum"></strong><a href="exchange/trace.csv">Dane CSV</a></div>
+  <svg class="plot" viewBox="0 0 504 222" id="mol" role="img" aria-label="A falls from 1 mol toward 0.25 mol. B rises from zero toward 0.75 mol."></svg>
+  <div class="row"><span>Total A + B</span><strong id="sum"></strong><a href="exchange/trace.csv">CSV data</a></div>
  </article>
  <article>
-  <div class="eyebrow">02 &nbsp; / &nbsp; TEMPERATURA</div>
-  <h2>Dwa ciała w izolacji</h2>
-  <div class="readouts"><div>● &nbsp; Ciało 1<b id="hot"></b></div><div>◆ &nbsp; Ciało 2<b id="cold"></b></div></div>
-  <svg class="plot" viewBox="0 0 504 222" id="heat" role="img" aria-label="Temperatury początkowe 310 i 300 kelwinów zbliżają się do 302,5 kelwina."></svg>
-  <div class="row"><span>Energia ponad 300 K</span><strong id="energy"></strong><a href="thermal/trace.csv">Dane CSV</a></div>
+  <div class="eyebrow">02 &nbsp; / &nbsp; TEMPERATURE</div>
+  <h2>Two bodies in isolation</h2>
+  <div class="readouts"><div>● &nbsp; Body 1<b id="hot"></b></div><div>◆ &nbsp; Body 2<b id="cold"></b></div></div>
+  <svg class="plot" viewBox="0 0 504 222" id="heat" role="img" aria-label="Starting at 310 K and 300 K, both temperatures approach 302.5 K."></svg>
+  <div class="row"><span>Energy above the 300 K reference</span><strong id="energy"></strong><a href="thermal/trace.csv">CSV data</a></div>
  </article>
 </section>
 <section class="notes">
- <div><strong>Do jakich proporcji dąży układ?</strong><p>Przy szybkościach przejścia 0,15 i 0,05 na sekundę oba strumienie zrównują się przy 0,25 mola A i 0,75 mola B. Po 30 sekundach układ jest blisko tej równowagi, ale jeszcze jej nie osiągnął.</p></div>
- <div><strong>Dlaczego oba ciała dążą do 302,5 K?</strong><p>Drugie ciało ma trzy razy większą pojemność cieplną. W równowadze na pierwsze przypada 5 J, a na drugie 15 J ponad poziom odniesienia. Temperatury się wyrównują, choć energie pozostają różne.</p></div>
+ <div><strong>How much of each substance remains at equilibrium?</strong><p>At rates of 0.15 and 0.05 per second, the two flows balance at 0.25 mol of A and 0.75 mol of B. At 30 seconds the amounts are close to equilibrium and still changing.</p></div>
+ <div><strong>Why do both bodies approach 302.5 K?</strong><p>The second body has three times the heat capacity of the first. At equilibrium they hold 5 J and 15 J above the reference level respectively. They reach the same temperature while storing different amounts of energy.</p></div>
 </section>
 <details>
- <summary>Co sprawdziliśmy i gdzie kończy się ten model?</summary>
- <p>W obu przypadkach odchylenie od równowagi maleje wykładniczo ze stałą czasową 5 s. Każdy układ jest zamknięty. Pojemności cieplne wynoszą 2 i 6 J/K. Na każdy kelwin różnicy temperatur przypada 0,30 W przepływu ciepła. Program zapisuje energię w dżulach. Wykres przelicza ją na kelwiny względem 300 K.</p>
- <p>Wyniki porównano ze wzorami analitycznymi w 80-cyfrowej arytmetyce. Wykresy zaokrąglają odczyty do sześciu miejsc. Odcinki łączą próbki. Ten test jednej rodziny równań nie zawiera pomiarów ani dowodu uniwersalności.</p>
- <p><a href="manifest-index.json">Błędy i skróty plików</a> · <a href="exchange/context.json">Założenia wymiany</a> · <a href="thermal/context.json">Dane cieplne</a></p>
+ <summary>What did we check, and where does the model apply?</summary>
+ <p>Both systems are closed. Their departures from equilibrium decay exponentially with a time constant of 5 s. The bodies have heat capacities of 2 and 6 J/K and a thermal conductance of 0.30 W/K between them. The program records energy in joules. The chart converts it to temperature using a reference of 300 K.</p>
+ <p>We compared the saved values with analytical solutions using 80-digit arithmetic. The readouts round to six decimal places and the lines connect samples. These synthetic checks cover one mathematical family. They supply no measurements or evidence of universality.</p>
+ <p><a href="manifest-index.json">Errors and file hashes</a> · <a href="exchange/context.json">Exchange assumptions</a> · <a href="thermal/context.json">Thermal inputs</a></p>
 </details>
-<footer><span>HARMONY &nbsp; / &nbsp; closed_pair/1</span><span>12.12.2026 &nbsp; · &nbsp; Odczyt lokalny</span></footer>
+<footer><span>HARMONY &nbsp; / &nbsp; closed_pair/1</span><span>12 Dec 2026 &nbsp; · &nbsp; Offline report</span></footer>
 </main>
 <script type="application/json" id="samples">[[0,1,0,20,0],[1,0.8640480648084864,0.13595193519151358,17.28096129616973,2.7190387038302717],[2,0.7527400345267294,0.24725996547327048,15.054800690534591,4.945199309465409],[3,0.6616087270705198,0.3383912729294801,13.232174541410396,6.767825458589603],[4,0.5869967230879162,0.41300327691208377,11.739934461758324,8.260065538241676],[5,0.5259095808785818,0.4740904191214182,10.518191617571635,9.481808382428364],[6,0.47589565893415153,0.5241043410658485,9.517913178683031,10.482086821316969],[7,0.4349477229562048,0.565052277043795,8.698954459124096,11.301045540875903],[8,0.40142238849599154,0.5985776115040083,8.028447769919831,11.971552230080169],[9,0.3739741661661899,0.6260258338338099,7.479483323323798,12.5205166766762],[10,0.3515014624274595,0.6484985375725404,7.030029248549191,12.969970751450807],[11,0.33310236877175037,0.6668976312282495,6.662047375435009,13.33795262456499],[12,0.31803846496705934,0.6819615350329405,6.360769299341187,13.639230700658812],[13,0.3057051836607504,0.6942948163392495,6.114103673215008,13.88589632678499],[14,0.29560754696891345,0.7043924530310864,5.91215093937827,14.08784906062173],[15,0.28734030127589794,0.712659698724102,5.746806025517959,14.25319397448204],[16,0.2805716529837747,0.7194283470162253,5.611433059675494,14.388566940324505],[17,0.27502995247024453,0.7249700475297554,5.500599049404891,14.499400950595106],[18,0.2704927918354694,0.7295072081645305,5.409855836709388,14.59014416329061],[19,0.2667780788921242,0.7332219211078758,5.335561577842484,14.664438422157515],[20,0.2637367291665506,0.7362632708334492,5.274734583331012,14.725265416668986],[21,0.26124668261535827,0.7387533173846417,5.224933652307166,14.775066347692833],[22,0.25920800492730134,0.7407919950726986,5.184160098546027,14.815839901453971],[23,0.2575388768084752,0.7424611231915248,5.150777536169504,14.849222463830495],[24,0.256172310286765,0.7438276897132349,5.1234462057353,14.876553794264698],[25,0.2550534602493141,0.7449465397506858,5.101069204986282,14.898930795013715],[26,0.2541374233155706,0.7458625766844293,5.082748466311412,14.917251533688587],[27,0.2533874357069595,0.7466125642930405,5.0677487141391895,14.932251285860808],[28,0.2527733977873622,0.7472266022126377,5.055467955747244,14.944532044252753],[29,0.25227066605903187,0.747729333940968,5.045413321180637,14.95458667881936],[30,0.25185906413249975,0.7481409358675001,5.037181282649995,14.962818717350002]]</script>
 <script>
@@ -98,7 +98,7 @@ footer{padding-top:18px;flex-wrap:wrap}
 const byId=id=>document.getElementById(id);
 const samples=JSON.parse(byId("samples").textContent);
 const time=byId("time"), play=byId("play");
-const fmt=x=>x.toFixed(6).replace(".",",");
+const fmt=x=>x.toFixed(6);
 const series=[samples.map(r=>r.slice(1,3)),samples.map(r=>[300+r[3]/2,300+r[4]/6])];
 const x=t=>51+432*t/30;
 const y=(v,thermal)=>183-165*(thermal?(v-300)/10:v);
@@ -108,7 +108,7 @@ function chart(svg,i){
  let axes="", lines="";
  for(let n=0;n<=4;n++){
   const z=183-165*n/4, value=i?300+2.5*n:n/4;
-  axes+='<path d="M51 '+z+'h432" stroke="#dbe5e1"/><text x="43" y="'+(z+4)+'" text-anchor="end">'+String(value).replace(".",",")+'</text>';
+  axes+='<path d="M51 '+z+'h432" stroke="#dbe5e1"/><text x="43" y="'+(z+4)+'" text-anchor="end">'+String(value)+'</text>';
  }
  for(let n=0;n<=30;n+=5){
   axes+='<text x="'+x(n)+'" y="207" text-anchor="middle">'+n+(n===30?' s':'')+'</text>';
@@ -137,11 +137,11 @@ function draw(){
   marker.querySelector("rect").setAttribute("transform","translate(0 "+y(series[i][t][1],i)+") rotate(45)");
  });
 }
-function stop(){clearInterval(timer);timer=null;play.textContent="▶ Odtwórz"}
+function stop(){clearInterval(timer);timer=null;play.textContent="▶ Play"}
 play.addEventListener("click",()=>{
  if(timer!==null){stop();return}
  if(+time.value===30){time.value=0;draw()}
- play.textContent="Ⅱ Pauza";
+ play.textContent="Ⅱ Pause";
  timer=setInterval(()=>{time.value=+time.value+1;draw();if(+time.value===30)stop()},500);
 });
 time.addEventListener("input",()=>{stop();draw()});

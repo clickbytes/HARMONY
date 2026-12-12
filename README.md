@@ -8,7 +8,9 @@ HARMONY is a long-term application and research ecosystem, not a finished univer
 
 **Working snapshot, 12 December 2026.** A local Rust CLI now runs and verifies two synthetic examples. Both share one closed-pair law. No empirical, universal generator, cross-family or multiscale result is established. See the [current review record](STATUS.md) and [iteration log](research/iterations/2026-12-12.md).
 
-**[Open the interactive comparison in Polish](research/runs/report.html)** after downloading the project. Open the file locally in a browser. Move the time slider to see the amounts and temperatures side by side. The [run index](research/runs/manifest-index.json) and [comparison code](tools/compare_consumers.py) provide the data and numerical checks.
+**[Explore the two simulations offline](research/runs/report.html)** by opening the file locally in a browser. Move the time slider to see the amounts and temperatures side by side. The [run index](research/runs/manifest-index.json) and [comparison code](tools/compare_consumers.py) provide the data and numerical checks.
+
+[Follow the iteration tree](docs/ITERATIONS.md) for the routes from the first transfer test to shared physical chemistry, the application and the independent research branches. The live queue comes from the [reviewed state](research/task-state.json).
 
 ## One framework, three connected products
 
