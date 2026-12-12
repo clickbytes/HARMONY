@@ -1,0 +1,437 @@
+{
+  "format": "harmony.models/1",
+  "revision": "0.1.0",
+  "sources": [
+    {
+      "path": "Cargo.lock",
+      "sha256_lf": "0906cd93c78fe598e34522ef068f6d4f53e03033cd94f62dbad6e2b92b1fd740"
+    },
+    {
+      "path": "Cargo.toml",
+      "sha256_lf": "eeddebdb35931d516f1796dcc8a70703431862c6de7ea8c9f4fe42d818b4f1cb"
+    },
+    {
+      "path": "src/scenario.rs",
+      "sha256_lf": "6f4f3b88d03ff2e95a317b23ba32dd2d2f4f009d8e74d960de9d7cc448afadc6"
+    },
+    {
+      "path": "src/exchange.rs",
+      "sha256_lf": "70228121fa69488de10d50cf9befab5297580ca12d0a423f0df387b027e56ca5"
+    },
+    {
+      "path": "docs/MODEL.md",
+      "sha256_lf": "43c76374049f260f4466e2d029e60bd14785f63518be96a352a4b79e3ff69ecb"
+    },
+    {
+      "path": "docs/spec/exchange.json",
+      "sha256_lf": "05fca20f1ecfd6aa184d367cdb30d451be01d6bd9c3b55e6d62ae7ec70d5727d"
+    },
+    {
+      "path": "docs/spec/thermal.json",
+      "sha256_lf": "301b19f7a0b17a4f6b36c3cc2fc49ec6446e47746eab62a919c289960f842e75"
+    },
+    {
+      "path": "examples/exchange/context.json",
+      "sha256_lf": "3d8b747ab81fe2af1d4a745aa5cb6016de93e1c84a0a4ae304a65a49a89f908b"
+    },
+    {
+      "path": "examples/thermal/context.json",
+      "sha256_lf": "11ad2380889b35b126ab5a20ee38619b93cfb86e3ef4e7d348cba8157c3a47bf"
+    },
+    {
+      "path": "tests/knowledge/exchange.json",
+      "sha256_lf": "c570600d2079f4a4b4b9d9d37b4890748175141b69ea22d941c07bab5c6a4d3e"
+    },
+    {
+      "path": "tests/knowledge/thermal.json",
+      "sha256_lf": "c090de794f693d46654d4f9fc970b06c5cf659c71cbca04361ae59ef1f438bce"
+    },
+    {
+      "path": "research/reviews/G01.04.md",
+      "sha256_lf": "5c6998872511740066bb50addffb114bc4f3e13bdd295205c435274d348b2ffa"
+    },
+    {
+      "path": "research/reviews/G02.01.md",
+      "sha256_lf": "cffc1d2faec40139404e3e3b5c8c0c5bdd8cb1887081ca1b522040124bdea649"
+    },
+    {
+      "path": "crates/harmony-knowledge/src/lib.rs",
+      "sha256_lf": "717c6a1ad0046bf4f750e7d573e8d9ead55f54b7b84306d83938317540f076c0"
+    },
+    {
+      "path": "crates/harmony-knowledge/Cargo.toml",
+      "sha256_lf": "0df59a360929306f454d8a23f9f329a09143f7da9a3522a617203104df54468b"
+    },
+    {
+      "path": "research/reviews/G02.03.md",
+      "sha256_lf": "1b727265f1a40c49542750a7ab8499896c47e1bf1050a80cd2f08ec73b3c6702"
+    },
+    {
+      "path": "registry/source-index.json",
+      "sha256_lf": "046b19bb31162b0ef643706545a5e0ead108fa44bbb7c30fb78ef50e4b48a7d7"
+    },
+    {
+      "path": "knowledge/constants/codata.json",
+      "sha256_lf": "5e9f2b5dbf913b25db178e361ad26bb18f9f40430618097f3a68b794de846b8d"
+    },
+    {
+      "path": "knowledge/constants/si.json",
+      "sha256_lf": "86b45aa14f0362d6dc1b872d59fc8b2dd212b3526b816de5a57c34aab068da19"
+    },
+    {
+      "path": "research/reviews/G02.02.md",
+      "sha256_lf": "7c72a257a2bd6818dc71555c25302b4b656988879a2cd30837b2632a1cd06812"
+    },
+    {
+      "path": "research/protocols/decoder-reference.md",
+      "sha256_lf": "7f3c6a585458aa729be50b98f810f570b1e212a1ba0be666d0ca7758ca188f9f"
+    },
+    {
+      "path": "research/evidence/G02.04/central-values.json",
+      "sha256_lf": "8f296780107d02a3a5da5f48f6c9f02a662af6217ba8de8ffeb44a9d0145694e"
+    },
+    {
+      "path": "knowledge/decoders/reference/src/lib.rs",
+      "sha256_lf": "042a4bed1558b8eadeefbfa8320afd83038e824fe98de87877e53372eb4ab8e7"
+    },
+    {
+      "path": "knowledge/decoders/reference/Cargo.toml",
+      "sha256_lf": "753431a4e0906687aa32d32833ebd0381ef4e7aea720aa8f793a5e49ed1e51c3"
+    },
+    {
+      "path": "research/reviews/G02.04.md",
+      "sha256_lf": "153a65377cb16f98b7c1a700ba30bc5cbaf8c5a8fe1e0e2b28ad9f552fb3f13c"
+    },
+    {
+      "path": "docs/PROJECTS.md",
+      "sha256_lf": "d14342018bce33283585099d370d9d69381b0d27dd4ab1624ff8f34a1700c98d"
+    },
+    {
+      "path": "research/protocols/closed-pair-cli.md",
+      "sha256_lf": "9351d3257c4cbb16ab9913e2240e43a60150884a10fc4f4967aa82cf318a162f"
+    },
+    {
+      "path": "research/reviews/G01.01.md",
+      "sha256_lf": "22d88ed75ba45f78f3683219c84fefef8db9260f730b7c04e72be967543acc14"
+    },
+    {
+      "path": "research/reviews/G01.02.md",
+      "sha256_lf": "7e21eb0155569c7b822c698c94c555f2465c776174994280b1ab94b150f7da9c"
+    },
+    {
+      "path": "research/runs/manifest-index.json",
+      "sha256_lf": "79c4c46ddc2172fe6973c385f205060139e3838192a2bac31332facd4e76590d"
+    }
+  ],
+  "targets": [
+    {
+      "name": "exchange",
+      "root": "knowledge:HARMONY/pair-replay@0.1.0",
+      "constraints": [
+        "case=exchange"
+      ]
+    },
+    {
+      "name": "thermal",
+      "root": "knowledge:HARMONY/pair-replay@0.1.0",
+      "constraints": [
+        "case=thermal"
+      ]
+    },
+    {
+      "name": "hydrogen",
+      "root": "knowledge:HARMONY/hydrogen-ionization@0.1.0",
+      "constraints": [
+        "case=hydrogen"
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "id": "knowledge:HARMONY/pair-replay@0.1.0",
+      "profile": "reference",
+      "provides": [
+        "pair-replay"
+      ],
+      "facts": [
+        "end_s=30",
+        "origin=synthetic",
+        "uncertainty=central"
+      ],
+      "files": [
+        "research/reviews/G01.04.md",
+        "research/reviews/G02.01.md",
+        "research/protocols/closed-pair-cli.md",
+        "research/reviews/G01.01.md",
+        "research/reviews/G01.02.md",
+        "research/runs/manifest-index.json"
+      ],
+      "requires": [
+        {
+          "capability": "pair-solver",
+          "one_of": [
+            "knowledge:HARMONY/scalar-pair@0.1.0"
+          ]
+        },
+        {
+          "capability": "pair-input",
+          "one_of": [
+            "knowledge:HARMONY/amount-input@0.1.0",
+            "knowledge:HARMONY/heat-input@0.1.0"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "knowledge:HARMONY/scalar-pair@0.1.0",
+      "profile": "reference",
+      "provides": [
+        "pair-solver"
+      ],
+      "facts": [],
+      "files": [
+        "src/scenario.rs",
+        "src/exchange.rs",
+        "docs/MODEL.md",
+        "Cargo.toml",
+        "Cargo.lock"
+      ],
+      "requires": []
+    },
+    {
+      "id": "knowledge:HARMONY/amount-input@0.1.0",
+      "profile": "reference",
+      "provides": [
+        "pair-input"
+      ],
+      "facts": [
+        "case=exchange",
+        "unit=mol"
+      ],
+      "files": [
+        "docs/spec/exchange.json",
+        "examples/exchange/context.json",
+        "tests/knowledge/exchange.json",
+        "docs/PROJECTS.md"
+      ],
+      "requires": []
+    },
+    {
+      "id": "knowledge:HARMONY/heat-input@0.1.0",
+      "profile": "reference",
+      "provides": [
+        "pair-input"
+      ],
+      "facts": [
+        "case=thermal",
+        "unit=J",
+        "reference_K=300"
+      ],
+      "files": [
+        "docs/spec/thermal.json",
+        "examples/thermal/context.json",
+        "tests/knowledge/thermal.json",
+        "docs/PROJECTS.md"
+      ],
+      "requires": [
+        {
+          "capability": "rate",
+          "one_of": [
+            "knowledge:HARMONY/thermal-rate@0.1.0"
+          ]
+        },
+        {
+          "capability": "temperature",
+          "one_of": [
+            "knowledge:HARMONY/temperature@0.1.0"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "knowledge:HARMONY/thermal-rate@0.1.0",
+      "profile": "reference",
+      "provides": [
+        "rate"
+      ],
+      "facts": [],
+      "files": [
+        "crates/harmony-knowledge/src/lib.rs",
+        "crates/harmony-knowledge/Cargo.toml",
+        "research/reviews/G02.03.md"
+      ],
+      "requires": []
+    },
+    {
+      "id": "knowledge:HARMONY/temperature@0.1.0",
+      "profile": "reference",
+      "provides": [
+        "temperature"
+      ],
+      "facts": [],
+      "files": [
+        "crates/harmony-knowledge/src/lib.rs",
+        "crates/harmony-knowledge/Cargo.toml",
+        "research/reviews/G02.03.md"
+      ],
+      "requires": []
+    },
+    {
+      "id": "knowledge:HARMONY/hydrogen-ionization@0.1.0",
+      "profile": "reference",
+      "provides": [
+        "hydrogen"
+      ],
+      "facts": [
+        "case=hydrogen",
+        "unit=eV",
+        "n=1",
+        "uncertainty=central"
+      ],
+      "files": [
+        "research/protocols/decoder-reference.md",
+        "research/reviews/G02.04.md"
+      ],
+      "requires": [
+        {
+          "capability": "bound-energy",
+          "one_of": [
+            "knowledge:HARMONY/hydrogen-level@0.1.0"
+          ]
+        },
+        {
+          "capability": "conversion",
+          "one_of": [
+            "knowledge:HARMONY/joules-to-ev@0.1.0"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "knowledge:HARMONY/hydrogen-level@0.1.0",
+      "profile": "reference",
+      "provides": [
+        "bound-energy"
+      ],
+      "facts": [],
+      "files": [
+        "knowledge/decoders/reference/src/lib.rs",
+        "knowledge/decoders/reference/Cargo.toml"
+      ],
+      "requires": [
+        {
+          "capability": "mass",
+          "one_of": [
+            "knowledge:HARMONY/reduced-mass@0.1.0"
+          ]
+        },
+        {
+          "capability": "adjusted",
+          "one_of": [
+            "knowledge:HARMONY/codata-2022@0.1.0"
+          ]
+        },
+        {
+          "capability": "definitions",
+          "one_of": [
+            "knowledge:HARMONY/si-2019@0.1.0"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "knowledge:HARMONY/joules-to-ev@0.1.0",
+      "profile": "reference",
+      "provides": [
+        "conversion"
+      ],
+      "facts": [],
+      "files": [
+        "knowledge/decoders/reference/src/lib.rs",
+        "knowledge/decoders/reference/Cargo.toml"
+      ],
+      "requires": [
+        {
+          "capability": "definitions",
+          "one_of": [
+            "knowledge:HARMONY/si-2019@0.1.0"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "knowledge:HARMONY/reduced-mass@0.1.0",
+      "profile": "reference",
+      "provides": [
+        "mass"
+      ],
+      "facts": [],
+      "files": [
+        "knowledge/decoders/reference/src/lib.rs",
+        "knowledge/decoders/reference/Cargo.toml"
+      ],
+      "requires": [
+        {
+          "capability": "adjusted",
+          "one_of": [
+            "knowledge:HARMONY/codata-2022@0.1.0"
+          ]
+        },
+        {
+          "capability": "proton",
+          "one_of": [
+            "knowledge:HARMONY/proton-mass@0.1.0"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "knowledge:HARMONY/si-2019@0.1.0",
+      "profile": "reference",
+      "provides": [
+        "definitions"
+      ],
+      "facts": [
+        "si=SI-2019"
+      ],
+      "files": [
+        "knowledge/constants/si.json",
+        "registry/source-index.json",
+        "research/reviews/G02.02.md"
+      ],
+      "requires": []
+    },
+    {
+      "id": "knowledge:HARMONY/codata-2022@0.1.0",
+      "profile": "reference",
+      "provides": [
+        "adjusted"
+      ],
+      "facts": [
+        "calibration=CODATA-2022",
+        "covariance=unavailable"
+      ],
+      "files": [
+        "knowledge/constants/codata.json",
+        "registry/source-index.json",
+        "research/reviews/G02.02.md"
+      ],
+      "requires": []
+    },
+    {
+      "id": "knowledge:HARMONY/proton-mass@0.1.0",
+      "profile": "reference",
+      "provides": [
+        "proton"
+      ],
+      "facts": [
+        "calibration=CODATA-2022"
+      ],
+      "files": [
+        "research/evidence/G02.04/central-values.json",
+        "research/protocols/decoder-reference.md"
+      ],
+      "requires": []
+    }
+  ]
+}

@@ -90,6 +90,17 @@ python tools/compare_consumers.py --binary target/release/harmony
 
 Both fixtures use 31 samples from 0 to 30 s. The Python audit uses 80-digit arithmetic and checks the retained data without running the original binary. Exact replay via the CLI requires the original executable bytes. Rebuilding can change that identity. The earlier `cargo run --locked --offline --example exchange` still prints a nine-place CSV. No general composition, automatic scale selection, live integrations or GPU solver is available.
 
+## Trace a result to its inputs
+
+Use the [offline resolver](crates/harmony-registry/README.md) to check a model and its selected files before calculating. The targets are `exchange`, `thermal` and `hydrogen`. For example, from the project root run
+
+```sh
+cargo build --manifest-path crates/harmony-registry/Cargo.toml --release --locked --offline
+crates/harmony-registry/target/release/harmony-resolve thermal --require unit=J
+```
+
+The report links the two 30-second temperatures to the exact energy inputs, capacities, reference temperature and implementation. It also explains why the amount fixture was rejected. An incompatible request such as `thermal --require unit=mol` exits 2. See [the numerical controls](research/evidence/G02.05/audit.json).
+
 ## Reference calculations and tests
 
 The [offline constants](knowledge/constants/README.md) keep SI definitions separate from CODATA adjustments. The [thermal SDK](sdk/decoder/README.md) takes explicit quantities. The [static reference calculations](knowledge/decoders/reference/README.md) compare reduced mass, hydrogen energy, free diffusion, unit conversion and thermal mapping. They do not evolve a coupled system.
@@ -99,6 +110,7 @@ Run the remaining tests separately from the root suite. For all Python checks us
 ```sh
 python -m unittest discover -s tools
 cargo test --manifest-path crates/harmony-knowledge/Cargo.toml --locked --offline
+cargo test --manifest-path crates/harmony-registry/Cargo.toml --locked --offline
 cargo test --manifest-path knowledge/decoders/reference/Cargo.toml --locked --offline
 ```
 

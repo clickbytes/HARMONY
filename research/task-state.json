@@ -183,6 +183,32 @@
         "research/evidence/G02.04/checks.jsonl",
         "research/evidence/G02.04/central-values.json"
       ]
+    },
+    "G02.05": {
+      "status": "accepted",
+      "outcome": "engineering_only",
+      "review_ref": "research/reviews/G02.05.md",
+      "reviewer": "/root/review_baseline",
+      "reviewed_revision": "sha256:73b0b92090fbd767d6b7c10e107d228e8038a05dd8725f760b8d93f9dab02374",
+      "evidence_refs": [
+        "registry/models.lock.json",
+        "research/protocols/resolver.md",
+        "crates/harmony-registry/src/lib.rs",
+        "crates/harmony-registry/src/plan.rs",
+        "crates/harmony-registry/src/evaluate.rs",
+        "crates/harmony-registry/src/main.rs",
+        "crates/harmony-registry/Cargo.toml",
+        "crates/harmony-registry/Cargo.lock",
+        "crates/harmony-registry/.gitignore",
+        "crates/harmony-registry/README.md",
+        "tests/resolver/resolve.rs",
+        "tests/resolver/graph.rs",
+        "tests/resolver/audit.py",
+        "research/authority.json",
+        "research/evidence/G02.05/checks.jsonl",
+        "research/evidence/G02.05/audit.json",
+        "research/evidence/G02.05-integration/checks.jsonl"
+      ]
     }
   }
 }

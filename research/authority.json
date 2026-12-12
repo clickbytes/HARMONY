@@ -18,6 +18,7 @@
     "G02.01": ["docs/KNOWLEDGE_CONTRACT.md", "schemas/knowledge/", "tests/knowledge/"],
     "G02.02": ["knowledge/constants/", "registry/source-index.json", "tests/constants/"],
     "G02.03": ["sdk/decoder/", "crates/harmony-knowledge/", "tests/decoders/"],
-    "G02.04": ["knowledge/decoders/reference/", "research/protocols/decoder-reference.md"]
+    "G02.04": ["knowledge/decoders/reference/", "research/protocols/decoder-reference.md"],
+    "G02.05": ["crates/harmony-registry/", "registry/models.lock.json", "tests/resolver/"]
   }
 }

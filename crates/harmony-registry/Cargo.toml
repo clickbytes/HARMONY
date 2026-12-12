@@ -1,0 +1,21 @@
+[package]
+name = "harmony-registry"
+version = "0.1.0"
+edition = "2024"
+publish = false
+
+[[bin]]
+name = "harmony-resolve"
+path = "src/main.rs"
+
+[[test]]
+name = "resolve"
+path = "../../tests/resolver/resolve.rs"
+
+[dependencies]
+harmony-core = { path = "../.." }
+harmony-knowledge = { path = "../harmony-knowledge" }
+harmony-reference = { path = "../../knowledge/decoders/reference" }
+serde = { version = "1", features = ["derive"] }
+serde_json = { version = "1", features = ["float_roundtrip"] }
+sha2 = "0.10"

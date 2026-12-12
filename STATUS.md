@@ -2,11 +2,11 @@
 
 ## Reviewed local implementation
 
-Branch main, source base `b4123c6abd8fa2eb746b839aa903013ecef026f1`, graph `0.2-proposed`. The current development changes are local. The [iteration log](research/iterations/2026-12-12.md) and [individual reviews](research/reviews/) distinguish baseline, corrections, numerical controls, evidence and remaining limits.
+Branch main, graph `0.2-proposed`. The [initial cycle](research/iterations/2026-12-12.md) started at `b4123c6`. The [registry iteration](research/iterations/2026-12-12-G02.05.md) started at `7b6a947`. See [the individual reviews](research/reviews/) for corrections, numerical controls, evidence and limits.
 
 | Scope | Accepted | Frozen total | Meaning |
 |---|---:|---:|---|
-| Core | 12 | 38 | G00.01–04, G01.01–04 and G02.01–04, engineering only |
+| Core | 13 | 38 | G00.01–04, G01.01–04 and G02.01–05, engineering only |
 | Extension | 0 | 28 | No acceptance |
 | Partner | 0 | 18 | No upstream modification or permission |
 
@@ -19,11 +19,13 @@ The [reviewed state](research/task-state.json) replays against [task events](res
 - Check two pinned [knowledge candidates](docs/KNOWLEDGE_CONTRACT.md), look up seven [constants](knowledge/constants/README.md) offline and use [two typed Rust mappings](sdk/decoder/README.md). These are separate local tools. Unknown covariance blocks joint uncertainty propagation.
 - [Static references](knowledge/decoders/reference/README.md) include hydrogen, reduced mass, 1D diffusion, eV/J and thermal conversion. The ground-state model falls about 0.000147336 eV below [NIST's hydrogen value](https://physics.nist.gov/cgi-bin/Elements/elInfo.pl?element=1). [NIST marks the reference](https://physics.nist.gov/PhysRefData/ASD/Html/iehelp.html) as outside evaluated experimental data. No inference about new physics follows.
 
+- The [offline resolver](crates/harmony-registry/README.md) checks exact versions, all selected inputs and evidence, and explains unsuccessful choices for three targets. [Independent review](research/reviews/G02.05.md) confirmed 11 registry tests per profile and 260 process checks, including 146 expected failures. The previous missing-evidence defect and its correction are retained.
+
 ### Verification and next task
 
 The [integration log](research/evidence/integration-2026-12-12/checks.jsonl) records 24 successful commands. The [clean replay](research/evidence/integration-2026-12-12/clean-replay.jsonl) covered 11 commands in a new directory with cached packages. See [startup](docs/AGENT_HANDOFF.md) and [ledger instructions](research/LEDGER.md).
 
-Recompute readiness with `python tools/graph_plan.py --state research/task-state.json --ready`. G02.05 and G04.01 are eligible at this snapshot. Prefer G02.05 to resolve exact versions, required dependencies and alternatives for the current records. G04.01 can separately capture the missing covariance and the hydrogen model discrepancy with distinct diagnoses. Neither task is implemented. Both require the next local scope review. No upstream writes are authorized. GERG remains immutable.
+Recompute readiness with `python tools/graph_plan.py --state research/task-state.json --ready`. G02.06, G02.07, G03.01 and G04.01 are eligible. Prioritize G03.01 to test whether independently registered components can share a transfer with one owner and a verifiable balance. SEED-G and MATTER interchange and the gap registry remain separate tasks. Review local scope before proceeding. No upstream writes are authorized by readiness. GERG remains immutable.
 
 General composition, cross-family execution, automatic scale changes, measured biochemical systems, prediction of emergence, an interactive scenario editor and accelerator backends remain open. No repository-wide license was found. Check rights before redistribution.
 
