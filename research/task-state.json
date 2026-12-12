@@ -238,6 +238,38 @@
         "research/evidence/G03.01/probe.rs",
         "research/evidence/G03.01-integration/checks.jsonl"
       ]
+    },
+    "G03.02": {
+      "status": "accepted",
+      "outcome": "engineering_only",
+      "review_ref": "research/reviews/G03.02.md",
+      "reviewer": "/root/review_numeric",
+      "reviewed_revision": "sha256:c537b3c6d6511e2d644d1f2f304bf6bb064b83f48ef85c38397bd46b1c114fae",
+      "evidence_refs": [
+        "crates/harmony-solvers/.gitignore",
+        "crates/harmony-solvers/Cargo.lock",
+        "crates/harmony-solvers/Cargo.toml",
+        "crates/harmony-solvers/src/input.rs",
+        "crates/harmony-solvers/src/lib.rs",
+        "crates/harmony-solvers/src/main.rs",
+        "knowledge/models/networks/README.md",
+        "knowledge/models/networks/network.schema.json",
+        "knowledge/models/networks/pair.json",
+        "knowledge/models/networks/ramp.json",
+        "research/evidence/G03.02-integration/checks.jsonl",
+        "research/evidence/G03.02/checks.jsonl",
+        "research/evidence/G03.02/comparison.json",
+        "research/evidence/G03.02/network.html",
+        "research/protocols/network.md",
+        "tests/network/README.md",
+        "tests/network/audit.py",
+        "tests/network/browser.py",
+        "tests/network/contract.rs",
+        "tests/network/independent.py",
+        "tests/network/reference.py",
+        "tests/network/schema_check.py",
+        "research/authority.json"
+      ]
     }
   }
 }

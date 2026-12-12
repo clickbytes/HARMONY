@@ -1,0 +1,153 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:harmony:network:1",
+  "title": "Synthetic three-compartment linear transport",
+  "description": "The Rust validator also checks duplicate keys, numeric conversion, file size and the inflow at 30 seconds.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "format",
+    "model",
+    "id",
+    "provenance",
+    "unit",
+    "frame",
+    "initial",
+    "rates_per_s",
+    "inflow_a",
+    "sampling"
+  ],
+  "properties": {
+    "format": {
+      "const": "harmony.network/1"
+    },
+    "model": {
+      "const": "linear_transport_3/1"
+    },
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9_-]{0,47}(?![\\s\\S])"
+    },
+    "provenance": {
+      "const": "synthetic"
+    },
+    "unit": {
+      "const": "mol"
+    },
+    "frame": {
+      "const": "laboratory"
+    },
+    "initial": {
+      "type": "array",
+      "minItems": 3,
+      "maxItems": 3,
+      "items": {
+        "$ref": "#/$defs/stock"
+      }
+    },
+    "rates_per_s": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "a_to_b",
+        "b_to_a",
+        "b_to_c",
+        "c_to_b"
+      ],
+      "properties": {
+        "a_to_b": {
+          "$ref": "#/$defs/rate"
+        },
+        "b_to_a": {
+          "$ref": "#/$defs/rate"
+        },
+        "b_to_c": {
+          "$ref": "#/$defs/rate"
+        },
+        "c_to_b": {
+          "$ref": "#/$defs/rate"
+        }
+      }
+    },
+    "inflow_a": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "start_mol_per_s",
+        "slope_mol_per_s2"
+      ],
+      "properties": {
+        "start_mol_per_s": {
+          "type": "number",
+          "anyOf": [
+            {
+              "const": 0
+            },
+            {
+              "minimum": 9.5367431640625e-7,
+              "maximum": 0.1
+            }
+          ]
+        },
+        "slope_mol_per_s2": {
+          "type": "number",
+          "anyOf": [
+            {
+              "const": 0
+            },
+            {
+              "minimum": 9.5367431640625e-7,
+              "maximum": 0.001
+            },
+            {
+              "minimum": -0.001,
+              "maximum": -9.5367431640625e-7
+            }
+          ]
+        }
+      }
+    },
+    "sampling": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "period_s",
+        "intervals"
+      ],
+      "properties": {
+        "period_s": {
+          "const": 1
+        },
+        "intervals": {
+          "const": 30
+        }
+      }
+    }
+  },
+  "$defs": {
+    "stock": {
+      "type": "number",
+      "anyOf": [
+        {
+          "const": 0
+        },
+        {
+          "minimum": 9.5367431640625e-7,
+          "maximum": 32
+        }
+      ]
+    },
+    "rate": {
+      "type": "number",
+      "anyOf": [
+        {
+          "const": 0
+        },
+        {
+          "minimum": 9.5367431640625e-7,
+          "maximum": 0.25
+        }
+      ]
+    }
+  }
+}
