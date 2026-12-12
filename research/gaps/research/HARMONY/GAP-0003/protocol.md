@@ -1,0 +1,7 @@
+# GAP-0003 · Identifier validation disagreement
+
+**Local retrospective engineering diagnosis.** G03.02 at HARMONY `10e37ddb4a137703ff8eb4bd22c101ac621932e1` contains the corrected schema, the initial failed comparison and its technical review. Preserve the defect history. No measurement or physical law is at issue.
+
+Can a scenario identifier containing a trailing newline be admitted by one reader while rejected by another? Take the original ramp fixture and set only its ID to the two characters "a" and LF. The expected decision is rejection by both the Draft 2020-12 schema validator and the Rust CLI, with the latter returning 2 and no stdout. Reproduce the original schema by restoring the terminal dollar anchor in scratch memory and checking its LF SHA-256 `7e83b6a4c4870e968612a2b75d94bfbfab292c43fe7edb23ac15ac5bf51846fa` before testing. The original validator incorrectly permits the ID.
+
+The revised schema must agree with the reader on all 20 [paired examples](../../../../../tests/network/schema_check.py), including the three valid identifiers. Retain the original case and any further disagreement. Use the same frozen network source and root. Evidence of implementation and prior technical review is available. An independent verification and a separate decision on this new record have not been made. Allow at most 120 s per local command and 2 GiB sampled process memory on CPU. No external disclosure.

@@ -1,0 +1,161 @@
+{
+  "tutorial": {
+    "bound_mol": 0.1590461864017892,
+    "disclosure": "local_only",
+    "excludes_common_point": true,
+    "gap_id": "example:HARMONY/GAP-0001",
+    "limit_mol": 0.01,
+    "live_count": 0,
+    "status": "triaged",
+    "transmission_authorized": false
+  },
+  "bound_error_mol": "2.0033603998708490801217566390255933155298954629542996E-18",
+  "live": [
+    {
+      "decisions": [],
+      "diagnosis": "numerical",
+      "disposition": null,
+      "events": 2,
+      "gap_id": "research:HARMONY/GAP-0002",
+      "last_sha256": "a5531dc1fbb2135a61435f0633968e0c54c3b13cc80a75ee2f7e67eea93fecfc",
+      "protocol_sha256_lf": "5a3293bb84ad20702dd66676e4ae557f5a1d66906333db5f2275a7b7a1b991af",
+      "severity": "limiting",
+      "status": "triaged"
+    },
+    {
+      "decisions": [],
+      "diagnosis": "implementation_defect",
+      "disposition": null,
+      "events": 2,
+      "gap_id": "research:HARMONY/GAP-0003",
+      "last_sha256": "ef80544ac58971497699b346a4ff569f5b77d65d801cd43fea1db75eda27b59e",
+      "protocol_sha256_lf": "f5e41d9b1d6f43fe407fabf64c0e79efffaa63aa0fc14477d780078d80273ed9",
+      "severity": "limiting",
+      "status": "triaged"
+    }
+  ],
+  "high_rate": {
+    "input_sha256": "f9c6e32da739119de8961ce79a091a7e2c3caabe91024327770e541618fc9f01",
+    "criterion_mol": 5e-10,
+    "curve": [
+      {
+        "steps_per_second": 1,
+        "error_mol": 0.03735222859128619,
+        "seconds": 1,
+        "stock": "B",
+        "balance_mol": 1.9895196601282804e-14,
+        "output_sha256": "01f3b3978d465bba1c3f60fda7a66f42b48b92c8d0d7164d9b3363554dfefce8"
+      },
+      {
+        "steps_per_second": 2,
+        "error_mol": 0.0017012417857294074,
+        "seconds": 1,
+        "stock": "B",
+        "balance_mol": 3.9968028886505635e-14,
+        "output_sha256": "961034f3cd7e13e5904db016a80008d61f0d39050f74c80ec31020e3e7929eeb"
+      },
+      {
+        "steps_per_second": 4,
+        "error_mol": 9.085045909486572e-05,
+        "seconds": 1,
+        "stock": "B",
+        "balance_mol": 3.410605131648481e-14,
+        "output_sha256": "8251e39182ac44f3f7865d4660838d75549323d81fc69c410f693fbeeac1bd4f"
+      },
+      {
+        "steps_per_second": 8,
+        "error_mol": 5.250060201261898e-06,
+        "seconds": 1,
+        "stock": "B",
+        "balance_mol": 6.572520305780927e-14,
+        "output_sha256": "a4ea6896d3e3b925200c9d6220ef4c68886faa9eaca7523022cc209b0be6cd3a"
+      },
+      {
+        "steps_per_second": 16,
+        "error_mol": 3.1553777148379906e-07,
+        "seconds": 1,
+        "stock": "B",
+        "balance_mol": 3.9968028886505635e-14,
+        "output_sha256": "e3dcd302856dba07c595b3354355f4a916ee3305be39cca82f1cf5407d05d7ae"
+      },
+      {
+        "steps_per_second": 32,
+        "error_mol": 1.933935457904084e-08,
+        "seconds": 1,
+        "stock": "B",
+        "balance_mol": 9.370282327836321e-14,
+        "output_sha256": "464873e5d1d1488ba17e5a5a3c5382e3a6c8518440cc2409375a24b55da0a95a"
+      }
+    ]
+  },
+  "schema_disagreement": {
+    "original_schema_sha256_lf": "7e83b6a4c4870e968612a2b75d94bfbfab292c43fe7edb23ac15ac5bf51846fa",
+    "original_admits": true,
+    "corrected_admits": false,
+    "network_exit": 2
+  },
+  "accepted": [
+    "example",
+    "CRLF example",
+    "GAP-0002 replay",
+    "GAP-0002 open",
+    "GAP-0002 triage",
+    "GAP-0002 CRLF",
+    "GAP-0003 replay",
+    "GAP-0003 open",
+    "GAP-0003 triage",
+    "GAP-0003 CRLF"
+  ],
+  "refused": [
+    "tampered capabilities.json",
+    "tampered gap-0001.json",
+    "GAP-0002 preview",
+    "GAP-0002 export",
+    "GAP-0002 triage first",
+    "GAP-0002 duplicate",
+    "GAP-0002 route GERG",
+    "GAP-0002 route PRISM",
+    "GAP-0002 route unknown",
+    "GAP-0002 path C:",
+    "GAP-0002 diagnosis speculation",
+    "GAP-0002 unapproved actor",
+    "GAP-0002 unapproved reason",
+    "GAP-0002 unapproved evidence_sha256_lf",
+    "GAP-0002 extra record",
+    "GAP-0002 duplicate triage",
+    "GAP-0002 torn",
+    "GAP-0002 empty",
+    "GAP-0002 excess",
+    "GAP-0002 invalid UTF-8",
+    "GAP-0002 changed event",
+    "GAP-0002 append to torn file",
+    "GAP-0002 changed protocol.md",
+    "GAP-0002 absent protocol.md",
+    "GAP-0002 changed G03.02.md",
+    "GAP-0002 absent G03.02.md",
+    "GAP-0003 preview",
+    "GAP-0003 export",
+    "GAP-0003 triage first",
+    "GAP-0003 duplicate",
+    "GAP-0003 route GERG",
+    "GAP-0003 route PRISM",
+    "GAP-0003 route unknown",
+    "GAP-0003 path C:",
+    "GAP-0003 diagnosis speculation",
+    "GAP-0003 unapproved actor",
+    "GAP-0003 unapproved reason",
+    "GAP-0003 unapproved evidence_sha256_lf",
+    "GAP-0003 extra record",
+    "GAP-0003 duplicate triage",
+    "GAP-0003 torn",
+    "GAP-0003 empty",
+    "GAP-0003 excess",
+    "GAP-0003 invalid UTF-8",
+    "GAP-0003 changed event",
+    "GAP-0003 append to torn file",
+    "GAP-0003 changed protocol.md",
+    "GAP-0003 absent protocol.md",
+    "GAP-0003 changed G03.02.md",
+    "GAP-0003 absent G03.02.md"
+  ]
+}

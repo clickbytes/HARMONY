@@ -1,0 +1,54 @@
+[
+  {
+    "grant": {
+      "actor": "codex",
+      "gap_id": "research:HARMONY/GAP-0002",
+      "protocol_sha256_lf": "5a3293bb84ad20702dd66676e4ae557f5a1d66906333db5f2275a7b7a1b991af",
+      "evidence_id": "network-iteration",
+      "evidence_sha256_lf": "feffcbf5a7d9c9535337edcccba09e6d485a764a85177ad25e5c01eddfb372dc",
+      "stage": "open",
+      "event_sha256": "bcda82af5857048aeda88578f9c62b6624106590427b055f6f5f76d797070a09"
+    },
+    "evidence_path": "research/iterations/2026-12-12-G03.02.md",
+    "protocol_path": "research/gaps/research/HARMONY/GAP-0002/protocol.md"
+  },
+  {
+    "grant": {
+      "actor": "codex",
+      "gap_id": "research:HARMONY/GAP-0002",
+      "protocol_sha256_lf": "5a3293bb84ad20702dd66676e4ae557f5a1d66906333db5f2275a7b7a1b991af",
+      "evidence_id": "network-review",
+      "evidence_sha256_lf": "fce4fd6fe5f6be8a4316572bae132aa406c904610f1ec08293c0f5610afdd91e",
+      "stage": "triage",
+      "event_sha256": "a5531dc1fbb2135a61435f0633968e0c54c3b13cc80a75ee2f7e67eea93fecfc"
+    },
+    "evidence_path": "research/reviews/G03.02.md",
+    "protocol_path": "research/gaps/research/HARMONY/GAP-0002/protocol.md"
+  },
+  {
+    "grant": {
+      "actor": "codex",
+      "gap_id": "research:HARMONY/GAP-0003",
+      "protocol_sha256_lf": "f5e41d9b1d6f43fe407fabf64c0e79efffaa63aa0fc14477d780078d80273ed9",
+      "evidence_id": "network-checks",
+      "evidence_sha256_lf": "bdbb06dab218e373cab4ba10102aba56650db33a9a7501ce47ff253234f4f264",
+      "stage": "open",
+      "event_sha256": "e135a309564e85beb45c5ef79ad78d1d1db89426071709d4014a5b55905ce387"
+    },
+    "evidence_path": "research/evidence/G03.02/checks.jsonl",
+    "protocol_path": "research/gaps/research/HARMONY/GAP-0003/protocol.md"
+  },
+  {
+    "grant": {
+      "actor": "codex",
+      "gap_id": "research:HARMONY/GAP-0003",
+      "protocol_sha256_lf": "f5e41d9b1d6f43fe407fabf64c0e79efffaa63aa0fc14477d780078d80273ed9",
+      "evidence_id": "network-review",
+      "evidence_sha256_lf": "fce4fd6fe5f6be8a4316572bae132aa406c904610f1ec08293c0f5610afdd91e",
+      "stage": "triage",
+      "event_sha256": "ef80544ac58971497699b346a4ff569f5b77d65d801cd43fea1db75eda27b59e"
+    },
+    "evidence_path": "research/reviews/G03.02.md",
+    "protocol_path": "research/gaps/research/HARMONY/GAP-0003/protocol.md"
+  }
+]

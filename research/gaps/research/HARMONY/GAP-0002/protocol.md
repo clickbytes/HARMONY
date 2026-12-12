@@ -1,0 +1,7 @@
+# GAP-0002 · Accuracy outside the two controls
+
+**Local retrospective diagnosis.** The source is [G03.02](../../../../protocols/network.md) at HARMONY `10e37ddb4a137703ff8eb4bd22c101ac621932e1`. Its two preregistered fixtures remain unchanged. The high-rate case was discovered during their independent review. This is a separate test of a proposed generalization.
+
+Can the largest currently supported resolution of 32 steps per second keep the maximum absolute stock error at or below 5e−10 mol in the following case? Start with (32, 0, 32) mol, four rates of 0.25 s⁻¹ and inflow to A of 0.1 mol/s with zero slope, all synthetic. Use the same signed flows and 31 integer observation times over 30 s. Compare the three stocks with the independent 85-digit, 180-coefficient recurrence in [independent.py](../../../../../tests/network/independent.py). Retain the component and external balance criterion of 2e−12 mol independently. Keep the two original cases as controls.
+
+The observed maximum is about 1.9339355e−8 mol despite balance below 1e−13 mol. Evidence is adverse to uniform accuracy. A later proposal could narrow the supported regime or supply an independently verified method within the same budget. Require a separate replay on the named inputs, including both original controls. Additional time steps or a different question need a linked protocol. Allow at most 120 s per local command and 2 GiB sampled process memory on CPU. No external disclosure.

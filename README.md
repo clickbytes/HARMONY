@@ -8,6 +8,8 @@ HARMONY is a long-term application and research ecosystem, not a finished univer
 
 **Working snapshot, 12 December 2026.** The Rust tools run a closed pair, a two-process composition and a three-compartment network. These are synthetic transport checks. Empirical validation, cross-family generality, multiscale predictions and a universal generator remain open. See [current status](STATUS.md) and [iteration records](research/iterations/).
 
+[Investigate two failed checks](research/gaps/README.md) with the local Rust gap registry. Reproduce an accuracy limit and a corrected schema defect, inspect the evidence and see why both research records still await decisions.
+
 **[Explore the changing inflow](research/evidence/G03.02/network.html)** by opening the file locally. Track three compartments, compare with the closed pair and choose a time step to see the cost and accuracy. [Model and commands](knowledge/models/networks/README.md) · [Independent review](research/reviews/G03.02.md)
 
 **[Explore the two simulations offline](research/runs/report.html)** by opening the file locally in a browser. Move the time slider to see the amounts and temperatures side by side. The [run index](research/runs/manifest-index.json) and [comparison code](tools/compare_consumers.py) provide the data and numerical checks.

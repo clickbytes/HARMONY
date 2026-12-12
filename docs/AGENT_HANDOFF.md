@@ -27,6 +27,7 @@ cargo test --manifest-path crates/harmony-registry/Cargo.toml --locked --offline
 cargo test --manifest-path crates/harmony-core/Cargo.toml --locked --offline
 cargo test --manifest-path crates/harmony-composer/Cargo.toml --locked --offline
 cargo test --manifest-path crates/harmony-solvers/Cargo.toml --locked --offline
+cargo test --manifest-path crates/harmony-research/Cargo.toml --locked --offline
 cargo test --manifest-path knowledge/decoders/reference/Cargo.toml --locked --offline
 cargo test --locked --offline
 cargo run --locked --offline --example exchange
@@ -34,6 +35,8 @@ cargo run --locked --offline --example exchange
 
 3. Use [the current state](../STATUS.md), [12 December iteration](../research/iterations/2026-12-12.md), [decision history](../research/LEDGER.md) and actual review files. The adoption snapshot, [baseline](../research/baseline.md), [migration map](MIGRATION.md), [original audit](AUDIT.md) and first inventory preserve earlier observations. In particular, mentions of an absent CLI or an empty state there describe those earlier snapshots. The local code now includes a CLI, thermal SDK and reference checks. The archived runs retain the original Windows binary hash. Rebuilds can differ. Use the independent arithmetic audit on another build.
 4. Choose one task from the current queue. Use `python tools/graph_plan.py --state research/task-state.json --packet TASK_ID`. Verify dependencies, actual pins and local authority. The preflight map covers initial local outputs only. A later packet needs the same scoped review. Record any new map, protocol, input hashes, test budget and accountable writer. Keep the previous versions. Stop at independent review or an explicit blocker. Append the new decision and update the snapshot together only when the evidence warrants it. No upstream writes are authorized by readiness.
+
+Reproduce [the two gap diagnoses](../research/gaps/README.md) using the release builds and the separate Python checks. The task ledger governs the roadmap. The local gap histories record scientific and engineering limits. Acceptance in one does not confer closure in the other.
 
 For the full local suite use Python 3.10+ and jsonschema (tested with 4.26.0). Run the SDK, registry and reference crates separately with their locked dependencies cached. The original [clean replay script](../research/evidence/integration-2026-12-12/clean_replay.py.txt) covers the earlier G00.01 through G02.04 snapshot only. Run [the resolver checks](../crates/harmony-registry/README.md#replay) as well. A change to a selected file can invalidate a result even when a formula is unchanged. Check the registry and its embedded digest before changing pinned sources.
 

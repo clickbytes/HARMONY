@@ -270,6 +270,38 @@
         "tests/network/schema_check.py",
         "research/authority.json"
       ]
+    },
+    "G04.01": {
+      "status": "accepted",
+      "outcome": "engineering_only",
+      "review_ref": "research/reviews/G04.01.md",
+      "reviewer": "/root/review_baseline",
+      "reviewed_revision": "sha256:b64d1ab8dea04f26f83a109add219ea51cf2d8c04f86b0b957c044499dcabd9a",
+      "evidence_refs": [
+        "research/authority.json",
+        "crates/harmony-research/.gitignore",
+        "crates/harmony-research/Cargo.lock",
+        "crates/harmony-research/Cargo.toml",
+        "crates/harmony-research/src/evidence.rs",
+        "crates/harmony-research/src/journal.rs",
+        "crates/harmony-research/src/lib.rs",
+        "crates/harmony-research/src/main.rs",
+        "crates/harmony-research/src/record.rs",
+        "crates/harmony-research/src/tutorial.rs",
+        "crates/harmony-research/tests/lifecycle.rs",
+        "research/evidence/G04.01/audit.json",
+        "research/evidence/G04.01/checks.jsonl",
+        "research/gaps/README.md",
+        "research/gaps/audit.py",
+        "research/gaps/catalog.json",
+        "research/gaps/research/HARMONY/GAP-0002/events.jsonl",
+        "research/gaps/research/HARMONY/GAP-0002/protocol.md",
+        "research/gaps/research/HARMONY/GAP-0003/events.jsonl",
+        "research/gaps/research/HARMONY/GAP-0003/protocol.md",
+        "research/protocols/gap-registry.md",
+        "schemas/gap/README.md",
+        "schemas/gap/event-v1.schema.json"
+      ]
     }
   }
 }
