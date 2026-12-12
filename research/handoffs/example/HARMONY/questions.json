@@ -1,0 +1,157 @@
+{
+  "format": "harmony.handoff-examples/1",
+  "common": {
+    "format": "harmony.gap/1-draft.2",
+    "namespace": "example",
+    "origin": "HARMONY",
+    "status": "triaged",
+    "severity": "limiting",
+    "protocol": {
+      "id": "half-life-pair",
+      "revision": "1",
+      "sha256": "a3f549a12d21df295de46cde7ef324cbbab0a73bc67f552eec015d6692ecd3d3"
+    },
+    "source": {
+      "kind": "analytical",
+      "reference": "derivation.json",
+      "reproduction": "At 1 s the retained fractions are 1/2 and 1/4. Use each endpoint and the midpoint."
+    },
+    "alternatives": [
+      "Numerical integration could have produced an incorrect comparison.",
+      "Omitting the initial split loses information even with an exact time evolution."
+    ],
+    "checks": [
+      "Evaluate the retention factors exactly.",
+      "Preserve A plus B in each portion.",
+      "Repeat with two equal half-lives."
+    ]
+  },
+  "templates": {
+    "pooled": {
+      "capability": "scale_loss",
+      "artifact": "endpoint_bound",
+      "category": "scale",
+      "decision": "Assess a pooled forecast of remaining A at one second.",
+      "scope": "Any initial split of 1 mol. Only totals, half-lives and time are known.",
+      "question": "Can one point estimate satisfy the uniform error limit from the pooled inputs?",
+      "fixture": {
+        "initial_a_mol": 1,
+        "initial_b_mol": 0,
+        "half_lives_s": [
+          1,
+          0.5
+        ],
+        "time_s": 1,
+        "slow_fraction_range": [
+          0,
+          1
+        ],
+        "split_observed": false
+      },
+      "comparison": {
+        "metric": "Minimum worst-case absolute error of one pooled prediction",
+        "unit": "mol",
+        "value": 0.125,
+        "operator": "<=",
+        "limit": 0.0625,
+        "reference": "Half the separation of the two endpoint predictions"
+      },
+      "closure": {
+        "test": "Supply either a uniform point estimate or a lower bound excluding every common estimate.",
+        "controls": [
+          "Equal half-lives",
+          "Endpoint preparations",
+          "No access to the split"
+        ],
+        "review": "Recompute both endpoint bands independently."
+      }
+    },
+    "with_reading": {
+      "capability": "identifiability",
+      "artifact": "conditional_bound",
+      "category": "identifiability",
+      "decision": "Assess the extra information needed for a point prediction of A at one second.",
+      "scope": "Any initial split. A separate bounded reading of the slow fraction is explicitly available.",
+      "question": "Is a slow-fraction reading with absolute error at most 1/4 sufficient for the point criterion?",
+      "fixture": {
+        "initial_a_mol": 1,
+        "initial_b_mol": 0,
+        "half_lives_s": [
+          1,
+          0.5
+        ],
+        "time_s": 1,
+        "slow_fraction_range": [
+          0,
+          1
+        ],
+        "split_observed": true,
+        "reading_range": [
+          0,
+          1
+        ],
+        "absolute_reading_error": 0.25
+      },
+      "comparison": {
+        "metric": "Upper bound on the worst-case absolute error with the additional reading",
+        "unit": "mol",
+        "value": 0.0625,
+        "operator": "<=",
+        "limit": 0.0625,
+        "reference": "One quarter of the allowed reading error in mol"
+      },
+      "closure": {
+        "test": "Construct a forecast from the stated reading and prove its uniform bound.",
+        "controls": [
+          "Endpoint preparations",
+          "Reading with error 1/2",
+          "Equal half-lives"
+        ],
+        "review": "Recompute the sensitivity and test both boundaries of the reading interval."
+      }
+    }
+  },
+  "records": [
+    {
+      "id": "GAP-0100",
+      "template": "pooled",
+      "permission": "review_package",
+      "advisers": [
+        "PRISM"
+      ],
+      "reason": "Assess information lost by pooling. PRISM can advise on distinguishing observations."
+    },
+    {
+      "id": "GAP-0101",
+      "template": "with_reading",
+      "permission": "review_package",
+      "advisers": [
+        "MATTER"
+      ],
+      "reason": "Assess identifiable predictions from the extra observation. MATTER can distinguish the two input contexts."
+    },
+    {
+      "id": "GAP-0102",
+      "template": "pooled",
+      "permission": "local_only",
+      "advisers": [],
+      "reason": "Local refusal control for a matching scale capability. No external decision was requested."
+    },
+    {
+      "id": "GAP-0103",
+      "template": "with_reading",
+      "permission": "local_only",
+      "advisers": [],
+      "requires": "fraction_sensor_calibration",
+      "reason": "No reviewed source supplies independent slow-fraction sensor calibration. The assumed bound needs evidence."
+    },
+    {
+      "id": "GAP-0104",
+      "template": "pooled",
+      "permission": "local_only",
+      "advisers": [],
+      "duplicate_of": "example:HARMONY/GAP-0100",
+      "reason": "The observable, split restriction, inputs, thresholds and preparations are identical to the earlier question."
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "format": "harmony.half-life-example/1",
+  "source": "analytical",
+  "unit": "mol",
+  "observable": "A at one second",
+  "assumption": "Isolated portions with exact first-order decay",
+  "model": "A(1) = f/2 + (1-f)/4",
+  "endpoint_fast": "1/4",
+  "endpoint_slow": "1/2",
+  "midpoint": "3/8",
+  "pooled_minimax_error": "1/8",
+  "limit": "1/16",
+  "conditional_prediction": "1/4 + g/4",
+  "conditional_bound": "|g-f|/4 <= 1/16",
+  "wider_error_example": "g=1/2, f=0 gives 1/8 mol absolute error",
+  "equal_half_lives": "At 1 s half-life in both portions all splits give 1/2 mol at 1 s.",
+  "balance": "For each portion B equals initial A minus remaining A.",
+  "limitations": "No observations, noise distribution, uncertainty calibration or external endorsement."
+}
