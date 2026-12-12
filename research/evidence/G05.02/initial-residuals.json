@@ -1,0 +1,106 @@
+{
+  "binary_sha256": "3dd487aa53ebdc7675f3f996f6c1bc3bdd5201e1a80cc004753c18603984c192",
+  "breaches": [
+    {
+      "begin": [
+        0.45417720021089103,
+        0.545822799789109
+      ],
+      "end": [
+        0.43473175257176044,
+        0.5652682474282393
+      ],
+      "exact_fraction": "2883/1441151880758558720",
+      "exact_mol": 2.000483112496454e-15,
+      "plan": {
+        "case": "pair",
+        "local": [
+          2,
+          4
+        ],
+        "scheme": "implicit",
+        "windows_per_second": 2
+      },
+      "reported_mol": 1.994931997373328e-15,
+      "signed_mol": 0.019445447639130576,
+      "tick": 7168
+    },
+    {
+      "begin": [
+        0.5123958849160672,
+        0.48760411508393264
+      ],
+      "end": [
+        0.49959608565187086,
+        0.5004039143481291
+      ],
+      "exact_fraction": "5769/2882303761517117440",
+      "exact_mol": 2.00152394658204e-15,
+      "plan": {
+        "case": "pair",
+        "local": [
+          4,
+          2
+        ],
+        "scheme": "implicit",
+        "windows_per_second": 4
+      },
+      "reported_mol": 1.9984014443252818e-15,
+      "signed_mol": 0.012799799264196452,
+      "tick": 5632
+    },
+    {
+      "begin": [
+        0.45417720021089103,
+        0.545822799789109
+      ],
+      "end": [
+        0.43473175257176044,
+        0.5652682474282393
+      ],
+      "exact_fraction": "2883/1441151880758558720",
+      "exact_mol": 2.000483112496454e-15,
+      "plan": {
+        "case": "switch",
+        "local": [
+          2,
+          4
+        ],
+        "scheme": "implicit",
+        "windows_per_second": 2
+      },
+      "reported_mol": 1.994931997373328e-15,
+      "signed_mol": 0.019445447639130576,
+      "tick": 7168
+    },
+    {
+      "begin": [
+        0.5123958849160672,
+        0.48760411508393264
+      ],
+      "end": [
+        0.49959608565187086,
+        0.5004039143481291
+      ],
+      "exact_fraction": "5769/2882303761517117440",
+      "exact_mol": 2.00152394658204e-15,
+      "plan": {
+        "case": "switch",
+        "local": [
+          4,
+          2
+        ],
+        "scheme": "implicit",
+        "windows_per_second": 4
+      },
+      "reported_mol": 1.9984014443252818e-15,
+      "signed_mol": 0.012799799264196452,
+      "tick": 5632
+    }
+  ],
+  "implicit_windows": 80344,
+  "output_bytes": 7298766,
+  "output_sha256": "4bdb1ee4b19e9971d7e38012b8af1cb0e5d31d71175896fdd0ad1bb50b45d64d",
+  "peak_mol": 2.00152394658204e-15,
+  "reported_differences_above_1e_30_mol": 74029
+}

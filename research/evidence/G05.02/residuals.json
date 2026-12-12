@@ -1,0 +1,9 @@
+{
+  "binary_sha256": "8f58623011ffd60b618ba522c51b12bfa4ef7b29c539ebc3412996f1148a7586",
+  "breaches": [],
+  "implicit_windows": 80344,
+  "output_bytes": 7298412,
+  "output_sha256": "6575cbae437a8d527340587a9bb57668cbcf9aa308ff6720d9a9e2dca5df5dab",
+  "peak_mol": 1.9999843794971105e-15,
+  "reported_differences_above_1e_30_mol": 0
+}

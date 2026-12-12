@@ -36,6 +36,8 @@ HARMONY is a long-term application and research ecosystem, not a finished univer
 
 [Run the scale bridge](sdk/scale_bridge/README.md) to compare a chemical forecast with the temperature of two insulated bodies. The same sum can represent many different preparations.
 
+[Compare two transport clocks](research/evidence/G05.02/clocks.html) and inspect how exchange frequency changes accuracy and work. [Replay the controls](tests/coupling/README.md).
+
 [Follow the iteration tree](docs/ITERATIONS.md) for the routes from the first transfer test to shared physical chemistry, the application and the independent research branches. The live queue comes from the [reviewed state](research/task-state.json).
 
 ## One framework, three connected products

@@ -627,6 +627,42 @@
         "tests/scale/protocol.md",
         "tests/scale/round_trip.rs"
       ]
+    },
+    "G05.02": {
+      "status": "accepted",
+      "outcome": "engineering_only",
+      "review_ref": "research/reviews/G05.02.md",
+      "reviewer": "/root/review_baseline",
+      "reviewed_revision": "sha256:98c8cd651613142a5f7e011f3e043adcff29e1f2c588cfa3c496b8574c1a9fba",
+      "evidence_refs": [
+        "research/authority.json",
+        "crates/harmony-coupling/.gitignore",
+        "crates/harmony-coupling/Cargo.lock",
+        "crates/harmony-coupling/Cargo.toml",
+        "crates/harmony-coupling/README.md",
+        "crates/harmony-coupling/examples/residuals.rs",
+        "crates/harmony-coupling/src/domains.rs",
+        "crates/harmony-coupling/src/lib.rs",
+        "crates/harmony-coupling/src/main.rs",
+        "research/evidence/G05.02/audit.json",
+        "research/evidence/G05.02/checks.jsonl",
+        "research/evidence/G05.02/clocks.html",
+        "research/evidence/G05.02/controls.json",
+        "research/evidence/G05.02/initial-residuals.json",
+        "research/evidence/G05.02/initial.diff",
+        "research/evidence/G05.02/residuals.json",
+        "research/evidence/G05.02/verified-controls.json",
+        "research/evidence/G05.02/verified.json",
+        "tests/coupling/.gitignore",
+        "tests/coupling/README.md",
+        "tests/coupling/audit.py",
+        "tests/coupling/browser.py",
+        "tests/coupling/contract.rs",
+        "tests/coupling/controls.py",
+        "tests/coupling/oracle.py",
+        "tests/coupling/protocol.md",
+        "tests/coupling/residuals.py"
+      ]
     }
   }
 }

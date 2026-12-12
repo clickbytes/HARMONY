@@ -1,0 +1,16 @@
+{
+  "clock moved": "observation grid",
+  "event missing": "event or signed reversal",
+  "excessive residual": "implicit work or residual",
+  "ignored failure": "stress rollback",
+  "inlet omitted": "postings or inlet",
+  "instantaneous mass jump": "event or signed reversal",
+  "invented fixed point": "explicit work",
+  "lost trial": "step and reconciliation counts",
+  "missed split window": "window boundaries",
+  "rate switched early": "rate segment",
+  "right flux omitted": "postings or inlet",
+  "rollback modified state": "checkpoint",
+  "transfer counted twice": "postings or inlet",
+  "wrong subclock": "step and reconciliation counts"
+}
