@@ -1,4 +1,6 @@
-# Delivery plan
+# Delivery plan — original prototype milestones
+
+**Coordination note (2026-12-12):** this document is retained as the original engineering roadmap and acceptance context. The working task ordering is now [MASTER_GRAPH_PLAN.md](MASTER_GRAPH_PLAN.md) and its [canonical JSON](../research/graph-plan.json). See [MIGRATION.md](MIGRATION.md) for a provisional crosswalk. Do not silently drop a previous acceptance condition or treat an unreviewed task as accepted. G00.01 reconciles any differences; the mathematical, model, research and validation specifications remain authoritative within their present scope.
 
 [Project brief](DESIGN.md) · [CLI proposal](CLI.md) · [Research cases](PROJECTS.md) · [Experiment workflow](EXPERIMENTS.md) · [Hypotheses](../HYPOTHESIS.md)
 
