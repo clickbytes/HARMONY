@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'">
+<title>What can the sensor distinguish? · HARMONY</title>
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:light;--text:#122f38;--muted:#465e64;--line:#c7d7d4;--accent:#006956;--paper:#f4f6f1}
+body{margin:0;background:var(--paper);font:16px/1.48 system-ui,sans-serif;color:var(--text)}
+main{max-width:1070px;margin:auto;padding:28px 30px 45px}
+header,.spread,.controls,.timing,.choice{display:flex;align-items:center;justify-content:space-between;gap:12px}
+header{border-bottom:1px solid var(--line);padding-bottom:18px}
+header b,small{font:700 .77rem/1.5 ui-monospace,monospace;text-transform:uppercase;letter-spacing:.1em;color:var(--accent)}
+header b{font-size:.92rem;color:var(--text);letter-spacing:.14em}
+header span{font-size:.86rem;color:var(--muted)}
+h1,h2,h3,p{margin:0}
+h1{font:500 clamp(2.1rem,4.7vw,3.8rem)/1.07 Georgia,serif;letter-spacing:-.04em;margin:28px 0 12px}
+h2{font-size:1.24rem;line-height:1.25;letter-spacing:-.02em}
+p{color:var(--muted);max-width:80ch}
+.intro{font-size:1.06rem;margin-bottom:24px}
+.box{background:#fff;border:1px solid var(--line);border-radius:16px;box-shadow:0 6px 21px #122f3806;overflow:hidden}
+.controls{padding:18px 22px;gap:28px;background:#e6eeea;border-bottom:1px solid var(--line)}
+.choice{gap:4px;padding:4px;background:white;border-radius:10px}
+button,input,select{font:inherit;color:inherit;cursor:pointer;accent-color:var(--accent)}
+button{border:none;background:none;border-radius:7px;padding:8px 14px;font-size:.94rem;font-weight:600;white-space:nowrap}
+button[aria-pressed=true]{color:white;background:var(--text)}
+button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #bc5e12;outline-offset:3px}
+.timing{flex:1}
+input[type=range]{width:100%;min-width:80px;margin:0}
+#now{font:bold 1.1rem ui-monospace,monospace;white-space:nowrap;min-width:4ch}
+label{font-weight:600;font-size:.92rem;white-space:nowrap}
+.layout{display:grid;grid-template-columns:1.55fr 1fr}
+.chart,aside,.uncertainty{padding:24px 26px}
+aside{border-left:1px solid var(--line);background:#fafbf8}
+aside h2{margin:8px 0}
+#explain{min-height:4.7em;font-size:.96rem}
+#arrival{font-size:.88rem;margin:6px 0 20px}
+.bar{margin:14px 0;--fill:#076a59}
+.bar.second{--fill:#5263a0}.bar.third{--fill:#b85a28}
+.bar .spread{font-size:.94rem;margin-bottom:5px}
+.track{background:var(--paper);height:15px;border-radius:4px;overflow:hidden}
+.fill{display:block;width:0;height:100%;background:var(--fill)}
+output{font-variant-numeric:tabular-nums;font-weight:650}
+.scale{font: .85rem ui-monospace,monospace;color:var(--muted)}
+.rule{border-top:1px solid var(--line);margin:18px 0 14px}
+aside .spread{font-size:.9rem;margin:6px 0}
+.tip{padding:13px 26px;background:#f5f8f6;border-top:1px solid var(--line);font-size:.94rem;color:var(--muted)}
+.uncertainty{margin-top:20px;display:grid;grid-template-columns:1.45fr 1fr;gap:26px}
+.uncertainty p{font-size:.94rem;margin-top:8px}
+select{padding:6px 12px;border:1px solid #8da49e;border-radius:8px;background:#fff;min-width:8rem}
+.metric{font-size:.95rem;margin-top:10px}
+.metric output{color:var(--accent)}
+footer{margin-top:22px;font-size:.86rem;color:var(--muted)}
+a{color:var(--accent);text-underline-offset:3px}
+@media(max-width:805px){
+main{padding:18px 16px 30px}
+.controls{display:grid;gap:14px;padding:16px}
+.choice button{flex:1}
+.layout,.uncertainty{display:block}
+.chart,aside,.uncertainty{padding:18px}
+aside{border-left:0;border-top:1px solid var(--line)}
+#explain{min-height:0}
+.tip{padding:14px 18px}
+.uncertainty>div+div{margin-top:20px}
+}
+@media(max-width:430px){header span{font-size:.77rem}small{font-size:.7rem}.timing{gap:8px}button{padding:9px 10px}.bar .spread{font-size:.87rem}.intro{font-size:1rem}}
+</style>
+<main>
+<header><b>HARMONY</b><span>G04.03 &nbsp; / &nbsp; Reviewer view</span></header>
+<h1>What can the sensor distinguish?</h1>
+<p class="intro">Three simulated systems each hold one mole. Only the starting distribution changes. Choose what the sensor reports and move the clock to see when the readings diverge.</p>
+<section class="box" aria-label="Delayed measurements">
+<div class="controls">
+<div class="choice" role="group" aria-label="Allowed channels">
+<button id="total" aria-pressed="false">Total only</button>
+<button id="expanded" aria-pressed="true">Total + A</button>
+</div>
+<div class="timing"><label for="time">Decision time</label><input id="time" type="range" min="0" max="32" value="7" step="1"><output id="now" for="time"></output></div>
+</div>
+<div class="layout">
+<article class="chart">
+<h2 id="channel"></h2>
+<p id="arrival"></p>
+<div class="bar"><div class="spread">All in A initially<output id="left"></output></div><div class="track"><i id="left-bar" class="fill"></i></div></div>
+<div class="bar second"><div class="spread">Even split initially<output id="mixed"></output></div><div class="track"><i id="mixed-bar" class="fill"></i></div></div>
+<div class="bar third"><div class="spread">All in B initially<output id="right"></output></div><div class="track"><i id="right-bar" class="fill"></i></div></div>
+<div class="spread scale"><span>0 mol</span><span>1 mol</span></div>
+</article>
+<aside aria-live="polite">
+<small>Evidence at this time</small>
+<h2 id="decision"></h2>
+<p id="explain"></p>
+<div class="rule"></div>
+<div class="spread">Total in each system <output id="amount"></output></div>
+<div class="spread">Delivered samples <output id="count"></output></div>
+<div class="spread">Next delivery <output id="next"></output></div>
+</aside>
+</div>
+<div class="tip"><strong>Try 6 s, then 7 s.</strong> The first A sample is taken at 5 s. Each measurement takes two seconds to arrive. The initial reading covers the total only.</div>
+</section>
+<section class="box uncertainty">
+<div><small>Separate sensitivity test</small>
+<h2>How much does correlation matter?</h2>
+<p>Keep the standard uncertainties of the starting amounts at 3 and 4 mmol. Change their correlation to see how much uncertainty each output inherits. The two inputs in this test can vary independently of the fixed preparations above.</p></div>
+<div>
+<div class="spread"><label for="rho">Correlation</label><select id="rho">
+<option value="0">−1</option><option value="1">−0.5</option><option value="2">0</option><option value="3">+0.5</option><option value="4">+1</option><option value="5" selected>Unknown</option>
+</select></div>
+<div class="spread metric">Total, standard uncertainty <output id="u-total"></output></div>
+<div class="spread metric">A at 5 s, standard uncertainty <output id="u-a"></output></div>
+</div>
+</section>
+<footer>These are saved synthetic observations. This reviewer page contains all three histories and the starting labels. The controller receives only its permitted readings. <a href="audit.json">Inspect the audit</a> · <a href="../../../tests/observability/README.md">Replay guide</a></footer>
+</main>
+<script id="data" type="application/json">{"reviewer_traces":{"left":[{"sampled_s":0,"available_s":2,"total_umol":1000000},{"sampled_s":5,"available_s":7,"total_umol":1000000,"a_umol":525910},{"sampled_s":10,"available_s":12,"total_umol":1000000,"a_umol":351501},{"sampled_s":15,"available_s":17,"total_umol":1000000,"a_umol":287340},{"sampled_s":20,"available_s":22,"total_umol":1000000,"a_umol":263737},{"sampled_s":25,"available_s":27,"total_umol":1000000,"a_umol":255053},{"sampled_s":30,"available_s":32,"total_umol":1000000,"a_umol":251859}],"right":[{"sampled_s":0,"available_s":2,"total_umol":1000000},{"sampled_s":5,"available_s":7,"total_umol":1000000,"a_umol":158030},{"sampled_s":10,"available_s":12,"total_umol":1000000,"a_umol":216166},{"sampled_s":15,"available_s":17,"total_umol":1000000,"a_umol":237553},{"sampled_s":20,"available_s":22,"total_umol":1000000,"a_umol":245421},{"sampled_s":25,"available_s":27,"total_umol":1000000,"a_umol":248316},{"sampled_s":30,"available_s":32,"total_umol":1000000,"a_umol":249380}],"mixed":[{"sampled_s":0,"available_s":2,"total_umol":1000000},{"sampled_s":5,"available_s":7,"total_umol":1000000,"a_umol":341970},{"sampled_s":10,"available_s":12,"total_umol":1000000,"a_umol":283834},{"sampled_s":15,"available_s":17,"total_umol":1000000,"a_umol":262447},{"sampled_s":20,"available_s":22,"total_umol":1000000,"a_umol":254579},{"sampled_s":25,"available_s":27,"total_umol":1000000,"a_umol":251684},{"sampled_s":30,"available_s":32,"total_umol":1000000,"a_umol":250620}]},"covariance":[{"a_at_5s":{"standard_mol":0.0009456081838071876,"status":"known"},"rho":-1,"total":{"standard_mol":0.001,"status":"known"}},{"a_at_5s":{"standard_mol":0.0013753143683383493,"status":"known"},"rho":-0.5,"total":{"standard_mol":0.0036055512754639895,"status":"known"}},{"a_at_5s":{"standard_mol":0.001699648312514297,"status":"known"},"rho":0,"total":{"standard_mol":0.005,"status":"known"}},{"a_at_5s":{"standard_mol":0.001971324215015755,"status":"known"},"rho":0.5,"total":{"standard_mol":0.00608276253029822,"status":"known"}},{"a_at_5s":{"standard_mol":0.0022098493014643026,"status":"known"},"rho":1,"total":{"standard_mol":0.007,"status":"known"}},{"a_at_5s":{"status":"missing_correlation"},"rho":null,"total":{"status":"missing_correlation"}}]}</script>
+<script>
+"use strict";
+const el=id=>document.getElementById(id);
+const {reviewer_traces:traces,covariance}=JSON.parse(el("data").textContent);
+const put=(id,t)=>{el(id).textContent=t};
+let expanded=true;
+function redraw(){
+ const d=+el("time").value;
+ put("now",d+" s");
+ el("time").setAttribute("aria-valuetext", d+" seconds");
+ const schedule=traces.left;
+ const count=schedule.filter(r=>r.available_s<=d).length;
+ const row=schedule[count-1],withA=expanded&&count>1;
+ el("total").setAttribute("aria-pressed",String(!expanded));
+ el("expanded").setAttribute("aria-pressed",String(expanded));
+ put("count",count+" / 7");
+ put("next",count<7?schedule[count].available_s+" s":"Complete");
+ put("amount",row?(row.total_umol/1e6).toFixed(6)+" mol":"Pending");
+ put("channel",withA?"Amount in A":"Total amount");
+ put("arrival",row?"Sampled at "+row.sampled_s+" s and delivered at "+row.available_s+" s":"Waiting for the first sample");
+ const observed=new Set();
+ for(const [name,rows] of Object.entries(traces)){
+   const value=count?rows[count-1][withA?"a_umol":"total_umol"]:null;
+   if(value!==null) observed.add(value);
+   put(name,value===null?"Pending":(value/1e6).toFixed(6)+" mol");
+   el(name+"-bar").style.width=(value===null?0:value/10000)+"%";
+ }
+ put("decision",!count?"No readings yet":observed.size===1?"One shared reading":"Three distinct readings");
+ put("explain",!count?"The first total arrives at 2 s. A missing measurement tells us nothing about the amount.":withA?"The local reading separates these three preparations. Other starting states may still look alike at this resolution.":expanded?"The total is the only measurement available so far. The first local reading arrives at 7 s.":"Every transfer preserves the total. Waiting longer cannot reveal which starting distribution was used.");
+}
+el("time").oninput=redraw;
+el("expanded").onclick=()=>{expanded=true;redraw()};
+el("total").onclick=()=>{expanded=false;redraw()};
+function sensitivity(){
+ const v=covariance[+el("rho").value];
+ const fmt=entry=>entry.status==="known"?(entry.standard_mol*1e3).toFixed(4)+" mmol":"Unresolved";
+ put("u-a",fmt(v.a_at_5s));put("u-total",fmt(v.total));
+}
+el("rho").onchange=sensitivity;
+redraw();sensitivity();
+</script>
+</html>

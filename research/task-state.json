@@ -302,6 +302,33 @@
         "schemas/gap/README.md",
         "schemas/gap/event-v1.schema.json"
       ]
+    },
+    "G04.03": {
+      "status": "accepted",
+      "outcome": "engineering_only",
+      "review_ref": "research/reviews/G04.03.md",
+      "reviewer": "/root/review_baseline",
+      "reviewed_revision": "sha256:d48ac6ad6da7093376fc18eb41c1900dfa4e7fa0767e7af26e10e5d286d28608",
+      "evidence_refs": [
+        "research/authority.json",
+        "crates/harmony-observe/.gitignore",
+        "crates/harmony-observe/Cargo.lock",
+        "crates/harmony-observe/Cargo.toml",
+        "crates/harmony-observe/src/lib.rs",
+        "crates/harmony-observe/src/main.rs",
+        "crates/harmony-observe/src/uncertainty.rs",
+        "research/evidence/G04.03/audit.json",
+        "research/evidence/G04.03/checks.jsonl",
+        "research/evidence/G04.03/observation.html",
+        "research/protocols/observation.md",
+        "research/uncertainty.md",
+        "tests/observability/README.md",
+        "tests/observability/assess.rs",
+        "tests/observability/audit.py",
+        "tests/observability/browser.py",
+        "tests/observability/edge.py",
+        "tests/observability/observation.rs"
+      ]
     }
   }
 }

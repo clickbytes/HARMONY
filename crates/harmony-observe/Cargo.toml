@@ -1,0 +1,21 @@
+[package]
+name = "harmony-observe"
+version = "0.1.0"
+edition = "2024"
+publish = false
+
+[[test]]
+name = "observation"
+path = "../../tests/observability/observation.rs"
+
+[[example]]
+name = "assess"
+path = "../../tests/observability/assess.rs"
+
+[dependencies]
+harmony-solvers = { path = "../harmony-solvers" }
+serde = { version = "1", features = ["derive"] }
+serde_json = { version = "1", features = ["float_roundtrip"] }
+
+[dev-dependencies]
+harmony-registry = { path = "../harmony-registry" }
