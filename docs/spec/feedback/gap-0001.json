@@ -1,0 +1,66 @@
+{
+  "format": "harmony.gap/1-draft.2",
+  "namespace": "example",
+  "id": "GAP-0001",
+  "origin": "HARMONY",
+  "status": "triaged",
+  "category": "scale",
+  "severity": "blocking",
+  "decision": "Can the total-only model support one point forecast of remaining A at one second?",
+  "scope": "Two closed cells with irreversible conversion, known rates, zero initial B and any split of the initial A. The predictor receives totals and rates only.",
+  "protocol": {
+    "id": "two-cell-point-forecast",
+    "revision": "tutorial-1"
+  },
+  "prior_work": {
+    "checked": ["docs/INTERACTIONS.md", "docs/SCOPE.md"],
+    "outcome": "related",
+    "related": ["docs/SCOPE.md#the-same-system-can-need-two-levels-of-detail"],
+    "note": "The bound is known. This tutorial illustrates independent review and does not request external work."
+  },
+  "disclosure": {
+    "mode": "local_only",
+    "limits": "Synthetic documentation example. Exclude from live referrals and study counts."
+  },
+  "source": {
+    "kind": "analytical",
+    "reference": "docs/GAP_EXAMPLE.md",
+    "reproduction": "Use the two endpoint preparations in section 1 and the independent calculation in section 5."
+  },
+  "fixture": {
+    "initial_a_mol": 1,
+    "initial_b_mol": 0,
+    "slow_per_s": 1,
+    "fast_per_s": 3,
+    "time_s": 1,
+    "slow_fractions": [0, 0.5, 1]
+  },
+  "comparison": {
+    "metric": "Lower bound on worst-case absolute point prediction error",
+    "unit": "mol",
+    "value": 0.1590461864017892,
+    "operator": "<=",
+    "limit": 0.01,
+    "reference": "Half the absolute difference between the two analytical endpoint predictions"
+  },
+  "alternatives": [
+    "Integration error could produce a false discrepancy.",
+    "Aggregation hides the initial split between cells with unequal rates."
+  ],
+  "checks": [
+    "Use the exponential law without time discretization.",
+    "Check each A plus B balance separately.",
+    "With identical rates, both endpoint preparations give the same total."
+  ],
+  "question": "Can any point estimator using only the admitted inputs meet the uniform error limit across all preparations?",
+  "routing": {
+    "primary": "FRACTALS",
+    "advisers": ["PRISM", "SEED-G"],
+    "reason": "FRACTALS can assess the spatial projection. SEED-G could check hidden inputs and PRISM could assess additional observations separately."
+  },
+  "closure": {
+    "test": "Give a uniform construction within the original tolerance or independently prove that no common prediction meets both endpoint bands.",
+    "controls": ["Equal-rate preparations", "Total A plus B", "No hidden access to the split"],
+    "review": "Check the endpoint intervals independently and restrict the verdict to the admitted inputs and time."
+  }
+}

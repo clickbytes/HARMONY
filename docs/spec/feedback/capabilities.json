@@ -1,0 +1,22 @@
+{
+  "format": "harmony.capabilities/1-draft",
+  "authority": "local_suggestions",
+  "projects": [
+    {"id":"HARMONY","categories":["numerical","representation","physical","validation"],"scope":"Check equations, numerical domains, balances and reproducibility first."},
+    {"id":"AMPERES","categories":["physical","knowledge","validation"],"scope":"Own the electrical service, chemical interpretation and decision gates."},
+    {"id":"MATTER","categories":["representation","knowledge"],"scope":"Specify context, units, missing values and evidence lineage."},
+    {"id":"SEED","categories":["representation","identifiability"],"scope":"Ask which inputs are independently needed and how a proposed reduction can be tested."},
+    {"id":"SEED-G","categories":["representation","identifiability"],"scope":"Check hidden inputs, shared dependencies and relation types."},
+    {"id":"FRACTALS","categories":["scale","physical"],"scope":"Check whether restriction, reconstruction and flux transfer preserve the output."},
+    {"id":"origins-of-organization","categories":["scale","representation"],"scope":"Test lost history and changes in behavior across resolutions."},
+    {"id":"PRISM","categories":["identifiability","observation"],"scope":"Find measurements that distinguish competing explanations."},
+    {"id":"ASAP","categories":["observation","identifiability"],"scope":"Check measurement order, grouping, sampling cost and selection effects."},
+    {"id":"TRUTH","categories":["observation","validation"],"scope":"Independently reconstruct a quantity or diagnose a readout."},
+    {"id":"NOVA","categories":["computational","representation"],"scope":"Check whether a reusable description preserves declared outputs."},
+    {"id":"NOVA-X","categories":["computational","scale"],"scope":"Compare cheaper representations for a fixed observable."},
+    {"id":"MOSAIC","categories":["computational"],"scope":"Count communication and integration overhead across partitions."},
+    {"id":"research-boilerplate","categories":["validation"],"scope":"Review record completeness and replay lineage."},
+    {"id":"GERG","categories":["identifiability","observation"],"scope":"Assess whether a signature survives observation."},
+    {"id":"DFID","categories":["observation","representation"],"scope":"Distinguish acquisition time from the epoch of an inferred state."}
+  ]
+}

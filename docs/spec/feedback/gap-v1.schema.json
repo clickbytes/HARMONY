@@ -1,0 +1,124 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "HARMONY triaged question snapshot, draft 1 revision 2",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "format", "namespace", "id", "origin", "status", "category", "severity",
+    "decision", "scope", "protocol", "source", "prior_work", "disclosure", "comparison", "alternatives", "checks",
+    "question", "routing", "closure"
+  ],
+  "properties": {
+    "format": { "const": "harmony.gap/1-draft.2" },
+    "namespace": { "enum": ["example", "research"] },
+    "id": { "type": "string", "pattern": "^GAP-[0-9]{4,}$", "not": { "pattern": "[^A-Z0-9-]" } },
+    "origin": { "$ref": "#/$defs/text" },
+    "status": { "const": "triaged" },
+    "category": { "enum": ["representation","knowledge","scale","identifiability","observation","numerical","computational","physical","validation"] },
+    "severity": { "enum": ["blocking", "limiting", "advisory"] },
+    "decision": { "$ref": "#/$defs/text" },
+    "scope": { "$ref": "#/$defs/text" },
+    "protocol": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "revision"],
+      "properties": {
+        "id": { "$ref": "#/$defs/text" },
+        "revision": { "$ref": "#/$defs/text" },
+        "sha256": { "$ref": "#/$defs/digest" }
+      }
+    },
+    "prior_work": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["checked", "outcome", "related", "note"],
+      "properties": {
+        "checked": { "$ref": "#/$defs/list" },
+        "outcome": { "enum": ["no_match", "related", "duplicate"] },
+        "related": { "type": "array", "uniqueItems": true, "items": { "$ref": "#/$defs/text" } },
+        "note": { "$ref": "#/$defs/text" }
+      },
+      "if": { "properties": { "outcome": { "const": "no_match" } } },
+      "then": { "properties": { "related": { "maxItems": 0 } } },
+      "else": { "properties": { "related": { "minItems": 1 } } }
+    },
+    "disclosure": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["mode", "limits"],
+      "properties": {
+        "mode": { "enum": ["local_only", "review_package"] },
+        "limits": { "$ref": "#/$defs/text" }
+      }
+    },
+    "source": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["kind", "reference", "reproduction"],
+      "properties": {
+        "kind": { "enum": ["analytical", "run"] },
+        "reference": { "$ref": "#/$defs/text" },
+        "reproduction": { "$ref": "#/$defs/text" },
+        "run_id": { "$ref": "#/$defs/text" },
+        "manifest_sha256": { "$ref": "#/$defs/digest" }
+      },
+      "if": { "properties": { "kind": { "const": "run" } } },
+      "then": { "required": ["run_id", "manifest_sha256"] },
+      "else": { "not": { "anyOf": [{ "required": ["run_id"] }, { "required": ["manifest_sha256"] }] } }
+    },
+    "fixture": { "type": "object", "minProperties": 1 },
+    "comparison": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["metric", "unit", "value", "operator", "limit", "reference"],
+      "properties": {
+        "metric": { "$ref": "#/$defs/text" },
+        "unit": { "$ref": "#/$defs/text" },
+        "value": { "type": "number" },
+        "operator": { "enum": ["<=", ">="] },
+        "limit": { "type": "number" },
+        "reference": { "$ref": "#/$defs/text" }
+      }
+    },
+    "alternatives": { "$ref": "#/$defs/list", "minItems": 2 },
+    "checks": { "$ref": "#/$defs/list" },
+    "question": { "$ref": "#/$defs/text" },
+    "routing": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["primary", "advisers", "reason"],
+      "properties": {
+        "primary": { "oneOf": [{ "$ref": "#/$defs/text" }, { "type": "null" }] },
+        "advisers": { "type": "array", "uniqueItems": true, "items": { "$ref": "#/$defs/text" } },
+        "reason": { "$ref": "#/$defs/text" }
+      },
+      "if": { "properties": { "primary": { "type": "null" } } },
+      "then": { "properties": { "advisers": { "maxItems": 0 } } }
+    },
+    "closure": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["test", "controls", "review"],
+      "properties": {
+        "test": { "$ref": "#/$defs/text" },
+        "controls": { "$ref": "#/$defs/list" },
+        "review": { "$ref": "#/$defs/text" }
+      }
+    }
+  },
+  "allOf": [
+    {
+      "if": { "properties": { "namespace": { "const": "research" } } },
+      "then": { "properties": { "protocol": { "required": ["sha256"] } } }
+    },
+    {
+      "if": { "properties": { "routing": { "properties": { "primary": { "type": "null" } } } } },
+      "then": { "properties": { "disclosure": { "properties": { "mode": { "const": "local_only" } } } } }
+    }
+  ],
+  "$defs": {
+    "digest": { "type": "string", "minLength": 64, "maxLength": 64, "not": { "pattern": "[^a-f0-9]" } },
+    "text": { "type": "string", "pattern": "\\S" },
+    "list": { "type": "array", "minItems": 1, "uniqueItems": true, "items": { "$ref": "#/$defs/text" } }
+  }
+}
