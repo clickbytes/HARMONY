@@ -1,0 +1,320 @@
+{
+  "schema_version": "seed-g.graph/1",
+  "id": "fixture.diffusion",
+  "title": "Diffusion requires a balance and a flux law",
+  "purpose": "known_instrument_fixture",
+  "description": "Known textbook control. Authored premises and conditional substitution are recorded, not independently discovered. There is no experimental dataset.",
+  "sources": [
+    {
+      "id": "source.feynman_ii12",
+      "title": "Feynman Lectures II, chapter 12",
+      "uri": "https://www.feynmanlectures.caltech.edu/II_12.html",
+      "reading_level": "extract",
+      "locator": "Sections 12-4, equations 12.20-12.22; source-free constant-D specialization."
+    }
+  ],
+  "contexts": [
+    {
+      "id": "context.diffusion",
+      "description": "Smooth source-free density transport in Euclidean space with a constant scalar diffusivity. This is a continuum model, not an unrestricted microscopic law."
+    }
+  ],
+  "nodes": [
+    {
+      "id": "quantity.density",
+      "kind": "quantity",
+      "label": "Density rho",
+      "context": "context.diffusion",
+      "meaning": "Particle number density.",
+      "domains": [
+        "transport"
+      ],
+      "families": [
+        "conservation",
+        "diffusion"
+      ],
+      "expression": "rho(x,t)",
+      "provenance": [
+        {
+          "source": "source.feynman_ii12",
+          "locator": "Sections 12-4, equations 12.20-12.22; source-free constant-D specialization."
+        }
+      ],
+      "quantity": {
+        "role": "state",
+        "unit": "m^-3"
+      }
+    },
+    {
+      "id": "quantity.flux",
+      "kind": "quantity",
+      "label": "Particle flux J",
+      "context": "context.diffusion",
+      "meaning": "Number flux per unit area.",
+      "domains": [
+        "transport"
+      ],
+      "families": [
+        "conservation",
+        "diffusion"
+      ],
+      "expression": "J(x,t)",
+      "provenance": [
+        {
+          "source": "source.feynman_ii12",
+          "locator": "Sections 12-4, equations 12.20-12.22; source-free constant-D specialization."
+        }
+      ],
+      "quantity": {
+        "role": "state",
+        "unit": "m^-2 s^-1"
+      }
+    },
+    {
+      "id": "quantity.diffusivity",
+      "kind": "quantity",
+      "label": "Diffusivity D",
+      "context": "context.diffusion",
+      "meaning": "Positive scalar transport coefficient imported into this model.",
+      "domains": [
+        "transport"
+      ],
+      "families": [
+        "conservation",
+        "diffusion"
+      ],
+      "expression": "D",
+      "provenance": [
+        {
+          "source": "source.feynman_ii12",
+          "locator": "Sections 12-4, equations 12.20-12.22; source-free constant-D specialization."
+        }
+      ],
+      "quantity": {
+        "role": "input",
+        "unit": "m^2 s^-1"
+      }
+    },
+    {
+      "id": "law.continuity",
+      "kind": "law",
+      "label": "Continuity equation",
+      "context": "context.diffusion",
+      "meaning": "Local balance of particle number in the absence of sources.",
+      "domains": [
+        "transport"
+      ],
+      "families": [
+        "conservation",
+        "diffusion"
+      ],
+      "expression": "partial_t(rho) + div(J) = 0",
+      "provenance": [
+        {
+          "source": "source.feynman_ii12",
+          "locator": "Sections 12-4, equations 12.20-12.22; source-free constant-D specialization."
+        }
+      ]
+    },
+    {
+      "id": "law.fick",
+      "kind": "law",
+      "label": "Fick flux law",
+      "context": "context.diffusion",
+      "meaning": "Constitutive assumption relating flux to the density gradient.",
+      "domains": [
+        "transport"
+      ],
+      "families": [
+        "conservation",
+        "diffusion"
+      ],
+      "expression": "J = -D * grad(rho)",
+      "provenance": [
+        {
+          "source": "source.feynman_ii12",
+          "locator": "Sections 12-4, equations 12.20-12.22; source-free constant-D specialization."
+        }
+      ]
+    },
+    {
+      "id": "condition.constant_d",
+      "kind": "condition",
+      "label": "D is constant and positive",
+      "context": "context.diffusion",
+      "meaning": "The scalar D is independent of position and time, and D > 0.",
+      "domains": [
+        "transport"
+      ],
+      "families": [
+        "conservation",
+        "diffusion"
+      ],
+      "expression": "",
+      "provenance": [
+        {
+          "source": "source.feynman_ii12",
+          "locator": "Sections 12-4, equations 12.20-12.22; source-free constant-D specialization."
+        }
+      ]
+    },
+    {
+      "id": "condition.smooth",
+      "kind": "condition",
+      "label": "Smooth continuum fields",
+      "context": "context.diffusion",
+      "meaning": "The derivatives in the local equations exist in the region considered.",
+      "domains": [
+        "transport"
+      ],
+      "families": [
+        "conservation",
+        "diffusion"
+      ],
+      "expression": "",
+      "provenance": [
+        {
+          "source": "source.feynman_ii12",
+          "locator": "Sections 12-4, equations 12.20-12.22; source-free constant-D specialization."
+        }
+      ]
+    },
+    {
+      "id": "condition.no_sources",
+      "kind": "condition",
+      "label": "No production or absorption",
+      "context": "context.diffusion",
+      "meaning": "The chosen balance has zero source term.",
+      "domains": [
+        "transport"
+      ],
+      "families": [
+        "conservation",
+        "diffusion"
+      ],
+      "expression": "",
+      "provenance": [
+        {
+          "source": "source.feynman_ii12",
+          "locator": "Sections 12-4, equations 12.20-12.22; source-free constant-D specialization."
+        }
+      ]
+    },
+    {
+      "id": "law.diffusion",
+      "kind": "law",
+      "label": "Diffusion equation",
+      "context": "context.diffusion",
+      "meaning": "Conditional equation after substituting the flux into the balance.",
+      "domains": [
+        "transport"
+      ],
+      "families": [
+        "conservation",
+        "diffusion"
+      ],
+      "expression": "partial_t(rho) = D * laplacian(rho)",
+      "provenance": [
+        {
+          "source": "source.feynman_ii12",
+          "locator": "Sections 12-4, equations 12.20-12.22; source-free constant-D specialization."
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "id": "relation.balance_inputs",
+      "kind": "uses",
+      "label": "Balance variables",
+      "context": "context.diffusion",
+      "inputs": [
+        "quantity.density",
+        "quantity.flux"
+      ],
+      "outputs": [
+        "law.continuity"
+      ],
+      "conditions": [
+        "condition.no_sources"
+      ],
+      "statement": "The balance uses the density and flux.",
+      "scope": "Variable incidence only; this does not derive continuity.",
+      "verification": {
+        "status": "manual_checked",
+        "method": "Author inspection against the cited source extract; not automatically proved by the graph validator.",
+        "evidence": [
+          "Sections 12-4, equations 12.20-12.22; source-free constant-D specialization."
+        ]
+      },
+      "provenance": [
+        {
+          "source": "source.feynman_ii12",
+          "locator": "Sections 12-4, equations 12.20-12.22; source-free constant-D specialization."
+        }
+      ]
+    },
+    {
+      "id": "relation.flux_inputs",
+      "kind": "uses",
+      "label": "Constitutive inputs",
+      "context": "context.diffusion",
+      "inputs": [
+        "quantity.density",
+        "quantity.diffusivity"
+      ],
+      "outputs": [
+        "law.fick"
+      ],
+      "conditions": [],
+      "statement": "The density field and diffusivity enter the constitutive law.",
+      "scope": "The flux law is an additional model input.",
+      "verification": {
+        "status": "manual_checked",
+        "method": "Author inspection against the cited source extract; not automatically proved by the graph validator.",
+        "evidence": [
+          "Sections 12-4, equations 12.20-12.22; source-free constant-D specialization."
+        ]
+      },
+      "provenance": [
+        {
+          "source": "source.feynman_ii12",
+          "locator": "Sections 12-4, equations 12.20-12.22; source-free constant-D specialization."
+        }
+      ]
+    },
+    {
+      "id": "relation.derive_diffusion",
+      "kind": "derivation",
+      "label": "AND: substitute the flux law",
+      "context": "context.diffusion",
+      "inputs": [
+        "law.continuity",
+        "law.fick"
+      ],
+      "outputs": [
+        "law.diffusion"
+      ],
+      "conditions": [
+        "condition.constant_d",
+        "condition.smooth",
+        "condition.no_sources"
+      ],
+      "statement": "Substitution gives partial_t(rho)=div(D*grad(rho)); spatially constant D gives D*laplacian(rho).",
+      "scope": "Both laws and all listed conditions are required. Initial and boundary data are still needed to obtain a particular solution.",
+      "verification": {
+        "status": "manual_checked",
+        "method": "Author inspection against the cited source extract; not automatically proved by the graph validator.",
+        "evidence": [
+          "Sections 12-4, equations 12.20-12.22; source-free constant-D specialization."
+        ]
+      },
+      "provenance": [
+        {
+          "source": "source.feynman_ii12",
+          "locator": "Sections 12-4, equations 12.20-12.22; source-free constant-D specialization."
+        }
+      ]
+    }
+  ]
+}

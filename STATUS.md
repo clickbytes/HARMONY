@@ -6,7 +6,7 @@ Branch main, graph `0.2-proposed`. The [initial cycle](research/iterations/2026-
 
 | Scope | Accepted | Frozen total | Meaning |
 |---|---:|---:|---|
-| Core | 20 | 38 | G00.01–04, G01.01–04, G02.01–05, G03.01–05, G04.01 and G04.03, engineering only |
+| Core | 21 | 38 | G00.01–04, G01.01–04, G02.01–06, G03.01–05, G04.01 and G04.03, engineering only |
 | Extension | 0 | 28 | No acceptance |
 | Partner | 0 | 18 | No upstream modification or permission |
 
@@ -28,13 +28,14 @@ The [reviewed state](research/task-state.json) replays against [task events](res
 - [Scheduled events](knowledge/models/queue/README.md) include an integer queue and a forced pair. [Replay both orders and the cutoff](research/evidence/G03.03/events.html) between regular samples. Some exact depletion and sensitive crossings are refused.
 - [Spring and circuit checks](tests/families/README.md) compare peak phase and energy errors across six resolutions and verify a steady two-resistor circuit. Both springs meet the targets at 256 steps/s. A separate 4 rad/s case misses both targets. [Explore the evidence](research/evidence/G03.04/families.html).
 - [Bounded exchange runs](crates/harmony-runtime/budget/README.md) stream both constant and switched rates. [Matched observations](research/benchmarks/README.md) show how denser sampling changes roundoff in repeated half steps. A failed or interrupted trajectory cannot pass ordinary replay.
+- [SEED-G interchange](adapters/seed_g/README.md) round-trips the two pinned graphs. [Inspect all 32 premise selections](research/evidence/G02.06/premises.html) and the [actual numerical inputs](research/interop/seed-g.md). The oscillator analogy remains descriptive.
 - [Three-compartment transport](knowledge/models/networks/README.md) includes two internal edges and a changing source. The [offline report](research/evidence/G03.02/network.html) shows six resolutions. Both fixtures meet the stock error target at 16 and 32 steps per second. A larger control fails even at 32. See the [iteration log](research/iterations/2026-12-12-G03.02.md).
 
 ### Verification and next task
 
 The [integration log](research/evidence/integration-2026-12-12/checks.jsonl) records 24 successful commands. The [clean replay](research/evidence/integration-2026-12-12/clean-replay.jsonl) covered 11 commands in a new directory with cached packages. See [startup](docs/AGENT_HANDOFF.md) and [ledger instructions](research/LEDGER.md).
 
-Recompute readiness with `python tools/graph_plan.py --state research/task-state.json --ready`. G02.06, G02.07 and G04.02 are eligible in core, and G09.01 and G09.03 are eligible in extensions. Prioritize G02.06 for a read-only comparison of SEED-G premises with the executables. Review local scope before proceeding. No upstream writes are authorized by readiness. GERG remains immutable.
+Recompute readiness with `python tools/graph_plan.py --state research/task-state.json --ready`. G02.07 and G04.02 are eligible in core. G09.01, G09.03, G10.01 and G10.02 are eligible in extensions. G14.01 needs separate external authorization. Prioritize G02.07 to test context and source lineage in MATTER. Review local scope before proceeding. No upstream writes are authorized by readiness. GERG remains immutable.
 
 General composition, cross-family execution, automatic scale changes, measured biochemical systems, prediction of emergence, an interactive scenario editor and accelerator backends remain open. No repository-wide license was found. Check rights before redistribution.
 

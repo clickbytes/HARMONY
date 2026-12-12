@@ -24,6 +24,8 @@ HARMONY is a long-term application and research ecosystem, not a finished univer
 
 [Plan an exchange run](tests/budgets/README.md) with explicit limits on model memory, computation, elapsed time and trace size. [See the measured costs](research/benchmarks/README.md) including verification and failed attempts.
 
+**[Remove a diffusion premise](research/evidence/G02.06/premises.html)** and inspect the resulting decision. The [SEED-G adapter](adapters/seed_g/README.md) preserves the graph and shows which values the Rust programs still need.
+
 [Follow the iteration tree](docs/ITERATIONS.md) for the routes from the first transfer test to shared physical chemistry, the application and the independent research branches. The live queue comes from the [reviewed state](research/task-state.json).
 
 ## One framework, three connected products

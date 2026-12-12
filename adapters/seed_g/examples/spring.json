@@ -1,0 +1,43 @@
+{
+  "format": "harmony.seed-g-binding/1",
+  "graph": "fixture.oscillators",
+  "context": "context.mechanics",
+  "decoder": "harmonic_spring/1",
+  "provenance": "synthetic",
+  "given": [
+    "law.mechanical",
+    "condition.ideal_spring"
+  ],
+  "assumptions": [
+    "laboratory_frame",
+    "equilibrium_at_zero",
+    "initial_time_zero",
+    "velocity_verlet"
+  ],
+  "inputs": {
+    "mass_g": {
+      "unit": "g",
+      "value": 2000
+    },
+    "stiffness_n_per_m": {
+      "unit": "N m^-1",
+      "value": 8
+    },
+    "displacement_mm": {
+      "unit": "mm",
+      "value": 125
+    },
+    "velocity_mm_per_s": {
+      "unit": "mm s^-1",
+      "value": 0
+    },
+    "duration_s": {
+      "unit": "s",
+      "value": 32
+    },
+    "steps_per_s": {
+      "unit": "s^-1",
+      "value": 256
+    }
+  }
+}

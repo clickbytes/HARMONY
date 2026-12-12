@@ -1,0 +1,10 @@
+[package]
+name = "harmony-graph-probe"
+version = "0.1.0"
+edition = "2024"
+publish = false
+
+[dependencies]
+harmony-reference = { path = "../../knowledge/decoders/reference" }
+harmony-mechanics = { path = "../../knowledge/models/mechanics" }
+serde_json = { version = "1", features = ["float_roundtrip"] }

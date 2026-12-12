@@ -1,0 +1,380 @@
+{
+  "schema_version": "seed-g.graph/1",
+  "id": "fixture.oscillators",
+  "title": "Mechanical and electrical oscillator correspondence",
+  "purpose": "known_instrument_fixture",
+  "description": "Known equation-form correspondence between ideal models; it is not identification of physical substances or derivation of parameter values.",
+  "sources": [
+    {
+      "id": "source.feynman_i23",
+      "title": "Feynman Lectures I, chapter 23",
+      "uri": "https://www.feynmanlectures.caltech.edu/I_23.html",
+      "reading_level": "extract",
+      "locator": "Section 23-3, equation 23.17 and table 23-1, with damping and forcing set to zero."
+    }
+  ],
+  "contexts": [
+    {
+      "id": "context.mechanics",
+      "description": "Ideal unforced undamped point-mass linear spring oscillator."
+    },
+    {
+      "id": "context.electrical",
+      "description": "Ideal unforced lossless lumped LC circuit with constant components."
+    },
+    {
+      "id": "context.correspondence",
+      "description": "A comparison of equation structures with explicit roles, units and model conditions retained."
+    }
+  ],
+  "nodes": [
+    {
+      "id": "quantity.displacement",
+      "kind": "quantity",
+      "label": "Displacement x",
+      "context": "context.mechanics",
+      "meaning": "Mechanical displacement.",
+      "domains": [
+        "mechanics"
+      ],
+      "families": [
+        "oscillation",
+        "linear_response"
+      ],
+      "expression": "x(t)",
+      "provenance": [
+        {
+          "source": "source.feynman_i23",
+          "locator": "Section 23-3, equation 23.17 and table 23-1, with damping and forcing set to zero."
+        }
+      ],
+      "quantity": {
+        "role": "state",
+        "unit": "m"
+      }
+    },
+    {
+      "id": "quantity.mass",
+      "kind": "quantity",
+      "label": "Mass m",
+      "context": "context.mechanics",
+      "meaning": "Constant positive inertia parameter.",
+      "domains": [
+        "mechanics"
+      ],
+      "families": [
+        "oscillation",
+        "linear_response"
+      ],
+      "expression": "m",
+      "provenance": [
+        {
+          "source": "source.feynman_i23",
+          "locator": "Section 23-3, equation 23.17 and table 23-1, with damping and forcing set to zero."
+        }
+      ],
+      "quantity": {
+        "role": "input",
+        "unit": "kg"
+      }
+    },
+    {
+      "id": "quantity.stiffness",
+      "kind": "quantity",
+      "label": "Spring stiffness k",
+      "context": "context.mechanics",
+      "meaning": "Positive linear stiffness imported for the spring.",
+      "domains": [
+        "mechanics"
+      ],
+      "families": [
+        "oscillation",
+        "linear_response"
+      ],
+      "expression": "k",
+      "provenance": [
+        {
+          "source": "source.feynman_i23",
+          "locator": "Section 23-3, equation 23.17 and table 23-1, with damping and forcing set to zero."
+        }
+      ],
+      "quantity": {
+        "role": "input",
+        "unit": "kg s^-2"
+      }
+    },
+    {
+      "id": "condition.ideal_spring",
+      "kind": "condition",
+      "label": "Ideal spring conditions",
+      "context": "context.mechanics",
+      "meaning": "Linear restoring force; m,k > 0 constant; no forcing or damping.",
+      "domains": [
+        "mechanics"
+      ],
+      "families": [
+        "oscillation",
+        "linear_response"
+      ],
+      "expression": "",
+      "provenance": [
+        {
+          "source": "source.feynman_i23",
+          "locator": "Section 23-3, equation 23.17 and table 23-1, with damping and forcing set to zero."
+        }
+      ]
+    },
+    {
+      "id": "law.mechanical",
+      "kind": "law",
+      "label": "Mechanical oscillator",
+      "context": "context.mechanics",
+      "meaning": "Equation for the ideal mechanical model.",
+      "domains": [
+        "mechanics"
+      ],
+      "families": [
+        "oscillation",
+        "linear_response"
+      ],
+      "expression": "m * d2x_dt2 + k * x = 0",
+      "provenance": [
+        {
+          "source": "source.feynman_i23",
+          "locator": "Section 23-3, equation 23.17 and table 23-1, with damping and forcing set to zero."
+        }
+      ]
+    },
+    {
+      "id": "quantity.charge",
+      "kind": "quantity",
+      "label": "Charge q",
+      "context": "context.electrical",
+      "meaning": "Capacitor charge.",
+      "domains": [
+        "electromagnetism"
+      ],
+      "families": [
+        "oscillation",
+        "linear_response"
+      ],
+      "expression": "q(t)",
+      "provenance": [
+        {
+          "source": "source.feynman_i23",
+          "locator": "Section 23-3, equation 23.17 and table 23-1, with damping and forcing set to zero."
+        }
+      ],
+      "quantity": {
+        "role": "state",
+        "unit": "C"
+      }
+    },
+    {
+      "id": "quantity.inductance",
+      "kind": "quantity",
+      "label": "Inductance L_ind",
+      "context": "context.electrical",
+      "meaning": "Constant positive inductance.",
+      "domains": [
+        "electromagnetism"
+      ],
+      "families": [
+        "oscillation",
+        "linear_response"
+      ],
+      "expression": "L_ind",
+      "provenance": [
+        {
+          "source": "source.feynman_i23",
+          "locator": "Section 23-3, equation 23.17 and table 23-1, with damping and forcing set to zero."
+        }
+      ],
+      "quantity": {
+        "role": "input",
+        "unit": "H"
+      }
+    },
+    {
+      "id": "quantity.capacitance",
+      "kind": "quantity",
+      "label": "Capacitance C_cap",
+      "context": "context.electrical",
+      "meaning": "Constant positive capacitance.",
+      "domains": [
+        "electromagnetism"
+      ],
+      "families": [
+        "oscillation",
+        "linear_response"
+      ],
+      "expression": "C_cap",
+      "provenance": [
+        {
+          "source": "source.feynman_i23",
+          "locator": "Section 23-3, equation 23.17 and table 23-1, with damping and forcing set to zero."
+        }
+      ],
+      "quantity": {
+        "role": "input",
+        "unit": "F"
+      }
+    },
+    {
+      "id": "condition.ideal_lc",
+      "kind": "condition",
+      "label": "Ideal LC conditions",
+      "context": "context.electrical",
+      "meaning": "L_ind,C_cap > 0 constant; lumped circuit; no resistance or applied voltage.",
+      "domains": [
+        "electromagnetism"
+      ],
+      "families": [
+        "oscillation",
+        "linear_response"
+      ],
+      "expression": "",
+      "provenance": [
+        {
+          "source": "source.feynman_i23",
+          "locator": "Section 23-3, equation 23.17 and table 23-1, with damping and forcing set to zero."
+        }
+      ]
+    },
+    {
+      "id": "law.electrical",
+      "kind": "law",
+      "label": "LC oscillator",
+      "context": "context.electrical",
+      "meaning": "Equation for the ideal circuit model.",
+      "domains": [
+        "electromagnetism"
+      ],
+      "families": [
+        "oscillation",
+        "linear_response"
+      ],
+      "expression": "L_ind * d2q_dt2 + q / C_cap = 0",
+      "provenance": [
+        {
+          "source": "source.feynman_i23",
+          "locator": "Section 23-3, equation 23.17 and table 23-1, with damping and forcing set to zero."
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "id": "relation.mechanical_inputs",
+      "kind": "uses",
+      "label": "Mechanical inputs",
+      "context": "context.mechanics",
+      "inputs": [
+        "quantity.displacement",
+        "quantity.mass",
+        "quantity.stiffness"
+      ],
+      "outputs": [
+        "law.mechanical"
+      ],
+      "conditions": [
+        "condition.ideal_spring"
+      ],
+      "statement": "The model uses displacement, mass and stiffness.",
+      "scope": "Incidence records the imported parameters without explaining them.",
+      "verification": {
+        "status": "manual_checked",
+        "method": "Author inspection against the cited source extract; not automatically proved by the graph validator.",
+        "evidence": [
+          "Section 23-3, equation 23.17 and table 23-1, with damping and forcing set to zero."
+        ]
+      },
+      "provenance": [
+        {
+          "source": "source.feynman_i23",
+          "locator": "Section 23-3, equation 23.17 and table 23-1, with damping and forcing set to zero."
+        }
+      ]
+    },
+    {
+      "id": "relation.electrical_inputs",
+      "kind": "uses",
+      "label": "Electrical inputs",
+      "context": "context.electrical",
+      "inputs": [
+        "quantity.charge",
+        "quantity.inductance",
+        "quantity.capacitance"
+      ],
+      "outputs": [
+        "law.electrical"
+      ],
+      "conditions": [
+        "condition.ideal_lc"
+      ],
+      "statement": "The model uses charge, inductance and capacitance.",
+      "scope": "Incidence records the imported parameters without explaining them.",
+      "verification": {
+        "status": "manual_checked",
+        "method": "Author inspection against the cited source extract; not automatically proved by the graph validator.",
+        "evidence": [
+          "Section 23-3, equation 23.17 and table 23-1, with damping and forcing set to zero."
+        ]
+      },
+      "provenance": [
+        {
+          "source": "source.feynman_i23",
+          "locator": "Section 23-3, equation 23.17 and table 23-1, with damping and forcing set to zero."
+        }
+      ]
+    },
+    {
+      "id": "relation.oscillator_correspondence",
+      "kind": "analogy",
+      "label": "Equation-form correspondence",
+      "context": "context.correspondence",
+      "inputs": [
+        "law.mechanical"
+      ],
+      "outputs": [
+        "law.electrical"
+      ],
+      "conditions": [
+        "condition.ideal_spring",
+        "condition.ideal_lc"
+      ],
+      "statement": "The equations share the unforced linear second-order oscillator structure. The mappings identify mathematical roles, not equality of physical quantities.",
+      "scope": "Retain the parameter values, physical dimensions and initial conditions of each model. No claim of a universal generator is made.",
+      "verification": {
+        "status": "manual_checked",
+        "method": "Author inspection against the cited source extract; not automatically proved by the graph validator.",
+        "evidence": [
+          "Section 23-3, equation 23.17 and table 23-1, with damping and forcing set to zero."
+        ]
+      },
+      "provenance": [
+        {
+          "source": "source.feynman_i23",
+          "locator": "Section 23-3, equation 23.17 and table 23-1, with damping and forcing set to zero."
+        }
+      ],
+      "mapping": [
+        {
+          "from": "quantity.displacement",
+          "to": "quantity.charge",
+          "rule": "x corresponds to q as dependent variable; their dimensions differ."
+        },
+        {
+          "from": "quantity.mass",
+          "to": "quantity.inductance",
+          "rule": "m corresponds to L_ind as the coefficient of the second time derivative."
+        },
+        {
+          "from": "quantity.stiffness",
+          "to": "quantity.capacitance",
+          "rule": "k corresponds to 1/C_cap, not to C_cap itself."
+        }
+      ]
+    }
+  ]
+}

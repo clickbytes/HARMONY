@@ -1,0 +1,30 @@
+{
+  "format": "harmony.seed-g-binding/1",
+  "graph": "fixture.diffusion",
+  "context": "context.diffusion",
+  "decoder": "free_diffusion_rms/1",
+  "provenance": "synthetic",
+  "given": [
+    "law.continuity",
+    "law.fick",
+    "condition.constant_d",
+    "condition.smooth",
+    "condition.no_sources"
+  ],
+  "assumptions": [
+    "unbounded_coordinate",
+    "no_drift",
+    "displacement_from_initial_position",
+    "mean_square_equals_two_D_t"
+  ],
+  "inputs": {
+    "rms_nm": {
+      "unit": "nm",
+      "value": 2000
+    },
+    "diffusivity_um2_per_s": {
+      "unit": "um^2 s^-1",
+      "value": 1000
+    }
+  }
+}

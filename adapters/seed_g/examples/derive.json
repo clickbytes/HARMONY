@@ -1,0 +1,13 @@
+{
+  "format": "harmony.seed-g-premises/1",
+  "graph": "fixture.diffusion",
+  "context": "context.diffusion",
+  "relation": "relation.derive_diffusion",
+  "given": [
+    "law.continuity",
+    "law.fick",
+    "condition.constant_d",
+    "condition.smooth",
+    "condition.no_sources"
+  ]
+}

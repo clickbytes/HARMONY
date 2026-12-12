@@ -432,6 +432,44 @@
         "tests/budgets/benchmark.py",
         "tests/budgets/guards.rs"
       ]
+    },
+    "G02.06": {
+      "status": "accepted",
+      "outcome": "engineering_only",
+      "review_ref": "research/reviews/G02.06.md",
+      "reviewer": "/root/review_baseline",
+      "reviewed_revision": "sha256:31b8d1f757b93b4849f909990a5ab00fda4110ac8db22446238bb5fa6c2b5d3e",
+      "evidence_refs": [
+        "research/authority.json",
+        "adapters/seed_g/README.md",
+        "adapters/seed_g/__init__.py",
+        "adapters/seed_g/__main__.py",
+        "adapters/seed_g/bindings.py",
+        "adapters/seed_g/bridge.py",
+        "adapters/seed_g/examples/derive.json",
+        "adapters/seed_g/examples/diffusion.json",
+        "adapters/seed_g/examples/spring.json",
+        "adapters/seed_g/upstream/LICENSE",
+        "adapters/seed_g/upstream/REUSE.toml",
+        "adapters/seed_g/upstream/data/graphs/diffusion.json",
+        "adapters/seed_g/upstream/data/graphs/oscillators.json",
+        "adapters/seed_g/upstream/schemas/graph.schema.json",
+        "adapters/seed_g/upstream/src/seed_g/__init__.py",
+        "adapters/seed_g/upstream/src/seed_g/graph.py",
+        "research/evidence/G02.06/audit.json",
+        "research/evidence/G02.06/checks.jsonl",
+        "research/evidence/G02.06/premises.html",
+        "research/interop/seed-g.md",
+        "research/protocols/seed-g.md",
+        "tests/seed_g/.gitignore",
+        "tests/seed_g/Cargo.lock",
+        "tests/seed_g/Cargo.toml",
+        "tests/seed_g/README.md",
+        "tests/seed_g/audit.py",
+        "tests/seed_g/browser.py",
+        "tests/seed_g/src/main.rs",
+        "tests/seed_g/test_interchange.py"
+      ]
     }
   }
 }
