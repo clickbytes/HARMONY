@@ -1,123 +1,96 @@
 # HARMONY
 
-**A research-driven multiscale scientific modeling and executable knowledge framework.**
+**A research-driven multiscale scientific modeling, executable knowledge and discovery framework.**
 
-HARMONY's development direction is to accumulate reusable, verified scientific knowledge and turn simulation limitations into bounded research questions that can be investigated across the clickbytes ecosystem. Known reference physics, alternative hypotheses, effective models and observations are kept distinct. Chemistry, materials, living systems and astrophysics are independent workloads, not hardcoded assumptions about a single universal generator.
+> Build the ability to simulate physical interactions across scales. Let the limits of each simulation determine the next useful research question. Turn independently supported answers into reusable knowledge, and test that knowledge in other domains.
 
-**Current status (2026-12-12):** roadmap and agent onboarding adoption only. The existing Rust analytical two-state prototype remains the only implemented simulation in this checkout. No new physical model, upstream integration, GPU speedup, whole-cell simulation or fundamental generator is established by this change.
+HARMONY is a long-term application and research ecosystem, not a finished universal simulator. Its mission is to accumulate the most general, economical and independently adequate descriptions of matter and interactions available, to execute and compose them within declared regimes, and to expose what still prevents reliable predictions. It draws on established external science and the independent clickbytes programmes; their existing names and repository boundaries are not a fixed software module tree.
 
-## Start here — humans and agents
+**Status (2026-12-12):** strategic direction and graph roadmap installed. The implemented simulation is still the closed reversible two-state Rust example. The SDK, knowledge registry, model composer, multiscale execution, research routing and workbench are targets, not shipped capabilities. No fundamental generator, whole-cell simulation, optimized battery or new physical law is established.
 
-| Entry point | Purpose |
-|---|---|
-| [AGENTS.md](AGENTS.md) / [CLAUDE.md](CLAUDE.md) | Local operating instructions and cross-repository boundaries |
-| [STATUS.md](STATUS.md) | Verified baseline, planned work, blockers and next action |
-| [Agent handoff](docs/AGENT_HANDOFF.md) | Cold-start instructions; first task and scope |
-| [Master graph plan](docs/MASTER_GRAPH_PLAN.md) | Full architecture, migration proposal and 84 task packets |
-| [Canonical task DAG](research/graph-plan.json) / [Mermaid graph](research/graph.mmd) | Exact task dependencies; not the physical graph |
-| [Reviewed task state](research/task-state.json) | Empty baseline of task dispositions; no accepted tasks yet |
-| [Ecosystem protocol](docs/ECOSYSTEM_PROTOCOL.md) | Knowledge exchange, gap routing and review |
-| [Knowledge contract](docs/KNOWLEDGE_CONTRACT.md) | Initial contract design, pending implementation and review |
-| [Migration map](docs/MIGRATION.md) | Old roadmap to new graph; provisional until G00.01 |
-
-From the repository root (Python 3, standard library only):
-
-```sh
-python tools/graph_plan.py --validate
-python tools/graph_plan.py --state research/task-state.json --ready
-python tools/graph_plan.py --state research/task-state.json --packet G00.01
-python tools/graph_plan.py --state research/task-state.json --summary
-python -m unittest discover -s tools -p 'test_graph_plan.py' -v
-```
-
-The first task is **G00.01 — Baseline and repository reconciliation**. Read its bounded packet; verify the checkout and actual commands before any implementation. The graph is a read-only planning instrument; it does not grant authorization or validate scientific evidence. The graph's original revision identifier is retained as `0.2-proposed` to preserve the supplied artifact; the maintainer-requested adoption makes it the working roadmap, not a confirmed scientific formulation. The original H1–H4 hypotheses and normative specifications remain unchanged. Review contradictions explicitly before changing them.
-
-## Long-term direction
+## One framework, three connected products
 
 ```mermaid
 flowchart TD
-  A[Established scientific knowledge] --> K[Versioned executable knowledge]
-  B[Independent research projects] --> K
-  K --> R[HARMONY SDK and runtime]
-  R --> V[Independent validation and gap detection]
+  A[Established science and measurements] --> K[Executable knowledge library]
+  B[Independent research programmes] --> K
+  K --> R[HARMONY runtime and SDK]
+  R --> S[Simulation, observation, inverse design]
+  S --> V[Independent validation and gap diagnosis]
+  V --> D[Scoped supported capabilities]
   V --> Q[Bounded research requests]
   Q --> B
-  V --> D[Scoped supported capabilities]
+  V --> K
 ```
 
-SEED-G supplies the graph of premises and laws; MATTER supplies context and provenance; FRACTALS supplies scale transitions; BABE and other domain projects can contribute effective models. PRISM, TRUTH and ASAP support uncertainty and observation checks. LINKZ may carry reviewed exchanges when interoperability is demonstrated. AMPERES, ORIGINS and other applications test model transfer. SEED, FOUNDATION, AVED and other alternatives do not gate the ordinary reference stack. GERG is permanently reference-only.
+| Product | Responsibility |
+|---|---|
+| Knowledge library | Versioned reference data, decoders, interaction laws, effective models, scale bridges, observations and validators; explicit premises, uncertainty, source lineage and validity |
+| Runtime and SDK | Typed model composition, reproducible simulation, measured error and cost, later interactive exploration and optimization |
+| Research-feedback framework | Diagnose implementation, information, model, scale and observation gaps; route authorized bounded questions, review answers and replay original cases |
 
----
+Known reference models work independently of experimental generators. SEED seeks more fundamental parameter descriptions; FOUNDATION is a family of candidate constraints; SEED-G exposes law/decoder dependencies. MATTER contributes contextual representation; FRACTALS investigates scale bridges; BABE/NICEIL contribute candidate matter models; PRISM helps determine which missing inputs matter; LINKZ is a candidate exchange mechanism. A shared package can have multiple sources and a repository can supply multiple packages. No research repository is automatically a runtime dependency.
 
-## Original prototype and technical specifications
+## Independent tests of generality
 
-The following baseline documentation is retained for engineering continuity. Its original status statements describe the prototype, not completion of the new plan.
+- **Materials and energy:** independently reproduce a reference battery, then search within device-level volume, energy, cost, safety, supply and lifecycle constraints (AMPERES).
+- **Organization and life:** study nonliving physical/chemical organization and shared transport; test the FORMULA-OF-LIFE threshold as a hypothesis, not a rule that creates life. Later, compare scoped cell-process models with independent references.
+- **Matter and cosmology:** test nuclear populations, thermal/fluid/gravity models and observations (BABE, NICEIL, DFID and related programmes).
+- **Fundamental models:** compare candidate generators against reference physics with full decoder, data and independent-input accounting. A single generator is not required.
 
-HARMONY is a Rust project for simulating interactions at a chosen scale and turning limitations of a simulation into testable research questions. The first target is a **local command-line tool** that several projects can use with their own models, evidence and computing budgets.
+A common mathematical shape does not establish a common physical mechanism. Each capability must state what is preserved, approximated, unknown or unsupported. The overall universe has no meaningful fixed completion percentage.
 
-Two questions guide the design.
+## Start here — maintainers and agents
 
-1. **How much detail does this answer require?** Choose an observable, a time horizon, an error tolerance and a cost limit. Compare simpler and more detailed representations against independent controls.
-2. **If the answer is unreliable, what would settle it?** Preserve the smallest example that exposes the problem, identify a missing input or assumption, ask the project best placed to investigate it, then test the response against the original case.
+| Entry point | Authority and purpose |
+|---|---|
+| [VISION.md](docs/VISION.md) | Project charter, intent and boundaries |
+| [DEVELOPMENT_PATH.md](docs/DEVELOPMENT_PATH.md) | Capability slices and reading of the task DAG |
+| [AGENTS.md](AGENTS.md) / [CLAUDE.md](CLAUDE.md) | Agent operating rules, task selection and authority |
+| [STATUS.md](STATUS.md) / [Agent handoff](docs/AGENT_HANDOFF.md) | Current verified state and next bounded task |
+| [Master graph plan](docs/MASTER_GRAPH_PLAN.md) | Original comprehensive roadmap and task packets |
+| [Canonical task DAG](research/graph-plan.json) / [Mermaid](research/graph.mmd) / [Task state](research/task-state.json) | Exact dependencies, task disposition; not a physics graph |
+| [Research strategy](docs/RESEARCH_STRATEGY.md) / [Hypotheses](HYPOTHESIS.md) | Scientific tests and existing H1–H4 |
+| [Knowledge contract](docs/KNOWLEDGE_CONTRACT.md) / [Application](docs/APPLICATION.md) | Proposed SDK/library and product requirements |
+| [Ecosystem map](docs/ECOSYSTEM_MAP.md) / [References](REFERENCES.md) | Candidate sources and audited reference links |
+| [Ecosystem protocol](docs/ECOSYSTEM_PROTOCOL.md) / [Research interface](docs/RESEARCH_INTERFACE.md) | Gap routing, review, permission and replay |
+| [Direction decision](research/decisions/DIR-0001.md) / [Migration map](docs/MIGRATION.md) | Why the roadmap was adopted; previous milestones |
 
-For instance, two regions may hold exactly one mole between them. The total is enough to check conservation. It can still leave the amount of unconverted material after one second uncertain by more than 0.3 mol. The [worked investigation](docs/GAP_EXAMPLE.md) shows why, what to ask FRACTALS and PRISM, and what would justify a decision.
+Read these documents according to the active task, not all at once. The graph is canonical for task IDs, dependencies and acceptance; the original specifications remain authoritative for their technical scope. Resolve conflicts in a reviewed record. This project uses English for code, documentation and research records.
 
-## The intended research cycle
+From the repository root, using Python 3 (standard library only):
 
-```mermaid
-flowchart LR
-    Q[Question and budget] --> M[Choose a model and scale]
-    M --> S[Simulate and observe]
-    S --> T[Check against a reference]
-    T -->|Within scope| E[Record result and limits]
-    T -->|Discrepancy| D[Reproduce and diagnose]
-    D -->|Local defect| F[Correct and retest]
-    F --> S
-    D -->|Research gap| G[Prepare a focused question]
-    G --> R[Review evidence or a proposed change]
-    R --> V[Replay original and control cases]
-    V -->|Supported decision| E
-    V -->|Still unresolved| G
+```sh
+python tools/graph_plan.py --validate
+python -m unittest discover -s tools -p 'test_graph_plan.py' -v
+python tools/graph_plan.py --state research/task-state.json --ready
+python tools/graph_plan.py --state research/task-state.json --packet G00.01
+python tools/graph_plan.py --state research/task-state.json --summary
 ```
 
-An independent reviewer can accept a bounded negative result. A project may learn that its measurements cannot support a requested prediction. That finding can guide a better experiment even if no more precise forecast is available.
+**Next task: G00.01 — Baseline and repository reconciliation.** Inspect the actual checkout and toolchains; record exact commands/results or blockers. No future capability is accepted by installing these plans. Partner tasks need separate authorization; GERG is permanently reference-only.
 
 ## What runs today
 
-The library solves one closed, reversible two-state model analytically. A fixed Cargo example prints a trajectory. Run these commands from the repository root with a stable Rust toolchain supporting edition 2024.
+With a stable Rust toolchain supporting edition 2024:
 
 ```sh
 cargo test --locked --offline
 cargo run --locked --offline --example exchange
 ```
 
-The example prints 31 samples of two synthetic populations in mol. At 30 s their amounts should be close to 0.252 and 0.748 mol. See the [equations and numerical limits](docs/MODEL.md), [example source](examples/exchange.rs) and [readiness audit](docs/AUDIT.md).
+The example prints 31 samples of two synthetic stocks in mol, from 0 to 30 s. The expected final amounts are about 0.252 and 0.748 mol. See [model](docs/MODEL.md), [source](src/exchange.rs), [example](examples/exchange.rs) and [audit](docs/AUDIT.md). Extreme finite inputs have documented numerical limitations; repair or constrain them before public ingestion. The CLI, schema-based reader, general network solver, automatic scale selection, live integrations and GPU backend are not implemented. The Rust example requires no Python runtime, GPU, third-party crate or submodule.
 
-**Design status.** The `harmony` executable, JSON reader, network solver, automatic scale selection, gap registry, AI assistance and project integrations are proposals. The examples under `docs/spec` document future formats. The current program does not read them. No Python runtime, GPU, third-party crate, network service or submodule is required for the Rust example.
+## Technical specifications and original engineering controls
 
-## Four design specifications
-
-These are the references for future implementation. The guides below give examples and procedures. When a guide disagrees with a specification, resolve the discrepancy before implementing or claiming support. Evidence of current behavior comes from the source and tests.
-
-| Specification | What it defines |
+| Document | Responsibility |
 |---|---|
-| [Mathematical foundation](docs/MATHEMATICAL_FOUNDATION.md) | Symbols, evolution laws, balances, projections and error |
-| [Executable model contract](docs/MODEL_CONTRACT.md) | Model responsibilities, execution order, units and run artifacts |
-| [Validation](docs/VALIDATION.md) | Acceptance gates, regression cases and coverage of the four hypotheses |
-| [Research interface](docs/RESEARCH_INTERFACE.md) | Qualified IDs, question versions, local routing, evidence and closure |
+| [Design](docs/DESIGN.md) · [Architecture](docs/ARCHITECTURE.md) · [Scope](docs/SCOPE.md) | Engineering choices, ownership and regimes |
+| [Mathematical foundation](docs/MATHEMATICAL_FOUNDATION.md) · [Interactions](docs/INTERACTIONS.md) | Evolution, conservation, projection and error |
+| [Model contract](docs/MODEL_CONTRACT.md) · [CLI](docs/CLI.md) | Executable boundary, schemas and result files |
+| [Validation](docs/VALIDATION.md) · [Audit](docs/AUDIT.md) | Controls, regressions and readiness |
+| [Gap workflow](docs/GAPS.md) · [Worked gap](docs/GAP_EXAMPLE.md) | Minimal counterexample and research request |
+| [Project cases](docs/PROJECTS.md) · [AMPERES](docs/AMPERES.md) | Synthetic application examples and intended consumers |
+| [Experiments](docs/EXPERIMENTS.md) · [Protocol](docs/PROTOCOL.md) · [Original roadmap](docs/ROADMAP.md) | Existing study procedures and preserved milestones |
 
-## Documentation
-
-| If you want to… | Start here |
-|---|---|
-| Understand the purpose and how it can be tested | [Project brief](docs/DESIGN.md) · [Four research hypotheses](HYPOTHESIS.md) |
-| Define entities, interactions and observations | [Architecture](docs/ARCHITECTURE.md) · [Interaction model](docs/INTERACTIONS.md) |
-| Compare levels of detail under a resource budget | [Scale and complexity](docs/SCOPE.md) |
-| Investigate a failed prediction | [Gap workflow](docs/GAPS.md) · [Worked investigation](docs/GAP_EXAMPLE.md) |
-| Ask another project a specific question | [Reference map](REFERENCES.md) · [Routing directory](docs/spec/feedback/capabilities.json) |
-| Integrate a project or plan a CLI client | [Project cases](docs/PROJECTS.md) · [AMPERES](docs/AMPERES.md) · [CLI proposal](docs/CLI.md) |
-| Design, preserve and review a study | [Experiment workflow](docs/EXPERIMENTS.md) · [Protocol template](docs/PROTOCOL.md) |
-| Check outstanding issues | [Readiness audit and similar tools](docs/AUDIT.md) · [Consistency review](docs/AUDIT.md#consistency-review) |
-| Decide what to implement next | [Roadmap and acceptance tests](docs/ROADMAP.md) |
-
-HARMONY owns execution and reproducibility. Each consuming project owns the interpretation and validity of its laws and data. A reference is a potential source of expertise. The project keeps questions and evidence local unless an owner authorizes sharing. Documentation, examples and research records use English.
+HARMONY owns execution and reproducibility. Each contributing programme owns its scientific claims, sources, research decisions and release authority. Knowledge exchange is explicit, versioned and reviewable. The reference profile remains usable when speculative research fails.

@@ -1,5 +1,7 @@
 # What HARMONY should be able to simulate
 
+**Direction note:** the long-term aspiration is open-ended coverage of interactions across regimes, with finite validation boundaries per capability. Generality of the workflow alone is not generality of physics; test shared models and scale bridges across independent families. See [VISION](VISION.md), [RESEARCH_STRATEGY](RESEARCH_STRATEGY.md) and [DEVELOPMENT_PATH](DEVELOPMENT_PATH.md). The present scope below is the original minimal implementation target, not a limit on future research.
+
 [Home](../README.md) · [Interactions](INTERACTIONS.md) · [Audit](AUDIT.md)
 
 **Design proposal.** HARMONY should let different projects simulate a selected set of interactions at a stated scale and level of complexity. The user chooses a question, a model and a budget. A result should say what the model resolved, what it left out and whether those omissions could change the answer.

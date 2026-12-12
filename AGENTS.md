@@ -4,17 +4,20 @@
 
 ## Mission
 
-Build a local-first, reusable, physically consistent simulation and executable knowledge framework. Use simulations to expose bounded research questions, route them to suitable research owners and replay responses. Do not equate the number of integrated models with scientific truth. A single universal generator is an optional hypothesis, not a required outcome. Reference models must work independently of speculative providers.
+Build the local-first HARMONY runtime, SDK, executable knowledge library and research-feedback loop described in `docs/VISION.md`. Expand the capability to model matter and interactions across regimes by accumulating reusable, independently reviewed knowledge. Treat existing research repos as candidate sources and independent owners, not a fixed module tree. Use established external science and the SEED-G/decoder path in parallel with actual execution. Use simulations to expose bounded questions, route authorized requests and replay responses. A single universal generator is optional; reference physics must work without it. Applications such as energy storage, cell organization and astrophysics are tests, not predetermined outcomes.
 
 ## Cold start (mandatory)
 
-1. Read the user/maintainer request, this file, README, STATUS, `docs/AGENT_HANDOFF.md`, HYPOTHESIS, and the relevant native repository rules. Inspect HEAD, branch, git status and pending work; do not overwrite or reset others' work. Record exact baseline. If source unavailable, report it.
+1. Read the user/maintainer request, this file, README, STATUS, `docs/AGENT_HANDOFF.md` and `docs/VISION.md`; read HYPOTHESIS and the relevant native repository rules for scientific work. Inspect HEAD, branch, git status and pending work; do not overwrite or reset others' work. Record exact baseline. If source unavailable, report it.
 2. Read the existing mathematical, model, research and validation specifications relevant to the task. Reconcile conflicts via a recorded decision; do not silently supersede source truth.
-3. Open `docs/MASTER_GRAPH_PLAN.md`, `research/graph-plan.json` and `research/task-state.json`. Inspect `python tools/graph_plan.py --state research/task-state.json --ready` from the repository root. Do not invent a successful command if files/tools are absent.
-4. Select one task from the graph; get its packet with `--packet ID`. Check accepted dependencies and actual required artifacts, not just status. Verify permission separately. At adoption, G00.01 is the only ready task; start there, do not create the entire future workspace.
+3. Use `docs/DEVELOPMENT_PATH.md` for the capability path. Consult `docs/MASTER_GRAPH_PLAN.md` only for relevant sections and use `research/graph-plan.json` and `research/task-state.json` via the graph tool. Inspect `python tools/graph_plan.py --state research/task-state.json --ready` from the repository root. Do not invent a successful command if files/tools are absent.
+4. Select one task from the graph; get its packet with `--packet ID`. Check accepted dependencies and actual required artifacts, not just status. Verify permission separately. At the current empty reviewed-state baseline, G00.01 is the only ready task; start there. Recompute readiness on each later session, never hardcode a stale task.
 5. Freeze question, observable, units, scope, input hashes, reference, error criterion, controls, resource cap, expected artifacts and stop rule before evaluation. Record a local task lease and owner per adopted protocol. Use the smallest relevant context for executors; no full-repo dump.
 
 ## Work and evidence
+
+- Deliver small end-to-end capability slices: source → typed artifact → execution → independent check → gap/replay. Do not implement all future directories or invent a new language in advance. Read `docs/KNOWLEDGE_CONTRACT.md` for artifact work and `docs/RESEARCH_STRATEGY.md` for scientific comparisons. Use `docs/APPLICATION.md` for product scope.
+- Before creating a new model, solver, repo or task, search the ecosystem map, pinned upstream artifacts and relevant external science. Document why reuse or an existing standard is inadequate. A useful negative result is an outcome; a simulated result is not itself empirical evidence.
 
 - One bounded question, one accountable writer per repository, one reviewer. Keep repository-native release conventions and claim IDs. Never change a claim statement in place or move criteria after outcomes. Separate engineering, hypothesis, numerical, empirical and independent prediction status.
 - Reuse existing knowledge and reference solvers first. Search actual source files, exact revisions and licenses; a README claim is not tested code. Unknown is not zero. Never manufacture a parameter, observation, successful run, review or permission. No unsupported extrapolation, silent precision loss or unreviewed pin update.

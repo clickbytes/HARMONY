@@ -2,7 +2,7 @@
 
 [Home](README.md) · [Architecture](docs/ARCHITECTURE.md) · [Worked project cases](docs/PROJECTS.md) · [Research questions](docs/GAPS.md)
 
-The [local directory](docs/spec/feedback/capabilities.json) lists HARMONY, its first intended consumer AMPERES and 14 public research or engineering references. The directory proposes where to look for an answer. Its entries are local interpretations of source material. No external team has been assigned work.
+The original reference snapshot below is retained. The [local routing directory](docs/spec/feedback/capabilities.json) now contains an expanded set of candidate projects, and the [ecosystem map](docs/ECOSYSTEM_MAP.md) explains their provisional roles and first audits. Directory entries are local suggestions, not verified interoperability, assignments or permission. GERG remains a historical reference only and is excluded from active routing.
 
 The first nine commit links reproduce the selections in the [AMPERES lock file](https://github.com/clickbytes/AMPERES/blob/78b7808fa4ce51a1ab20202ca1d0c396dec7da1d/submodules.lock.json). AMPERES revision `3c70de4` retains the same nine Git entries. HARMONY has no installed Git submodules. No dependency has been imported, executed or certified for interoperability by HARMONY.
 

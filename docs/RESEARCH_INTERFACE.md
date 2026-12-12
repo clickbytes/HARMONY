@@ -41,7 +41,7 @@ The current quantitative snapshot uses `harmony.gap/1-draft.2`. It supersedes th
 
 ## Routing
 
-The [directory](spec/feedback/capabilities.json) contains local suggestions. Check identity, category and scope against the [reviewed references](../REFERENCES.md). An entry is neither a maintainer commitment nor a build dependency.
+The [directory](spec/feedback/capabilities.json) contains local suggestions. Check identity, category and scope against the [reviewed references](../REFERENCES.md). An entry is neither a maintainer commitment nor a build dependency. See the [ecosystem map](ECOSYSTEM_MAP.md) for candidate roles. GERG is permanently reference-only: reject it as a primary or advisory work route and never send a request or modify that repository. Historic citations are allowed. Old records must not be silently rewritten; an affected route requires a new reviewed snapshot.
 
 | Situation | Primary | Advisers | Action |
 |---|---|---|---|

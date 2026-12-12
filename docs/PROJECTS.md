@@ -1,5 +1,7 @@
 # How different projects could use HARMONY
 
+**Direction note:** these examples are first bounded workload controls, not a fixed list of modules. See [ECOSYSTEM_MAP](ECOSYSTEM_MAP.md) for a wider candidate inventory and [DEVELOPMENT_PATH](DEVELOPMENT_PATH.md) for the application branches (AMPERES, organization/cell processes, matter/astro and alternative generators). Test cross-domain shared artifacts under explicit validity conditions rather than inferring a universal mechanism from matching equations.
+
 [Home](../README.md) · [CLI proposal](CLI.md) · [Reference map](../REFERENCES.md)
 
 These are proposed, synthetic checks. Only the fixed [exchange example](../examples/exchange.rs) runs today. None of the named projects depends on a HARMONY release. The calculations below give future implementers independent expectations before a scenario runner exists.
