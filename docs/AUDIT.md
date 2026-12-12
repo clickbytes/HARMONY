@@ -85,3 +85,9 @@ Build a small, auditable experiment runner around explicit models. Test whether 
 | A bare gap number could collide across projects. | The [research interface](RESEARCH_INTERFACE.md) defines namespace, origin and local ID. | CLI examples include qualified identities. A real resolver and event store still need tests. |
 | H1 named an oscillator and electrical network without their own roadmap tests. | The [coverage matrix](VALIDATION.md#coverage-of-the-four-research-hypotheses) and [roadmap](ROADMAP.md) now include both. | Neither family has a working solver in this checkout. |
 | Extreme inputs, package contents and a registry collision remain concerns. | The [validation guide](VALIDATION.md) defines regression and distribution checks. | Rust behavior is unchanged. Check package contents again after a clean commit. No registry release is implied. |
+
+### Clean checkout follow-up
+
+After the first commit (`f1423a5`), `cargo package --locked --offline --list` omitted the ignored run captures and build directory. This resolves the earlier listing discrepancy for that clean checkout. Recheck the archive on each release candidate. Cargo still reported missing package metadata. No registry identity or license was selected by this review.
+
+The public source tree contains the analytical Rust example and draft specifications. Its research directory lists HARMONY, AMPERES and 14 public references. The example is a local triage exercise. No external referral or independent scientific acceptance is recorded.

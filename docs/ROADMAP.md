@@ -61,6 +61,6 @@ For active learning, compare the cost of reaching a decision against fixed and r
 
 ## Release evidence
 
-Apply the [distribution checklist](VALIDATION.md#distribution-checks) before sharing any package. The unresolved numeric range, unreviewed archive contents and registry name conflict remain release concerns.
+Apply the [distribution checklist](VALIDATION.md#distribution-checks) before sharing any package. The unresolved numeric range, distribution terms and registry name conflict remain release concerns. Verify archive contents for every release candidate.
 
 For each candidate version, preserve build instructions, supported input and output versions, exact test commands, deterministic fixtures, known failure modes and a change log for users of older files. Test at least one independent consumer before claiming compatibility. A performance claim needs a workload, reference hardware, memory use, wall time and error comparison.
