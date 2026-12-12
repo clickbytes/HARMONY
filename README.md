@@ -1,5 +1,58 @@
 # HARMONY
 
+**A research-driven multiscale scientific modeling and executable knowledge framework.**
+
+HARMONY's development direction is to accumulate reusable, verified scientific knowledge and turn simulation limitations into bounded research questions that can be investigated across the clickbytes ecosystem. Known reference physics, alternative hypotheses, effective models and observations are kept distinct. Chemistry, materials, living systems and astrophysics are independent workloads, not hardcoded assumptions about a single universal generator.
+
+**Current status (2026-12-12):** roadmap and agent onboarding adoption only. The existing Rust analytical two-state prototype remains the only implemented simulation in this checkout. No new physical model, upstream integration, GPU speedup, whole-cell simulation or fundamental generator is established by this change.
+
+## Start here — humans and agents
+
+| Entry point | Purpose |
+|---|---|
+| [AGENTS.md](AGENTS.md) / [CLAUDE.md](CLAUDE.md) | Local operating instructions and cross-repository boundaries |
+| [STATUS.md](STATUS.md) | Verified baseline, planned work, blockers and next action |
+| [Agent handoff](docs/AGENT_HANDOFF.md) | Cold-start instructions; first task and scope |
+| [Master graph plan](docs/MASTER_GRAPH_PLAN.md) | Full architecture, migration proposal and 84 task packets |
+| [Canonical task DAG](research/graph-plan.json) / [Mermaid graph](research/graph.mmd) | Exact task dependencies; not the physical graph |
+| [Reviewed task state](research/task-state.json) | Empty baseline of task dispositions; no accepted tasks yet |
+| [Ecosystem protocol](docs/ECOSYSTEM_PROTOCOL.md) | Knowledge exchange, gap routing and review |
+| [Knowledge contract](docs/KNOWLEDGE_CONTRACT.md) | Initial contract design, pending implementation and review |
+| [Migration map](docs/MIGRATION.md) | Old roadmap to new graph; provisional until G00.01 |
+
+From the repository root (Python 3, standard library only):
+
+```sh
+python tools/graph_plan.py --validate
+python tools/graph_plan.py --state research/task-state.json --ready
+python tools/graph_plan.py --state research/task-state.json --packet G00.01
+python tools/graph_plan.py --state research/task-state.json --summary
+python -m unittest discover -s tools -p 'test_graph_plan.py' -v
+```
+
+The first task is **G00.01 — Baseline and repository reconciliation**. Read its bounded packet; verify the checkout and actual commands before any implementation. The graph is a read-only planning instrument; it does not grant authorization or validate scientific evidence. The graph's original revision identifier is retained as `0.2-proposed` to preserve the supplied artifact; the maintainer-requested adoption makes it the working roadmap, not a confirmed scientific formulation. The original H1–H4 hypotheses and normative specifications remain unchanged. Review contradictions explicitly before changing them.
+
+## Long-term direction
+
+```mermaid
+flowchart TD
+  A[Established scientific knowledge] --> K[Versioned executable knowledge]
+  B[Independent research projects] --> K
+  K --> R[HARMONY SDK and runtime]
+  R --> V[Independent validation and gap detection]
+  V --> Q[Bounded research requests]
+  Q --> B
+  V --> D[Scoped supported capabilities]
+```
+
+SEED-G supplies the graph of premises and laws; MATTER supplies context and provenance; FRACTALS supplies scale transitions; BABE and other domain projects can contribute effective models. PRISM, TRUTH and ASAP support uncertainty and observation checks. LINKZ may carry reviewed exchanges when interoperability is demonstrated. AMPERES, ORIGINS and other applications test model transfer. SEED, FOUNDATION, AVED and other alternatives do not gate the ordinary reference stack. GERG is permanently reference-only.
+
+---
+
+## Original prototype and technical specifications
+
+The following baseline documentation is retained for engineering continuity. Its original status statements describe the prototype, not completion of the new plan.
+
 HARMONY is a Rust project for simulating interactions at a chosen scale and turning limitations of a simulation into testable research questions. The first target is a **local command-line tool** that several projects can use with their own models, evidence and computing budgets.
 
 Two questions guide the design.

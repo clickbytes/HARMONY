@@ -1,0 +1,2145 @@
+{
+  "format": "harmony.graph-plan/1-proposal",
+  "revision": "0.2-proposed",
+  "date": "2026-12-12",
+  "target": "clickbytes/HARMONY",
+  "baseline_commit": "d787d48d7c0f656a07cf613f056a0eb1e09d1561",
+  "meaning": "Task dependency DAG; statuses concern reviewed dispositions, not scientific truth or permission. All tasks planned.",
+  "read_only_repositories": [
+    "GERG"
+  ],
+  "phases": [
+    {
+      "id": "G00",
+      "title": "Governance, baseline and inventory"
+    },
+    {
+      "id": "G01",
+      "title": "Numerical repair and offline CLI"
+    },
+    {
+      "id": "G02",
+      "title": "Knowledge contract, reference decoders and graph interchange"
+    },
+    {
+      "id": "G03",
+      "title": "Composition, runtime and independent model families"
+    },
+    {
+      "id": "G04",
+      "title": "Gap diagnosis, research feedback and replay"
+    },
+    {
+      "id": "G05",
+      "title": "Multiscale bridges, closures and adaptive selection"
+    },
+    {
+      "id": "G06",
+      "title": "Shared physical chemistry and cross-domain reuse"
+    },
+    {
+      "id": "G07",
+      "title": "AMPERES: forward and inverse energy-storage models"
+    },
+    {
+      "id": "G08",
+      "title": "Organization, emergence and bounded cell-scale references"
+    },
+    {
+      "id": "G09",
+      "title": "BABE, nuclear physics and astrophysical workloads"
+    },
+    {
+      "id": "G10",
+      "title": "Reference quantum models and alternative SEED providers"
+    },
+    {
+      "id": "G11",
+      "title": "Profiling, representation optimization and optional acceleration"
+    },
+    {
+      "id": "G12",
+      "title": "Research cockpit, LINKZ interoperability and workflow study"
+    },
+    {
+      "id": "G13",
+      "title": "Release and portfolio review"
+    },
+    {
+      "id": "G14",
+      "title": "Conditional authorized cross-repository task packets"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "G00.01",
+      "phase": "G00",
+      "title": "Baseline and repository reconciliation",
+      "scope": "core",
+      "owner": "HARMONY",
+      "advisers": [
+        "HARMONY"
+      ],
+      "depends_on": [],
+      "status": "planned",
+      "external_authorization_required": false,
+      "action": "Inspect HEAD, status, tree, existing specs and toolchains; save baseline commit, license inventory, actual test commands and results. Compare every old milestone to this plan; preserve previous docs and mark superseded clauses explicitly.",
+      "acceptance": "Baseline report with exact SHA and actual command exit status or documented blocker; no claims of new capability; old milestones mapped; GERG read-only policy recorded.",
+      "outputs": [
+        "research/baseline.md",
+        "docs/MIGRATION.md"
+      ],
+      "stop_rule": "Stop at reviewed disposition or explicit blocker; do not extend scope, change thresholds or mutate upstream without separate authorization."
+    },
+    {
+      "id": "G00.02",
+      "phase": "G00",
+      "title": "Ecosystem operating agreement",
+      "scope": "core",
+      "owner": "HARMONY",
+      "advisers": [
+        "clickbytes",
+        "research-boilerplate",
+        "LINKZ"
+      ],
+      "depends_on": [
+        "G00.01"
+      ],
+      "status": "planned",
+      "external_authorization_required": false,
+      "action": "Create local AGENTS and thin CLAUDE reference; define scope, approved workspace, write owner, bounded agent packets, stop limits and permission registry. Compare lab master graph and local release conventions; use them rather than overwrite.",
+      "acceptance": "Agent cold-start dry-run identifies allowed files, next task and stop reason; simulated unauthorized upstream edit and GERG write both denied; local rules remain authoritative.",
+      "outputs": [
+        "AGENTS.md",
+        "CLAUDE.md",
+        "docs/ECOSYSTEM_PROTOCOL.md",
+        "research/authority.json"
+      ],
+      "stop_rule": "Stop at reviewed disposition or explicit blocker; do not extend scope, change thresholds or mutate upstream without separate authorization."
+    },
+    {
+      "id": "G00.03",
+      "phase": "G00",
+      "title": "Repository capability inventory",
+      "scope": "core",
+      "owner": "HARMONY",
+      "advisers": [
+        "MATTER",
+        "SEED-G",
+        "BABE",
+        "FRACTALS",
+        "PRISM",
+        "origins-of-organization",
+        "AMPERES"
+      ],
+      "depends_on": [
+        "G00.01"
+      ],
+      "status": "planned",
+      "external_authorization_required": false,
+      "action": "Inventory relevant repositories by artifact, not name: exact commits, source paths, claim/evidence status, license, interfaces, run command, missing data and costs. Start with slice dependencies; add others on demand. Record read level; distinguish archived, candidate, unavailable and usable.",
+      "acceptance": "Each first-slice requirement has existing artifact, external reference or typed gap. No untested code is listed as verified. GERG reference-only; private content excluded without explicit permission.",
+      "outputs": [
+        "registry/sources.lock.json",
+        "registry/capabilities.json",
+        "research/inventory.md"
+      ],
+      "stop_rule": "Stop at reviewed disposition or explicit blocker; do not extend scope, change thresholds or mutate upstream without separate authorization."
+    },
+    {
+      "id": "G00.04",
+      "phase": "G00",
+      "title": "Canonical graph and task ledger",
+      "scope": "core",
+      "owner": "HARMONY",
+      "advisers": [
+        "clickbytes",
+        "LINKZ"
+      ],
+      "depends_on": [
+        "G00.02"
+      ],
+      "status": "planned",
+      "external_authorization_required": false,
+      "action": "Adopt or map this DAG into existing lab graph with stable IDs, task owner, dependencies and independent gates. Define status events, lease, retry budget and immutable baseline denominator. Do not duplicate lab-wide claims.",
+      "acceptance": "Validator rejects cycles, missing prerequisites, fake accepted task without review reference, duplicate IDs and stale leases; cold-start ready queue works offline.",
+      "outputs": [
+        "research/graph-plan.json",
+        "research/task-events.jsonl",
+        "tools/graph_plan.py"
+      ],
+      "stop_rule": "Stop at reviewed disposition or explicit blocker; do not extend scope, change thresholds or mutate upstream without separate authorization."
+    },
+    {
+      "id": "G01.01",
+      "phase": "G01",
+      "title": "Repair analytical exchange numerical domain",
+      "scope": "core",
+      "owner": "HARMONY",
+      "advisers": [],
+      "depends_on": [
+        "G00.01"
+      ],
+      "status": "planned",
+      "external_authorization_required": false,
+      "action": "Fix or explicitly reject extreme valid finite inputs causing output overflow or underflow; document supported domain and error. Retain pure API and exact baseline case; use a high-precision independent oracle for extremes.",
+      "acceptance": "Audit cases f64::MAX stationary, tiny rate ratio and tiny rate-time product reproduced and either correct within frozen bounds or explicit unsupported range. Test semigroup, zero rates/time, equilibrium, nonnegative finite outputs and mass conservation.",
+      "outputs": [
+        "src/exchange.rs",
+        "tests/exchange_extremes.rs",
+        "research/protocols/exchange.md"
+      ],
+      "stop_rule": "Stop at reviewed disposition or explicit blocker; do not extend scope, change thresholds or mutate upstream without separate authorization."
+    },
+    {
+      "id": "G01.02",
+      "phase": "G01",
+      "title": "Strict scenario and run contracts",
+      "scope": "core",
+      "owner": "HARMONY",
+      "advisers": [
+        "MATTER"
+      ],
+      "depends_on": [
+        "G01.01",
+        "G00.02"
+      ],
+      "status": "planned",
+      "external_authorization_required": false,
+      "action": "Extend draft scenario schema minimally; define duplicate-key policy, typed units, finite numeric domain, parameter context, input provenance, result and error formats. Specify semantic validation beyond JSON Schema.",
+      "acceptance": "Valid pair and thermal examples accepted; missing, duplicate, nonfinite, incompatible unit and out-of-range values rejected. Contract migration preserves old fixtures; output format version explicit.",
+      "outputs": [
+        "docs/spec/",
+        "docs/MODEL_CONTRACT.md",
+        "tests/fixtures/"
+      ],
+      "stop_rule": "Stop at reviewed disposition or explicit blocker; do not extend scope, change thresholds or mutate upstream without separate authorization."
+    },
+    {
+      "id": "G01.03",
+      "phase": "G01",
+      "title": "Offline CLI and atomic replay",
+      "scope": "core",
+      "owner": "HARMONY",
+      "advisers": [],
+      "depends_on": [
+        "G01.02"
+      ],
+      "status": "planned",
+      "external_authorization_required": false,
+      "action": "Implement validate, run and verify using shared Rust library; atomically finalize run directory, snapshot exact bytes, hash input/output and build, record statuses and diagnostics. Do not overwrite existing output.",
+      "acceptance": "Run example from outside checkout; independent solution agrees under frozen tolerance; interrupted/truncated/tampered run fails verify; invalid inputs produce distinct error and no successful manifest.",
+      "outputs": [
+        "src/bin/harmony.rs",
+        "src/runner/",
+        "tests/cli.rs"
+      ],
+      "stop_rule": "Stop at reviewed disposition or explicit blocker; do not extend scope, change thresholds or mutate upstream without separate authorization."
+    },
+    {
+      "id": "G01.04",
+      "phase": "G01",
+      "title": "Two interpretations and honest scope gate",
+      "scope": "core",
+      "owner": "HARMONY",
+      "advisers": [
+        "AMPERES",
+        "origins-of-organization"
+      ],
+      "depends_on": [
+        "G01.03"
+      ],
+      "status": "planned",
+      "external_authorization_required": false,
+      "action": "Use closed exchange and two-body heat transfer with preserved heat capacities, conductance and temperature reference. Run from two consuming directories with pinned local inputs.",
+      "acceptance": "Analytical references for amount and temperature agree; balance residual reported; explicitly one mathematical family, not evidence for H1 cross-family generality.",
+      "outputs": [
+        "examples/exchange/",
+        "examples/thermal/",
+        "research/runs/manifest-index.json"
+      ],
+      "stop_rule": "Stop at reviewed disposition or explicit blocker; do not extend scope, change thresholds or mutate upstream without separate authorization."
+    },
+    {
+      "id": "G02.01",
+      "phase": "G02",
+      "title": "Executable knowledge contract",
+      "scope": "core",
+      "owner": "HARMONY",
+      "advisers": [
+        "MATTER",
+        "SEED-G"
+      ],
+      "depends_on": [
+        "G00.02",
+        "G00.03",
+        "G01.02"
+      ],
+      "status": "planned",
+      "external_authorization_required": false,
+      "action": "Specify artifact types, stable qualified ID, version, units/frame/context, inputs/outputs, provenance, validity predicates, error, evidence levels, assumptions and executable entry point. Separate measured, fitted, derived, assumed, unknown, absent and inapplicable. Define supersession and invalidation.",
+      "acceptance": "Schema and semantic checker reject hidden required input, incompatible dimensions, unknown-as-zero, evidence promotion and ambiguous identities. Positive and negative fixtures use same rules.",
+      "outputs": [
+        "docs/KNOWLEDGE_CONTRACT.md",
+        "schemas/knowledge/",
+        "tests/knowledge/"
+      ],
+      "stop_rule": "Stop at reviewed disposition or explicit blocker; do not extend scope, change thresholds or mutate upstream without separate authorization."
+    },
+    {
+      "id": "G02.02",
+      "phase": "G02",
+      "title": "Reference source and constant registry",
+      "scope": "core",
+      "owner": "HARMONY",
+      "advisers": [
+        "SEED",
+        "SEED-G"
+      ],
+      "depends_on": [
+        "G02.01"
+      ],
+      "status": "planned",
+      "external_authorization_required": false,
+      "action": "Select authoritative sources for first quantities (SI definitions, CODATA edition, measured data); store units, uncertainty/covariance and citations, distinguish exact definitions from measured quantities. Derive only with audited transformations; keep source precision.",
+      "acceptance": "Constant lookup is versioned and offline; exact vs measured clear; reference revision conflict cannot silently override; no circular derivation or double count of shared calibration.",
+      "outputs": [
+        "knowledge/constants/",
+        "registry/source-index.json",
+        "tests/constants/"
+      ],
+      "stop_rule": "Stop at reviewed disposition or explicit blocker; do not extend scope, change thresholds or mutate upstream without separate authorization."
+    },
+    {
+      "id": "G02.03",
+      "phase": "G02",
+      "title": "Decoder SDK minimal ABI",
+      "scope": "core",
+      "owner": "HARMONY",
+      "advisers": [
+        "SEED-G",
+        "MATTER"
+      ],
+      "depends_on": [
+        "G02.01",
+        "G01.03"
+      ],
+      "status": "planned",
+      "external_authorization_required": false,
+      "action": "Implement typed pure decoder interface with declared inputs/outputs, provenance, domain check, typed errors, scalar/vector and uncertainty hooks. Use trusted built-ins initially; no arbitrary code execution or new DSL. Record rule and dependency cost.",
+      "acceptance": "Two decoders execute via same interface; missing parameter and domain violation are explicit; no filesystem/network/hidden state read in pure decoders; tests cover dimension conversion and numerical limits.",
+      "outputs": [
+        "sdk/decoder/",
+        "crates/harmony-knowledge/",
+        "tests/decoders/"
+      ],
+      "stop_rule": "Stop at reviewed disposition or explicit blocker; do not extend scope, change thresholds or mutate upstream without separate authorization."
+    },
+    {
+      "id": "G02.04",
+      "phase": "G02",
+      "title": "First reference decoders",
+      "scope": "core",
+      "owner": "HARMONY",
+      "advisers": [
+        "SEED-G",
+        "BABE"
+      ],
+      "depends_on": [
+        "G02.02",
+        "G02.03"
+      ],
+      "status": "planned",
+      "external_authorization_required": false,
+      "action": "Implement reduced mass, nonrelativistic isolated hydrogen level, diffusion timescale with stated geometry convention, thermal capacity mapping and conversion between eV and J. Keep static mapping distinct from time evolution.",
+      "acceptance": "Independent formula tests and invalid domains; hydrogen comparison to reference with scoped model discrepancy, not false exact physical claim; shared constants not hardcoded in each model.",
+      "outputs": [
+        "knowledge/decoders/reference/",
+        "research/protocols/decoder-reference.md"
+      ],
+      "stop_rule": "Stop at reviewed disposition or explicit blocker; do not extend scope, change thresholds or mutate upstream without separate authorization."
+    },
+    {
+      "id": "G02.05",
+      "phase": "G02",
+      "title": "Registry and dependency resolver",
+      "scope": "core",
+      "owner": "HARMONY",
+      "advisers": [
+        "SEED-G",
+        "MATTER"
+      ],
+      "depends_on": [
+        "G02.03",
+        "G02.02"
+      ],
+      "status": "planned",
+      "external_authorization_required": false,
+      "action": "Register immutable model versions, artifact digests, prerequisites, source lineage, alternatives, constraints and capability tags. Resolve AND prerequisites and OR alternatives explicitly; record candidate rejection; reject unresolved references and derivation cycles.",
+      "acceptance": "Pinned offline resolution deterministic; stale or contradictory inputs produce explicit report; derived values show complete lineage; candidate hypotheses disabled in reference profile.",
+      "outputs": [
+        "crates/harmony-registry/",
+        "registry/models.lock.json",
+        "tests/resolver/"
+      ],
+      "stop_rule": "Stop at reviewed disposition or explicit blocker; do not extend scope, change thresholds or mutate upstream without separate authorization."
+    },
+    {
+      "id": "G02.06",
+      "phase": "G02",
+      "title": "SEED-G graph interchange",
+      "scope": "core",
+      "owner": "HARMONY",
+      "advisers": [
+        "SEED-G"
+      ],
+      "depends_on": [
+        "G02.04",
+        "G02.05"
+      ],
+      "status": "planned",
+      "external_authorization_required": false,
+      "action": "Build adapter to the existing typed graph schema; map law, quantity, condition, observation and relation types without claiming all are executable. Preserve joint premises and context; audit declared versus actual decoder inputs.",
+      "acceptance": "Round-trip selected diffusion/oscillator fixture with semantic mapping and loss report; analogy/correlation/hypothesis cannot execute as a derivation; incompatible context and unresolved premises rejected.",
+      "outputs": [
+        "adapters/seed_g/",
+        "tests/seed_g/",
+        "research/interop/seed-g.md"
+      ],
+      "stop_rule": "Stop at reviewed disposition or explicit blocker; do not extend scope, change thresholds or mutate upstream without separate authorization."
+    },
+    {
+      "id": "G02.07",
+      "phase": "G02",
+      "title": "MATTER context and provenance interchange",
+      "scope": "core",
+      "owner": "HARMONY",
+      "advisers": [
+        "MATTER"
+      ],
+      "depends_on": [
+        "G02.05"
+      ],
+      "status": "planned",
+      "external_authorization_required": false,
+      "action": "Map selected REL-CTX records to knowledge context and lineage; retain unknown/absent/inapplicable/contradictory distinctions and shared-source lineage. Keep numerical solver work outside MATTER ledger visible.",
+      "acceptance": "Round-trip two contexts with same numeric value but different physical meaning; detect shared lineage and unit mismatch; compare native and adapter semantics; report unsupported fields.",
+      "outputs": [
+        "adapters/matter/",
+        "tests/matter/",
+        "research/interop/matter.md"
+      ],
+      "stop_rule": "Stop at reviewed disposition or explicit blocker; do not extend scope, change thresholds or mutate upstream without separate authorization."
+    },
+    {
+      "id": "G03.01",
+      "phase": "G03",
+      "title": "First model composition contract",
+      "scope": "core",
+      "owner": "HARMONY",
+      "advisers": [
+        "FRACTALS",
+        "BABE"
+      ],
+      "depends_on": [
+        "G02.03",
+        "G02.05",
+        "G01.04"
+      ],
+      "status": "planned",
+      "external_authorization_required": false,
+      "action": "Implement state/port/interaction/evolution/observation/invariant interfaces; declare ownership of every flux, state, event, field and reservoir. Assemble a typed intermediate plan from registered built-ins with units and applicability checks.",
+      "acceptance": "Two independent kernels compose; single transfer applied once with opposite signs; mismatch in units, frames, time or ownership fails before running; no automatic law invention.",
+      "outputs": [
+        "crates/harmony-core/",
+        "crates/harmony-composer/",
+        "docs/COMPOSITION.md"
+      ],
+      "stop_rule": "Stop at reviewed disposition or explicit blocker; do not extend scope, change thresholds or mutate upstream without separate authorization."
+    },
+    {
+      "id": "G03.02",
+      "phase": "G03",
+      "title": "Conservative continuous network",
+      "scope": "core",
+      "owner": "HARMONY",
+      "advisers": [
+        "BABE"
+      ],
+      "depends_on": [
+        "G03.01"
+      ],
+      "status": "planned",
+      "external_authorization_required": false,
+      "action": "Implement signed stoichiometric/transfer matrix, three compartments, external inflow and time-varying input. Begin with reference integration and compare existing ODE library before adopting new solver.",
+      "acceptance": "Analytical pair limit and independent 3-node trajectory agree under frozen criteria; integrated boundary flux closes; manufactured sign error fails; step refinement demonstrated.",
+      "outputs": [
+        "knowledge/models/networks/",
+        "crates/harmony-solvers/",
+        "tests/network/"
+      ],
+      "stop_rule": "Stop at reviewed disposition or explicit blocker; do not extend scope, change thresholds or mutate upstream without separate authorization."
+    },
+    {
+      "id": "G03.03",
+      "phase": "G03",
+      "title": "Event scheduler and integer state",
+      "scope": "core",
+      "owner": "HARMONY",
+      "advisers": [],
+      "depends_on": [
+        "G03.01"
+      ],
+      "status": "planned",
+      "external_authorization_required": false,
+      "action": "Implement deterministic event ordering, scheduled forcing, state transition and event log; capacity-one queue as independent discrete family. Separate simulation time, observer sampling, viewer playback.",
+      "acceptance": "Both queue orderings produce known different final states; same event ordering replays; scheduled rate change agrees with two analytic intervals; no missed cutoff between samples.",
+      "outputs": [
+        "crates/harmony-runtime/",
+        "tests/events/",
+        "knowledge/models/queue/"
+      ],
+      "stop_rule": "Stop at reviewed disposition or explicit blocker; do not extend scope, change thresholds or mutate upstream without separate authorization."
+    },
+    {
+      "id": "G03.04",
+      "phase": "G03",
+      "title": "Oscillation and electrical algebraic model",
+      "scope": "core",
+      "owner": "HARMONY",
+      "advisers": [
+        "AMPERES",
+        "SEED-G"
+      ],
+      "depends_on": [
+        "G03.02",
+        "G03.03"
+      ],
+      "status": "planned",
+      "external_authorization_required": false,
+      "action": "Add harmonic oscillator with phase/energy checks and two-resistor circuit with current, voltage and power balance. Distinguish ODE and algebraic constraint, solve initialization and validate state.",
+      "acceptance": "Analytical independent oscillator and circuit baselines; energy drift and phase errors quantified under refinement; sign error caught; no hidden external simulator claimed as native.",
+      "outputs": [
+        "knowledge/models/mechanics/",
+        "knowledge/models/electrical/",
+        "tests/families/"
+      ],
+      "stop_rule": "Stop at reviewed disposition or explicit blocker; do not extend scope, change thresholds or mutate upstream without separate authorization."
+    },
+    {
+      "id": "G03.05",
+      "phase": "G03",
+      "title": "Resource budget and execution plan",
+      "scope": "core",
+      "owner": "HARMONY",
+      "advisers": [
+        "NOVA-X",
+        "MOSAIC"
+      ],
+      "depends_on": [
+        "G03.02",
+        "G03.03"
+      ],
+      "status": "planned",
+      "external_authorization_required": false,
+      "action": "Preflight state sizes, interactions, memory and output; enforce explicit step/evaluation/time/byte limits; stream artifacts; capture actual costs and last valid state. Stop safe on exceeded budget.",
+      "acceptance": "Limits tested before and mid-run; partial output never verified as complete; cost accounting covers adapters, conversion, selection and failed attempts; same observable benchmark defined.",
+      "outputs": [
+        "crates/harmony-runtime/budget/",
+        "tests/budgets/",
+        "research/benchmarks/"
+      ],
+      "stop_rule": "Stop at reviewed disposition or explicit blocker; do not extend scope, change thresholds or mutate upstream without separate authorization."
+    },
+    {
+      "id": "G03.06",
+      "phase": "G03",
+      "title": "H1 independent family pilot",
+      "scope": "core",
+      "owner": "HARMONY",
+      "advisers": [
+        "SEED-G",
+        "MATTER"
+      ],
+      "depends_on": [
+        "G03.04",
+        "G03.05",
+        "G02.06",
+        "G02.07"
+      ],
+      "status": "planned",
+      "external_authorization_required": false,
+      "action": "Freeze core vocabulary and model-family corpus before evaluation; use exchange/transport, oscillator, circuit and queue; compare against independent implementations and simpler per-family scripts. Log adapter work.",
+      "acceptance": "Report all assigned cases including unsupported; H1 only supported within frozen scope if declared families pass without hidden bespoke simulator; tie/fail accepted as disposition.",
+      "outputs": [
+        "research/experiments/R-H1/",
+        "research/results/H1.md"
+      ],
+      "stop_rule": "Stop at reviewed disposition or explicit blocker; do not extend scope, change thresholds or mutate upstream without separate authorization."
+    },
+    {
+      "id": "G04.01",
+      "phase": "G04",
+      "title": "Gap registry and typed diagnosis",
+      "scope": "core",
+      "owner": "HARMONY",
+      "advisers": [
+        "PRISM",
+        "LINKZ"
+      ],
+      "depends_on": [
+        "G01.03",
+        "G00.04",
+        "G02.01"
+      ],
+      "status": "planned",
+      "external_authorization_required": false,
+      "action": "Extend existing research interface, preserving qualified IDs and lifecycle; implement open, triage, propose, verify, review and reopen as append-only events. Distinguish local defect, missing implementation, inputs, data, law, scale, inference and budget.",
+      "acceptance": "Existing GAP-0001 fixture passes; malformed transition, fake evidence, private path export and unauthorized route fail; candidate cannot independently approve own closure.",
+      "outputs": [
+        "crates/harmony-research/",
+        "schemas/gap/",
+        "research/gaps/"
+      ],
+      "stop_rule": "Stop at reviewed disposition or explicit blocker; do not extend scope, change thresholds or mutate upstream without separate authorization."
+    },
+    {
+      "id": "G04.02",
+      "phase": "G04",
+      "title": "Manual cross-repository task packets",
+      "scope": "core",
+      "owner": "HARMONY",
+      "advisers": [
+        "LINKZ",
+        "research-boilerplate"
+      ],
+      "depends_on": [
+        "G04.01",
+        "G00.03"
+      ],
+      "status": "planned",
+      "external_authorization_required": false,
+      "action": "Create local export/import manifest referencing exact source commit, question, minimal reproducible case, acceptance metric, permissions and requested artifact. Route by capabilities not names. Prefer read-only investigation; use local fixtures if no authorization.",
+      "acceptance": "A handoff to an eligible repo can be reviewed offline; unmatched and denied cases stay local; duplicate question linked; exported packet sends nothing automatically; recipient cannot silently change origin criterion.",
+      "outputs": [
+        "research/handoffs/",
+        "docs/EXCHANGE.md",
+        "tools/packet.py"
+      ],
+      "stop_rule": "Stop at reviewed disposition or explicit blocker; do not extend scope, change thresholds or mutate upstream without separate authorization."
+    },
+    {
+      "id": "G04.03",
+      "phase": "G04",
+      "title": "Observation and error decomposition",
+      "scope": "core",
+      "owner": "HARMONY",
+      "advisers": [
+        "PRISM",
+        "ASAP",
+        "TRUTH"
+      ],
+      "depends_on": [
+        "G03.02",
+        "G02.05",
+        "G04.01"
+      ],
+      "status": "planned",
+      "external_authorization_required": false,
+      "action": "Implement observation operator and separate hidden truth from allowed observations; numerical, parameter, model-form, boundary and measurement uncertainty categories; include correlated inputs and identifiability diagnostics.",
+      "acceptance": "Two hidden states with same measurement distinguished only when a permitted observable changes; aggregation-order control; uncertainty labels not blindly summed; no hidden truth leakage.",
+      "outputs": [
+        "crates/harmony-observe/",
+        "tests/observability/",
+        "research/uncertainty.md"
+      ],
+      "stop_rule": "Stop at reviewed disposition or explicit blocker; do not extend scope, change thresholds or mutate upstream without separate authorization."
+    },
+    {
+      "id": "G04.04",
+      "phase": "G04",
+      "title": "First real ecosystem iteration: equal/unequal rates",
+      "scope": "core",
+      "owner": "HARMONY",
+      "advisers": [
+        "FRACTALS",
+        "PRISM",
+        "MATTER",
+        "SEED-G"
+      ],
+      "depends_on": [
+        "G04.02",
+        "G04.03",
+        "G03.06"
+      ],
+      "status": "planned",
+      "external_authorization_required": false,
+      "action": "Replay existing two-cell counterexample: same pooled 1 mol, rates 1 and 3 s^-1, output A(1 s). Route representation and identifiability gaps; use existing pinned docs/code first; external changes only if separately approved. Close via interval or measured split, not invention.",
+      "acceptance": "Exact endpoints e^-1 and e^-3, worst-case point error >= half difference; equal-rate positive control; rerun original immutable case and report reviewer disposition, external handoff status and affected models.",
+      "outputs": [
+        "research/ecosystem/EI-0001/",
+        "knowledge/scale/reduction-pair/",
+        "research/replay-index.json"
+      ],
+      "stop_rule": "Stop at reviewed disposition or explicit blocker; do not extend scope, change thresholds or mutate upstream without separate authorization."
+    },
+    {
+      "id": "G04.05",
+      "phase": "G04",
+      "title": "Impact and invalidation engine",
+      "scope": "core",
+      "owner": "HARMONY",
+      "advisers": [
+        "LINKZ",
+        "MATTER"
+      ],
+      "depends_on": [
+        "G04.04",
+        "G02.05"
+      ],
+      "status": "planned",
+      "external_authorization_required": false,
+      "action": "Maintain consumers of each artifact version; detect retractions, changed context or calibration; invalidate only affected claims/runs and create new replay tasks. Keep old evidence and independent support.",
+      "acceptance": "Mock withdrawal opens dependent tasks, leaves unrelated controls unchanged, rejects unreviewed pin update; provenance traces to exact source and reason.",
+      "outputs": [
+        "crates/harmony-research/impact/",
+        "tests/invalidation/",
+        "registry/consumers.json"
+      ],
+      "stop_rule": "Stop at reviewed disposition or explicit blocker; do not extend scope, change thresholds or mutate upstream without separate authorization."
+    },
+    {
+      "id": "G05.01",
+      "phase": "G05",
+      "title": "Multiscale bridge SDK",
+      "scope": "core",
+      "owner": "HARMONY",
+      "advisers": [
+        "FRACTALS",
+        "MATTER"
+      ],
+      "depends_on": [
+        "G03.06",
+        "G04.04"
+      ],
+      "status": "planned",
+      "external_authorization_required": false,
+      "action": "Implement restriction, conditional prolongation, closure and error contracts; separate spatial, temporal, energy, observation and model granularity. Represent reconstruction as ensemble, not recovered truth.",
+      "acceptance": "Restriction preserves additive stocks and scoped invariants; round trip preserves only declared outputs; unequal-rate counterexample fails inappropriate closure; unsupported reconstruction explicit.",
+      "outputs": [
+        "sdk/scale_bridge/",
+        "knowledge/scale/",
+        "tests/scale/"
+      ],
+      "stop_rule": "Stop at reviewed disposition or explicit blocker; do not extend scope, change thresholds or mutate upstream without separate authorization."
+    },
+    {
+      "id": "G05.02",
+      "phase": "G05",
+      "title": "Coupled clocks and conservative interfaces",
+      "scope": "core",
+      "owner": "HARMONY",
+      "advisers": [
+        "FRACTALS",
+        "BABE"
+      ],
+      "depends_on": [
+        "G05.01",
+        "G03.05"
+      ],
+      "status": "planned",
+      "external_authorization_required": false,
+      "action": "Implement local timesteps, exchange intervals, accumulated flux, boundary ownership and event synchronization; distinguish explicit/implicit coupling and avoid double counting. Require interface convergence.",
+      "acceptance": "Two-domain transport agrees under step and coupling refinement; intentionally mismatched flux fails; exact rollback/replay or declared stochastic equivalence; report instability and stiffness.",
+      "outputs": [
+        "crates/harmony-coupling/",
+        "tests/coupling/"
+      ],
+      "stop_rule": "Stop at reviewed disposition or explicit blocker; do not extend scope, change thresholds or mutate upstream without separate authorization."
+    },
+    {
+      "id": "G05.03",
+      "phase": "G05",
+      "title": "Adaptive model selection",
+      "scope": "core",
+      "owner": "HARMONY",
+      "advisers": [
+        "FRACTALS",
+        "NOVA-X",
+        "PRISM"
+      ],
+      "depends_on": [
+        "G05.02",
+        "G04.03"
+      ],
+      "status": "planned",
+      "external_authorization_required": false,
+      "action": "Choose least-cost tested valid representation for fixed observable/tolerance/budget; reject if required state unknown. Compare fixed strongest eligible baseline and exhaustive small search; log full selection and verification cost.",
+      "acceptance": "H2/H3 protocols frozen; equal-rate reduction succeeds, unequal fails or bounds; no-feasible-model distinguished from proof of impossibility; report ties and selection overhead.",
+      "outputs": [
+        "crates/harmony-composer/selection/",
+        "research/experiments/R-H2-H3/"
+      ],
+      "stop_rule": "Stop at reviewed disposition or explicit blocker; do not extend scope, change thresholds or mutate upstream without separate authorization."
+    },
+    {
+      "id": "G05.04",
+      "phase": "G05",
+      "title": "Independent external solver adapters",
+      "scope": "core",
+      "owner": "HARMONY",
+      "advisers": [
+        "FRACTALS",
+        "origins-of-organization"
+      ],
+      "depends_on": [
+        "G03.05",
+        "G05.02"
+      ],
+      "status": "planned",
+      "external_authorization_required": false,
+      "action": "Define local process/file interface, explicit version pin, license, units, safe allowlist, timeouts and artifact hashing. Evaluate suitable existing ODE, PDE or MD reference on a small case before new native solver. No automatic download of executables.",
+      "acceptance": "Independent reference comparison passes or inconclusive with cause; adapter replay and timeout tested; unsupported capability not marketed as native execution.",
+      "outputs": [
+        "adapters/external/",
+        "docs/EXTERNAL_SOLVERS.md",
+        "tests/external/"
+      ],
+      "stop_rule": "Stop at reviewed disposition or explicit blocker; do not extend scope, change thresholds or mutate upstream without separate authorization."
+    },
+    {
+      "id": "G06.01",
+      "phase": "G06",
+      "title": "Reference physical chemistry kernel set",
+      "scope": "core",
+      "owner": "HARMONY",
+      "advisers": [
+        "AMPERES",
+        "origins-of-organization",
+        "SEED-G"
+      ],
+      "depends_on": [
+        "G05.02",
+        "G02.04",
+        "G04.03"
+      ],
+      "status": "planned",
+      "external_authorization_required": false,
+      "action": "Implement mass-action kinetics, reaction stoichiometry, conservation, thermodynamic state and simple energy/chemical potential conventions. Scope ideal dilute/isothermal first; preserve reaction energetics and detailed-balance conditions where applicable.",
+      "acceptance": "Analytic kinetics, equilibrium and mass/charge balance independently checked; wrong stoichiometry, thermodynamic incompatibility and out-of-domain concentrations rejected; no claim all reactions emerge.",
+      "outputs": [
+        "knowledge/models/chemistry/",
+        "knowledge/thermo/",
+        "tests/chemistry/"
+      ],
+      "stop_rule": "Stop at reviewed disposition or explicit blocker; do not extend scope, change thresholds or mutate upstream without separate authorization."
+    },
+    {
+      "id": "G06.02",
+      "phase": "G06",
+      "title": "Diffusion and reaction-diffusion",
+      "scope": "core",
+      "owner": "HARMONY",
+      "advisers": [
+        "origins-of-organization",
+        "FRACTALS"
+      ],
+      "depends_on": [
+        "G06.01",
+        "G05.04"
+      ],
+      "status": "planned",
+      "external_authorization_required": false,
+      "action": "Use one-dimensional finite-volume diffusion with explicit boundary flux and reaction coupling; compare analytical diffusion and independent FiPy or other reviewed reference. Then evaluate 2D only if needed.",
+      "acceptance": "Manufactured solution and analytic diffusion convergence; positivity, mass conservation, boundary terms and reaction stiffness tested; compare fixed/fine/coarse output under matching tolerance.",
+      "outputs": [
+        "knowledge/models/transport/",
+        "tests/reaction_diffusion/",
+        "research/benchmarks/diffusion/"
+      ],
+      "stop_rule": "Stop at reviewed disposition or explicit blocker; do not extend scope, change thresholds or mutate upstream without separate authorization."
+    },
+    {
+      "id": "G06.03",
+      "phase": "G06",
+      "title": "Electrochemical transport and thermodynamic coupling",
+      "scope": "core",
+      "owner": "HARMONY",
+      "advisers": [
+        "AMPERES",
+        "origins-of-organization",
+        "MATTER"
+      ],
+      "depends_on": [
+        "G06.02"
+      ],
+      "status": "planned",
+      "external_authorization_required": false,
+      "action": "Implement bounded dilute ion transport and electrochemical potential; choose electroneutral or Poisson-coupled regime explicitly. Add charge, species and electrical work accounting; handle temperature and activity assumptions.",
+      "acceptance": "Reference Nernst equilibrium and manufactured ion-flux problem; zero net flux at declared equilibrium; charge and energy checks at ports; reject incompatible closure and missing boundary data.",
+      "outputs": [
+        "knowledge/models/electrochemistry/",
+        "tests/ion_transport/"
+      ],
+      "stop_rule": "Stop at reviewed disposition or explicit blocker; do not extend scope, change thresholds or mutate upstream without separate authorization."
+    },
+    {
+      "id": "G06.04",
+      "phase": "G06",
+      "title": "Molecular adapter and scale closure pilot",
+      "scope": "core",
+      "owner": "HARMONY",
+      "advisers": [
+        "FRACTALS",
+        "origins-of-organization",
+        "AMPERES"
+      ],
+      "depends_on": [
+        "G06.02",
+        "G05.04"
+      ],
+      "status": "planned",
+      "external_authorization_required": false,
+      "action": "Select a simple nonreactive MD benchmark with vetted potential; use existing solver rather than write full MD. Transfer a diffusion or transport coefficient with uncertainty and temperature/composition domain; quantify equilibration and sampling.",
+      "acceptance": "Independent energy/temperature/distribution or transport reference; multiple seeds/time windows and finite-size sensitivity; held-out continuum prediction compares with and without closure; report force-field assumptions and cost.",
+      "outputs": [
+        "adapters/md/",
+        "knowledge/closures/",
+        "research/experiments/R-MD/"
+      ],
+      "stop_rule": "Stop at reviewed disposition or explicit blocker; do not extend scope, change thresholds or mutate upstream without separate authorization."
+    },
+    {
+      "id": "G06.05",
+      "phase": "G06",
+      "title": "Shared transport package cross-domain gate",
+      "scope": "core",
+      "owner": "HARMONY",
+      "advisers": [
+        "AMPERES",
+        "origins-of-organization",
+        "PRISM"
+      ],
+      "depends_on": [
+        "G06.03",
+        "G06.04",
+        "G05.03"
+      ],
+      "status": "planned",
+      "external_authorization_required": false,
+      "action": "Freeze one common interaction package, separate geometry and physical parameters for electrolyte slab and nonliving semipermeable compartment. Use same kernel/API and independently defined references, including out-of-domain case.",
+      "acceptance": "Both cases replay with declared parameter sources and independent comparison; no copy-paste kernel or hidden bespoke execution; shared semantics and limitations reported; failed transfer is valuable.",
+      "outputs": [
+        "research/ecosystem/EI-0002/",
+        "knowledge/packages/transport/"
+      ],
+      "stop_rule": "Stop at reviewed disposition or explicit blocker; do not extend scope, change thresholds or mutate upstream without separate authorization."
+    },
+    {
+      "id": "G07.01",
+      "phase": "G07",
+      "title": "AMPERES forward reference cell",
+      "scope": "extension",
+      "owner": "HARMONY",
+      "advisers": [
+        "AMPERES"
+      ],
+      "depends_on": [
+        "G06.05"
+      ],
+      "status": "planned",
+      "external_authorization_required": false,
+      "action": "Build or adapt a simple published reference cell model, explicit electrodes, electrolyte, external load, losses and thermal boundary; choose external reference solver if suitable. No extrapolation of quinone data to device performance.",
+      "acceptance": "Compare voltage/current/usable energy and temperature where available; Wh computed via integral VI dt; mass, charge, power and capacity limits checked; measured data missing yields blocked empirical gate.",
+      "outputs": [
+        "applications/amperes/reference/",
+        "research/experiments/R-CELL/"
+      ],
+      "stop_rule": "Stop at reviewed disposition or explicit blocker; do not extend scope, change thresholds or mutate upstream without separate authorization."
+    },
+    {
+      "id": "G07.02",
+      "phase": "G07",
+      "title": "Battery inverse design under constraints",
+      "scope": "extension",
+      "owner": "HARMONY",
+      "advisers": [
+        "AMPERES",
+        "PRISM",
+        "MOSAIC"
+      ],
+      "depends_on": [
+        "G07.01",
+        "G05.03"
+      ],
+      "status": "planned",
+      "external_authorization_required": false,
+      "action": "Define fixed envelope and objective recoverable Wh/L, Wh/kg, power, cycle life, material cost and safety/manufacturability constraints. Use bounded search with uncertainty and Pareto frontier, no invented material properties.",
+      "acceptance": "Compare baseline device and search on held-out candidates with equal information; distinguish feasibility from theoretical energy; unsupported chemistry excluded; output rankings are computational candidates not validated devices.",
+      "outputs": [
+        "applications/amperes/design/",
+        "research/experiments/R-CELL-SEARCH/"
+      ],
+      "stop_rule": "Stop at reviewed disposition or explicit blocker; do not extend scope, change thresholds or mutate upstream without separate authorization."
+    },
+    {
+      "id": "G07.03",
+      "phase": "G07",
+      "title": "Battery evidence and feedback loop",
+      "scope": "extension",
+      "owner": "HARMONY",
+      "advisers": [
+        "AMPERES",
+        "PRISM"
+      ],
+      "depends_on": [
+        "G07.02",
+        "G04.05"
+      ],
+      "status": "planned",
+      "external_authorization_required": false,
+      "action": "Review high-impact uncertainty or missing measured property; propose bounded external research request and independent replay; quarantine unverified candidate.",
+      "acceptance": "Record at least one typed gap and disposition; if measurement missing, propose discriminating data requirement, not simulated proof; replay controls on any accepted artifact update.",
+      "outputs": [
+        "research/ecosystem/EI-AMPERES/",
+        "research/results/battery.md"
+      ],
+      "stop_rule": "Stop at reviewed disposition or explicit blocker; do not extend scope, change thresholds or mutate upstream without separate authorization."
+    },
+    {
+      "id": "G08.01",
+      "phase": "G08",
+      "title": "Nonliving compartment and history model",
+      "scope": "extension",
+      "owner": "HARMONY",
+      "advisers": [
+        "origins-of-organization",
+        "lifeform-wannabies"
+      ],
+      "depends_on": [
+        "G06.05",
+        "G04.03"
+      ],
+      "status": "planned",
+      "external_authorization_required": false,
+      "action": "Reuse existing pulse/wash and depth counterexamples, track transport, material history and boundary exchange in a nonliving compartment; preserve source and observation schedule. No new biological claim.",
+      "acceptance": "Reproduce a pinned baseline or explain discrepancy; compare 2D/3D or pooled vs spatial model on identical observation; detect passive carry-over; reference-only and calibration status explicit.",
+      "outputs": [
+        "applications/organization/compartment/",
+        "research/experiments/R-COMPARTMENT/"
+      ],
+      "stop_rule": "Stop at reviewed disposition or explicit blocker; do not extend scope, change thresholds or mutate upstream without separate authorization."
+    },
+    {
+      "id": "G08.02",
+      "phase": "G08",
+      "title": "Organization metrics and null models",
+      "scope": "extension",
+      "owner": "HARMONY",
+      "advisers": [
+        "FORMULA-OF-LIFE",
+        "fate-of-carbon",
+        "half-life-3",
+        "recurrent-abiogenesis"
+      ],
+      "depends_on": [
+        "G08.01"
+      ],
+      "status": "planned",
+      "external_authorization_required": false,
+      "action": "Define non-tautological observables for persistence, lineage, throughput, turnover, fidelity and provenance; use inert and passive carry-over controls. Keep the FORMULA-OF-LIFE threshold as a separately tagged effective hypothesis, not a foundational rule.",
+      "acceptance": "Analytical birth-death control and finite-population extinction distinguished from mean growth; observations and hidden states separate; no claim life from pattern or isotope alone.",
+      "outputs": [
+        "knowledge/observables/organization/",
+        "research/protocols/organization.md"
+      ],
+      "stop_rule": "Stop at reviewed disposition or explicit blocker; do not extend scope, change thresholds or mutate upstream without separate authorization."
+    },
+    {
+      "id": "G08.03",
+      "phase": "G08",
+      "title": "Emergent organization study (abstract, bounded)",
+      "scope": "extension",
+      "owner": "HARMONY",
+      "advisers": [
+        "origins-of-organization",
+        "FORMULA-OF-LIFE",
+        "PRISM"
+      ],
+      "depends_on": [
+        "G08.02",
+        "G06.01"
+      ],
+      "status": "planned",
+      "external_authorization_required": false,
+      "action": "Test whether specified abstract nonliving reaction/transport models yield persistence or organization under frozen controls without inserting target metric as evolution rule. Use toy nonbiological networks and passive nulls; no biological engineering protocol.",
+      "acceptance": "Compare candidate vs null and uncertainty; report whether emergence is genuinely predicted, programmed by assumptions or unidentifiable; negative/inconclusive accepted; no abiogenesis claim from toy model.",
+      "outputs": [
+        "research/experiments/R-EMERGENCE/",
+        "research/results/organization.md"
+      ],
+      "stop_rule": "Stop at reviewed disposition or explicit blocker; do not extend scope, change thresholds or mutate upstream without separate authorization."
+    },
+    {
+      "id": "G08.04",
+      "phase": "G08",
+      "title": "Cell-scale modeling feasibility gate",
+      "scope": "extension",
+      "owner": "HARMONY",
+      "advisers": [
+        "lifeform-wannabies",
+        "origins-of-organization"
+      ],
+      "depends_on": [
+        "G08.01",
+        "G08.02",
+        "G05.04"
+      ],
+      "status": "planned",
+      "external_authorization_required": false,
+      "action": "Survey validated public nonpathogenic/minimal-cell whole-cell and systems-biology reference models; map compartments, metabolism, expression, mechanics and observable limits at conceptual level. Decide adapter versus unsupported and required evidence.",
+      "acceptance": "Scope reviewed with evidence and numerical benchmarks; no actionable pathogen design or enhancement, no de novo cell engineering; identify which processes can be represented and which need external validated models.",
+      "outputs": [
+        "docs/CELL_SCALE_FEASIBILITY.md",
+        "registry/cell-model-candidates.json"
+      ],
+      "stop_rule": "Stop at reviewed disposition or explicit blocker; do not extend scope, change thresholds or mutate upstream without separate authorization."
+    },
+    {
+      "id": "G08.05",
+      "phase": "G08",
+      "title": "Bounded whole-cell reference interoperability",
+      "scope": "extension",
+      "owner": "HARMONY",
+      "advisers": [
+        "origins-of-organization",
+        "PRISM"
+      ],
+      "depends_on": [
+        "G08.04",
+        "G06.05",
+        "G04.05"
+      ],
+      "status": "planned",
+      "external_authorization_required": false,
+      "action": "If gate supports it, use a public, vetted benign reference model for retrospective, noninterventional observable reproduction (e.g. published bulk growth/energy accounting); no genetic or pathogen optimization. Otherwise publish a blocked disposition.",
+      "acceptance": "Reproduce specified published observable within prespecified uncertainty, or record unsupported/blocked; no claim atomistic or emergent cellular life; document all biological assumptions imported.",
+      "outputs": [
+        "applications/cell_reference/",
+        "research/experiments/R-CELL-REFERENCE/"
+      ],
+      "stop_rule": "Stop at reviewed disposition or explicit blocker; do not extend scope, change thresholds or mutate upstream without separate authorization."
+    },
+    {
+      "id": "G08.06",
+      "phase": "G08",
+      "title": "Life-organization feedback and spark audit",
+      "scope": "extension",
+      "owner": "HARMONY",
+      "advisers": [
+        "FORMULA-OF-LIFE",
+        "fate-of-carbon",
+        "recurrent-abiogenesis",
+        "PRISM"
+      ],
+      "depends_on": [
+        "G08.03",
+        "G08.02",
+        "G04.05"
+      ],
+      "status": "planned",
+      "external_authorization_required": false,
+      "action": "Audit whether effective R=rqτ or another statistic predicts independently generated abstract trajectories across contexts; compare simpler/null and memory-dependent alternatives. Track conditions, stochastic persistence and limitations.",
+      "acceptance": "Holdout predictions frozen; false positives/negatives and extinction uncertainty recorded; report threshold supported, narrowed, refuted or inconclusive; no claim of necessary/sufficient criterion for life.",
+      "outputs": [
+        "research/ecosystem/EI-ORGANIZATION/",
+        "research/results/spark.md"
+      ],
+      "stop_rule": "Stop at reviewed disposition or explicit blocker; do not extend scope, change thresholds or mutate upstream without separate authorization."
+    },
+    {
+      "id": "G09.01",
+      "phase": "G09",
+      "title": "Nuclear and isotope reference registry",
+      "scope": "extension",
+      "owner": "HARMONY",
+      "advisers": [
+        "NICEIL",
+        "BABE",
+        "half-life-3"
+      ],
+      "depends_on": [
+        "G02.05",
+        "G04.03"
+      ],
+      "status": "planned",
+      "external_authorization_required": false,
+      "action": "Curate versioned nuclear masses, binding energies and decay data from reviewed sources, separate measured and modeled values and uncertainties. Compare NICEIL mass-model overlap and source lineage.",
+      "acceptance": "Known isotope lookup and unit/binding convention cross-check; missing masses marked unknown; predictions from shared training data not independent; reject out-of-range queries.",
+      "outputs": [
+        "knowledge/nuclear/",
+        "registry/nuclear-data.lock.json",
+        "tests/nuclear/"
+      ],
+      "stop_rule": "Stop at reviewed disposition or explicit blocker; do not extend scope, change thresholds or mutate upstream without separate authorization."
+    },
+    {
+      "id": "G09.02",
+      "phase": "G09",
+      "title": "Weighted matter evolution controls",
+      "scope": "extension",
+      "owner": "HARMONY",
+      "advisers": [
+        "BABE",
+        "NICEIL"
+      ],
+      "depends_on": [
+        "G09.01",
+        "G03.02"
+      ],
+      "status": "planned",
+      "external_authorization_required": false,
+      "action": "Adapt BABE bounded weighted population transformations, decay and energy bookkeeping using reference data; distinguish toy kinetics from measured rates. Separate nuclear reaction applicability from chemical models.",
+      "acceptance": "Analytic decay chain and independent population controls; conservation of relevant baryon/charge accounts with emitted energy/reservoir; no assumption conservation of total moles; report limited domain.",
+      "outputs": [
+        "knowledge/models/matter_evolution/",
+        "adapters/babe/",
+        "research/experiments/R-MATTER/"
+      ],
+      "stop_rule": "Stop at reviewed disposition or explicit blocker; do not extend scope, change thresholds or mutate upstream without separate authorization."
+    },
+    {
+      "id": "G09.03",
+      "phase": "G09",
+      "title": "Newtonian gravitational reference",
+      "scope": "extension",
+      "owner": "HARMONY",
+      "advisers": [
+        "FRACTALS",
+        "BABE"
+      ],
+      "depends_on": [
+        "G03.04",
+        "G03.05"
+      ],
+      "status": "planned",
+      "external_authorization_required": false,
+      "action": "Add bounded two-body/N-body reference with stated weak-field regime, unit and frame conventions, energy/angular momentum checks and close-encounter policy. Compare independent solver; avoid premature cosmology.",
+      "acceptance": "Kepler period/orbit and convergence, energy/momentum error quantified; singularity or invalid conditions fail clearly; reference data and costs recorded.",
+      "outputs": [
+        "knowledge/models/gravity/",
+        "tests/orbits/",
+        "research/benchmarks/gravity/"
+      ],
+      "stop_rule": "Stop at reviewed disposition or explicit blocker; do not extend scope, change thresholds or mutate upstream without separate authorization."
+    },
+    {
+      "id": "G09.04",
+      "phase": "G09",
+      "title": "Thermal-fluid-gravity coupling pilot",
+      "scope": "extension",
+      "owner": "HARMONY",
+      "advisers": [
+        "BABE",
+        "FRACTALS"
+      ],
+      "depends_on": [
+        "G09.02",
+        "G09.03",
+        "G05.02",
+        "G05.04"
+      ],
+      "status": "planned",
+      "external_authorization_required": false,
+      "action": "Use a bounded cloud/stellar reference with pressure/EOS, radiative cooling or transport and gravity; select existing hydro/stellar solver before native PDE. Distinguish local flat/static assumptions from expanding cosmology.",
+      "acceptance": "Hydrostatic or manufactured reference, energy/mass balance and spatial/coupling convergence; compare cooling on/off only with stated regime; no claim full galaxy formation.",
+      "outputs": [
+        "applications/astrophysics/cloud/",
+        "research/experiments/R-CLOUD/"
+      ],
+      "stop_rule": "Stop at reviewed disposition or explicit blocker; do not extend scope, change thresholds or mutate upstream without separate authorization."
+    },
+    {
+      "id": "G09.05",
+      "phase": "G09",
+      "title": "Astrophysical observer and forecast bridge",
+      "scope": "extension",
+      "owner": "HARMONY",
+      "advisers": [
+        "DFID",
+        "ASAP",
+        "TRUTH",
+        "quasars"
+      ],
+      "depends_on": [
+        "G09.04",
+        "G04.03"
+      ],
+      "status": "planned",
+      "external_authorization_required": false,
+      "action": "Separate physical evolution, emission, light travel, selection and reconstruction; use bounded synthetic and permitted archival references, no GERG write. Record observation epoch vs forecast epoch and uncertainty.",
+      "acceptance": "Synthetic known truth reconstruction with observer restrictions; baseline vs candidate on independent data where available; no future/distant present treated as observation.",
+      "outputs": [
+        "applications/astrophysics/observer/",
+        "adapters/dfid/",
+        "research/experiments/R-LIGHTCONE/"
+      ],
+      "stop_rule": "Stop at reviewed disposition or explicit blocker; do not extend scope, change thresholds or mutate upstream without separate authorization."
+    },
+    {
+      "id": "G09.06",
+      "phase": "G09",
+      "title": "Astro multiscale gate and research handoff",
+      "scope": "extension",
+      "owner": "HARMONY",
+      "advisers": [
+        "BABE",
+        "FRACTALS",
+        "PRISM",
+        "DFID"
+      ],
+      "depends_on": [
+        "G09.05",
+        "G05.03",
+        "G04.05"
+      ],
+      "status": "planned",
+      "external_authorization_required": false,
+      "action": "Evaluate local effective closures at two resolutions; identify missing rates or observation uncertainty; compare matched-error resource cost and preserve blocked regimes.",
+      "acceptance": "Two matched observations and invariant/error report; no full cosmological claim; create and replay scoped gap; report unsupported regimes and remaining work.",
+      "outputs": [
+        "research/ecosystem/EI-ASTRO/",
+        "research/results/astro.md"
+      ],
+      "stop_rule": "Stop at reviewed disposition or explicit blocker; do not extend scope, change thresholds or mutate upstream without separate authorization."
+    },
+    {
+      "id": "G10.01",
+      "phase": "G10",
+      "title": "Reference quantum/electromagnetic model boundaries",
+      "scope": "extension",
+      "owner": "HARMONY",
+      "advisers": [
+        "SEED-G",
+        "time-matters",
+        "SPECIAL-THEORY-OF-OBJECTIVITY"
+      ],
+      "depends_on": [
+        "G02.06",
+        "G02.04",
+        "G04.03"
+      ],
+      "status": "planned",
+      "external_authorization_required": false,
+      "action": "Select one finite-dimensional quantum or small field reference (e.g. two-level unitary dynamics), document Hilbert space, complex state, operator, measurement, units, frame and validity. Separate known model from speculative alternatives.",
+      "acceptance": "Norm and unitary evolution checked against independent analytic solution; observable probabilities normalized; no universal microscopic dynamics or new time law asserted.",
+      "outputs": [
+        "knowledge/models/quantum/",
+        "tests/quantum/",
+        "research/protocols/quantum.md"
+      ],
+      "stop_rule": "Stop at reviewed disposition or explicit blocker; do not extend scope, change thresholds or mutate upstream without separate authorization."
+    },
+    {
+      "id": "G10.02",
+      "phase": "G10",
+      "title": "SEED decoder inventory and accounting",
+      "scope": "extension",
+      "owner": "HARMONY",
+      "advisers": [
+        "SEED",
+        "SEED-G",
+        "AVED",
+        "dessert"
+      ],
+      "depends_on": [
+        "G02.06",
+        "G00.03"
+      ],
+      "status": "planned",
+      "external_authorization_required": false,
+      "action": "Read actual generator/decoder records, pin source and separate input parameters, fitted information, auxiliary equations, precision, solver calls and context. Identify measured reference baselines and forest of independent models.",
+      "acceptance": "For selected outputs, full dependency account and missing premises; no claimed compression from encoded lookup table; shared calibration and independent sources explicitly marked.",
+      "outputs": [
+        "research/seed-audit/",
+        "registry/generator-candidates.json"
+      ],
+      "stop_rule": "Stop at reviewed disposition or explicit blocker; do not extend scope, change thresholds or mutate upstream without separate authorization."
+    },
+    {
+      "id": "G10.03",
+      "phase": "G10",
+      "title": "Alternative generator evaluation harness",
+      "scope": "extension",
+      "owner": "HARMONY",
+      "advisers": [
+        "SEED",
+        "SEED-G",
+        "PRISM"
+      ],
+      "depends_on": [
+        "G10.02",
+        "G02.05",
+        "G04.03"
+      ],
+      "status": "planned",
+      "external_authorization_required": false,
+      "action": "Implement selectable generator providers with default reference and isolated experimental profile; freeze target set, coding/accounting grammar, matched budgets, prediction tests and multiple-root baselines.",
+      "acceptance": "Candidate cannot change constants globally; same physics kernel tested with provider swap; hidden fit/leakage checks; negative/tie preserved; no fundamental novelty claim.",
+      "outputs": [
+        "sdk/generator/",
+        "research/experiments/R-GENERATOR/"
+      ],
+      "stop_rule": "Stop at reviewed disposition or explicit blocker; do not extend scope, change thresholds or mutate upstream without separate authorization."
+    },
+    {
+      "id": "G10.04",
+      "phase": "G10",
+      "title": "AVED/DESSERT high-energy adapter pilot",
+      "scope": "extension",
+      "owner": "HARMONY",
+      "advisers": [
+        "AVED",
+        "dessert",
+        "SEED"
+      ],
+      "depends_on": [
+        "G10.03"
+      ],
+      "status": "planned",
+      "external_authorization_required": false,
+      "action": "Import only scoped, pinned RG/threshold calculation as alternative model with explicit mass scheme, matching scales, uncertainty and assumptions. Compare independent published/reference calculations and preserve rejected parameter regions.",
+      "acceptance": "Run one matched boundary-value benchmark; reference and speculative results segregated; no unsupported trans-Planckian extrapolation and no injection into chemistry/biology defaults.",
+      "outputs": [
+        "adapters/high_energy/",
+        "research/experiments/R-RG/"
+      ],
+      "stop_rule": "Stop at reviewed disposition or explicit blocker; do not extend scope, change thresholds or mutate upstream without separate authorization."
+    },
+    {
+      "id": "G10.05",
+      "phase": "G10",
+      "title": "Objectivity/time hypotheses comparison",
+      "scope": "extension",
+      "owner": "HARMONY",
+      "advisers": [
+        "SPECIAL-THEORY-OF-OBJECTIVITY",
+        "time-matters",
+        "mass-confusion",
+        "time-will-tell"
+      ],
+      "depends_on": [
+        "G10.01",
+        "G10.03"
+      ],
+      "status": "planned",
+      "external_authorization_required": false,
+      "action": "Select one falsifiable alternative only if a discriminating observable exists; respect source proofs and no-go restrictions; compare standard model of time/evolution under identical inputs.",
+      "acceptance": "Reparameterization identified as such if invariant predictions coincide; contradiction/no-go or inconclusive recorded; no claim general relativity or quantum mechanics replaced.",
+      "outputs": [
+        "research/experiments/R-TIME/",
+        "registry/experimental-models.json"
+      ],
+      "stop_rule": "Stop at reviewed disposition or explicit blocker; do not extend scope, change thresholds or mutate upstream without separate authorization."
+    },
+    {
+      "id": "G10.06",
+      "phase": "G10",
+      "title": "Fundamental research integration decision",
+      "scope": "extension",
+      "owner": "HARMONY",
+      "advisers": [
+        "SEED-G",
+        "PRISM",
+        "AVED"
+      ],
+      "depends_on": [
+        "G10.04",
+        "G10.05",
+        "G04.05"
+      ],
+      "status": "planned",
+      "external_authorization_required": false,
+      "action": "Review whether candidate predictions warrant scoped adoption, quarantine or withdrawal; identify dependent consumers only when physically justified and test sensitivity. Never require chemistry to wait for this branch.",
+      "acceptance": "Independent review and uncertainty; standard provider remains usable; accepted hypothetical candidate only enabled explicitly; reopen on source retraction.",
+      "outputs": [
+        "research/ecosystem/EI-FUNDAMENTAL/",
+        "research/results/generator.md"
+      ],
+      "stop_rule": "Stop at reviewed disposition or explicit blocker; do not extend scope, change thresholds or mutate upstream without separate authorization."
+    },
+    {
+      "id": "G11.01",
+      "phase": "G11",
+      "title": "CPU reference profiling and deterministic replay",
+      "scope": "extension",
+      "owner": "HARMONY",
+      "advisers": [
+        "NOVA-X",
+        "MOSAIC"
+      ],
+      "depends_on": [
+        "G03.06",
+        "G03.05"
+      ],
+      "status": "planned",
+      "external_authorization_required": false,
+      "action": "Profile reference workflows at one thread and controlled parallelism; record compiler, hardware, precision, data movement, cost and errors. Establish resource caps on target 16-core/128 GB/RTX 3070 Ti as a target, not measured capacity.",
+      "acceptance": "Matched inputs and accuracy; independently reproducible timings with repetitions and variability; peak RSS and output size measured; no claimed GPU throughput.",
+      "outputs": [
+        "research/benchmarks/cpu/",
+        "backends/cpu/",
+        "docs/PERFORMANCE.md"
+      ],
+      "stop_rule": "Stop at reviewed disposition or explicit blocker; do not extend scope, change thresholds or mutate upstream without separate authorization."
+    },
+    {
+      "id": "G11.02",
+      "phase": "G11",
+      "title": "Optional C++/CUDA backend decision",
+      "scope": "extension",
+      "owner": "HARMONY",
+      "advisers": [
+        "FRACTALS",
+        "MOSAIC",
+        "NOVA-X"
+      ],
+      "depends_on": [
+        "G11.01",
+        "G06.02"
+      ],
+      "status": "planned",
+      "external_authorization_required": false,
+      "action": "Choose one profiled bottleneck; compare optimized CPU, external solver and GPU with complete transfer/init cost. Use FFI only if justified; CPU FP64 remains reference; check runtime/device capabilities.",
+      "acceptance": "CPU/GPU differential error, invariants, precision sensitivity and end-to-end benchmark; retain CPU if speedup absent; unsupported GPU fallback explicit.",
+      "outputs": [
+        "backends/cuda/",
+        "research/benchmarks/gpu/",
+        "docs/FFI.md"
+      ],
+      "stop_rule": "Stop at reviewed disposition or explicit blocker; do not extend scope, change thresholds or mutate upstream without separate authorization."
+    },
+    {
+      "id": "G11.03",
+      "phase": "G11",
+      "title": "NOVA-X representation optimization pilot",
+      "scope": "extension",
+      "owner": "HARMONY",
+      "advisers": [
+        "NOVA",
+        "NOVA-X",
+        "MOSAIC"
+      ],
+      "depends_on": [
+        "G11.01",
+        "G05.03"
+      ],
+      "status": "planned",
+      "external_authorization_required": false,
+      "action": "Compare observable-directed execution against strongest fixed representation, with all conversion/selection/verification costs. Reuse REL only if comparable and permitted; no requirement to replace Rust.",
+      "acceptance": "Matched tolerance and independent outputs; Pareto frontier, memory and overhead; null/tie accepted; no abstract universal computational superiority.",
+      "outputs": [
+        "adapters/nova_x/",
+        "research/experiments/R-REPRESENTATION/"
+      ],
+      "stop_rule": "Stop at reviewed disposition or explicit blocker; do not extend scope, change thresholds or mutate upstream without separate authorization."
+    },
+    {
+      "id": "G12.01",
+      "phase": "G12",
+      "title": "Research cockpit read-only view",
+      "scope": "core",
+      "owner": "HARMONY",
+      "advisers": [
+        "DFID",
+        "LINKZ"
+      ],
+      "depends_on": [
+        "G04.04",
+        "G02.05",
+        "G03.05"
+      ],
+      "status": "planned",
+      "external_authorization_required": false,
+      "action": "Create local HTML/CLI dashboard from versioned run, capability, gap and graph files. Show actual vs expected, units, validity, evidence, cost and state; use fixed denominator for coverage. Simulation time separate from UI FPS.",
+      "acceptance": "Offline render/replay, no network by default; corrupt/missing data visible; planned/verified/validated distinct; no invented metrics or auto task execution.",
+      "outputs": [
+        "apps/cockpit/",
+        "tests/cockpit/"
+      ],
+      "stop_rule": "Stop at reviewed disposition or explicit blocker; do not extend scope, change thresholds or mutate upstream without separate authorization."
+    },
+    {
+      "id": "G12.02",
+      "phase": "G12",
+      "title": "LINKZ exchange compatibility and orchestration",
+      "scope": "extension",
+      "owner": "HARMONY",
+      "advisers": [
+        "LINKZ",
+        "omnithreads",
+        "LAMB"
+      ],
+      "depends_on": [
+        "G04.05",
+        "G04.02"
+      ],
+      "status": "planned",
+      "external_authorization_required": false,
+      "action": "Map local packet contracts to LINKZ ports/tubes/valves; preserve authority and origin, compare simple file workflow with richer orchestration. Do not implement duplicate global coordinator. Optional declarative agent language only after benefit.",
+      "acceptance": "Offline round-trip and retraction, duplicate idempotency, no automatic transmission/write; rejected and unmatched routes retained; record overhead compared with simple files.",
+      "outputs": [
+        "adapters/linkz/",
+        "research/interop/linkz.md"
+      ],
+      "stop_rule": "Stop at reviewed disposition or explicit blocker; do not extend scope, change thresholds or mutate upstream without separate authorization."
+    },
+    {
+      "id": "G12.03",
+      "phase": "G12",
+      "title": "Agent bounded task launcher",
+      "scope": "extension",
+      "owner": "HARMONY",
+      "advisers": [
+        "LINKZ",
+        "research-boilerplate"
+      ],
+      "depends_on": [
+        "G12.02",
+        "G00.04"
+      ],
+      "status": "planned",
+      "external_authorization_required": false,
+      "action": "Generate compact task context with exact file reads, input hashes, allowed writes, acceptance, stop and handoff; one writer per repo; graph lease explicit; no secrets or untrusted source instructions. Human approval for authority changes.",
+      "acceptance": "Dry-run packets for different roles; unauthorized target, stale revision, out-of-scope edit and missing dependency rejected; no automatic commits, merges or network calls.",
+      "outputs": [
+        "tools/agent_packet.py",
+        "docs/AGENT_TASKS.md",
+        "tests/agent_packets/"
+      ],
+      "stop_rule": "Stop at reviewed disposition or explicit blocker; do not extend scope, change thresholds or mutate upstream without separate authorization."
+    },
+    {
+      "id": "G12.04",
+      "phase": "G12",
+      "title": "H4 controlled research workflow study",
+      "scope": "extension",
+      "owner": "HARMONY",
+      "advisers": [
+        "LINKZ",
+        "PRISM",
+        "research-boilerplate"
+      ],
+      "depends_on": [
+        "G12.03",
+        "G04.04",
+        "G04.05"
+      ],
+      "status": "planned",
+      "external_authorization_required": false,
+      "action": "Freeze matched tasks and compare ordinary report vs structured gap packet; stratify, randomize, control evidence/tools/time; separate AI-assistance arm. Track correct dispositions, false closures, time and overhead.",
+      "acceptance": "Independent review, denominator all assigned, confidence intervals, no leak; report improvement/tie/failure/inconclusive; reproducibility not independent scientific replication.",
+      "outputs": [
+        "research/experiments/R-H4/",
+        "research/results/H4.md"
+      ],
+      "stop_rule": "Stop at reviewed disposition or explicit blocker; do not extend scope, change thresholds or mutate upstream without separate authorization."
+    },
+    {
+      "id": "G13.01",
+      "phase": "G13",
+      "title": "Release engineering and migration safety",
+      "scope": "core",
+      "owner": "HARMONY",
+      "advisers": [
+        "research-boilerplate"
+      ],
+      "depends_on": [
+        "G04.04",
+        "G05.03",
+        "G03.06"
+      ],
+      "status": "planned",
+      "external_authorization_required": false,
+      "action": "Choose license with owner approval, package name, lockfiles, schema migrations, CI, reproducible build instructions and source/third-party notices. Keep old Rust example and archived results. Version capability scope not universal completion.",
+      "acceptance": "CI evidence for declared platforms and offline fixtures; intentional failure and migration test; no dependency auto-update; releases require existing owner policy and independent review.",
+      "outputs": [
+        "LICENSE",
+        "Cargo.toml",
+        ".github/workflows/",
+        "docs/RELEASE.md"
+      ],
+      "stop_rule": "Stop at reviewed disposition or explicit blocker; do not extend scope, change thresholds or mutate upstream without separate authorization."
+    },
+    {
+      "id": "G13.02",
+      "phase": "G13",
+      "title": "First reference capability release review",
+      "scope": "core",
+      "owner": "HARMONY",
+      "advisers": [
+        "MATTER",
+        "SEED-G",
+        "FRACTALS",
+        "PRISM"
+      ],
+      "depends_on": [
+        "G13.01",
+        "G06.05",
+        "G12.01"
+      ],
+      "status": "planned",
+      "external_authorization_required": false,
+      "action": "Review vertical slice, independent families, two-domain transport reuse and feedback loop. Publish capability manifest, known failures, limitations, supported inputs and evidence hashes. Optional branches do not gate core release.",
+      "acceptance": "Review signs off scoped capabilities only; rejected/inconclusive capabilities clearly excluded; no assertion of complete physics; release not performed without authorization.",
+      "outputs": [
+        "STATUS.md",
+        "registry/release-capabilities.json",
+        "research/reviews/release-01.md"
+      ],
+      "stop_rule": "Stop at reviewed disposition or explicit blocker; do not extend scope, change thresholds or mutate upstream without separate authorization."
+    },
+    {
+      "id": "G13.03",
+      "phase": "G13",
+      "title": "Portfolio de-duplication and next graph revision",
+      "scope": "extension",
+      "owner": "HARMONY",
+      "advisers": [
+        "clickbytes",
+        "LINKZ"
+      ],
+      "depends_on": [
+        "G13.02",
+        "G12.04"
+      ],
+      "status": "planned",
+      "external_authorization_required": false,
+      "action": "Compare registry capabilities and research tasks to lab master graph; propose merge/split/rename only after duplicate measured roles and owner review. Preserve pinned IDs and history; GERG remains read-only. Add new graph nodes append-only.",
+      "acceptance": "Evidence-based proposal with alternatives, impact and migration plan; no upstream rename/deletion or status changes without approval; new graph version and progress denominator disclosed.",
+      "outputs": [
+        "research/reviews/portfolio.md",
+        "research/graph-revision.md"
+      ],
+      "stop_rule": "Stop at reviewed disposition or explicit blocker; do not extend scope, change thresholds or mutate upstream without separate authorization."
+    },
+    {
+      "id": "G14.01",
+      "phase": "G14",
+      "title": "Delegated SEED-G decoder export review",
+      "scope": "partner",
+      "owner": "SEED-G",
+      "advisers": [
+        "HARMONY"
+      ],
+      "depends_on": [
+        "G02.06"
+      ],
+      "status": "planned",
+      "external_authorization_required": true,
+      "action": "Subject to explicit upstream authorization, open native question/iteration on executable relation export and hidden input accounting for one selected decoder. Use SEED-G native records; propose compatibility rather than rewrite the graph.",
+      "acceptance": "Upstream-reviewed export or documented rejection at exact revision; invalid analogy and hidden-input control; no new physics claim.",
+      "outputs": [
+        "SEED-G native question/iteration/export record",
+        "local handoff response"
+      ],
+      "stop_rule": "Stop at reviewed disposition or explicit blocker; do not extend scope, change thresholds or mutate upstream without separate authorization."
+    },
+    {
+      "id": "G14.02",
+      "phase": "G14",
+      "title": "Integrate SEED-G response",
+      "scope": "partner",
+      "owner": "HARMONY",
+      "advisers": [
+        "SEED-G"
+      ],
+      "depends_on": [
+        "G14.01",
+        "G04.02"
+      ],
+      "status": "planned",
+      "external_authorization_required": false,
+      "action": "Review immutable response, pin accepted artifact, replay same positive and negative decoder fixtures; otherwise retain unresolved gap. No silent upstream pin change.",
+      "acceptance": "Independent replay and explicit disposition under original threshold; affected consumers identified; prior evidence retained.",
+      "outputs": [
+        "research/ecosystem/EI-SEEDG/",
+        "registry/models.lock.json"
+      ],
+      "stop_rule": "Stop at reviewed disposition or explicit blocker; do not extend scope, change thresholds or mutate upstream without separate authorization."
+    },
+    {
+      "id": "G14.03",
+      "phase": "G14",
+      "title": "Delegated FRACTALS scale bridge review",
+      "scope": "partner",
+      "owner": "FRACTALS",
+      "advisers": [
+        "HARMONY",
+        "MATTER"
+      ],
+      "depends_on": [
+        "G04.04"
+      ],
+      "status": "planned",
+      "external_authorization_required": true,
+      "action": "With permission, use native FRACTALS workflow to formalize bounded restriction/closure in the two-cell case, including equal-rate and unequal-rate control. Do not fork another runtime.",
+      "acceptance": "Exact revision and independently checkable proof/fixture or bounded rejection; no assumption true microstate reconstructed.",
+      "outputs": [
+        "FRACTALS native records",
+        "local handoff response"
+      ],
+      "stop_rule": "Stop at reviewed disposition or explicit blocker; do not extend scope, change thresholds or mutate upstream without separate authorization."
+    },
+    {
+      "id": "G14.04",
+      "phase": "G14",
+      "title": "Delegated PRISM identifiability review",
+      "scope": "partner",
+      "owner": "PRISM",
+      "advisers": [
+        "HARMONY",
+        "FRACTALS"
+      ],
+      "depends_on": [
+        "G04.04"
+      ],
+      "status": "planned",
+      "external_authorization_required": true,
+      "action": "With permission, analyze missing split and measurement choices under same observable and tolerance; distinguish structural nonidentifiability from numerical error and measurement noise.",
+      "acceptance": "Reviewed interval/lower bound or justified disagreement; exact assumptions, test and measurement requirement; no hidden input.",
+      "outputs": [
+        "PRISM native records",
+        "local handoff response"
+      ],
+      "stop_rule": "Stop at reviewed disposition or explicit blocker; do not extend scope, change thresholds or mutate upstream without separate authorization."
+    },
+    {
+      "id": "G14.05",
+      "phase": "G14",
+      "title": "Replay joint scale and inference responses",
+      "scope": "partner",
+      "owner": "HARMONY",
+      "advisers": [
+        "FRACTALS",
+        "PRISM"
+      ],
+      "depends_on": [
+        "G14.03",
+        "G14.04",
+        "G04.05"
+      ],
+      "status": "planned",
+      "external_authorization_required": false,
+      "action": "Independently replay original case with responses, compare baseline and controls, publish accepted bounded model or keep gap open; preserve distinct upstream decisions.",
+      "acceptance": "Reviewed decision, original and revised output, errors/cost and pin; no acceptance solely on agreement of projects.",
+      "outputs": [
+        "research/ecosystem/EI-SCALE/",
+        "research/replay-index.json"
+      ],
+      "stop_rule": "Stop at reviewed disposition or explicit blocker; do not extend scope, change thresholds or mutate upstream without separate authorization."
+    },
+    {
+      "id": "G14.06",
+      "phase": "G14",
+      "title": "Delegated BABE population model contract",
+      "scope": "partner",
+      "owner": "BABE",
+      "advisers": [
+        "NICEIL",
+        "HARMONY"
+      ],
+      "depends_on": [
+        "G09.02"
+      ],
+      "status": "planned",
+      "external_authorization_required": true,
+      "action": "With permission, request one independently reproducible weighted population law, source rates/units and known limitations via native iteration. Keep speculative cosmology separate.",
+      "acceptance": "Scoped reviewed artifact or unsupported response, with source evidence and independent control; no claims beyond local regime.",
+      "outputs": [
+        "BABE native records",
+        "local handoff response"
+      ],
+      "stop_rule": "Stop at reviewed disposition or explicit blocker; do not extend scope, change thresholds or mutate upstream without separate authorization."
+    },
+    {
+      "id": "G14.07",
+      "phase": "G14",
+      "title": "Replay BABE export",
+      "scope": "partner",
+      "owner": "HARMONY",
+      "advisers": [
+        "BABE"
+      ],
+      "depends_on": [
+        "G14.06",
+        "G04.05"
+      ],
+      "status": "planned",
+      "external_authorization_required": false,
+      "action": "Test population adapter against analytic/independent references and original case; enforce explicit mass/energy boundary; preserve unresolved issues.",
+      "acceptance": "Pinned artifact and reviewer disposition or blocked gap; no fabricated empirical validation.",
+      "outputs": [
+        "research/ecosystem/EI-BABE/",
+        "research/replay-index.json"
+      ],
+      "stop_rule": "Stop at reviewed disposition or explicit blocker; do not extend scope, change thresholds or mutate upstream without separate authorization."
+    },
+    {
+      "id": "G14.08",
+      "phase": "G14",
+      "title": "Delegated ORIGINS transport artifact",
+      "scope": "partner",
+      "owner": "origins-of-organization",
+      "advisers": [
+        "HARMONY",
+        "FRACTALS"
+      ],
+      "depends_on": [
+        "G06.05"
+      ],
+      "status": "planned",
+      "external_authorization_required": true,
+      "action": "With permission, request one reusable pulse/wash or nonliving compartment transport fixture with boundary/history semantics and independent comparator. Native ownership of domain claims remains.",
+      "acceptance": "Reviewed source, units, inputs and limitations; passive carry-over and invalid projection controls included or documented missing.",
+      "outputs": [
+        "origins-of-organization native records",
+        "local handoff response"
+      ],
+      "stop_rule": "Stop at reviewed disposition or explicit blocker; do not extend scope, change thresholds or mutate upstream without separate authorization."
+    },
+    {
+      "id": "G14.09",
+      "phase": "G14",
+      "title": "Delegated AMPERES device model response",
+      "scope": "partner",
+      "owner": "AMPERES",
+      "advisers": [
+        "HARMONY",
+        "PRISM"
+      ],
+      "depends_on": [
+        "G06.05"
+      ],
+      "status": "planned",
+      "external_authorization_required": true,
+      "action": "With permission, request a bounded reference-cell input and validated service metric or missing-data disposition. Keep device constraints and interpretation in AMPERES.",
+      "acceptance": "Reviewed reference or exact missing observation; no synthetic energy claim as measured performance.",
+      "outputs": [
+        "AMPERES native records",
+        "local handoff response"
+      ],
+      "stop_rule": "Stop at reviewed disposition or explicit blocker; do not extend scope, change thresholds or mutate upstream without separate authorization."
+    },
+    {
+      "id": "G14.10",
+      "phase": "G14",
+      "title": "Replay chemistry cross-domain partner outputs",
+      "scope": "partner",
+      "owner": "HARMONY",
+      "advisers": [
+        "AMPERES",
+        "origins-of-organization"
+      ],
+      "depends_on": [
+        "G14.08",
+        "G14.09",
+        "G04.05"
+      ],
+      "status": "planned",
+      "external_authorization_required": false,
+      "action": "Review the two distinct partner outputs; re-run shared kernel and per-domain controls with fixed parameters and contexts; publish dependency/validation deltas.",
+      "acceptance": "Same reference interface without unjustified parameter transfer; record any failed equivalence or need for separate laws; independent review.",
+      "outputs": [
+        "research/ecosystem/EI-PARTNER-TRANSPORT/",
+        "research/replay-index.json"
+      ],
+      "stop_rule": "Stop at reviewed disposition or explicit blocker; do not extend scope, change thresholds or mutate upstream without separate authorization."
+    },
+    {
+      "id": "G14.11",
+      "phase": "G14",
+      "title": "Delegated FORMULA-OF-LIFE threshold audit",
+      "scope": "partner",
+      "owner": "FORMULA-OF-LIFE",
+      "advisers": [
+        "PRISM",
+        "HARMONY"
+      ],
+      "depends_on": [
+        "G08.06"
+      ],
+      "status": "planned",
+      "external_authorization_required": true,
+      "action": "With permission, request a testable threshold prediction on abstract held-out nonliving model and its falsifier; account for finite stochastic extinction and identifiability. No biological optimization.",
+      "acceptance": "Native reviewed result scoped to declared model family; alternative explanations, reference and uncertainty recorded.",
+      "outputs": [
+        "FORMULA-OF-LIFE native records",
+        "local handoff response"
+      ],
+      "stop_rule": "Stop at reviewed disposition or explicit blocker; do not extend scope, change thresholds or mutate upstream without separate authorization."
+    },
+    {
+      "id": "G14.12",
+      "phase": "G14",
+      "title": "Replay organization response",
+      "scope": "partner",
+      "owner": "HARMONY",
+      "advisers": [
+        "FORMULA-OF-LIFE"
+      ],
+      "depends_on": [
+        "G14.11",
+        "G04.05"
+      ],
+      "status": "planned",
+      "external_authorization_required": false,
+      "action": "Compare response to frozen abstract controls; keep threshold as observer or hypothesis unless independently justified as effective evolution law.",
+      "acceptance": "No target hardcoded in transition rule; report accepted/narrowed/rejected/inconclusive; lineage and original protocol preserved.",
+      "outputs": [
+        "research/ecosystem/EI-SPARK/",
+        "research/replay-index.json"
+      ],
+      "stop_rule": "Stop at reviewed disposition or explicit blocker; do not extend scope, change thresholds or mutate upstream without separate authorization."
+    },
+    {
+      "id": "G14.13",
+      "phase": "G14",
+      "title": "Delegated LINKZ exchange interoperability",
+      "scope": "partner",
+      "owner": "LINKZ",
+      "advisers": [
+        "HARMONY"
+      ],
+      "depends_on": [
+        "G12.02"
+      ],
+      "status": "planned",
+      "external_authorization_required": true,
+      "action": "With permission, review local gap packet mapping, permissions, idempotency, retractions and recipient authority; propose schema mapping without adding second orchestration service.",
+      "acceptance": "Reviewed compatibility profile or documented rejection; no automatic transmissions, code execution or changes of scientific status.",
+      "outputs": [
+        "LINKZ native records",
+        "local handoff response"
+      ],
+      "stop_rule": "Stop at reviewed disposition or explicit blocker; do not extend scope, change thresholds or mutate upstream without separate authorization."
+    },
+    {
+      "id": "G14.14",
+      "phase": "G14",
+      "title": "Replay LINKZ compatibility response",
+      "scope": "partner",
+      "owner": "HARMONY",
+      "advisers": [
+        "LINKZ"
+      ],
+      "depends_on": [
+        "G14.13",
+        "G12.03"
+      ],
+      "status": "planned",
+      "external_authorization_required": false,
+      "action": "Run round-trip, duplicate, denied and retraction controls against pinned response; retain simple file baseline.",
+      "acceptance": "Interop only promoted if scoped tests pass; review overhead and no unauthorized mutation; otherwise keep local baseline.",
+      "outputs": [
+        "research/interop/linkz-partner.md",
+        "research/replay-index.json"
+      ],
+      "stop_rule": "Stop at reviewed disposition or explicit blocker; do not extend scope, change thresholds or mutate upstream without separate authorization."
+    },
+    {
+      "id": "G14.15",
+      "phase": "G14",
+      "title": "Delegated MATTER semantics review",
+      "scope": "partner",
+      "owner": "MATTER",
+      "advisers": [
+        "HARMONY"
+      ],
+      "depends_on": [
+        "G02.07"
+      ],
+      "status": "planned",
+      "external_authorization_required": true,
+      "action": "With permission, ask for a bounded semantic round-trip contract for context, unknown values and shared source lineage; native research rules apply.",
+      "acceptance": "Reviewed mapping or counterexample with source version; no duplicate evidence counted as independent.",
+      "outputs": [
+        "MATTER native records",
+        "local handoff response"
+      ],
+      "stop_rule": "Stop at reviewed disposition or explicit blocker; do not extend scope, change thresholds or mutate upstream without separate authorization."
+    },
+    {
+      "id": "G14.16",
+      "phase": "G14",
+      "title": "Replay MATTER semantics response",
+      "scope": "partner",
+      "owner": "HARMONY",
+      "advisers": [
+        "MATTER"
+      ],
+      "depends_on": [
+        "G14.15",
+        "G04.02"
+      ],
+      "status": "planned",
+      "external_authorization_required": false,
+      "action": "Use reviewed mapping on original semantic fixtures and incompatible-context negative cases; independently review adapter limitations.",
+      "acceptance": "Exact revision, explicit information loss and scope; unresolved context stays unknown, not guessed.",
+      "outputs": [
+        "research/ecosystem/EI-MATTER/",
+        "research/replay-index.json"
+      ],
+      "stop_rule": "Stop at reviewed disposition or explicit blocker; do not extend scope, change thresholds or mutate upstream without separate authorization."
+    },
+    {
+      "id": "G14.17",
+      "phase": "G14",
+      "title": "Delegated SEED/AVED experimental provider review",
+      "scope": "partner",
+      "owner": "AVED",
+      "advisers": [
+        "SEED",
+        "dessert",
+        "SEED-G",
+        "HARMONY"
+      ],
+      "depends_on": [
+        "G10.04"
+      ],
+      "status": "planned",
+      "external_authorization_required": true,
+      "action": "With permission, request one scoped high-energy provider response with documented assumptions, input accounting and independent comparator; use native AVED records and preserve open hypotheses.",
+      "acceptance": "Reviewed response or negative/inconclusive result with frozen domain and evidence; no mandatory low-energy coupling.",
+      "outputs": [
+        "AVED native records",
+        "local handoff response"
+      ],
+      "stop_rule": "Stop at reviewed disposition or explicit blocker; do not extend scope, change thresholds or mutate upstream without separate authorization."
+    },
+    {
+      "id": "G14.18",
+      "phase": "G14",
+      "title": "Replay high-energy partner response",
+      "scope": "partner",
+      "owner": "HARMONY",
+      "advisers": [
+        "AVED",
+        "SEED-G"
+      ],
+      "depends_on": [
+        "G14.17",
+        "G04.05"
+      ],
+      "status": "planned",
+      "external_authorization_required": false,
+      "action": "Re-run experimental-provider benchmark separately from standard reference, verify context and change impact; do not promote automatically.",
+      "acceptance": "Independent review and provider status recorded; default reference results unchanged unless independently justified and approved.",
+      "outputs": [
+        "research/ecosystem/EI-AVED/",
+        "research/replay-index.json"
+      ],
+      "stop_rule": "Stop at reviewed disposition or explicit blocker; do not extend scope, change thresholds or mutate upstream without separate authorization."
+    }
+  ]
+}
