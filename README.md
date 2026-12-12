@@ -30,6 +30,8 @@ HARMONY is a long-term application and research ecosystem, not a finished univer
 
 **[Compare five model classes in one experimental runner](research/evidence/G03.06/pilot.html)**. Inspect errors against two references and the [limits of the H1 pilot](research/results/H1.md).
 
+**[Check a research handoff offline](research/handoffs/README.md)**. The two examples show why measuring an extra quantity changes the question. [Read the evidence and permission boundaries](docs/EXCHANGE.md).
+
 [Follow the iteration tree](docs/ITERATIONS.md) for the routes from the first transfer test to shared physical chemistry, the application and the independent research branches. The live queue comes from the [reviewed state](research/task-state.json).
 
 ## One framework, three connected products

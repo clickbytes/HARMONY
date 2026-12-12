@@ -541,6 +541,33 @@
         "research/experiments/R-H1/verify.py",
         "research/results/H1.md"
       ]
+    },
+    "G04.02": {
+      "status": "accepted",
+      "outcome": "engineering_only",
+      "review_ref": "research/reviews/G04.02.md",
+      "reviewer": "/root/review_baseline",
+      "reviewed_revision": "sha256:d24216d213e2118d193e64d8047691bea9be8dd369babf00a4abbffdc3b00a4a",
+      "evidence_refs": [
+        "research/protocols/handoffs.md",
+        "research/handoffs/example/HARMONY/derivation.json",
+        "research/handoffs/example/HARMONY/protocol.md",
+        "research/handoffs/example/HARMONY/questions.json",
+        "research/authority.json",
+        "docs/EXCHANGE.md",
+        "research/evidence/G04.02/audit.json",
+        "research/evidence/G04.02/checks.jsonl",
+        "research/handoffs/README.md",
+        "research/handoffs/audit.py",
+        "research/handoffs/packages/0100-receipt.json",
+        "research/handoffs/packages/0100-reply.json",
+        "research/handoffs/packages/0100-request.json",
+        "research/handoffs/packages/0101-receipt.json",
+        "research/handoffs/packages/0101-reply.json",
+        "research/handoffs/packages/0101-request.json",
+        "research/handoffs/test_packet.py",
+        "tools/packet.py"
+      ]
     }
   }
 }

@@ -1,0 +1,344 @@
+{
+  "calls": [
+    {
+      "action": "route",
+      "exit": 0,
+      "identity": "example:HARMONY/GAP-0100",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdin_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_sha256_lf": "3276c8c40c41473dc751bb3841af90f12a9ecac0659e6c8147401f7212f481de",
+      "wall_ns": 113326900
+    },
+    {
+      "action": "export",
+      "exit": 0,
+      "identity": "example:HARMONY/GAP-0100",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdin_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_sha256_lf": "ea98928a6c92700b069f9b821ec74c9e01a2a869a4f03074c08f0aec70c257a2",
+      "wall_ns": 116616100
+    },
+    {
+      "action": "verify",
+      "exit": 0,
+      "identity": "example:HARMONY/GAP-0100",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdin_sha256": "ea98928a6c92700b069f9b821ec74c9e01a2a869a4f03074c08f0aec70c257a2",
+      "stdout_sha256_lf": "54d735d58f6f62f4000303386384cf82b8193f1fb3ab0cbef6899559fe4114da",
+      "wall_ns": 113489400
+    },
+    {
+      "action": "import",
+      "exit": 0,
+      "identity": "example:HARMONY/GAP-0100",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdin_sha256": "29fc667b36ef77b0aaf9810059f662ccce591608d180b685cb69c3b99664ec47",
+      "stdout_sha256_lf": "f78a37e1f9c297b8451ec0a2950875fa59176abc7a367930f10cd91045b8d12d",
+      "wall_ns": 113900700
+    },
+    {
+      "action": "verify",
+      "exit": 2,
+      "identity": "example:HARMONY/GAP-0100",
+      "stderr_sha256": "98f9d609d0473e7cda28e9a4ad48d2010c12b39c1a56850c080c8ffb52414b6d",
+      "stdin_sha256": "8ac770aa6ff4ebbf1cef93bcc5eb3f8add6bd2fb6c44ba41cd1db48293e5f66d",
+      "stdout_sha256_lf": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "wall_ns": 114053900
+    },
+    {
+      "action": "import",
+      "exit": 2,
+      "identity": "example:HARMONY/GAP-0100",
+      "stderr_sha256": "562b19674a1e8f23d8f68a5fc31202f5c64907b3f133ae5f2313be1bb49822ab",
+      "stdin_sha256": "1100193dfd0aa378a7bcd0c1db6780da466f6c92234e46644f40f1e98632498c",
+      "stdout_sha256_lf": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "wall_ns": 113379500
+    },
+    {
+      "action": "route",
+      "exit": 0,
+      "identity": "example:HARMONY/GAP-0101",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdin_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_sha256_lf": "8e42d7ffac3dec647885086e01a45de5d05ef1092192a0cea46dd997bae948e6",
+      "wall_ns": 117180100
+    },
+    {
+      "action": "export",
+      "exit": 0,
+      "identity": "example:HARMONY/GAP-0101",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdin_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_sha256_lf": "8ac770aa6ff4ebbf1cef93bcc5eb3f8add6bd2fb6c44ba41cd1db48293e5f66d",
+      "wall_ns": 114130100
+    },
+    {
+      "action": "verify",
+      "exit": 0,
+      "identity": "example:HARMONY/GAP-0101",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdin_sha256": "8ac770aa6ff4ebbf1cef93bcc5eb3f8add6bd2fb6c44ba41cd1db48293e5f66d",
+      "stdout_sha256_lf": "5496dcaf37184bec96926e0304e45357e81b5d731c67d6da7d1534852164f5f5",
+      "wall_ns": 117055500
+    },
+    {
+      "action": "import",
+      "exit": 0,
+      "identity": "example:HARMONY/GAP-0101",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdin_sha256": "1100193dfd0aa378a7bcd0c1db6780da466f6c92234e46644f40f1e98632498c",
+      "stdout_sha256_lf": "e9f15719cbc57a328c3f5bbe2f72fb07dbc3a61e85dd1230819fa93f81bb1fec",
+      "wall_ns": 113734800
+    },
+    {
+      "action": "verify",
+      "exit": 2,
+      "identity": "example:HARMONY/GAP-0101",
+      "stderr_sha256": "98f9d609d0473e7cda28e9a4ad48d2010c12b39c1a56850c080c8ffb52414b6d",
+      "stdin_sha256": "ea98928a6c92700b069f9b821ec74c9e01a2a869a4f03074c08f0aec70c257a2",
+      "stdout_sha256_lf": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "wall_ns": 115262800
+    },
+    {
+      "action": "import",
+      "exit": 2,
+      "identity": "example:HARMONY/GAP-0101",
+      "stderr_sha256": "562b19674a1e8f23d8f68a5fc31202f5c64907b3f133ae5f2313be1bb49822ab",
+      "stdin_sha256": "29fc667b36ef77b0aaf9810059f662ccce591608d180b685cb69c3b99664ec47",
+      "stdout_sha256_lf": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "wall_ns": 114471900
+    },
+    {
+      "action": "route",
+      "exit": 0,
+      "identity": "example:HARMONY/GAP-0102",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdin_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_sha256_lf": "61ca6921fe0fd288fceaa848253a074c8108d7ee81997d8960e8b23b7abaeec5",
+      "wall_ns": 118282400
+    },
+    {
+      "action": "export",
+      "exit": 2,
+      "identity": "example:HARMONY/GAP-0102",
+      "stderr_sha256": "bfbee063593fe98189c7c7efdbcf02288571a0dd8b6edc8ff46005ba2f53d6bf",
+      "stdin_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_sha256_lf": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "wall_ns": 112512400
+    },
+    {
+      "action": "import",
+      "exit": 2,
+      "identity": "example:HARMONY/GAP-0102",
+      "stderr_sha256": "bfbee063593fe98189c7c7efdbcf02288571a0dd8b6edc8ff46005ba2f53d6bf",
+      "stdin_sha256": "29fc667b36ef77b0aaf9810059f662ccce591608d180b685cb69c3b99664ec47",
+      "stdout_sha256_lf": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "wall_ns": 113345700
+    },
+    {
+      "action": "route",
+      "exit": 0,
+      "identity": "example:HARMONY/GAP-0103",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdin_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_sha256_lf": "657620669b30ba28ad843a0b9dba71eff52f8b1a52d310b3a7e38b61806989f2",
+      "wall_ns": 115482200
+    },
+    {
+      "action": "export",
+      "exit": 2,
+      "identity": "example:HARMONY/GAP-0103",
+      "stderr_sha256": "edda9b9ba8dbebd0b24f3b97b93ec3e9e8f9213008073761051e698df541ebd4",
+      "stdin_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_sha256_lf": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "wall_ns": 114287200
+    },
+    {
+      "action": "import",
+      "exit": 2,
+      "identity": "example:HARMONY/GAP-0103",
+      "stderr_sha256": "edda9b9ba8dbebd0b24f3b97b93ec3e9e8f9213008073761051e698df541ebd4",
+      "stdin_sha256": "29fc667b36ef77b0aaf9810059f662ccce591608d180b685cb69c3b99664ec47",
+      "stdout_sha256_lf": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "wall_ns": 120422700
+    },
+    {
+      "action": "route",
+      "exit": 0,
+      "identity": "example:HARMONY/GAP-0104",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdin_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_sha256_lf": "d16df4afed7ac277a17df30ebe28a86e200a4be90d0b7aaa036a5982f98e1d53",
+      "wall_ns": 112860600
+    },
+    {
+      "action": "export",
+      "exit": 2,
+      "identity": "example:HARMONY/GAP-0104",
+      "stderr_sha256": "fea7e39012b68799c04e6bd4ab4814c80136d91bb434a1e2c6c8ca46e10f47fa",
+      "stdin_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_sha256_lf": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "wall_ns": 112461100
+    },
+    {
+      "action": "import",
+      "exit": 2,
+      "identity": "example:HARMONY/GAP-0104",
+      "stderr_sha256": "fea7e39012b68799c04e6bd4ab4814c80136d91bb434a1e2c6c8ca46e10f47fa",
+      "stdin_sha256": "29fc667b36ef77b0aaf9810059f662ccce591608d180b685cb69c3b99664ec47",
+      "stdout_sha256_lf": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "wall_ns": 112065200
+    },
+    {
+      "action": "export",
+      "exit": 2,
+      "identity": "example:HARMONY/GAP-0001",
+      "stderr_sha256": "ec96caf874784157edb6e7e282f4733a760213f56f680096f0d3588540aaac7a",
+      "stdin_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_sha256_lf": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "wall_ns": 113103000
+    },
+    {
+      "action": "export",
+      "exit": 2,
+      "identity": "research:HARMONY/GAP-0002",
+      "stderr_sha256": "ec96caf874784157edb6e7e282f4733a760213f56f680096f0d3588540aaac7a",
+      "stdin_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_sha256_lf": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "wall_ns": 111715500
+    },
+    {
+      "action": "export",
+      "exit": 2,
+      "identity": "research:HARMONY/GAP-0003",
+      "stderr_sha256": "ec96caf874784157edb6e7e282f4733a760213f56f680096f0d3588540aaac7a",
+      "stdin_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_sha256_lf": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "wall_ns": 111257200
+    },
+    {
+      "action": "export",
+      "exit": 2,
+      "identity": "GAP-0100",
+      "stderr_sha256": "ec96caf874784157edb6e7e282f4733a760213f56f680096f0d3588540aaac7a",
+      "stdin_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_sha256_lf": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "wall_ns": 111020500
+    },
+    {
+      "action": "export",
+      "exit": 2,
+      "identity": "example:GERG/GAP-0100",
+      "stderr_sha256": "ec96caf874784157edb6e7e282f4733a760213f56f680096f0d3588540aaac7a",
+      "stdin_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_sha256_lf": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "wall_ns": 114419300
+    },
+    {
+      "action": "export",
+      "exit": 2,
+      "identity": "../GAP-0100",
+      "stderr_sha256": "ec96caf874784157edb6e7e282f4733a760213f56f680096f0d3588540aaac7a",
+      "stdin_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_sha256_lf": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "wall_ns": 110366400
+    }
+  ],
+  "local_examples": {
+    "example:HARMONY/GAP-0100": {
+      "receipt": {
+        "format": "harmony.handoff-receipt/1",
+        "identity": "example:HARMONY/GAP-0100",
+        "request_sha256": "58d37ae49b55799c98ffdc9887423eb797140bd69b795ffaa37522310c459cbe",
+        "response_id": "example:HARMONY/GAP-0100/reply-1",
+        "response_sha256": "cd22d50fb117f1c76aedcc30108afcd5387db6b866470889206bbd1d0f26563b",
+        "scientific_disposition": null,
+        "source_revision": "7f6012027b748c06568d17a9579ecfc512327c45",
+        "status": "pending_independent_replay",
+        "transmit": false
+      },
+      "route": {
+        "advisers": [
+          "PRISM"
+        ],
+        "duplicate_of": null,
+        "identity": "example:HARMONY/GAP-0100",
+        "primary": "FRACTALS",
+        "reason": "Assess information lost by pooling. PRISM can advise on distinguishing observations.",
+        "required_capability": "scale_loss",
+        "status": "review_package",
+        "transmit": false
+      },
+      "sha256": "58d37ae49b55799c98ffdc9887423eb797140bd69b795ffaa37522310c459cbe"
+    },
+    "example:HARMONY/GAP-0101": {
+      "receipt": {
+        "format": "harmony.handoff-receipt/1",
+        "identity": "example:HARMONY/GAP-0101",
+        "request_sha256": "dce5d0d011e53ef514caa2e921e58cb28125a4b187753a28561a2c1a53c2e3c8",
+        "response_id": "example:HARMONY/GAP-0101/reply-1",
+        "response_sha256": "f060dcfc84e3214e0f90fe13aacecdae33b7c075d2d2a928e7e7bbab260f6ff9",
+        "scientific_disposition": null,
+        "source_revision": "7f6012027b748c06568d17a9579ecfc512327c45",
+        "status": "pending_independent_replay",
+        "transmit": false
+      },
+      "route": {
+        "advisers": [
+          "MATTER"
+        ],
+        "duplicate_of": null,
+        "identity": "example:HARMONY/GAP-0101",
+        "primary": "PRISM",
+        "reason": "Assess identifiable predictions from the extra observation. MATTER can distinguish the two input contexts.",
+        "required_capability": "identifiability",
+        "status": "review_package",
+        "transmit": false
+      },
+      "sha256": "dce5d0d011e53ef514caa2e921e58cb28125a4b187753a28561a2c1a53c2e3c8"
+    },
+    "example:HARMONY/GAP-0102": {
+      "route": {
+        "advisers": [],
+        "duplicate_of": null,
+        "identity": "example:HARMONY/GAP-0102",
+        "primary": "FRACTALS",
+        "reason": "Local refusal control for a matching scale capability. No external decision was requested.",
+        "required_capability": "scale_loss",
+        "status": "denied",
+        "transmit": false
+      }
+    },
+    "example:HARMONY/GAP-0103": {
+      "route": {
+        "advisers": [],
+        "duplicate_of": null,
+        "identity": "example:HARMONY/GAP-0103",
+        "primary": null,
+        "reason": "No reviewed source supplies independent slow-fraction sensor calibration. The assumed bound needs evidence.",
+        "required_capability": "fraction_sensor_calibration",
+        "status": "unmatched",
+        "transmit": false
+      }
+    },
+    "example:HARMONY/GAP-0104": {
+      "route": {
+        "advisers": [],
+        "duplicate_of": "example:HARMONY/GAP-0100",
+        "identity": "example:HARMONY/GAP-0104",
+        "primary": "FRACTALS",
+        "reason": "The observable, split restriction, inputs, thresholds and preparations are identical to the earlier question.",
+        "required_capability": "scale_loss",
+        "status": "duplicate",
+        "transmit": false
+      }
+    }
+  },
+  "reference": {
+    "additional_mol": "1/16",
+    "checks": 17,
+    "limit_mol": "1/16",
+    "peak_error_mol": "1E-85",
+    "pooled_mol": "1/8"
+  }
+}
