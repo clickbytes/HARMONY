@@ -505,6 +505,42 @@
         "tests/matter/temperature.rs",
         "tests/matter/test_context.py"
       ]
+    },
+    "G03.06": {
+      "status": "accepted",
+      "outcome": "engineering_only",
+      "review_ref": "research/reviews/G03.06.md",
+      "reviewer": "/root/review_baseline",
+      "reviewed_revision": "sha256:a1e8b914ffd07f562bbc97c14b86716ce25a09290fb054fafd0c65c075c9a3e6",
+      "evidence_refs": [
+        "research/authority.json",
+        "research/evidence/G03.06/checks.jsonl",
+        "research/evidence/G03.06/comparison.json",
+        "research/evidence/G03.06/pilot.html",
+        "research/experiments/R-H1/.gitignore",
+        "research/experiments/R-H1/Cargo.lock",
+        "research/experiments/R-H1/Cargo.toml",
+        "research/experiments/R-H1/README.md",
+        "research/experiments/R-H1/audit.py",
+        "research/experiments/R-H1/browser.py",
+        "research/experiments/R-H1/corpus.json",
+        "research/experiments/R-H1/criteria.md",
+        "research/experiments/R-H1/direct.py",
+        "research/experiments/R-H1/engine-freeze.md",
+        "research/experiments/R-H1/freeze.md",
+        "research/experiments/R-H1/frozen.json",
+        "research/experiments/R-H1/oracle.py",
+        "research/experiments/R-H1/protocol.md",
+        "research/experiments/R-H1/review_decimal.py",
+        "research/experiments/R-H1/src/cases.rs",
+        "research/experiments/R-H1/src/cases/continuous.rs",
+        "research/experiments/R-H1/src/cases/discrete.rs",
+        "research/experiments/R-H1/src/cases/tests.rs",
+        "research/experiments/R-H1/src/engine.rs",
+        "research/experiments/R-H1/src/main.rs",
+        "research/experiments/R-H1/verify.py",
+        "research/results/H1.md"
+      ]
     }
   }
 }

@@ -28,6 +28,8 @@ HARMONY is a long-term application and research ecosystem, not a finished univer
 
 **[See how evidence changes what is known](research/evidence/G02.07/context.html)** in a finite particle model. Try conflicting observations and trace shared sources with [the pinned MATTER adapter](adapters/matter/README.md).
 
+**[Compare five model classes in one experimental runner](research/evidence/G03.06/pilot.html)**. Inspect errors against two references and the [limits of the H1 pilot](research/results/H1.md).
+
 [Follow the iteration tree](docs/ITERATIONS.md) for the routes from the first transfer test to shared physical chemistry, the application and the independent research branches. The live queue comes from the [reviewed state](research/task-state.json).
 
 ## One framework, three connected products

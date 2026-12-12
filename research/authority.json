@@ -28,6 +28,7 @@
     "G03.04": ["knowledge/models/mechanics/", "knowledge/models/electrical/", "tests/families/"],
     "G03.05": ["crates/harmony-runtime/budget/", "tests/budgets/", "research/benchmarks/"],
     "G02.06": ["adapters/seed_g/", "tests/seed_g/", "research/interop/seed-g.md"],
-    "G02.07": ["adapters/matter/", "tests/matter/", "research/interop/matter.md"]
+    "G02.07": ["adapters/matter/", "tests/matter/", "research/interop/matter.md"],
+    "G03.06": ["research/experiments/R-H1/", "research/results/H1.md"]
   }
 }

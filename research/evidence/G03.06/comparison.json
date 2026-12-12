@@ -1,0 +1,3730 @@
+{
+  "all_checks": true,
+  "calls": [
+    {
+      "args": [
+        "pair-control",
+        "0"
+      ],
+      "bytes": 6156,
+      "cwd": "alpha",
+      "diagnostic": "",
+      "exit": 0,
+      "sha256": "a104da0da6a8bbe406bf2e4437ed675e6b3ee870c81abfc9fd98e9ea512f43de",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "wall_ns": 5704600
+    },
+    {
+      "args": [
+        "pair-control",
+        "0"
+      ],
+      "bytes": 6156,
+      "cwd": "beta",
+      "diagnostic": "",
+      "exit": 0,
+      "sha256": "a104da0da6a8bbe406bf2e4437ed675e6b3ee870c81abfc9fd98e9ea512f43de",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "wall_ns": 3130300
+    },
+    {
+      "args": [
+        "pair-control",
+        "1"
+      ],
+      "bytes": 6100,
+      "cwd": "alpha",
+      "diagnostic": "",
+      "exit": 0,
+      "sha256": "4b24dddde8efbbbfc5f61ca884a6f398545ce1a9e855a9bd13af19807ed78488",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "wall_ns": 3155500
+    },
+    {
+      "args": [
+        "pair-control",
+        "1"
+      ],
+      "bytes": 6100,
+      "cwd": "beta",
+      "diagnostic": "",
+      "exit": 0,
+      "sha256": "4b24dddde8efbbbfc5f61ca884a6f398545ce1a9e855a9bd13af19807ed78488",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "wall_ns": 2885000
+    },
+    {
+      "args": [
+        "pair-control",
+        "2"
+      ],
+      "bytes": 6181,
+      "cwd": "alpha",
+      "diagnostic": "",
+      "exit": 0,
+      "sha256": "dfcf4005aff90bd4edbf8a814da4aaf7dca64e1887b9c5cda6ecf1fb6e12403c",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "wall_ns": 3106800
+    },
+    {
+      "args": [
+        "pair-control",
+        "2"
+      ],
+      "bytes": 6181,
+      "cwd": "beta",
+      "diagnostic": "",
+      "exit": 0,
+      "sha256": "dfcf4005aff90bd4edbf8a814da4aaf7dca64e1887b9c5cda6ecf1fb6e12403c",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "wall_ns": 3069100
+    },
+    {
+      "args": [
+        "pair-backflow",
+        "0"
+      ],
+      "bytes": 6709,
+      "cwd": "alpha",
+      "diagnostic": "",
+      "exit": 0,
+      "sha256": "0eee4cfc330e583e58b91d2f202ecfe95ee6dcc7ea0c2ceb6e0758a942560735",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "wall_ns": 3241300
+    },
+    {
+      "args": [
+        "pair-backflow",
+        "0"
+      ],
+      "bytes": 6709,
+      "cwd": "beta",
+      "diagnostic": "",
+      "exit": 0,
+      "sha256": "0eee4cfc330e583e58b91d2f202ecfe95ee6dcc7ea0c2ceb6e0758a942560735",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "wall_ns": 3284000
+    },
+    {
+      "args": [
+        "pair-backflow",
+        "1"
+      ],
+      "bytes": 6926,
+      "cwd": "alpha",
+      "diagnostic": "",
+      "exit": 0,
+      "sha256": "518b7bf0bc53f4e17e6caeb0b8b5d0f65adfabe4212caf561317137775d9ffbd",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "wall_ns": 3185300
+    },
+    {
+      "args": [
+        "pair-backflow",
+        "1"
+      ],
+      "bytes": 6926,
+      "cwd": "beta",
+      "diagnostic": "",
+      "exit": 0,
+      "sha256": "518b7bf0bc53f4e17e6caeb0b8b5d0f65adfabe4212caf561317137775d9ffbd",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "wall_ns": 3072400
+    },
+    {
+      "args": [
+        "pair-backflow",
+        "2"
+      ],
+      "bytes": 6455,
+      "cwd": "alpha",
+      "diagnostic": "",
+      "exit": 0,
+      "sha256": "c27d599b35276a2e38555ea9cc60f1d52bf3787cd3ad76fd5ea3c69145f10fb2",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "wall_ns": 2976600
+    },
+    {
+      "args": [
+        "pair-backflow",
+        "2"
+      ],
+      "bytes": 6455,
+      "cwd": "beta",
+      "diagnostic": "",
+      "exit": 0,
+      "sha256": "c27d599b35276a2e38555ea9cc60f1d52bf3787cd3ad76fd5ea3c69145f10fb2",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "wall_ns": 3020200
+    },
+    {
+      "args": [
+        "chain-control",
+        "0"
+      ],
+      "bytes": 9072,
+      "cwd": "alpha",
+      "diagnostic": "",
+      "exit": 0,
+      "sha256": "a7855243620f3a8b89a49ab90e0186e8e20585ccbe9c2652eb36bfa19e0a31a4",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "wall_ns": 2989800
+    },
+    {
+      "args": [
+        "chain-control",
+        "0"
+      ],
+      "bytes": 9072,
+      "cwd": "beta",
+      "diagnostic": "",
+      "exit": 0,
+      "sha256": "a7855243620f3a8b89a49ab90e0186e8e20585ccbe9c2652eb36bfa19e0a31a4",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "wall_ns": 2873200
+    },
+    {
+      "args": [
+        "chain-control",
+        "1"
+      ],
+      "bytes": 9525,
+      "cwd": "alpha",
+      "diagnostic": "",
+      "exit": 0,
+      "sha256": "6ba8420e75b869f98c92b416f387860c7d77cf0fcf00cb2e39357ee1a7e59cf3",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "wall_ns": 2961200
+    },
+    {
+      "args": [
+        "chain-control",
+        "1"
+      ],
+      "bytes": 9525,
+      "cwd": "beta",
+      "diagnostic": "",
+      "exit": 0,
+      "sha256": "6ba8420e75b869f98c92b416f387860c7d77cf0fcf00cb2e39357ee1a7e59cf3",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "wall_ns": 2979200
+    },
+    {
+      "args": [
+        "chain-control",
+        "2"
+      ],
+      "bytes": 9429,
+      "cwd": "alpha",
+      "diagnostic": "",
+      "exit": 0,
+      "sha256": "474c3316e26d2eab9fae76fa0ab4cf113a1791dfe6813ce9e35fac1af7764f66",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "wall_ns": 3331700
+    },
+    {
+      "args": [
+        "chain-control",
+        "2"
+      ],
+      "bytes": 9429,
+      "cwd": "beta",
+      "diagnostic": "",
+      "exit": 0,
+      "sha256": "474c3316e26d2eab9fae76fa0ab4cf113a1791dfe6813ce9e35fac1af7764f66",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "wall_ns": 3060000
+    },
+    {
+      "args": [
+        "chain-reverse",
+        "0"
+      ],
+      "bytes": 9570,
+      "cwd": "alpha",
+      "diagnostic": "",
+      "exit": 0,
+      "sha256": "5fd6c9e5b7b5223fe5e00dcac971fbafeefc0bb739e9b0d1081cb6fb6c454647",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "wall_ns": 3069400
+    },
+    {
+      "args": [
+        "chain-reverse",
+        "0"
+      ],
+      "bytes": 9570,
+      "cwd": "beta",
+      "diagnostic": "",
+      "exit": 0,
+      "sha256": "5fd6c9e5b7b5223fe5e00dcac971fbafeefc0bb739e9b0d1081cb6fb6c454647",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "wall_ns": 2882700
+    },
+    {
+      "args": [
+        "chain-reverse",
+        "1"
+      ],
+      "bytes": 9687,
+      "cwd": "alpha",
+      "diagnostic": "",
+      "exit": 0,
+      "sha256": "93c5560a3bfaabe902cd4d09a3f342fcadb5b4abd241a43add8633728e834db4",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "wall_ns": 2990600
+    },
+    {
+      "args": [
+        "chain-reverse",
+        "1"
+      ],
+      "bytes": 9687,
+      "cwd": "beta",
+      "diagnostic": "",
+      "exit": 0,
+      "sha256": "93c5560a3bfaabe902cd4d09a3f342fcadb5b4abd241a43add8633728e834db4",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "wall_ns": 3000800
+    },
+    {
+      "args": [
+        "chain-reverse",
+        "2"
+      ],
+      "bytes": 9896,
+      "cwd": "alpha",
+      "diagnostic": "",
+      "exit": 0,
+      "sha256": "0e1510e75181c39e08ad17822fcb0595e6470b1a7744065d2e10712e97d7381a",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "wall_ns": 3424200
+    },
+    {
+      "args": [
+        "chain-reverse",
+        "2"
+      ],
+      "bytes": 9896,
+      "cwd": "beta",
+      "diagnostic": "",
+      "exit": 0,
+      "sha256": "0e1510e75181c39e08ad17822fcb0595e6470b1a7744065d2e10712e97d7381a",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "wall_ns": 3320900
+    },
+    {
+      "args": [
+        "spring-control",
+        "0"
+      ],
+      "bytes": 39746,
+      "cwd": "alpha",
+      "diagnostic": "",
+      "exit": 0,
+      "sha256": "862c5d4253494be820425cca7fecab1249c75b7321f9fca98878fe40c30182d0",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "wall_ns": 3661300
+    },
+    {
+      "args": [
+        "spring-control",
+        "0"
+      ],
+      "bytes": 39746,
+      "cwd": "beta",
+      "diagnostic": "",
+      "exit": 0,
+      "sha256": "862c5d4253494be820425cca7fecab1249c75b7321f9fca98878fe40c30182d0",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "wall_ns": 4146400
+    },
+    {
+      "args": [
+        "spring-control",
+        "1"
+      ],
+      "bytes": 39973,
+      "cwd": "alpha",
+      "diagnostic": "",
+      "exit": 0,
+      "sha256": "6eb29334c5d1c1a0bbbb45edcd52f98e97fa486eec8149cc81f6b0ccdd6c2e75",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "wall_ns": 4240500
+    },
+    {
+      "args": [
+        "spring-control",
+        "1"
+      ],
+      "bytes": 39973,
+      "cwd": "beta",
+      "diagnostic": "",
+      "exit": 0,
+      "sha256": "6eb29334c5d1c1a0bbbb45edcd52f98e97fa486eec8149cc81f6b0ccdd6c2e75",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "wall_ns": 4087200
+    },
+    {
+      "args": [
+        "spring-control",
+        "2"
+      ],
+      "bytes": 40222,
+      "cwd": "alpha",
+      "diagnostic": "",
+      "exit": 0,
+      "sha256": "4eee9c3cfce3f4818cce1615aff0114df604e26737682d19a5fa70dca51841aa",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "wall_ns": 4516100
+    },
+    {
+      "args": [
+        "spring-control",
+        "2"
+      ],
+      "bytes": 40222,
+      "cwd": "beta",
+      "diagnostic": "",
+      "exit": 0,
+      "sha256": "4eee9c3cfce3f4818cce1615aff0114df604e26737682d19a5fa70dca51841aa",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "wall_ns": 4439300
+    },
+    {
+      "args": [
+        "spring-mixed",
+        "0"
+      ],
+      "bytes": 39726,
+      "cwd": "alpha",
+      "diagnostic": "",
+      "exit": 0,
+      "sha256": "fb5da9948d18745c6e72ebc1cec11cae5e77bb535a77ce8ea8c6f6ec312c9571",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "wall_ns": 4057000
+    },
+    {
+      "args": [
+        "spring-mixed",
+        "0"
+      ],
+      "bytes": 39726,
+      "cwd": "beta",
+      "diagnostic": "",
+      "exit": 0,
+      "sha256": "fb5da9948d18745c6e72ebc1cec11cae5e77bb535a77ce8ea8c6f6ec312c9571",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "wall_ns": 3597700
+    },
+    {
+      "args": [
+        "spring-mixed",
+        "1"
+      ],
+      "bytes": 39900,
+      "cwd": "alpha",
+      "diagnostic": "",
+      "exit": 0,
+      "sha256": "c3c5171bd549cb3b4d310a92996f4f659024dabb2d4571887d9c4b32da6396cc",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "wall_ns": 4227000
+    },
+    {
+      "args": [
+        "spring-mixed",
+        "1"
+      ],
+      "bytes": 39900,
+      "cwd": "beta",
+      "diagnostic": "",
+      "exit": 0,
+      "sha256": "c3c5171bd549cb3b4d310a92996f4f659024dabb2d4571887d9c4b32da6396cc",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "wall_ns": 3791000
+    },
+    {
+      "args": [
+        "spring-mixed",
+        "2"
+      ],
+      "bytes": 40150,
+      "cwd": "alpha",
+      "diagnostic": "",
+      "exit": 0,
+      "sha256": "bb5b35a68728f5373ad9a7c1ba263b6afa5b82fb937c231bb36148c2d09d4cbc",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "wall_ns": 4862200
+    },
+    {
+      "args": [
+        "spring-mixed",
+        "2"
+      ],
+      "bytes": 40150,
+      "cwd": "beta",
+      "diagnostic": "",
+      "exit": 0,
+      "sha256": "bb5b35a68728f5373ad9a7c1ba263b6afa5b82fb937c231bb36148c2d09d4cbc",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "wall_ns": 4312500
+    },
+    {
+      "args": [
+        "loop-control",
+        "2"
+      ],
+      "bytes": 607,
+      "cwd": "alpha",
+      "diagnostic": "",
+      "exit": 0,
+      "sha256": "4ae31ea12eae5877c8855e54484b17104ac24adc8a57e405bc37e43b66fbf646",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "wall_ns": 3159700
+    },
+    {
+      "args": [
+        "loop-control",
+        "2"
+      ],
+      "bytes": 607,
+      "cwd": "beta",
+      "diagnostic": "",
+      "exit": 0,
+      "sha256": "4ae31ea12eae5877c8855e54484b17104ac24adc8a57e405bc37e43b66fbf646",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "wall_ns": 2607500
+    },
+    {
+      "args": [
+        "loop-negative",
+        "2"
+      ],
+      "bytes": 700,
+      "cwd": "alpha",
+      "diagnostic": "",
+      "exit": 0,
+      "sha256": "550a2e31cea8ae23b83c8ec87d6abedf03410eeb727c9bbb2f0982dc262d4105",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "wall_ns": 2979100
+    },
+    {
+      "args": [
+        "loop-negative",
+        "2"
+      ],
+      "bytes": 700,
+      "cwd": "beta",
+      "diagnostic": "",
+      "exit": 0,
+      "sha256": "550a2e31cea8ae23b83c8ec87d6abedf03410eeb727c9bbb2f0982dc262d4105",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "wall_ns": 3267500
+    },
+    {
+      "args": [
+        "depart-first",
+        "2"
+      ],
+      "bytes": 989,
+      "cwd": "alpha",
+      "diagnostic": "",
+      "exit": 0,
+      "sha256": "dd4ba305767371997811eb9d028984109bd96b392efd56b16d29bccfd6d4356a",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "wall_ns": 3003700
+    },
+    {
+      "args": [
+        "depart-first",
+        "2"
+      ],
+      "bytes": 989,
+      "cwd": "beta",
+      "diagnostic": "",
+      "exit": 0,
+      "sha256": "dd4ba305767371997811eb9d028984109bd96b392efd56b16d29bccfd6d4356a",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "wall_ns": 2900400
+    },
+    {
+      "args": [
+        "arrive-first",
+        "2"
+      ],
+      "bytes": 989,
+      "cwd": "alpha",
+      "diagnostic": "",
+      "exit": 0,
+      "sha256": "f533bee84479a9728803bee15ac209301b454f8dc84126b779c3f4685287b3cf",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "wall_ns": 2986900
+    },
+    {
+      "args": [
+        "arrive-first",
+        "2"
+      ],
+      "bytes": 989,
+      "cwd": "beta",
+      "diagnostic": "",
+      "exit": 0,
+      "sha256": "f533bee84479a9728803bee15ac209301b454f8dc84126b779c3f4685287b3cf",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "wall_ns": 2929300
+    },
+    {
+      "args": [
+        "queue-burst",
+        "2"
+      ],
+      "bytes": 1657,
+      "cwd": "alpha",
+      "diagnostic": "",
+      "exit": 0,
+      "sha256": "8f54bc272ece07630cffd94e33da226ef915997d0dc4b05d3260a249d32a81ac",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "wall_ns": 3029100
+    },
+    {
+      "args": [
+        "queue-burst",
+        "2"
+      ],
+      "bytes": 1657,
+      "cwd": "beta",
+      "diagnostic": "",
+      "exit": 0,
+      "sha256": "8f54bc272ece07630cffd94e33da226ef915997d0dc4b05d3260a249d32a81ac",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "wall_ns": 3017200
+    },
+    {
+      "args": [
+        "missing",
+        "2"
+      ],
+      "bytes": 0,
+      "cwd": "alpha",
+      "diagnostic": "unknown assignment\n",
+      "exit": 2,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "d6f903bc0bc95cc1db7a9d044fe88a773efbc303dbb48af5dae08b3e7c95b97b",
+      "wall_ns": 2517200
+    },
+    {
+      "args": [
+        "pair-control",
+        "3"
+      ],
+      "bytes": 0,
+      "cwd": "alpha",
+      "diagnostic": "unknown resolution level\n",
+      "exit": 2,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "4a64adab5d71c8fd60d6e1ce9950b53c485baf3f2e748d91bfbe789c50cb44a7",
+      "wall_ns": 2481700
+    },
+    {
+      "args": [
+        "depart-first",
+        "1"
+      ],
+      "bytes": 0,
+      "cwd": "alpha",
+      "diagnostic": "refinement does not apply\n",
+      "exit": 2,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "7c9a9d0d4829d50ea5f7e7fef120834a1ef09c539fd89f4658a83cb82d466842",
+      "wall_ns": 2404400
+    },
+    {
+      "args": [],
+      "bytes": 0,
+      "cwd": "alpha",
+      "diagnostic": "supply one case id and one resolution level\n",
+      "exit": 2,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "c49294534fce85e01022dc34cbe0085642610e7f4dcfb64fe008c7101dbfd246",
+      "wall_ns": 2629700
+    },
+    {
+      "args": [
+        "loop-control",
+        "2",
+        "unexpected"
+      ],
+      "bytes": 0,
+      "cwd": "alpha",
+      "diagnostic": "supply one case id and one resolution level\n",
+      "exit": 2,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "c49294534fce85e01022dc34cbe0085642610e7f4dcfb64fe008c7101dbfd246",
+      "wall_ns": 2726100
+    }
+  ],
+  "cases": {
+    "arrive-first": {
+      "direct_ns": 2900,
+      "failures": [],
+      "family": "queue",
+      "levels": [
+        {
+          "balances": {
+            "accounted": {
+              "absolute": 0,
+              "at_s": 0.0,
+              "signed": 0,
+              "unit": "count"
+            }
+          },
+          "changes": [
+            {
+              "after": [
+                1,
+                1,
+                0,
+                0
+              ],
+              "before": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "event": {
+                "code": 1,
+                "priority": 0,
+                "tick": 0
+              }
+            },
+            {
+              "after": [
+                1,
+                2,
+                1,
+                0
+              ],
+              "before": [
+                1,
+                1,
+                0,
+                0
+              ],
+              "event": {
+                "code": 1,
+                "priority": 0,
+                "tick": 1000
+              }
+            },
+            {
+              "after": [
+                0,
+                2,
+                1,
+                1
+              ],
+              "before": [
+                1,
+                2,
+                1,
+                0
+              ],
+              "event": {
+                "code": -1,
+                "priority": 1,
+                "tick": 1000
+              }
+            }
+          ],
+          "clock": {
+            "end": 1000,
+            "hz": 1000,
+            "stride": 500
+          },
+          "endpoint": [
+            0,
+            2,
+            1,
+            1
+          ],
+          "level": 2,
+          "peak_errors": {
+            "direct": {
+              "arrivals": {
+                "at_s": 0.0,
+                "error": 0.0,
+                "unit": "count"
+              },
+              "departures": {
+                "at_s": 0.0,
+                "error": 0.0,
+                "unit": "count"
+              },
+              "occupancy": {
+                "at_s": 0.0,
+                "error": 0.0,
+                "unit": "count"
+              },
+              "rejected": {
+                "at_s": 0.0,
+                "error": 0.0,
+                "unit": "count"
+              }
+            },
+            "oracle": {
+              "arrivals": {
+                "at_s": 0.0,
+                "error": 0.0,
+                "unit": "count"
+              },
+              "departures": {
+                "at_s": 0.0,
+                "error": 0.0,
+                "unit": "count"
+              },
+              "occupancy": {
+                "at_s": 0.0,
+                "error": 0.0,
+                "unit": "count"
+              },
+              "rejected": {
+                "at_s": 0.0,
+                "error": 0.0,
+                "unit": "count"
+              }
+            }
+          },
+          "work": {
+            "derivative_calls": 0,
+            "projections": 3,
+            "scalar_solves": 0,
+            "transitions": 3
+          }
+        }
+      ],
+      "negative_controls": [
+        {
+          "caught": "semantic layout",
+          "fault": "unit"
+        },
+        {
+          "caught": "work",
+          "fault": "work"
+        },
+        {
+          "caught": "event order or transition",
+          "fault": "event order"
+        }
+      ],
+      "oracle_ns": 18300,
+      "reference_errors": {
+        "arrivals": {
+          "at_s": 0.0,
+          "error": 0.0,
+          "unit": "count"
+        },
+        "departures": {
+          "at_s": 0.0,
+          "error": 0.0,
+          "unit": "count"
+        },
+        "occupancy": {
+          "at_s": 0.0,
+          "error": 0.0,
+          "unit": "count"
+        },
+        "rejected": {
+          "at_s": 0.0,
+          "error": 0.0,
+          "unit": "count"
+        }
+      },
+      "refinement": [],
+      "status": "passed"
+    },
+    "chain-control": {
+      "direct_ns": 3035200,
+      "failures": [],
+      "family": "transport",
+      "levels": [
+        {
+          "balances": {
+            "balance_A": {
+              "absolute": 1.1102230246251565e-15,
+              "at_s": 28.0,
+              "signed": 1.1102230246251565e-15,
+              "unit": "mol"
+            },
+            "balance_B": {
+              "absolute": 1.7763568394002505e-15,
+              "at_s": 28.0,
+              "signed": -1.7763568394002505e-15,
+              "unit": "mol"
+            },
+            "balance_C": {
+              "absolute": 0.0,
+              "at_s": 0.0,
+              "signed": 0.0,
+              "unit": "mol"
+            },
+            "boundary": {
+              "absolute": 2.220446049250313e-16,
+              "at_s": 25.0,
+              "signed": 2.220446049250313e-16,
+              "unit": "mol"
+            },
+            "open": {
+              "absolute": 8.881784197001252e-16,
+              "at_s": 30.0,
+              "signed": -8.881784197001252e-16,
+              "unit": "mol"
+            }
+          },
+          "changes": [],
+          "clock": {
+            "end": 240,
+            "hz": 8,
+            "stride": 8
+          },
+          "endpoint": [
+            0.3709744778790348,
+            0.44734569875889163,
+            0.9316798233620728,
+            1.3790255221209662,
+            0.9316798233620728,
+            0.75,
+            1.7499999999999991
+          ],
+          "level": 0,
+          "peak_errors": {
+            "direct": {
+              "A": {
+                "at_s": 4.0,
+                "error": 1.2623035949843597e-09,
+                "unit": "mol"
+              },
+              "AB": {
+                "at_s": 4.0,
+                "error": 1.2623038170289647e-09,
+                "unit": "mol"
+              },
+              "B": {
+                "at_s": 4.0,
+                "error": 2.6120950402663823e-09,
+                "unit": "mol"
+              },
+              "BC": {
+                "at_s": 4.0,
+                "error": 1.3497912787485689e-09,
+                "unit": "mol"
+              },
+              "C": {
+                "at_s": 4.0,
+                "error": 1.3497912787485689e-09,
+                "unit": "mol"
+              },
+              "in": {
+                "at_s": 26.0,
+                "error": 2.220446049250313e-16,
+                "unit": "mol"
+              },
+              "total": {
+                "at_s": 22.0,
+                "error": 6.661338147750939e-16,
+                "unit": "mol"
+              }
+            },
+            "oracle": {
+              "A": {
+                "at_s": 4.0,
+                "error": 1.2623085858523486e-09,
+                "unit": "mol"
+              },
+              "AB": {
+                "at_s": 4.0,
+                "error": 1.2623085987309357e-09,
+                "unit": "mol"
+              },
+              "B": {
+                "at_s": 4.0,
+                "error": 2.6121054596230944e-09,
+                "unit": "mol"
+              },
+              "BC": {
+                "at_s": 4.0,
+                "error": 1.3497968886477343e-09,
+                "unit": "mol"
+              },
+              "C": {
+                "at_s": 4.0,
+                "error": 1.3497968886477343e-09,
+                "unit": "mol"
+              },
+              "in": {
+                "at_s": 25.0,
+                "error": 2.220446049250313e-16,
+                "unit": "mol"
+              },
+              "total": {
+                "at_s": 30.0,
+                "error": 8.881784197001252e-16,
+                "unit": "mol"
+              }
+            }
+          },
+          "work": {
+            "derivative_calls": 960,
+            "projections": 31,
+            "scalar_solves": 0,
+            "transitions": 0
+          }
+        },
+        {
+          "balances": {
+            "balance_A": {
+              "absolute": 8.881784197001252e-16,
+              "at_s": 22.0,
+              "signed": 8.881784197001252e-16,
+              "unit": "mol"
+            },
+            "balance_B": {
+              "absolute": 1.7763568394002505e-15,
+              "at_s": 25.0,
+              "signed": -1.7763568394002505e-15,
+              "unit": "mol"
+            },
+            "balance_C": {
+              "absolute": 0.0,
+              "at_s": 0.0,
+              "signed": 0.0,
+              "unit": "mol"
+            },
+            "boundary": {
+              "absolute": 2.220446049250313e-16,
+              "at_s": 28.0,
+              "signed": -2.220446049250313e-16,
+              "unit": "mol"
+            },
+            "open": {
+              "absolute": 1.3322676295501878e-15,
+              "at_s": 30.0,
+              "signed": -1.3322676295501878e-15,
+              "unit": "mol"
+            }
+          },
+          "changes": [],
+          "clock": {
+            "end": 480,
+            "hz": 16,
+            "stride": 16
+          },
+          "endpoint": [
+            0.3709744778539183,
+            0.447345698766724,
+            0.9316798233793565,
+            1.3790255221460817,
+            0.9316798233793565,
+            0.7499999999999998,
+            1.7499999999999987
+          ],
+          "level": 1,
+          "peak_errors": {
+            "direct": {
+              "A": {
+                "at_s": 4.0,
+                "error": 7.785405653493171e-11,
+                "unit": "mol"
+              },
+              "AB": {
+                "at_s": 4.0,
+                "error": 7.785411204608295e-11,
+                "unit": "mol"
+              },
+              "B": {
+                "at_s": 4.0,
+                "error": 1.6106588285325074e-10,
+                "unit": "mol"
+              },
+              "BC": {
+                "at_s": 4.0,
+                "error": 8.32115903959263e-11,
+                "unit": "mol"
+              },
+              "C": {
+                "at_s": 4.0,
+                "error": 8.32115903959263e-11,
+                "unit": "mol"
+              },
+              "in": {
+                "at_s": 16.0,
+                "error": 2.7755575615628914e-16,
+                "unit": "mol"
+              },
+              "total": {
+                "at_s": 25.0,
+                "error": 1.1102230246251565e-15,
+                "unit": "mol"
+              }
+            },
+            "oracle": {
+              "A": {
+                "at_s": 4.0,
+                "error": 7.785904740292062e-11,
+                "unit": "mol"
+              },
+              "AB": {
+                "at_s": 4.0,
+                "error": 7.785889374805402e-11,
+                "unit": "mol"
+              },
+              "B": {
+                "at_s": 4.0,
+                "error": 1.6107630220996287e-10,
+                "unit": "mol"
+              },
+              "BC": {
+                "at_s": 4.0,
+                "error": 8.321720029509173e-11,
+                "unit": "mol"
+              },
+              "C": {
+                "at_s": 4.0,
+                "error": 8.321720029509173e-11,
+                "unit": "mol"
+              },
+              "in": {
+                "at_s": 30.0,
+                "error": 2.220446049250313e-16,
+                "unit": "mol"
+              },
+              "total": {
+                "at_s": 30.0,
+                "error": 1.3322676295501878e-15,
+                "unit": "mol"
+              }
+            }
+          },
+          "work": {
+            "derivative_calls": 1920,
+            "projections": 31,
+            "scalar_solves": 0,
+            "transitions": 0
+          }
+        },
+        {
+          "balances": {
+            "balance_A": {
+              "absolute": 1.9984014443252818e-15,
+              "at_s": 20.0,
+              "signed": 1.9984014443252818e-15,
+              "unit": "mol"
+            },
+            "balance_B": {
+              "absolute": 1.1102230246251565e-15,
+              "at_s": 19.0,
+              "signed": -1.1102230246251565e-15,
+              "unit": "mol"
+            },
+            "balance_C": {
+              "absolute": 0.0,
+              "at_s": 0.0,
+              "signed": 0.0,
+              "unit": "mol"
+            },
+            "boundary": {
+              "absolute": 2.220446049250313e-16,
+              "at_s": 29.0,
+              "signed": -2.220446049250313e-16,
+              "unit": "mol"
+            },
+            "open": {
+              "absolute": 1.3322676295501878e-15,
+              "at_s": 25.0,
+              "signed": 1.3322676295501878e-15,
+              "unit": "mol"
+            }
+          },
+          "changes": [],
+          "clock": {
+            "end": 960,
+            "hz": 32,
+            "stride": 32
+          },
+          "endpoint": [
+            0.37097447785236276,
+            0.44734569876719893,
+            0.9316798233804393,
+            1.3790255221476384,
+            0.9316798233804393,
+            0.7499999999999999,
+            1.7500000000000009
+          ],
+          "level": 2,
+          "peak_errors": {
+            "direct": {
+              "A": {
+                "at_s": 4.0,
+                "error": 4.8293591348169684e-12,
+                "unit": "mol"
+              },
+              "AB": {
+                "at_s": 4.0,
+                "error": 4.8293591348169684e-12,
+                "unit": "mol"
+              },
+              "B": {
+                "at_s": 4.0,
+                "error": 9.989231664064846e-12,
+                "unit": "mol"
+              },
+              "BC": {
+                "at_s": 4.0,
+                "error": 5.1600945738528026e-12,
+                "unit": "mol"
+              },
+              "C": {
+                "at_s": 4.0,
+                "error": 5.1600945738528026e-12,
+                "unit": "mol"
+              },
+              "in": {
+                "at_s": 25.0,
+                "error": 2.220446049250313e-16,
+                "unit": "mol"
+              },
+              "total": {
+                "at_s": 25.0,
+                "error": 1.3322676295501878e-15,
+                "unit": "mol"
+              }
+            },
+            "oracle": {
+              "A": {
+                "at_s": 4.0,
+                "error": 4.8343500028058765e-12,
+                "unit": "mol"
+              },
+              "AB": {
+                "at_s": 4.0,
+                "error": 4.834140836788037e-12,
+                "unit": "mol"
+              },
+              "B": {
+                "at_s": 4.0,
+                "error": 9.999651020776964e-12,
+                "unit": "mol"
+              },
+              "BC": {
+                "at_s": 4.0,
+                "error": 5.165704473018237e-12,
+                "unit": "mol"
+              },
+              "C": {
+                "at_s": 4.0,
+                "error": 5.165704473018237e-12,
+                "unit": "mol"
+              },
+              "in": {
+                "at_s": 29.0,
+                "error": 2.0161650127192843e-16,
+                "unit": "mol"
+              },
+              "total": {
+                "at_s": 25.0,
+                "error": 1.3322676295501878e-15,
+                "unit": "mol"
+              }
+            }
+          },
+          "work": {
+            "derivative_calls": 3840,
+            "projections": 31,
+            "scalar_solves": 0,
+            "transitions": 0
+          }
+        }
+      ],
+      "negative_controls": [
+        {
+          "caught": "semantic layout",
+          "fault": "unit"
+        },
+        {
+          "caught": "work",
+          "fault": "work"
+        },
+        {
+          "caught": "balance_A",
+          "fault": "missing inflow"
+        }
+      ],
+      "oracle_ns": 7380100,
+      "reference_errors": {
+        "A": {
+          "at_s": 23.0,
+          "error": 2.8315533448101984e-13,
+          "unit": "mol"
+        },
+        "AB": {
+          "at_s": 23.0,
+          "error": 2.8331698295340527e-13,
+          "unit": "mol"
+        },
+        "B": {
+          "at_s": 23.0,
+          "error": 5.860927512833534e-13,
+          "unit": "mol"
+        },
+        "BC": {
+          "at_s": 23.0,
+          "error": 3.0277576832994813e-13,
+          "unit": "mol"
+        },
+        "C": {
+          "at_s": 23.0,
+          "error": 3.0288679063241065e-13,
+          "unit": "mol"
+        },
+        "in": {
+          "at_s": 29.0,
+          "error": 2.0161650127192843e-16,
+          "unit": "mol"
+        },
+        "total": {
+          "at_s": 29.0,
+          "error": 3.1263880373444406e-16,
+          "unit": "mol"
+        }
+      },
+      "refinement": [
+        16.216572045577607,
+        16.108192363441837
+      ],
+      "status": "passed"
+    },
+    "chain-reverse": {
+      "direct_ns": 2843300,
+      "failures": [],
+      "family": "transport",
+      "levels": [
+        {
+          "balances": {
+            "balance_A": {
+              "absolute": 6.661338147750939e-16,
+              "at_s": 28.0,
+              "signed": -6.661338147750939e-16,
+              "unit": "mol"
+            },
+            "balance_B": {
+              "absolute": 8.881784197001252e-16,
+              "at_s": 19.0,
+              "signed": 8.881784197001252e-16,
+              "unit": "mol"
+            },
+            "balance_C": {
+              "absolute": 8.881784197001252e-16,
+              "at_s": 15.0,
+              "signed": -8.881784197001252e-16,
+              "unit": "mol"
+            },
+            "boundary": {
+              "absolute": 1.1102230246251565e-16,
+              "at_s": 19.0,
+              "signed": -1.1102230246251565e-16,
+              "unit": "mol"
+            },
+            "open": {
+              "absolute": 1.4432899320127035e-15,
+              "at_s": 28.0,
+              "signed": -1.4432899320127035e-15,
+              "unit": "mol"
+            }
+          },
+          "changes": [],
+          "clock": {
+            "end": 240,
+            "hz": 8,
+            "stride": 8
+          },
+          "endpoint": [
+            1.0072087160564367,
+            1.7941678641874814,
+            0.2198734197560812,
+            -0.060958716056437226,
+            -1.080126580243918,
+            0.74625,
+            3.0212499999999993
+          ],
+          "level": 0,
+          "peak_errors": {
+            "direct": {
+              "A": {
+                "at_s": 3.0,
+                "error": 2.2229709184529156e-09,
+                "unit": "mol"
+              },
+              "AB": {
+                "at_s": 3.0,
+                "error": 2.222971112741945e-09,
+                "unit": "mol"
+              },
+              "B": {
+                "at_s": 3.0,
+                "error": 4.311129231382438e-09,
+                "unit": "mol"
+              },
+              "BC": {
+                "at_s": 4.0,
+                "error": 2.1674495531698312e-09,
+                "unit": "mol"
+              },
+              "C": {
+                "at_s": 4.0,
+                "error": 2.167449997259041e-09,
+                "unit": "mol"
+              },
+              "in": {
+                "at_s": 17.0,
+                "error": 1.1102230246251565e-16,
+                "unit": "mol"
+              },
+              "total": {
+                "at_s": 28.0,
+                "error": 2.220446049250313e-15,
+                "unit": "mol"
+              }
+            },
+            "oracle": {
+              "A": {
+                "at_s": 3.0,
+                "error": 2.22288490282182e-09,
+                "unit": "mol"
+              },
+              "AB": {
+                "at_s": 3.0,
+                "error": 2.2228850090701632e-09,
+                "unit": "mol"
+              },
+              "B": {
+                "at_s": 3.0,
+                "error": 4.31100142139617e-09,
+                "unit": "mol"
+              },
+              "BC": {
+                "at_s": 4.0,
+                "error": 2.1675002774846263e-09,
+                "unit": "mol"
+              },
+              "C": {
+                "at_s": 4.0,
+                "error": 2.1675006549604545e-09,
+                "unit": "mol"
+              },
+              "in": {
+                "at_s": 19.0,
+                "error": 8.881784197001253e-17,
+                "unit": "mol"
+              },
+              "total": {
+                "at_s": 28.0,
+                "error": 1.3358203432289884e-15,
+                "unit": "mol"
+              }
+            }
+          },
+          "work": {
+            "derivative_calls": 960,
+            "projections": 31,
+            "scalar_solves": 0,
+            "transitions": 0
+          }
+        },
+        {
+          "balances": {
+            "balance_A": {
+              "absolute": 3.608224830031759e-16,
+              "at_s": 14.0,
+              "signed": -3.608224830031759e-16,
+              "unit": "mol"
+            },
+            "balance_B": {
+              "absolute": 2.55351295663786e-15,
+              "at_s": 22.0,
+              "signed": 2.55351295663786e-15,
+              "unit": "mol"
+            },
+            "balance_C": {
+              "absolute": 6.661338147750939e-16,
+              "at_s": 12.0,
+              "signed": 6.661338147750939e-16,
+              "unit": "mol"
+            },
+            "boundary": {
+              "absolute": 1.1102230246251565e-16,
+              "at_s": 18.0,
+              "signed": 1.1102230246251565e-16,
+              "unit": "mol"
+            },
+            "open": {
+              "absolute": 2.55351295663786e-15,
+              "at_s": 18.0,
+              "signed": 2.55351295663786e-15,
+              "unit": "mol"
+            }
+          },
+          "changes": [],
+          "clock": {
+            "end": 480,
+            "hz": 16,
+            "stride": 16
+          },
+          "endpoint": [
+            1.007208716104524,
+            1.7941678641887098,
+            0.21987341970676852,
+            -0.06095871610452385,
+            -1.0801265802932323,
+            0.74625,
+            3.0212500000000024
+          ],
+          "level": 1,
+          "peak_errors": {
+            "direct": {
+              "A": {
+                "at_s": 3.0,
+                "error": 1.3654249952921305e-10,
+                "unit": "mol"
+              },
+              "AB": {
+                "at_s": 3.0,
+                "error": 1.3654227748460812e-10,
+                "unit": "mol"
+              },
+              "B": {
+                "at_s": 3.0,
+                "error": 2.6539148656468114e-10,
+                "unit": "mol"
+              },
+              "BC": {
+                "at_s": 4.0,
+                "error": 1.3367107420947377e-10,
+                "unit": "mol"
+              },
+              "C": {
+                "at_s": 4.0,
+                "error": 1.3367118523177624e-10,
+                "unit": "mol"
+              },
+              "in": {
+                "at_s": 26.0,
+                "error": 2.220446049250313e-16,
+                "unit": "mol"
+              },
+              "total": {
+                "at_s": 27.0,
+                "error": 2.220446049250313e-15,
+                "unit": "mol"
+              }
+            },
+            "oracle": {
+              "A": {
+                "at_s": 3.0,
+                "error": 1.3645648389811717e-10,
+                "unit": "mol"
+              },
+              "AB": {
+                "at_s": 3.0,
+                "error": 1.364561738128264e-10,
+                "unit": "mol"
+              },
+              "B": {
+                "at_s": 3.0,
+                "error": 2.652636765784135e-10,
+                "unit": "mol"
+              },
+              "BC": {
+                "at_s": 4.0,
+                "error": 1.3372179852426875e-10,
+                "unit": "mol"
+              },
+              "C": {
+                "at_s": 4.0,
+                "error": 1.3372184293318972e-10,
+                "unit": "mol"
+              },
+              "in": {
+                "at_s": 27.0,
+                "error": 1.4921397450962105e-16,
+                "unit": "mol"
+              },
+              "total": {
+                "at_s": 27.0,
+                "error": 2.7249313916399843e-15,
+                "unit": "mol"
+              }
+            }
+          },
+          "work": {
+            "derivative_calls": 1920,
+            "projections": 31,
+            "scalar_solves": 0,
+            "transitions": 0
+          }
+        },
+        {
+          "balances": {
+            "balance_A": {
+              "absolute": 2.095545958979983e-15,
+              "at_s": 30.0,
+              "signed": 2.095545958979983e-15,
+              "unit": "mol"
+            },
+            "balance_B": {
+              "absolute": 1.6375789613221059e-15,
+              "at_s": 18.0,
+              "signed": -1.6375789613221059e-15,
+              "unit": "mol"
+            },
+            "balance_C": {
+              "absolute": 1.5543122344752192e-15,
+              "at_s": 25.0,
+              "signed": 1.5543122344752192e-15,
+              "unit": "mol"
+            },
+            "boundary": {
+              "absolute": 1.1102230246251565e-16,
+              "at_s": 10.0,
+              "signed": 1.1102230246251565e-16,
+              "unit": "mol"
+            },
+            "open": {
+              "absolute": 2.7755575615628914e-15,
+              "at_s": 30.0,
+              "signed": 2.7755575615628914e-15,
+              "unit": "mol"
+            }
+          },
+          "changes": [],
+          "clock": {
+            "end": 960,
+            "hz": 32,
+            "stride": 32
+          },
+          "endpoint": [
+            1.007208716107503,
+            1.7941678641887806,
+            0.2198734197037195,
+            -0.060958716107500935,
+            -1.0801265802962807,
+            0.74625,
+            3.021250000000003
+          ],
+          "level": 2,
+          "peak_errors": {
+            "direct": {
+              "A": {
+                "at_s": 3.0,
+                "error": 8.538170170879766e-12,
+                "unit": "mol"
+              },
+              "AB": {
+                "at_s": 3.0,
+                "error": 8.538281193182229e-12,
+                "unit": "mol"
+              },
+              "B": {
+                "at_s": 3.0,
+                "error": 1.6577628159097912e-11,
+                "unit": "mol"
+              },
+              "BC": {
+                "at_s": 4.0,
+                "error": 8.252509786643714e-12,
+                "unit": "mol"
+              },
+              "C": {
+                "at_s": 4.0,
+                "error": 8.253064898156026e-12,
+                "unit": "mol"
+              },
+              "in": {
+                "at_s": 8.0,
+                "error": 1.1102230246251565e-16,
+                "unit": "mol"
+              },
+              "total": {
+                "at_s": 30.0,
+                "error": 2.220446049250313e-15,
+                "unit": "mol"
+              }
+            },
+            "oracle": {
+              "A": {
+                "at_s": 3.0,
+                "error": 8.4521545397839e-12,
+                "unit": "mol"
+              },
+              "AB": {
+                "at_s": 3.0,
+                "error": 8.452177521400509e-12,
+                "unit": "mol"
+              },
+              "B": {
+                "at_s": 3.0,
+                "error": 1.6449818172830235e-11,
+                "unit": "mol"
+              },
+              "BC": {
+                "at_s": 4.0,
+                "error": 8.303234101438689e-12,
+                "unit": "mol"
+              },
+              "C": {
+                "at_s": 4.0,
+                "error": 8.303722599569524e-12,
+                "unit": "mol"
+              },
+              "in": {
+                "at_s": 13.0,
+                "error": 1.163513729807164e-16,
+                "unit": "mol"
+              },
+              "total": {
+                "at_s": 30.0,
+                "error": 2.877698079828406e-15,
+                "unit": "mol"
+              }
+            }
+          },
+          "work": {
+            "derivative_calls": 3840,
+            "projections": 31,
+            "scalar_solves": 0,
+            "transitions": 0
+          }
+        }
+      ],
+      "negative_controls": [
+        {
+          "caught": "semantic layout",
+          "fault": "unit"
+        },
+        {
+          "caught": "work",
+          "fault": "work"
+        },
+        {
+          "caught": "balance_A",
+          "fault": "missing inflow"
+        }
+      ],
+      "oracle_ns": 7268200,
+      "reference_errors": {
+        "A": {
+          "at_s": 17.0,
+          "error": 5.140751814181674e-13,
+          "unit": "mol"
+        },
+        "AB": {
+          "at_s": 17.0,
+          "error": 5.142632531985388e-13,
+          "unit": "mol"
+        },
+        "B": {
+          "at_s": 17.0,
+          "error": 1.0528254990567709e-12,
+          "unit": "mol"
+        },
+        "BC": {
+          "at_s": 22.0,
+          "error": 5.798807741934137e-13,
+          "unit": "mol"
+        },
+        "C": {
+          "at_s": 22.0,
+          "error": 5.800861654529694e-13,
+          "unit": "mol"
+        },
+        "in": {
+          "at_s": 22.0,
+          "error": 8.260059303211165e-17,
+          "unit": "mol"
+        },
+        "total": {
+          "at_s": 17.0,
+          "error": 9.485745522397338e-16,
+          "unit": "mol"
+        }
+      },
+      "refinement": [
+        16.251759294762746,
+        16.125629705533346
+      ],
+      "status": "passed"
+    },
+    "depart-first": {
+      "direct_ns": 6300,
+      "failures": [],
+      "family": "queue",
+      "levels": [
+        {
+          "balances": {
+            "accounted": {
+              "absolute": 0,
+              "at_s": 0.0,
+              "signed": 0,
+              "unit": "count"
+            }
+          },
+          "changes": [
+            {
+              "after": [
+                1,
+                1,
+                0,
+                0
+              ],
+              "before": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "event": {
+                "code": 1,
+                "priority": 0,
+                "tick": 0
+              }
+            },
+            {
+              "after": [
+                0,
+                1,
+                0,
+                1
+              ],
+              "before": [
+                1,
+                1,
+                0,
+                0
+              ],
+              "event": {
+                "code": -1,
+                "priority": 0,
+                "tick": 1000
+              }
+            },
+            {
+              "after": [
+                1,
+                2,
+                0,
+                1
+              ],
+              "before": [
+                0,
+                1,
+                0,
+                1
+              ],
+              "event": {
+                "code": 1,
+                "priority": 1,
+                "tick": 1000
+              }
+            }
+          ],
+          "clock": {
+            "end": 1000,
+            "hz": 1000,
+            "stride": 500
+          },
+          "endpoint": [
+            1,
+            2,
+            0,
+            1
+          ],
+          "level": 2,
+          "peak_errors": {
+            "direct": {
+              "arrivals": {
+                "at_s": 0.0,
+                "error": 0.0,
+                "unit": "count"
+              },
+              "departures": {
+                "at_s": 0.0,
+                "error": 0.0,
+                "unit": "count"
+              },
+              "occupancy": {
+                "at_s": 0.0,
+                "error": 0.0,
+                "unit": "count"
+              },
+              "rejected": {
+                "at_s": 0.0,
+                "error": 0.0,
+                "unit": "count"
+              }
+            },
+            "oracle": {
+              "arrivals": {
+                "at_s": 0.0,
+                "error": 0.0,
+                "unit": "count"
+              },
+              "departures": {
+                "at_s": 0.0,
+                "error": 0.0,
+                "unit": "count"
+              },
+              "occupancy": {
+                "at_s": 0.0,
+                "error": 0.0,
+                "unit": "count"
+              },
+              "rejected": {
+                "at_s": 0.0,
+                "error": 0.0,
+                "unit": "count"
+              }
+            }
+          },
+          "work": {
+            "derivative_calls": 0,
+            "projections": 3,
+            "scalar_solves": 0,
+            "transitions": 3
+          }
+        }
+      ],
+      "negative_controls": [
+        {
+          "caught": "semantic layout",
+          "fault": "unit"
+        },
+        {
+          "caught": "work",
+          "fault": "work"
+        },
+        {
+          "caught": "event order or transition",
+          "fault": "event order"
+        }
+      ],
+      "oracle_ns": 38900,
+      "reference_errors": {
+        "arrivals": {
+          "at_s": 0.0,
+          "error": 0.0,
+          "unit": "count"
+        },
+        "departures": {
+          "at_s": 0.0,
+          "error": 0.0,
+          "unit": "count"
+        },
+        "occupancy": {
+          "at_s": 0.0,
+          "error": 0.0,
+          "unit": "count"
+        },
+        "rejected": {
+          "at_s": 0.0,
+          "error": 0.0,
+          "unit": "count"
+        }
+      },
+      "refinement": [],
+      "status": "passed"
+    },
+    "loop-control": {
+      "direct_ns": 2600,
+      "failures": [],
+      "family": "circuit",
+      "levels": [
+        {
+          "balances": {
+            "loop": {
+              "absolute": 0.0,
+              "at_s": 0.0,
+              "signed": 0.0,
+              "unit": "V"
+            },
+            "signed_power": {
+              "absolute": 0.0,
+              "at_s": 0.0,
+              "signed": 0.0,
+              "unit": "W"
+            }
+          },
+          "changes": [],
+          "clock": {
+            "end": 0,
+            "hz": 1,
+            "stride": 1
+          },
+          "endpoint": [
+            2.0,
+            4.0,
+            8.0,
+            8.0,
+            16.0,
+            -24.0
+          ],
+          "level": 2,
+          "peak_errors": {
+            "direct": {
+              "current": {
+                "at_s": 0.0,
+                "error": 0.0,
+                "unit": "A"
+              },
+              "drop_1": {
+                "at_s": 0.0,
+                "error": 0.0,
+                "unit": "V"
+              },
+              "drop_2": {
+                "at_s": 0.0,
+                "error": 0.0,
+                "unit": "V"
+              },
+              "power_1": {
+                "at_s": 0.0,
+                "error": 0.0,
+                "unit": "W"
+              },
+              "power_2": {
+                "at_s": 0.0,
+                "error": 0.0,
+                "unit": "W"
+              },
+              "source": {
+                "at_s": 0.0,
+                "error": 0.0,
+                "unit": "W"
+              }
+            },
+            "oracle": {
+              "current": {
+                "at_s": 0.0,
+                "error": 0.0,
+                "unit": "A"
+              },
+              "drop_1": {
+                "at_s": 0.0,
+                "error": 0.0,
+                "unit": "V"
+              },
+              "drop_2": {
+                "at_s": 0.0,
+                "error": 0.0,
+                "unit": "V"
+              },
+              "power_1": {
+                "at_s": 0.0,
+                "error": 0.0,
+                "unit": "W"
+              },
+              "power_2": {
+                "at_s": 0.0,
+                "error": 0.0,
+                "unit": "W"
+              },
+              "source": {
+                "at_s": 0.0,
+                "error": 0.0,
+                "unit": "W"
+              }
+            }
+          },
+          "work": {
+            "derivative_calls": 0,
+            "projections": 1,
+            "scalar_solves": 1,
+            "transitions": 0
+          }
+        }
+      ],
+      "negative_controls": [
+        {
+          "caught": "semantic layout",
+          "fault": "unit"
+        },
+        {
+          "caught": "work",
+          "fault": "work"
+        },
+        {
+          "caught": "power sign",
+          "fault": "reverse source"
+        }
+      ],
+      "oracle_ns": 55500,
+      "reference_errors": {
+        "current": {
+          "at_s": 0.0,
+          "error": 0.0,
+          "unit": "A"
+        },
+        "drop_1": {
+          "at_s": 0.0,
+          "error": 0.0,
+          "unit": "V"
+        },
+        "drop_2": {
+          "at_s": 0.0,
+          "error": 0.0,
+          "unit": "V"
+        },
+        "power_1": {
+          "at_s": 0.0,
+          "error": 0.0,
+          "unit": "W"
+        },
+        "power_2": {
+          "at_s": 0.0,
+          "error": 0.0,
+          "unit": "W"
+        },
+        "source": {
+          "at_s": 0.0,
+          "error": 0.0,
+          "unit": "W"
+        }
+      },
+      "refinement": [],
+      "status": "passed"
+    },
+    "loop-negative": {
+      "direct_ns": 2100,
+      "failures": [],
+      "family": "circuit",
+      "levels": [
+        {
+          "balances": {
+            "loop": {
+              "absolute": 0.0,
+              "at_s": 0.0,
+              "signed": 0.0,
+              "unit": "V"
+            },
+            "signed_power": {
+              "absolute": 0.0,
+              "at_s": 0.0,
+              "signed": 0.0,
+              "unit": "W"
+            }
+          },
+          "changes": [],
+          "clock": {
+            "end": 0,
+            "hz": 1,
+            "stride": 1
+          },
+          "endpoint": [
+            -0.06104166666666667,
+            -2.258541666666667,
+            -5.066458333333333,
+            0.13786514756944446,
+            0.3092650607638889,
+            -0.44713020833333333
+          ],
+          "level": 2,
+          "peak_errors": {
+            "direct": {
+              "current": {
+                "at_s": 0.0,
+                "error": 0.0,
+                "unit": "A"
+              },
+              "drop_1": {
+                "at_s": 0.0,
+                "error": 0.0,
+                "unit": "V"
+              },
+              "drop_2": {
+                "at_s": 0.0,
+                "error": 0.0,
+                "unit": "V"
+              },
+              "power_1": {
+                "at_s": 0.0,
+                "error": 0.0,
+                "unit": "W"
+              },
+              "power_2": {
+                "at_s": 0.0,
+                "error": 0.0,
+                "unit": "W"
+              },
+              "source": {
+                "at_s": 0.0,
+                "error": 0.0,
+                "unit": "W"
+              }
+            },
+            "oracle": {
+              "current": {
+                "at_s": 0.0,
+                "error": 1.0177044392397268e-18,
+                "unit": "A"
+              },
+              "drop_1": {
+                "at_s": 0.0,
+                "error": 2.250051996573651e-16,
+                "unit": "V"
+              },
+              "drop_2": {
+                "at_s": 0.0,
+                "error": 4.7369515717340015e-17,
+                "unit": "V"
+              },
+              "power_1": {
+                "at_s": 0.0,
+                "error": 1.2809506541897361e-17,
+                "unit": "W"
+              },
+              "power_2": {
+                "at_s": 0.0,
+                "error": 1.1773298385580549e-17,
+                "unit": "W"
+              },
+              "source": {
+                "at_s": 0.0,
+                "error": 1.0362081563168129e-18,
+                "unit": "W"
+              }
+            }
+          },
+          "work": {
+            "derivative_calls": 0,
+            "projections": 1,
+            "scalar_solves": 1,
+            "transitions": 0
+          }
+        }
+      ],
+      "negative_controls": [
+        {
+          "caught": "semantic layout",
+          "fault": "unit"
+        },
+        {
+          "caught": "work",
+          "fault": "work"
+        },
+        {
+          "caught": "power sign",
+          "fault": "reverse source"
+        }
+      ],
+      "oracle_ns": 34200,
+      "reference_errors": {
+        "current": {
+          "at_s": 0.0,
+          "error": 1.0177044392397268e-18,
+          "unit": "A"
+        },
+        "drop_1": {
+          "at_s": 0.0,
+          "error": 2.250051996573651e-16,
+          "unit": "V"
+        },
+        "drop_2": {
+          "at_s": 0.0,
+          "error": 4.7369515717340015e-17,
+          "unit": "V"
+        },
+        "power_1": {
+          "at_s": 0.0,
+          "error": 1.2809506541897361e-17,
+          "unit": "W"
+        },
+        "power_2": {
+          "at_s": 0.0,
+          "error": 1.1773298385580549e-17,
+          "unit": "W"
+        },
+        "source": {
+          "at_s": 0.0,
+          "error": 1.0362081563168129e-18,
+          "unit": "W"
+        }
+      },
+      "refinement": [],
+      "status": "passed"
+    },
+    "pair-backflow": {
+      "direct_ns": 8800,
+      "failures": [],
+      "family": "exchange",
+      "levels": [
+        {
+          "balances": {
+            "balance_A": {
+              "absolute": 1.2212453270876722e-15,
+              "at_s": 29.0,
+              "signed": -1.2212453270876722e-15,
+              "unit": "mol"
+            },
+            "balance_B": {
+              "absolute": 6.661338147750939e-16,
+              "at_s": 10.0,
+              "signed": -6.661338147750939e-16,
+              "unit": "mol"
+            },
+            "closed": {
+              "absolute": 1.3322676295501878e-15,
+              "at_s": 27.0,
+              "signed": -1.3322676295501878e-15,
+              "unit": "mol"
+            }
+          },
+          "changes": [],
+          "clock": {
+            "end": 240,
+            "hz": 8,
+            "stride": 8
+          },
+          "endpoint": [
+            1.2853803114770355,
+            0.21461968852296331,
+            -0.9103803114770367,
+            1.4999999999999987
+          ],
+          "level": 0,
+          "peak_errors": {
+            "direct": {
+              "A": {
+                "at_s": 5.0,
+                "error": 1.5705297062851287e-09,
+                "unit": "mol"
+              },
+              "AB": {
+                "at_s": 5.0,
+                "error": 1.5705299283297336e-09,
+                "unit": "mol"
+              },
+              "B": {
+                "at_s": 5.0,
+                "error": 1.5705295952628262e-09,
+                "unit": "mol"
+              },
+              "total": {
+                "at_s": 27.0,
+                "error": 1.3322676295501878e-15,
+                "unit": "mol"
+              }
+            },
+            "oracle": {
+              "A": {
+                "at_s": 5.0,
+                "error": 1.570529922662169e-09,
+                "unit": "mol"
+              },
+              "AB": {
+                "at_s": 5.0,
+                "error": 1.5705301447067739e-09,
+                "unit": "mol"
+              },
+              "B": {
+                "at_s": 5.0,
+                "error": 1.5705298116398665e-09,
+                "unit": "mol"
+              },
+              "total": {
+                "at_s": 27.0,
+                "error": 1.3322676295501878e-15,
+                "unit": "mol"
+              }
+            }
+          },
+          "work": {
+            "derivative_calls": 960,
+            "projections": 31,
+            "scalar_solves": 0,
+            "transitions": 0
+          }
+        },
+        {
+          "balances": {
+            "balance_A": {
+              "absolute": 2.55351295663786e-15,
+              "at_s": 16.0,
+              "signed": 2.55351295663786e-15,
+              "unit": "mol"
+            },
+            "balance_B": {
+              "absolute": 6.661338147750939e-16,
+              "at_s": 16.0,
+              "signed": -6.661338147750939e-16,
+              "unit": "mol"
+            },
+            "closed": {
+              "absolute": 1.7763568394002505e-15,
+              "at_s": 16.0,
+              "signed": 1.7763568394002505e-15,
+              "unit": "mol"
+            }
+          },
+          "changes": [],
+          "clock": {
+            "end": 480,
+            "hz": 16,
+            "stride": 16
+          },
+          "endpoint": [
+            1.28538031151502,
+            0.21461968848498053,
+            -0.9103803115150196,
+            1.5000000000000004
+          ],
+          "level": 1,
+          "peak_errors": {
+            "direct": {
+              "A": {
+                "at_s": 5.0,
+                "error": 9.70491464968859e-11,
+                "unit": "mol"
+              },
+              "AB": {
+                "at_s": 5.0,
+                "error": 9.704936854149082e-11,
+                "unit": "mol"
+              },
+              "B": {
+                "at_s": 5.0,
+                "error": 9.704936854149082e-11,
+                "unit": "mol"
+              },
+              "total": {
+                "at_s": 16.0,
+                "error": 1.7763568394002505e-15,
+                "unit": "mol"
+              }
+            },
+            "oracle": {
+              "A": {
+                "at_s": 5.0,
+                "error": 9.704936287392624e-11,
+                "unit": "mol"
+              },
+              "AB": {
+                "at_s": 5.0,
+                "error": 9.704958491853117e-11,
+                "unit": "mol"
+              },
+              "B": {
+                "at_s": 5.0,
+                "error": 9.704958491853117e-11,
+                "unit": "mol"
+              },
+              "total": {
+                "at_s": 16.0,
+                "error": 1.7763568394002505e-15,
+                "unit": "mol"
+              }
+            }
+          },
+          "work": {
+            "derivative_calls": 1920,
+            "projections": 31,
+            "scalar_solves": 0,
+            "transitions": 0
+          }
+        },
+        {
+          "balances": {
+            "balance_A": {
+              "absolute": 9.992007221626409e-16,
+              "at_s": 25.0,
+              "signed": -9.992007221626409e-16,
+              "unit": "mol"
+            },
+            "balance_B": {
+              "absolute": 6.661338147750939e-16,
+              "at_s": 10.0,
+              "signed": -6.661338147750939e-16,
+              "unit": "mol"
+            },
+            "closed": {
+              "absolute": 8.881784197001252e-16,
+              "at_s": 25.0,
+              "signed": -8.881784197001252e-16,
+              "unit": "mol"
+            }
+          },
+          "changes": [],
+          "clock": {
+            "end": 960,
+            "hz": 32,
+            "stride": 32
+          },
+          "endpoint": [
+            1.285380311517366,
+            0.21461968848263416,
+            -0.9103803115173658,
+            1.5000000000000002
+          ],
+          "level": 2,
+          "peak_errors": {
+            "direct": {
+              "A": {
+                "at_s": 5.0,
+                "error": 6.030842492066313e-12,
+                "unit": "mol"
+              },
+              "AB": {
+                "at_s": 5.0,
+                "error": 6.03073146976385e-12,
+                "unit": "mol"
+              },
+              "B": {
+                "at_s": 5.0,
+                "error": 6.030842492066313e-12,
+                "unit": "mol"
+              },
+              "total": {
+                "at_s": 25.0,
+                "error": 8.881784197001252e-16,
+                "unit": "mol"
+              }
+            },
+            "oracle": {
+              "A": {
+                "at_s": 5.0,
+                "error": 6.0310588691066585e-12,
+                "unit": "mol"
+              },
+              "AB": {
+                "at_s": 5.0,
+                "error": 6.030947846804196e-12,
+                "unit": "mol"
+              },
+              "B": {
+                "at_s": 5.0,
+                "error": 6.0310588691066585e-12,
+                "unit": "mol"
+              },
+              "total": {
+                "at_s": 25.0,
+                "error": 8.881784197001252e-16,
+                "unit": "mol"
+              }
+            }
+          },
+          "work": {
+            "derivative_calls": 3840,
+            "projections": 31,
+            "scalar_solves": 0,
+            "transitions": 0
+          }
+        }
+      ],
+      "negative_controls": [
+        {
+          "caught": "semantic layout",
+          "fault": "unit"
+        },
+        {
+          "caught": "work",
+          "fault": "work"
+        },
+        {
+          "caught": "balance_A",
+          "fault": "double transfer"
+        }
+      ],
+      "oracle_ns": 783000,
+      "reference_errors": {
+        "A": {
+          "at_s": 30.0,
+          "error": 3.292185709214837e-16,
+          "unit": "mol"
+        },
+        "AB": {
+          "at_s": 30.0,
+          "error": 3.292185709214837e-16,
+          "unit": "mol"
+        },
+        "B": {
+          "at_s": 30.0,
+          "error": 3.292185709214837e-16,
+          "unit": "mol"
+        },
+        "total": {
+          "at_s": 0.0,
+          "error": 0.0,
+          "unit": "mol"
+        }
+      },
+      "refinement": [
+        16.182757751932265,
+        16.09163283344082
+      ],
+      "status": "passed"
+    },
+    "pair-control": {
+      "direct_ns": 17700,
+      "failures": [],
+      "family": "exchange",
+      "levels": [
+        {
+          "balances": {
+            "balance_A": {
+              "absolute": 6.661338147750939e-16,
+              "at_s": 27.0,
+              "signed": 6.661338147750939e-16,
+              "unit": "mol"
+            },
+            "balance_B": {
+              "absolute": 0.0,
+              "at_s": 0.0,
+              "signed": 0.0,
+              "unit": "mol"
+            },
+            "closed": {
+              "absolute": 6.661338147750939e-16,
+              "at_s": 27.0,
+              "signed": 6.661338147750939e-16,
+              "unit": "mol"
+            }
+          },
+          "changes": [],
+          "clock": {
+            "end": 240,
+            "hz": 8,
+            "stride": 8
+          },
+          "endpoint": [
+            0.2518590641695744,
+            0.7481409358304263,
+            0.7481409358304263,
+            1.0000000000000007
+          ],
+          "level": 0,
+          "peak_errors": {
+            "direct": {
+              "A": {
+                "at_s": 5.0,
+                "error": 9.170564307936502e-10,
+                "unit": "mol"
+              },
+              "AB": {
+                "at_s": 5.0,
+                "error": 9.170564863048014e-10,
+                "unit": "mol"
+              },
+              "B": {
+                "at_s": 5.0,
+                "error": 9.170564863048014e-10,
+                "unit": "mol"
+              },
+              "total": {
+                "at_s": 27.0,
+                "error": 6.661338147750939e-16,
+                "unit": "mol"
+              }
+            },
+            "oracle": {
+              "A": {
+                "at_s": 5.0,
+                "error": 9.170564401152154e-10,
+                "unit": "mol"
+              },
+              "AB": {
+                "at_s": 5.0,
+                "error": 9.170564956263666e-10,
+                "unit": "mol"
+              },
+              "B": {
+                "at_s": 5.0,
+                "error": 9.170564956263666e-10,
+                "unit": "mol"
+              },
+              "total": {
+                "at_s": 27.0,
+                "error": 6.661338147750939e-16,
+                "unit": "mol"
+              }
+            }
+          },
+          "work": {
+            "derivative_calls": 960,
+            "projections": 31,
+            "scalar_solves": 0,
+            "transitions": 0
+          }
+        },
+        {
+          "balances": {
+            "balance_A": {
+              "absolute": 4.440892098500626e-16,
+              "at_s": 3.0,
+              "signed": -4.440892098500626e-16,
+              "unit": "mol"
+            },
+            "balance_B": {
+              "absolute": 0.0,
+              "at_s": 0.0,
+              "signed": 0.0,
+              "unit": "mol"
+            },
+            "closed": {
+              "absolute": 4.440892098500626e-16,
+              "at_s": 3.0,
+              "signed": -4.440892098500626e-16,
+              "unit": "mol"
+            }
+          },
+          "changes": [],
+          "clock": {
+            "end": 480,
+            "hz": 16,
+            "stride": 16
+          },
+          "endpoint": [
+            0.25185906413479275,
+            0.7481409358652072,
+            0.7481409358652072,
+            1.0
+          ],
+          "level": 1,
+          "peak_errors": {
+            "direct": {
+              "A": {
+                "at_s": 5.0,
+                "error": 5.67217384173091e-11,
+                "unit": "mol"
+              },
+              "AB": {
+                "at_s": 5.0,
+                "error": 5.672184943961156e-11,
+                "unit": "mol"
+              },
+              "B": {
+                "at_s": 5.0,
+                "error": 5.672184943961156e-11,
+                "unit": "mol"
+              },
+              "total": {
+                "at_s": 3.0,
+                "error": 4.440892098500626e-16,
+                "unit": "mol"
+              }
+            },
+            "oracle": {
+              "A": {
+                "at_s": 5.0,
+                "error": 5.672174773887435e-11,
+                "unit": "mol"
+              },
+              "AB": {
+                "at_s": 5.0,
+                "error": 5.6721858761176814e-11,
+                "unit": "mol"
+              },
+              "B": {
+                "at_s": 5.0,
+                "error": 5.6721858761176814e-11,
+                "unit": "mol"
+              },
+              "total": {
+                "at_s": 3.0,
+                "error": 4.440892098500626e-16,
+                "unit": "mol"
+              }
+            }
+          },
+          "work": {
+            "derivative_calls": 1920,
+            "projections": 31,
+            "scalar_solves": 0,
+            "transitions": 0
+          }
+        },
+        {
+          "balances": {
+            "balance_A": {
+              "absolute": 8.881784197001252e-16,
+              "at_s": 30.0,
+              "signed": 8.881784197001252e-16,
+              "unit": "mol"
+            },
+            "balance_B": {
+              "absolute": 0.0,
+              "at_s": 0.0,
+              "signed": 0.0,
+              "unit": "mol"
+            },
+            "closed": {
+              "absolute": 8.881784197001252e-16,
+              "at_s": 30.0,
+              "signed": 8.881784197001252e-16,
+              "unit": "mol"
+            }
+          },
+          "changes": [],
+          "clock": {
+            "end": 960,
+            "hz": 32,
+            "stride": 32
+          },
+          "endpoint": [
+            0.2518590641326427,
+            0.7481409358673581,
+            0.7481409358673581,
+            1.0000000000000009
+          ],
+          "level": 2,
+          "peak_errors": {
+            "direct": {
+              "A": {
+                "at_s": 5.0,
+                "error": 3.5265124154193472e-12,
+                "unit": "mol"
+              },
+              "AB": {
+                "at_s": 5.0,
+                "error": 3.526900993477966e-12,
+                "unit": "mol"
+              },
+              "B": {
+                "at_s": 5.0,
+                "error": 3.526900993477966e-12,
+                "unit": "mol"
+              },
+              "total": {
+                "at_s": 30.0,
+                "error": 8.881784197001252e-16,
+                "unit": "mol"
+              }
+            },
+            "oracle": {
+              "A": {
+                "at_s": 5.0,
+                "error": 3.526521736984602e-12,
+                "unit": "mol"
+              },
+              "AB": {
+                "at_s": 5.0,
+                "error": 3.5269103150432207e-12,
+                "unit": "mol"
+              },
+              "B": {
+                "at_s": 5.0,
+                "error": 3.5269103150432207e-12,
+                "unit": "mol"
+              },
+              "total": {
+                "at_s": 30.0,
+                "error": 8.881784197001252e-16,
+                "unit": "mol"
+              }
+            }
+          },
+          "work": {
+            "derivative_calls": 3840,
+            "projections": 31,
+            "scalar_solves": 0,
+            "transitions": 0
+          }
+        }
+      ],
+      "negative_controls": [
+        {
+          "caught": "semantic layout",
+          "fault": "unit"
+        },
+        {
+          "caught": "work",
+          "fault": "work"
+        },
+        {
+          "caught": "balance_A",
+          "fault": "double transfer"
+        }
+      ],
+      "oracle_ns": 941900,
+      "reference_errors": {
+        "A": {
+          "at_s": 3.0,
+          "error": 6.02029471763049e-17,
+          "unit": "mol"
+        },
+        "AB": {
+          "at_s": 26.0,
+          "error": 7.481189955115056e-17,
+          "unit": "mol"
+        },
+        "B": {
+          "at_s": 26.0,
+          "error": 7.481189955115056e-17,
+          "unit": "mol"
+        },
+        "total": {
+          "at_s": 0.0,
+          "error": 0.0,
+          "unit": "mol"
+        }
+      },
+      "refinement": [
+        16.16760303091556,
+        16.082591757222417
+      ],
+      "status": "passed"
+    },
+    "queue-burst": {
+      "direct_ns": 4500,
+      "failures": [],
+      "family": "queue",
+      "levels": [
+        {
+          "balances": {
+            "accounted": {
+              "absolute": 0,
+              "at_s": 0.0,
+              "signed": 0,
+              "unit": "count"
+            }
+          },
+          "changes": [
+            {
+              "after": [
+                1,
+                1,
+                0,
+                0
+              ],
+              "before": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "event": {
+                "code": 1,
+                "priority": 2,
+                "tick": 0
+              }
+            },
+            {
+              "after": [
+                1,
+                2,
+                1,
+                0
+              ],
+              "before": [
+                1,
+                1,
+                0,
+                0
+              ],
+              "event": {
+                "code": 1,
+                "priority": 3,
+                "tick": 875
+              }
+            },
+            {
+              "after": [
+                0,
+                2,
+                1,
+                1
+              ],
+              "before": [
+                1,
+                2,
+                1,
+                0
+              ],
+              "event": {
+                "code": -1,
+                "priority": 4,
+                "tick": 875
+              }
+            },
+            {
+              "after": [
+                1,
+                3,
+                1,
+                1
+              ],
+              "before": [
+                0,
+                2,
+                1,
+                1
+              ],
+              "event": {
+                "code": 1,
+                "priority": 5,
+                "tick": 875
+              }
+            },
+            {
+              "after": [
+                1,
+                4,
+                2,
+                1
+              ],
+              "before": [
+                1,
+                3,
+                1,
+                1
+              ],
+              "event": {
+                "code": 1,
+                "priority": 2,
+                "tick": 1300
+              }
+            },
+            {
+              "after": [
+                0,
+                4,
+                2,
+                2
+              ],
+              "before": [
+                1,
+                4,
+                2,
+                1
+              ],
+              "event": {
+                "code": -1,
+                "priority": 0,
+                "tick": 1700
+              }
+            },
+            {
+              "after": [
+                1,
+                5,
+                2,
+                2
+              ],
+              "before": [
+                0,
+                4,
+                2,
+                2
+              ],
+              "event": {
+                "code": 1,
+                "priority": 1,
+                "tick": 1700
+              }
+            },
+            {
+              "after": [
+                0,
+                5,
+                2,
+                3
+              ],
+              "before": [
+                1,
+                5,
+                2,
+                2
+              ],
+              "event": {
+                "code": -1,
+                "priority": 1,
+                "tick": 2500
+              }
+            }
+          ],
+          "clock": {
+            "end": 2500,
+            "hz": 1000,
+            "stride": 500
+          },
+          "endpoint": [
+            0,
+            5,
+            2,
+            3
+          ],
+          "level": 2,
+          "peak_errors": {
+            "direct": {
+              "arrivals": {
+                "at_s": 0.0,
+                "error": 0.0,
+                "unit": "count"
+              },
+              "departures": {
+                "at_s": 0.0,
+                "error": 0.0,
+                "unit": "count"
+              },
+              "occupancy": {
+                "at_s": 0.0,
+                "error": 0.0,
+                "unit": "count"
+              },
+              "rejected": {
+                "at_s": 0.0,
+                "error": 0.0,
+                "unit": "count"
+              }
+            },
+            "oracle": {
+              "arrivals": {
+                "at_s": 0.0,
+                "error": 0.0,
+                "unit": "count"
+              },
+              "departures": {
+                "at_s": 0.0,
+                "error": 0.0,
+                "unit": "count"
+              },
+              "occupancy": {
+                "at_s": 0.0,
+                "error": 0.0,
+                "unit": "count"
+              },
+              "rejected": {
+                "at_s": 0.0,
+                "error": 0.0,
+                "unit": "count"
+              }
+            }
+          },
+          "work": {
+            "derivative_calls": 0,
+            "projections": 6,
+            "scalar_solves": 0,
+            "transitions": 8
+          }
+        }
+      ],
+      "negative_controls": [
+        {
+          "caught": "semantic layout",
+          "fault": "unit"
+        },
+        {
+          "caught": "work",
+          "fault": "work"
+        },
+        {
+          "caught": "event order or transition",
+          "fault": "event order"
+        }
+      ],
+      "oracle_ns": 26900,
+      "reference_errors": {
+        "arrivals": {
+          "at_s": 0.0,
+          "error": 0.0,
+          "unit": "count"
+        },
+        "departures": {
+          "at_s": 0.0,
+          "error": 0.0,
+          "unit": "count"
+        },
+        "occupancy": {
+          "at_s": 0.0,
+          "error": 0.0,
+          "unit": "count"
+        },
+        "rejected": {
+          "at_s": 0.0,
+          "error": 0.0,
+          "unit": "count"
+        }
+      },
+      "refinement": [],
+      "status": "passed"
+    },
+    "spring-control": {
+      "direct_ns": 22533100,
+      "failures": [],
+      "family": "oscillator",
+      "levels": [
+        {
+          "balances": {
+            "relative_energy_drift": {
+              "absolute": 8.472962230721137e-07,
+              "at_s": 32.0,
+              "signed": -8.472962230721137e-07,
+              "unit": "1"
+            }
+          },
+          "changes": [],
+          "clock": {
+            "end": 1024,
+            "hz": 32,
+            "stride": 4
+          },
+          "endpoint": [
+            0.04898306764403061,
+            -0.2300056159764525,
+            0.06249994704398606
+          ],
+          "level": 0,
+          "peak_errors": {
+            "direct": {
+              "energy": {
+                "at_s": 32.0,
+                "error": 5.295597311355538e-08,
+                "unit": "J"
+              },
+              "phase": {
+                "at_s": 32.0,
+                "error": 8.126665214547302e-06,
+                "unit": "rad"
+              },
+              "v": {
+                "at_s": 31.5,
+                "error": 1.9891643891351007e-06,
+                "unit": "m/s"
+              },
+              "x": {
+                "at_s": 30.625,
+                "error": 9.715638850686312e-07,
+                "unit": "m"
+              }
+            },
+            "oracle": {
+              "energy": {
+                "at_s": 32.0,
+                "error": 5.295601394200711e-08,
+                "unit": "J"
+              },
+              "phase": {
+                "at_s": 32.0,
+                "error": 8.126670216768161e-06,
+                "unit": "rad"
+              },
+              "v": {
+                "at_s": 31.5,
+                "error": 1.9891656055943334e-06,
+                "unit": "m/s"
+              },
+              "x": {
+                "at_s": 30.625,
+                "error": 9.715644850862766e-07,
+                "unit": "m"
+              }
+            }
+          },
+          "work": {
+            "derivative_calls": 4096,
+            "projections": 257,
+            "scalar_solves": 0,
+            "transitions": 0
+          }
+        },
+        {
+          "balances": {
+            "relative_energy_drift": {
+              "absolute": 2.6487715798495515e-08,
+              "at_s": 32.0,
+              "signed": -2.6487715798495515e-08,
+              "unit": "1"
+            }
+          },
+          "changes": [],
+          "clock": {
+            "end": 2048,
+            "hz": 64,
+            "stride": 8
+          },
+          "endpoint": [
+            0.04898221162825465,
+            -0.23000645669314865,
+            0.06249999834451776
+          ],
+          "level": 1,
+          "peak_errors": {
+            "direct": {
+              "energy": {
+                "at_s": 32.0,
+                "error": 1.655441408954239e-09,
+                "unit": "J"
+              },
+              "phase": {
+                "at_s": 32.0,
+                "error": 5.0844418097995e-07,
+                "unit": "rad"
+              },
+              "v": {
+                "at_s": 31.375,
+                "error": 1.2394569557858115e-07,
+                "unit": "m/s"
+              },
+              "x": {
+                "at_s": 30.625,
+                "error": 6.080335191718453e-08,
+                "unit": "m"
+              }
+            },
+            "oracle": {
+              "energy": {
+                "at_s": 32.0,
+                "error": 1.6554822374059697e-09,
+                "unit": "J"
+              },
+              "phase": {
+                "at_s": 32.0,
+                "error": 5.084491832008098e-07,
+                "unit": "rad"
+              },
+              "v": {
+                "at_s": 31.375,
+                "error": 1.2394687094914684e-07,
+                "unit": "m/s"
+              },
+              "x": {
+                "at_s": 30.625,
+                "error": 6.080395193482992e-08,
+                "unit": "m"
+              }
+            }
+          },
+          "work": {
+            "derivative_calls": 8192,
+            "projections": 257,
+            "scalar_solves": 0,
+            "transitions": 0
+          }
+        },
+        {
+          "balances": {
+            "relative_energy_drift": {
+              "absolute": 8.278137064721136e-10,
+              "at_s": 32.0,
+              "signed": -8.278137064721136e-10,
+              "unit": "1"
+            }
+          },
+          "changes": [],
+          "clock": {
+            "end": 4096,
+            "hz": 128,
+            "stride": 16
+          },
+          "endpoint": [
+            0.04898215743895594,
+            -0.23000650634006634,
+            0.06249999994826164
+          ],
+          "level": 2,
+          "peak_errors": {
+            "direct": {
+              "energy": {
+                "at_s": 32.0,
+                "error": 5.169752820277651e-11,
+                "unit": "J"
+              },
+              "phase": {
+                "at_s": 32.0,
+                "error": 3.178160312700129e-08,
+                "unit": "rad"
+              },
+              "v": {
+                "at_s": 31.375,
+                "error": 7.755829315586604e-09,
+                "unit": "m/s"
+              },
+              "x": {
+                "at_s": 30.625,
+                "error": 3.801189045818387e-09,
+                "unit": "m"
+              }
+            },
+            "oracle": {
+              "energy": {
+                "at_s": 32.0,
+                "error": 5.17383566545071e-11,
+                "unit": "J"
+              },
+              "phase": {
+                "at_s": 32.0,
+                "error": 3.178660534786104e-08,
+                "unit": "rad"
+              },
+              "v": {
+                "at_s": 31.375,
+                "error": 7.75700468615229e-09,
+                "unit": "m/s"
+              },
+              "x": {
+                "at_s": 30.625,
+                "error": 3.8017890634637836e-09,
+                "unit": "m"
+              }
+            }
+          },
+          "work": {
+            "derivative_calls": 16384,
+            "projections": 257,
+            "scalar_solves": 0,
+            "transitions": 0
+          }
+        }
+      ],
+      "negative_controls": [
+        {
+          "caught": "semantic layout",
+          "fault": "unit"
+        },
+        {
+          "caught": "work",
+          "fault": "work"
+        },
+        {
+          "caught": "accuracy of v",
+          "fault": "reverse velocity"
+        }
+      ],
+      "oracle_ns": 6370700,
+      "reference_errors": {
+        "energy": {
+          "at_s": 14.375,
+          "error": 2.544769950318937e-13,
+          "unit": "J"
+        },
+        "phase": {
+          "at_s": 32.0,
+          "error": 5.002220859751105e-12,
+          "unit": "rad"
+        },
+        "v": {
+          "at_s": 31.75,
+          "error": 1.2390672247942252e-12,
+          "unit": "m/s"
+        },
+        "x": {
+          "at_s": 30.75,
+          "error": 6.082168145668504e-13,
+          "unit": "m"
+        }
+      },
+      "refinement": [
+        15.978640436523037,
+        15.993510139521488
+      ],
+      "status": "passed"
+    },
+    "spring-mixed": {
+      "direct_ns": 19307200,
+      "failures": [],
+      "family": "oscillator",
+      "levels": [
+        {
+          "balances": {
+            "relative_energy_drift": {
+              "absolute": 1.5083280802130616e-07,
+              "at_s": 32.0,
+              "signed": -1.5083280802130616e-07,
+              "unit": "1"
+            }
+          },
+          "changes": [],
+          "clock": {
+            "end": 1024,
+            "hz": 32,
+            "stride": 4
+          },
+          "endpoint": [
+            -0.03841789771934258,
+            -0.2042159145662052,
+            0.09004998641750564
+          ],
+          "level": 0,
+          "peak_errors": {
+            "direct": {
+              "energy": {
+                "at_s": 32.0,
+                "error": 1.3582450525406742e-08,
+                "unit": "J"
+              },
+              "phase": {
+                "at_s": 32.0,
+                "error": 1.9296713489325157e-06,
+                "unit": "rad"
+              },
+              "v": {
+                "at_s": 30.75,
+                "error": 3.9284848903954617e-07,
+                "unit": "m/s"
+              },
+              "x": {
+                "at_s": 31.875,
+                "error": 2.717942073158369e-07,
+                "unit": "m"
+              }
+            },
+            "oracle": {
+              "energy": {
+                "at_s": 32.0,
+                "error": 1.3582494360298015e-08,
+                "unit": "J"
+              },
+              "phase": {
+                "at_s": 32.0,
+                "error": 1.9296750366493143e-06,
+                "unit": "rad"
+              },
+              "v": {
+                "at_s": 30.75,
+                "error": 3.9284925579315135e-07,
+                "unit": "m/s"
+              },
+              "x": {
+                "at_s": 31.875,
+                "error": 2.7179473102900964e-07,
+                "unit": "m"
+              }
+            }
+          },
+          "work": {
+            "derivative_calls": 4096,
+            "projections": 257,
+            "scalar_solves": 0,
+            "transitions": 0
+          }
+        },
+        {
+          "balances": {
+            "relative_energy_drift": {
+              "absolute": 4.714506895986403e-09,
+              "at_s": 32.0,
+              "signed": -4.714506895986403e-09,
+              "unit": "1"
+            }
+          },
+          "changes": [],
+          "clock": {
+            "end": 2048,
+            "hz": 64,
+            "stride": 8
+          },
+          "endpoint": [
+            -0.03841814681040191,
+            -0.20421582523876974,
+            0.09004999957545866
+          ],
+          "level": 1,
+          "peak_errors": {
+            "direct": {
+              "energy": {
+                "at_s": 32.0,
+                "error": 4.244975065903489e-10,
+                "unit": "J"
+              },
+              "phase": {
+                "at_s": 32.0,
+                "error": 1.206718422963604e-07,
+                "unit": "rad"
+              },
+              "v": {
+                "at_s": 30.75,
+                "error": 2.458080154872644e-08,
+                "unit": "m/s"
+              },
+              "x": {
+                "at_s": 31.875,
+                "error": 1.69675900951044e-08,
+                "unit": "m"
+              }
+            },
+            "oracle": {
+              "energy": {
+                "at_s": 32.0,
+                "error": 4.2454134148162124e-10,
+                "unit": "J"
+              },
+              "phase": {
+                "at_s": 32.0,
+                "error": 1.20675530013159e-07,
+                "unit": "rad"
+              },
+              "v": {
+                "at_s": 30.75,
+                "error": 2.458156830233164e-08,
+                "unit": "m/s"
+              },
+              "x": {
+                "at_s": 31.875,
+                "error": 1.69681138082771e-08,
+                "unit": "m"
+              }
+            }
+          },
+          "work": {
+            "derivative_calls": 8192,
+            "projections": 257,
+            "scalar_solves": 0,
+            "transitions": 0
+          }
+        },
+        {
+          "balances": {
+            "relative_energy_drift": {
+              "absolute": 1.473386967987267e-10,
+              "at_s": 32.0,
+              "signed": -1.473386967987267e-10,
+              "unit": "1"
+            }
+          },
+          "changes": [],
+          "clock": {
+            "end": 4096,
+            "hz": 128,
+            "stride": 16
+          },
+          "endpoint": [
+            -0.03841816230041495,
+            -0.2042158191856076,
+            0.09004999998673216
+          ],
+          "level": 2,
+          "peak_errors": {
+            "direct": {
+              "energy": {
+                "at_s": 32.0,
+                "error": 1.3224005224188318e-11,
+                "unit": "J"
+              },
+              "phase": {
+                "at_s": 32.0,
+                "error": 7.539661339706072e-09,
+                "unit": "rad"
+              },
+              "v": {
+                "at_s": 30.75,
+                "error": 1.5362454502954037e-09,
+                "unit": "m/s"
+              },
+              "x": {
+                "at_s": 31.875,
+                "error": 1.0592317960245179e-09,
+                "unit": "m"
+              }
+            },
+            "oracle": {
+              "energy": {
+                "at_s": 32.0,
+                "error": 1.3267840115460671e-11,
+                "unit": "J"
+              },
+              "phase": {
+                "at_s": 32.0,
+                "error": 7.543349056504667e-09,
+                "unit": "rad"
+              },
+              "v": {
+                "at_s": 30.75,
+                "error": 1.5370122039006059e-09,
+                "unit": "m/s"
+              },
+              "x": {
+                "at_s": 31.875,
+                "error": 1.0597555091972176e-09,
+                "unit": "m"
+              }
+            }
+          },
+          "work": {
+            "derivative_calls": 16384,
+            "projections": 257,
+            "scalar_solves": 0,
+            "transitions": 0
+          }
+        }
+      ],
+      "negative_controls": [
+        {
+          "caught": "semantic layout",
+          "fault": "unit"
+        },
+        {
+          "caught": "work",
+          "fault": "work"
+        },
+        {
+          "caught": "accuracy of v",
+          "fault": "reverse velocity"
+        }
+      ],
+      "oracle_ns": 5324700,
+      "reference_errors": {
+        "energy": {
+          "at_s": 3.75,
+          "error": 3.49007445166194e-13,
+          "unit": "J"
+        },
+        "phase": {
+          "at_s": 32.0,
+          "error": 3.68771679859492e-12,
+          "unit": "rad"
+        },
+        "v": {
+          "at_s": 30.75,
+          "error": 7.667536052021202e-13,
+          "unit": "m/s"
+        },
+        "x": {
+          "at_s": 31.875,
+          "error": 5.237131726997516e-13,
+          "unit": "m"
+        }
+      },
+      "refinement": [
+        16.01796959285052,
+        16.01134758066106
+      ],
+      "status": "passed"
+    }
+  },
+  "cli_failures": [],
+  "comparison_ns": 395196100,
+  "exe_sha256": "40e46d9695c89339af90840a72379388ad4b907ae1fc26f2ac55ae0c564fa90f",
+  "families": {
+    "circuit": true,
+    "exchange": true,
+    "oscillator": true,
+    "queue": true,
+    "transport": true
+  },
+  "format": "harmony.h1.audit/1",
+  "pins_sha256": "a1e8b914ffd07f562bbc97c14b86716ce25a09290fb054fafd0c65c075c9a3e6",
+  "source_lines": {
+    "research/experiments/R-H1/audit.py": 264,
+    "research/experiments/R-H1/direct.py": 96,
+    "research/experiments/R-H1/oracle.py": 120,
+    "research/experiments/R-H1/src/cases.rs": 100,
+    "research/experiments/R-H1/src/cases/continuous.rs": 152,
+    "research/experiments/R-H1/src/cases/discrete.rs": 91,
+    "research/experiments/R-H1/src/cases/tests.rs": 64,
+    "research/experiments/R-H1/src/engine.rs": 265,
+    "research/experiments/R-H1/src/main.rs": 43,
+    "research/experiments/R-H1/verify.py": 268
+  },
+  "versions": {
+    "mpmath": "1.3.0",
+    "numpy": "2.5.4",
+    "python": "3.14.7",
+    "scipy": "1.18.1"
+  }
+}

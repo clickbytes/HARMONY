@@ -6,7 +6,7 @@ Branch main, graph `0.2-proposed`. The [initial cycle](research/iterations/2026-
 
 | Scope | Accepted | Frozen total | Meaning |
 |---|---:|---:|---|
-| Core | 22 | 38 | G00.01–04, G01.01–04, G02.01–07, G03.01–05, G04.01 and G04.03, engineering only |
+| Core | 23 | 38 | G00.01–04, G01.01–04, G02.01–07, G03.01–06, G04.01 and G04.03, engineering only |
 | Extension | 0 | 28 | No acceptance |
 | Partner | 0 | 18 | No upstream modification or permission |
 
@@ -30,13 +30,14 @@ The [reviewed state](research/task-state.json) replays against [task events](res
 - [Bounded exchange runs](crates/harmony-runtime/budget/README.md) stream both constant and switched rates. [Matched observations](research/benchmarks/README.md) show how denser sampling changes roundoff in repeated half steps. A failed or interrupted trajectory cannot pass ordinary replay.
 - [SEED-G interchange](adapters/seed_g/README.md) round-trips the two pinned graphs. [Inspect all 32 premise selections](research/evidence/G02.06/premises.html) and the [actual numerical inputs](research/interop/seed-g.md). The oscillator analogy remains descriptive.
 - [MATTER context](research/interop/matter.md) preserves equal values with different physical roles, distinguishes five knowledge states and detects shared source identities. [Explore all 16 observation sets](research/evidence/G02.07/context.html). The adapter has no general inference or calibration authority.
+- [H1 representation pilot](research/results/H1.md) passed 11 frozen synthetic assignments across five known classes. Three share one time integrator. A circuit needs a scalar solve and the queue needs ordered events. General transfer remains open.
 - [Three-compartment transport](knowledge/models/networks/README.md) includes two internal edges and a changing source. The [offline report](research/evidence/G03.02/network.html) shows six resolutions. Both fixtures meet the stock error target at 16 and 32 steps per second. A larger control fails even at 32. See the [iteration log](research/iterations/2026-12-12-G03.02.md).
 
 ### Verification and next task
 
 The [integration log](research/evidence/integration-2026-12-12/checks.jsonl) records 24 successful commands. The [clean replay](research/evidence/integration-2026-12-12/clean-replay.jsonl) covered 11 commands in a new directory with cached packages. See [startup](docs/AGENT_HANDOFF.md) and [ledger instructions](research/LEDGER.md).
 
-Recompute readiness with `python tools/graph_plan.py --state research/task-state.json --ready`. G03.06 and G04.02 are eligible core tasks. Freeze the vocabulary and comparison for the independent family pilot before evaluating it. Review local scope before proceeding. No upstream writes are authorized by readiness. GERG remains immutable.
+Recompute readiness with `python tools/graph_plan.py --state research/task-state.json --ready`. G04.02 is the next eligible core task. Prepare local request and response packets for the equal and unequal rate study. G11.01 is now eligible for CPU profiling. Review local scope before proceeding. No upstream writes are authorized by readiness. GERG remains immutable.
 
 General composition, cross-family execution, automatic scale changes, measured biochemical systems, prediction of emergence, an interactive scenario editor and accelerator backends remain open. No repository-wide license was found. Check rights before redistribution.
 

@@ -1,0 +1,13 @@
+{
+  "pair-control": {"family":"exchange","initial_mmol":[1000,0],"rates_milli_per_s":[150,50]},
+  "pair-backflow": {"family":"exchange","initial_mmol":[375,1125],"rates_milli_per_s":[31,187]},
+  "chain-control": {"family":"transport","initial_mmol":[1000,0,0],"rates_milli_per_s":[150,50,120,30],"feed_umol_per_s":10000,"slope_umol_per_s2":1000},
+  "chain-reverse": {"family":"transport","initial_mmol":[200,775,1300],"rates_milli_per_s":[170,90,25,200],"feed_umol_per_s":38000,"slope_umol_per_s2":-875},
+  "spring-control": {"family":"oscillator","mass_g":2000,"stiffness_n_per_m":8,"position_mm":125,"speed_mm_per_s":0},
+  "spring-mixed": {"family":"oscillator","mass_g":4000,"stiffness_n_per_m":9,"position_mm":-80,"speed_mm_per_s":175},
+  "loop-control": {"family":"circuit","source_mv":12000,"resistance_ohm":[2,4]},
+  "loop-negative": {"family":"circuit","source_mv":-7325,"resistance_ohm":[37,83]},
+  "depart-first": {"family":"queue","end_ms":1000,"actions":[[0,0,1],[1000,1,1],[1000,0,-1]]},
+  "arrive-first": {"family":"queue","end_ms":1000,"actions":[[0,0,1],[1000,0,1],[1000,1,-1]]},
+  "queue-burst": {"family":"queue","end_ms":2500,"actions":[[1700,1,1],[875,3,1],[1700,0,-1],[0,2,1],[875,4,-1],[875,5,1],[1300,2,1],[2500,1,-1]]}
+}
