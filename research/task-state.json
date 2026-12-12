@@ -329,6 +329,42 @@
         "tests/observability/edge.py",
         "tests/observability/observation.rs"
       ]
+    },
+    "G03.03": {
+      "status": "accepted",
+      "outcome": "engineering_only",
+      "review_ref": "research/reviews/G03.03.md",
+      "reviewer": "/root/review_baseline",
+      "reviewed_revision": "sha256:1964561e74fcb22ea6503764db9764f6dd4355543365a44f053bb5b9bca2e9eb",
+      "evidence_refs": [
+        "research/authority.json",
+        "crates/harmony-runtime/.gitignore",
+        "crates/harmony-runtime/Cargo.lock",
+        "crates/harmony-runtime/Cargo.toml",
+        "crates/harmony-runtime/src/lib.rs",
+        "crates/harmony-runtime/src/main.rs",
+        "crates/harmony-runtime/src/pair.rs",
+        "crates/harmony-runtime/src/queue.rs",
+        "knowledge/models/queue/README.md",
+        "knowledge/models/queue/arrival-first.json",
+        "knowledge/models/queue/capacity-one.schema.json",
+        "knowledge/models/queue/crossing.json",
+        "knowledge/models/queue/departure-first.json",
+        "knowledge/models/queue/scheduled-pair.schema.json",
+        "knowledge/models/queue/switch.json",
+        "knowledge/models/queue/tie.json",
+        "research/evidence/G03.03/audit.json",
+        "research/evidence/G03.03/checks.jsonl",
+        "research/evidence/G03.03/events.html",
+        "research/protocols/events.md",
+        "tests/events/README.md",
+        "tests/events/audit.py",
+        "tests/events/browser.py",
+        "tests/events/conditioning.py",
+        "tests/events/contract.rs",
+        "tests/events/playback.py",
+        "tests/events/ties.py"
+      ]
     }
   }
 }

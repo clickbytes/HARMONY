@@ -1,0 +1,28 @@
+{
+  "format": "harmony.events/1",
+  "provenance": "synthetic",
+  "model": "capacity_one/1",
+  "horizon_ms": 1000,
+  "sample_every_ms": 500,
+  "initial": {
+    "capacity": 1,
+    "occupancy": 0
+  },
+  "events": [
+    {
+      "at_ms": 0,
+      "priority": 0,
+      "action": "arrive"
+    },
+    {
+      "at_ms": 1000,
+      "priority": 0,
+      "action": "arrive"
+    },
+    {
+      "at_ms": 1000,
+      "priority": 1,
+      "action": "depart"
+    }
+  ]
+}

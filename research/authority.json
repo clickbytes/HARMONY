@@ -23,6 +23,7 @@
     "G03.01": ["crates/harmony-core/", "crates/harmony-composer/", "docs/COMPOSITION.md"],
     "G03.02": ["knowledge/models/networks/", "crates/harmony-solvers/", "tests/network/"],
     "G04.01": ["crates/harmony-research/", "schemas/gap/", "research/gaps/"],
-    "G04.03": ["crates/harmony-observe/", "tests/observability/", "research/uncertainty.md"]
+    "G04.03": ["crates/harmony-observe/", "tests/observability/", "research/uncertainty.md"],
+    "G03.03": ["crates/harmony-runtime/", "tests/events/", "knowledge/models/queue/"]
   }
 }

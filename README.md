@@ -18,6 +18,8 @@ HARMONY is a long-term application and research ecosystem, not a finished univer
 
 [Compare delayed sensor readings](research/evidence/G04.03/observation.html) at 6 and 7 seconds. Switch between the total and an additional local reading. Explore the effect of correlated initial amounts in the [uncertainty study](research/uncertainty.md).
 
+[Replay a cutoff between samples](research/evidence/G03.03/events.html) and switch the priority of two simultaneous queue actions. The [event model](knowledge/models/queue/README.md) separates physical time, sampling and playback.
+
 [Follow the iteration tree](docs/ITERATIONS.md) for the routes from the first transfer test to shared physical chemistry, the application and the independent research branches. The live queue comes from the [reviewed state](research/task-state.json).
 
 ## One framework, three connected products

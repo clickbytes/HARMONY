@@ -1,0 +1,403 @@
+{
+  "cases": {
+    "arrival-first": {
+      "source_sha256_lf": "2bffcceb3258e6ccaf94e27555cf6dd476dfb62fe6b72fd978bfe094bd74c6ec",
+      "output_sha256": "f8a868b87e6944ab4d1fe9c0662591a8821e78c1ef3db14ede9fe4aabe44e17b",
+      "result": {
+        "events": [
+          {
+            "action": "arrive",
+            "after": {
+              "arrivals": 1,
+              "departures": 0,
+              "occupancy": 1,
+              "rejected": 0
+            },
+            "at_ms": 0,
+            "before": {
+              "arrivals": 0,
+              "departures": 0,
+              "occupancy": 0,
+              "rejected": 0
+            },
+            "outcome": "admitted",
+            "priority": 0
+          },
+          {
+            "action": "arrive",
+            "after": {
+              "arrivals": 2,
+              "departures": 0,
+              "occupancy": 1,
+              "rejected": 1
+            },
+            "at_ms": 1000,
+            "before": {
+              "arrivals": 1,
+              "departures": 0,
+              "occupancy": 1,
+              "rejected": 0
+            },
+            "outcome": "rejected",
+            "priority": 0
+          },
+          {
+            "action": "depart",
+            "after": {
+              "arrivals": 2,
+              "departures": 1,
+              "occupancy": 0,
+              "rejected": 1
+            },
+            "at_ms": 1000,
+            "before": {
+              "arrivals": 2,
+              "departures": 0,
+              "occupancy": 1,
+              "rejected": 1
+            },
+            "outcome": "departed",
+            "priority": 1
+          }
+        ],
+        "final": {
+          "arrivals": 2,
+          "departures": 1,
+          "occupancy": 0,
+          "rejected": 1
+        },
+        "samples": [
+          {
+            "at_ms": 0,
+            "state": {
+              "arrivals": 1,
+              "departures": 0,
+              "occupancy": 1,
+              "rejected": 0
+            }
+          },
+          {
+            "at_ms": 500,
+            "state": {
+              "arrivals": 1,
+              "departures": 0,
+              "occupancy": 1,
+              "rejected": 0
+            }
+          },
+          {
+            "at_ms": 1000,
+            "state": {
+              "arrivals": 2,
+              "departures": 1,
+              "occupancy": 0,
+              "rejected": 1
+            }
+          }
+        ],
+        "termination": "horizon"
+      }
+    },
+    "departure-first": {
+      "source_sha256_lf": "a2fa63b6210017adb74e7869089ca406f12079cdf26a297f3d4283f5ff64ad06",
+      "output_sha256": "f589929027eaaf4412dfb4e44ff20e10251cc2d7660b7bfdf76a77956ad0922b",
+      "result": {
+        "events": [
+          {
+            "action": "arrive",
+            "after": {
+              "arrivals": 1,
+              "departures": 0,
+              "occupancy": 1,
+              "rejected": 0
+            },
+            "at_ms": 0,
+            "before": {
+              "arrivals": 0,
+              "departures": 0,
+              "occupancy": 0,
+              "rejected": 0
+            },
+            "outcome": "admitted",
+            "priority": 0
+          },
+          {
+            "action": "depart",
+            "after": {
+              "arrivals": 1,
+              "departures": 1,
+              "occupancy": 0,
+              "rejected": 0
+            },
+            "at_ms": 1000,
+            "before": {
+              "arrivals": 1,
+              "departures": 0,
+              "occupancy": 1,
+              "rejected": 0
+            },
+            "outcome": "departed",
+            "priority": 0
+          },
+          {
+            "action": "arrive",
+            "after": {
+              "arrivals": 2,
+              "departures": 1,
+              "occupancy": 1,
+              "rejected": 0
+            },
+            "at_ms": 1000,
+            "before": {
+              "arrivals": 1,
+              "departures": 1,
+              "occupancy": 0,
+              "rejected": 0
+            },
+            "outcome": "admitted",
+            "priority": 1
+          }
+        ],
+        "final": {
+          "arrivals": 2,
+          "departures": 1,
+          "occupancy": 1,
+          "rejected": 0
+        },
+        "samples": [
+          {
+            "at_ms": 0,
+            "state": {
+              "arrivals": 1,
+              "departures": 0,
+              "occupancy": 1,
+              "rejected": 0
+            }
+          },
+          {
+            "at_ms": 500,
+            "state": {
+              "arrivals": 1,
+              "departures": 0,
+              "occupancy": 1,
+              "rejected": 0
+            }
+          },
+          {
+            "at_ms": 1000,
+            "state": {
+              "arrivals": 2,
+              "departures": 1,
+              "occupancy": 1,
+              "rejected": 0
+            }
+          }
+        ],
+        "termination": "horizon"
+      }
+    },
+    "switch": {
+      "source_sha256_lf": "10d31e663ec13dda5863ec0a4d677fed09269070543c50ec70f4468772fbefba",
+      "output_sha256": "d2bb759803ea2dc973f104bd176b7ad91e85c055440a788643415f26d65b469b",
+      "result": {
+        "events": [
+          {
+            "after_mol": [
+              0.4173476201113224,
+              0.5826523798886776
+            ],
+            "after_rates": {
+              "forward_per_ks": 50,
+              "meter_mmol_per_s": 0,
+              "reverse_per_ks": 150
+            },
+            "before_mol": [
+              0.4173476201113224,
+              0.5826523798886776
+            ],
+            "before_rates": {
+              "forward_per_ks": 150,
+              "meter_mmol_per_s": 0,
+              "reverse_per_ks": 50
+            },
+            "kind": "rates",
+            "priority": 0,
+            "seconds": 7.5
+          }
+        ],
+        "final": {
+          "seconds": 15.0,
+          "stock_mol": [
+            0.675775221201683,
+            0.32422477879831696
+          ]
+        },
+        "interval_solves": 4,
+        "samples": [
+          {
+            "at_ms": 0,
+            "stock_mol": [
+              1.0,
+              0.0
+            ]
+          },
+          {
+            "at_ms": 5000,
+            "stock_mol": [
+              0.5259095808785818,
+              0.47409041912141825
+            ]
+          },
+          {
+            "at_ms": 10000,
+            "stock_mol": [
+              0.5482361325711429,
+              0.45176386742885716
+            ]
+          },
+          {
+            "at_ms": 15000,
+            "stock_mol": [
+              0.675775221201683,
+              0.32422477879831696
+            ]
+          }
+        ],
+        "stationary_evaluations": 0,
+        "termination": "horizon"
+      }
+    },
+    "crossing": {
+      "source_sha256_lf": "2abb0140ea2ad68825e35e260a8b856bfe5df4526b75ee5bd5c930318652fc9a",
+      "output_sha256": "a45c06c5e72c0609509ba89cc9da6eaa0db127afb7d86a62baae4dc7865b8901",
+      "result": {
+        "events": [
+          {
+            "after_mol": [
+              0.5,
+              0.5
+            ],
+            "before_mol": [
+              0.5,
+              0.5
+            ],
+            "kind": "cutoff",
+            "rates": {
+              "forward_per_ks": 150,
+              "meter_mmol_per_s": 0,
+              "reverse_per_ks": 50
+            },
+            "seconds": 5.493061443340549
+          }
+        ],
+        "final": {
+          "seconds": 5.493061443340549,
+          "stock_mol": [
+            0.5,
+            0.5
+          ]
+        },
+        "interval_solves": 2,
+        "samples": [
+          {
+            "at_ms": 0,
+            "stock_mol": [
+              1.0,
+              0.0
+            ]
+          },
+          {
+            "at_ms": 5000,
+            "stock_mol": [
+              0.5259095808785818,
+              0.47409041912141825
+            ]
+          }
+        ],
+        "stationary_evaluations": 0,
+        "termination": "cutoff"
+      }
+    },
+    "tie": {
+      "source_sha256_lf": "cbd99d0de0ce749e6ccafd0755b9ae07d3bacb767e3b0f15bf69215c8f411a55",
+      "output_sha256": "5190f0a911d3795f135cfe3e18c853206fe87c315a556f0c2e8fef5f8f5faaf4",
+      "result": {
+        "events": [
+          {
+            "after_mol": [
+              0.625,
+              0.375
+            ],
+            "before_mol": [
+              0.625,
+              0.375
+            ],
+            "kind": "cutoff",
+            "rates": {
+              "forward_per_ks": 0,
+              "meter_mmol_per_s": 125,
+              "reverse_per_ks": 0
+            },
+            "seconds": 3.0
+          }
+        ],
+        "final": {
+          "seconds": 3.0,
+          "stock_mol": [
+            0.625,
+            0.375
+          ]
+        },
+        "interval_solves": 3,
+        "samples": [
+          {
+            "at_ms": 0,
+            "stock_mol": [
+              1.0,
+              0.0
+            ]
+          },
+          {
+            "at_ms": 1000,
+            "stock_mol": [
+              0.875,
+              0.125
+            ]
+          },
+          {
+            "at_ms": 2000,
+            "stock_mol": [
+              0.75,
+              0.25
+            ]
+          },
+          {
+            "at_ms": 3000,
+            "stock_mol": [
+              0.625,
+              0.375
+            ]
+          }
+        ],
+        "stationary_evaluations": 0,
+        "termination": "cutoff"
+      }
+    }
+  },
+  "words_admitted": 20,
+  "words_invalid": 43,
+  "max_stock_error_mol": 1.0250534234006089e-16,
+  "max_balance_mol": 1.1102230246251565e-16,
+  "max_time_error_s": 6.756094666751078e-16,
+  "numerical": {
+    "max_stock_error_mol": 4.7450127235376655e-14,
+    "cutoff_error_s": 9.754324737837626e-13,
+    "evaluations": [
+      212,
+      182,
+      167
+    ]
+  },
+  "cli_successes": 60,
+  "cli_refusals": 73
+}

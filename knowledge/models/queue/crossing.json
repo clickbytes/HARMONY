@@ -1,0 +1,30 @@
+{
+  "format": "harmony.events/1",
+  "provenance": "synthetic",
+  "model": "scheduled_pair/1",
+  "horizon_ms": 15000,
+  "sample_every_ms": 5000,
+  "initial": {
+    "stock_mmol": [
+      1000,
+      0
+    ],
+    "rates": {
+      "forward_per_ks": 150,
+      "reverse_per_ks": 50,
+      "meter_mmol_per_s": 0
+    },
+    "cutoff_a_mmol": 500
+  },
+  "events": [
+    {
+      "at_ms": 7500,
+      "priority": 0,
+      "action": {
+        "forward_per_ks": 50,
+        "reverse_per_ks": 150,
+        "meter_mmol_per_s": 0
+      }
+    }
+  ]
+}

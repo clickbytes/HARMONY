@@ -1,0 +1,130 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:harmony:events:scheduled-pair:1",
+  "title": "Synthetic scheduled transfer",
+  "description": "The runtime also checks integer tokens, duplicate keys, calendar bounds, unique time/priority pairs, feasibility and conservation.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "format",
+    "provenance",
+    "model",
+    "horizon_ms",
+    "sample_every_ms",
+    "initial",
+    "events"
+  ],
+  "properties": {
+    "format": {
+      "const": "harmony.events/1"
+    },
+    "provenance": {
+      "const": "synthetic"
+    },
+    "model": {
+      "const": "scheduled_pair/1"
+    },
+    "horizon_ms": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 30000
+    },
+    "sample_every_ms": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 30000
+    },
+    "initial": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "stock_mmol",
+        "rates",
+        "cutoff_a_mmol"
+      ],
+      "properties": {
+        "stock_mmol": {
+          "type": "array",
+          "items": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 1000
+          },
+          "minItems": 2,
+          "maxItems": 2
+        },
+        "rates": {
+          "$ref": "#/$defs/rates"
+        },
+        "cutoff_a_mmol": {
+          "anyOf": [
+            {
+              "type": "null"
+            },
+            {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 1000
+            }
+          ]
+        }
+      }
+    },
+    "events": {
+      "type": "array",
+      "maxItems": 64,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "at_ms",
+          "priority",
+          "action"
+        ],
+        "properties": {
+          "at_ms": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 30000
+          },
+          "priority": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 65535
+          },
+          "action": {
+            "$ref": "#/$defs/rates"
+          }
+        }
+      }
+    }
+  },
+  "$defs": {
+    "rates": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "forward_per_ks",
+        "reverse_per_ks",
+        "meter_mmol_per_s"
+      ],
+      "properties": {
+        "forward_per_ks": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 250
+        },
+        "reverse_per_ks": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 250
+        },
+        "meter_mmol_per_s": {
+          "type": "integer",
+          "minimum": -250,
+          "maximum": 250
+        }
+      }
+    }
+  }
+}

@@ -6,7 +6,7 @@ Branch main, graph `0.2-proposed`. The [initial cycle](research/iterations/2026-
 
 | Scope | Accepted | Frozen total | Meaning |
 |---|---:|---:|---|
-| Core | 17 | 38 | G00.01–04, G01.01–04, G02.01–05, G03.01–02, G04.01 and G04.03, engineering only |
+| Core | 18 | 38 | G00.01–04, G01.01–04, G02.01–05, G03.01–03, G04.01 and G04.03, engineering only |
 | Extension | 0 | 28 | No acceptance |
 | Partner | 0 | 18 | No upstream modification or permission |
 
@@ -25,13 +25,14 @@ The [reviewed state](research/task-state.json) replays against [task events](res
 
 - [Local research records](research/gaps/README.md) distinguish a numerical accuracy limit from a corrected schema defect. Both remain triaged. The [registry review](research/reviews/G04.01.md) covers the event lifecycle and the local evidence controls.
 - [Delayed observations](tests/observability/README.md) distinguish three preparations when the A channel first arrives at 7 s. Total-only messages remain identical. [Five uncertainty sources](research/uncertainty.md) stay separate.
+- [Scheduled events](knowledge/models/queue/README.md) include an integer queue and a forced pair. [Replay both orders and the cutoff](research/evidence/G03.03/events.html) between regular samples. Some exact depletion and sensitive crossings are refused.
 - [Three-compartment transport](knowledge/models/networks/README.md) includes two internal edges and a changing source. The [offline report](research/evidence/G03.02/network.html) shows six resolutions. Both fixtures meet the stock error target at 16 and 32 steps per second. A larger control fails even at 32. See the [iteration log](research/iterations/2026-12-12-G03.02.md).
 
 ### Verification and next task
 
 The [integration log](research/evidence/integration-2026-12-12/checks.jsonl) records 24 successful commands. The [clean replay](research/evidence/integration-2026-12-12/clean-replay.jsonl) covered 11 commands in a new directory with cached packages. See [startup](docs/AGENT_HANDOFF.md) and [ledger instructions](research/LEDGER.md).
 
-Recompute readiness with `python tools/graph_plan.py --state research/task-state.json --ready`. G02.06, G02.07, G03.03 and G04.02 are eligible in core, and G09.01 is eligible in extensions. Prioritize G03.03 to connect discrete events and physical time to observation deadlines. Review local scope before proceeding. No upstream writes are authorized by readiness. GERG remains immutable.
+Recompute readiness with `python tools/graph_plan.py --state research/task-state.json --ready`. G02.06, G02.07, G03.04, G03.05 and G04.02 are eligible in core, and G09.01 is eligible in extensions. Prioritize G03.04 to check oscillator phase and energy separately from algebraic circuit constraints. Review local scope before proceeding. No upstream writes are authorized by readiness. GERG remains immutable.
 
 General composition, cross-family execution, automatic scale changes, measured biochemical systems, prediction of emergence, an interactive scenario editor and accelerator backends remain open. No repository-wide license was found. Check rights before redistribution.
 

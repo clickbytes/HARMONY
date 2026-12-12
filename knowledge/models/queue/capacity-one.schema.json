@@ -1,0 +1,85 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:harmony:events:capacity-one:1",
+  "title": "Synthetic capacity-one queue",
+  "description": "The runtime also checks integer tokens, duplicate keys, calendar bounds, unique time/priority pairs, feasibility and conservation.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "format",
+    "provenance",
+    "model",
+    "horizon_ms",
+    "sample_every_ms",
+    "initial",
+    "events"
+  ],
+  "properties": {
+    "format": {
+      "const": "harmony.events/1"
+    },
+    "provenance": {
+      "const": "synthetic"
+    },
+    "model": {
+      "const": "capacity_one/1"
+    },
+    "horizon_ms": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 30000
+    },
+    "sample_every_ms": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 30000
+    },
+    "initial": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "capacity",
+        "occupancy"
+      ],
+      "properties": {
+        "capacity": {
+          "const": 1
+        },
+        "occupancy": {
+          "const": 0
+        }
+      }
+    },
+    "events": {
+      "type": "array",
+      "maxItems": 64,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "at_ms",
+          "priority",
+          "action"
+        ],
+        "properties": {
+          "at_ms": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 30000
+          },
+          "priority": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 65535
+          },
+          "action": {
+            "enum": [
+              "arrive",
+              "depart"
+            ]
+          }
+        }
+      }
+    }
+  }
+}
