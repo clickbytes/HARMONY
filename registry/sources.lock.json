@@ -1,0 +1,168 @@
+{
+  "format": "harmony.source-inventory/1",
+  "as_of": "2026-12-12",
+  "scope": "G00.03",
+  "local": {
+    "id": "HARMONY",
+    "repository": "clickbytes/HARMONY",
+    "base_revision": "b4123c6abd8fa2eb746b839aa903013ecef026f1",
+    "revision_kind": "worktree_lf_sha256",
+    "license": "unselected",
+    "artifacts": [
+      {
+        "path": "docs/spec/exchange.json",
+        "sha256_lf": "05fca20f1ecfd6aa184d367cdb30d451be01d6bd9c3b55e6d62ae7ec70d5727d"
+      },
+      {
+        "path": "docs/spec/thermal.json",
+        "sha256_lf": "301b19f7a0b17a4f6b36c3cc2fc49ec6446e47746eab62a919c289960f842e75"
+      },
+      {
+        "path": "docs/PROJECTS.md",
+        "sha256_lf": "d14342018bce33283585099d370d9d69381b0d27dd4ab1624ff8f34a1700c98d"
+      },
+      {
+        "path": "src/exchange.rs",
+        "sha256_lf": "70228121fa69488de10d50cf9befab5297580ca12d0a423f0df387b027e56ca5"
+      },
+      {
+        "path": "src/scenario.rs",
+        "sha256_lf": "6f4f3b88d03ff2e95a317b23ba32dd2d2f4f009d8e74d960de9d7cc448afadc6"
+      },
+      {
+        "path": "docs/MODEL.md",
+        "sha256_lf": "43c76374049f260f4466e2d029e60bd14785f63518be96a352a4b79e3ff69ecb"
+      },
+      {
+        "path": "tools/check_exchange.py",
+        "sha256_lf": "07d0dbbd8e2f4a6cc36c7ba828605e8b8e1e2cd328386a444d4123fdb2920787"
+      },
+      {
+        "path": "docs/spec/scenario-v1.schema.json",
+        "sha256_lf": "00bd77083fffd9f6d16aa5be6e71e37767328c04f12bfabe2122fba9d706015b"
+      },
+      {
+        "path": "docs/spec/run-v1.schema.json",
+        "sha256_lf": "7b3273304e162e67edad48104537e70e0dcd7fd3011dd6640fe166fbd338e15a"
+      },
+      {
+        "path": "docs/spec/status-v1.schema.json",
+        "sha256_lf": "fd793fcf90d211b2a92bcb0558804316b7a164cd7ba406520a2baba683c67ff5"
+      },
+      {
+        "path": "Cargo.lock",
+        "sha256_lf": "0906cd93c78fe598e34522ef068f6d4f53e03033cd94f62dbad6e2b92b1fd740"
+      }
+    ]
+  },
+  "candidates": [
+    {
+      "id": "SEED-G",
+      "repository": "clickbytes/SEED-G",
+      "revision": "c0584e7f0e127f667127c2bdbb1712d8582d86e6",
+      "visibility": "public",
+      "archived": false,
+      "path": "src/seed_g/graph.py",
+      "blob": "8c143a92d92beea669072a3ddda5deb3244707f6",
+      "reading": "source_inspected",
+      "native_rules_blob": "b7ca953b344640718e46df684cb33b9e6405564f",
+      "license_probe": {
+        "path": "LICENSE",
+        "result": "CC0-1.0",
+        "blob": "0e259d42c996742e9e3cba14c677129b2c1b6311"
+      },
+      "execution": "not_run",
+      "measured_cost": null
+    },
+    {
+      "id": "MATTER",
+      "repository": "clickbytes/MATTER",
+      "revision": "4c7fbd0b5ddc7f50d860aff07a456f9bc0b302e7",
+      "visibility": "public",
+      "archived": false,
+      "path": "docs/SEMANTICS.md",
+      "blob": "3da4c8745db9c651c3d2261f2eb55606974d4003",
+      "reading": "document_inspected",
+      "native_rules_blob": "c1285a92f68838c14ab00f7ab2fa48c3a320f31e",
+      "license_probe": {
+        "path": "LICENSE",
+        "result": "CC0-1.0",
+        "blob": "0e259d42c996742e9e3cba14c677129b2c1b6311"
+      },
+      "execution": "not_run",
+      "measured_cost": null
+    },
+    {
+      "id": "FRACTALS",
+      "repository": "clickbytes/FRACTALS",
+      "revision": "f59bb59a7b71c535f92929d85f6b4ef9fb8d7293",
+      "visibility": "public",
+      "archived": false,
+      "path": "docs/SCALE_BRIDGES.md",
+      "blob": "e4311a44144933f47c2b4b37c66a9d25a96ff1cc",
+      "reading": "document_inspected",
+      "native_rules_blob": "a868d89da36c0f2ae32a265f33a0f574bb5a5128",
+      "license_probe": {
+        "path": "LICENSE",
+        "result": "unknown",
+        "http_status": 404
+      },
+      "execution": "not_run",
+      "measured_cost": null
+    },
+    {
+      "id": "PRISM",
+      "repository": "clickbytes/PRISM",
+      "revision": "0e1f9429df6359a77e59238c7598cd3512f067af",
+      "visibility": "public",
+      "archived": false,
+      "path": "research/R01-qcd/analytic.py",
+      "blob": "e71c6c02fa1062add01ef786ba32bc711036cc75",
+      "reading": "source_inspected",
+      "native_rules_blob": "a2460776ae7c625f4708e60d298ad0b82d26bf3f",
+      "license_probe": {
+        "path": "LICENSE",
+        "result": "unknown",
+        "http_status": 404
+      },
+      "execution": "not_run",
+      "measured_cost": null
+    },
+    {
+      "id": "origins-of-organization",
+      "repository": "clickbytes/origins-of-organization",
+      "revision": "d70736dcb35847bbc6f27a1c825be9a5d55b1ef1",
+      "visibility": "public",
+      "archived": false,
+      "path": "docs/SIMULATION_FRAMEWORK.md",
+      "blob": "cf3371b77ad85d0da2c42c6bb2069f97c40acd0b",
+      "reading": "document_inspected",
+      "native_rules_blob": "0da1850295583a61fcf0ce9ced8f46b239040253",
+      "license_probe": {
+        "path": "LICENSE",
+        "result": "CC0-1.0",
+        "blob": "0e259d42c996742e9e3cba14c677129b2c1b6311"
+      },
+      "execution": "not_run",
+      "measured_cost": null
+    },
+    {
+      "id": "AMPERES",
+      "repository": "clickbytes/AMPERES",
+      "revision": "3c70de41f113b75216e6a784890a46d7c20329a7",
+      "visibility": "public",
+      "archived": false,
+      "path": "experiments/R03/I-0013/RESULT.md",
+      "blob": "786332b01229b38dcc718c2e6f17250090de12b5",
+      "reading": "document_inspected",
+      "native_rules_blob": "e99f7f421e282950dc546a89b11bed8dd83ff400",
+      "license_probe": {
+        "path": "LICENSE",
+        "result": "unknown",
+        "http_status": 404
+      },
+      "execution": "not_run",
+      "measured_cost": null
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "id": "exchange",
+  "source": "docs/PROJECTS.md",
+  "provenance": "synthetic",
+  "initial_mol": [1, 0],
+  "forward_per_s": 0.15,
+  "reverse_per_s": 0.05,
+  "assumptions": ["closed pair", "constant rates", "no species assignment"]
+}

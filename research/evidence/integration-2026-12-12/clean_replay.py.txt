@@ -1,0 +1,49 @@
+"""Verify the current tracked and nonignored file set without .git, target or local runs."""
+import hashlib
+import json
+import os
+from pathlib import Path
+import shutil
+import subprocess
+import sys
+import tempfile
+import time
+
+env = dict(os.environ, CARGO_NET_OFFLINE="true", CARGO_BUILD_JOBS="2",
+           CARGO_INCREMENTAL="0", PYTHONDONTWRITEBYTECODE="1", PYTHONUTF8="1")
+files = subprocess.check_output(["git", "ls-files", "-z", "--cached", "--others",
+                                 "--exclude-standard"]).decode().rstrip("\0").split("\0")
+with tempfile.TemporaryDirectory(prefix="Harmony cold start ") as work:
+    root = Path(work)
+    for name in files:
+        p = Path(name)
+        if p.is_absolute() or ".." in p.parts or p.is_symlink() or not p.is_file():
+            raise ValueError(f"unavailable or unsafe source {name}")
+        out = root / p
+        out.parent.mkdir(exist_ok=True, parents=True)
+        shutil.copyfile(p, out)
+    print("files", len(files), flush=True)
+    for command in [
+        "python -B tools/graph_plan.py --state research/task-state.json --validate",
+        "python -B -m unittest discover -s tools",
+        "python -B tools/replay_baseline.py",
+        "cargo test --locked --offline",
+        "cargo build --locked --offline --release --bin harmony",
+        "python -B tools/compare_consumers.py --binary target/release/harmony.exe",
+        "python -B tools/check_cli.py target/release/harmony.exe",
+        "cargo test --locked --offline --manifest-path crates/harmony-knowledge/Cargo.toml",
+        "cargo test --locked --offline --manifest-path knowledge/decoders/reference/Cargo.toml",
+        "cargo build --offline --release --locked --manifest-path knowledge/decoders/reference/Cargo.toml",
+        "python -B knowledge/decoders/reference/audit.py knowledge/decoders/reference/target/release/harmony-reference.exe",
+    ]:
+        if os.name!="nt":
+            command=command.replace(".exe","")
+        start=time.perf_counter()
+        result=subprocess.run(command.split(), cwd=root, env=env, capture_output=True, timeout=120)
+        output=dict(command=command,exit=result.returncode,wall_s=round(time.perf_counter()-start,3),
+                    stdout_sha256=hashlib.sha256(result.stdout).hexdigest(),
+                    stderr_sha256=hashlib.sha256(result.stderr).hexdigest())
+        print(json.dumps(output),flush=True)
+        if result.returncode:
+            print(result.stderr.decode(errors="replace")[-1200:])
+            sys.exit(1)

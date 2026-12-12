@@ -1,0 +1,26 @@
+{
+  "format": "harmony.constants/1",
+  "edition": "CODATA-2022",
+  "values": [
+    {
+      "id": "m_e",
+      "name": "electron mass",
+      "value": "9.1093837139e-31",
+      "unit": "kg",
+      "origin": "measurement_adjustment",
+      "standard_uncertainty": "2.8e-40",
+      "calibration": "CODATA-2022",
+      "dependencies": []
+    },
+    {
+      "id": "alpha",
+      "name": "fine-structure constant",
+      "value": "7.2973525643e-3",
+      "unit": "1",
+      "origin": "measurement_adjustment",
+      "standard_uncertainty": "1.1e-12",
+      "calibration": "CODATA-2022",
+      "dependencies": []
+    }
+  ]
+}

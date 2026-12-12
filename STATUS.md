@@ -1,6 +1,37 @@
-# HARMONY status — roadmap and direction adoption, 2026-12-12
+# HARMONY status · 12 December 2026
 
-## Actual baseline
+## Reviewed local implementation
+
+Branch main, source base `b4123c6abd8fa2eb746b839aa903013ecef026f1`, graph `0.2-proposed`. The current development changes are local. The [iteration log](research/iterations/2026-12-12.md) and [individual reviews](research/reviews/) distinguish baseline, corrections, numerical controls, evidence and remaining limits.
+
+| Scope | Accepted | Frozen total | Meaning |
+|---|---:|---:|---|
+| Core | 12 | 38 | G00.01–04, G01.01–04 and G02.01–04, engineering only |
+| Extension | 0 | 28 | No acceptance |
+| Partner | 0 | 18 | No upstream modification or permission |
+
+The [reviewed state](research/task-state.json) replays against [task events](research/task-events.jsonl) and the original graph of 84 tasks and 166 edges. Records reflect independent technical agent reviews. No H1–H4 claim is accepted. No publication or empirical validation is implied.
+
+### Working capabilities
+
+- Run [the CLI](docs/CLI.md) to validate, simulate and verify a single closed reversible pair. A verified run requires the exact binary and platform. The CPU reference rejects inputs outside its numerical contract. CLI execution and publication were tested on Windows. The non-Windows publication path received source inspection.
+- [Open the offline report](research/runs/report.html) in a browser. Two synthetic scenarios share one law. The [consumer audit](examples/exchange/README.md) checks both traces without the original executable. It cannot authenticate provenance.
+- Check two pinned [knowledge candidates](docs/KNOWLEDGE_CONTRACT.md), look up seven [constants](knowledge/constants/README.md) offline and use [two typed Rust mappings](sdk/decoder/README.md). These are separate local tools. Unknown covariance blocks joint uncertainty propagation.
+- [Static references](knowledge/decoders/reference/README.md) include hydrogen, reduced mass, 1D diffusion, eV/J and thermal conversion. The ground-state model falls about 0.000147336 eV below [NIST's hydrogen value](https://physics.nist.gov/cgi-bin/Elements/elInfo.pl?element=1). [NIST marks the reference](https://physics.nist.gov/PhysRefData/ASD/Html/iehelp.html) as outside evaluated experimental data. No inference about new physics follows.
+
+### Verification and next task
+
+The [integration log](research/evidence/integration-2026-12-12/checks.jsonl) records 24 successful commands. The [clean replay](research/evidence/integration-2026-12-12/clean-replay.jsonl) covered 11 commands in a new directory with cached packages. See [startup](docs/AGENT_HANDOFF.md) and [ledger instructions](research/LEDGER.md).
+
+Recompute readiness with `python tools/graph_plan.py --state research/task-state.json --ready`. G02.05 and G04.01 are eligible at this snapshot. Prefer G02.05 to resolve exact versions, required dependencies and alternatives for the current records. G04.01 can separately capture the missing covariance and the hydrogen model discrepancy with distinct diagnoses. Neither task is implemented. Both require the next local scope review. No upstream writes are authorized. GERG remains immutable.
+
+General composition, cross-family execution, automatic scale changes, measured biochemical systems, prediction of emergence, an interactive scenario editor and accelerator backends remain open. No repository-wide license was found. Check rights before redistribution.
+
+## Historical adoption notes
+
+The text below records the earlier design-only state and its original build limitations. The current evidence above supersedes its queue and capability statements.
+
+### Adoption snapshot
 
 - Pre-adoption main: `d787d48d7c0f656a07cf613f056a0eb1e09d1561`. Repository tree inspected through GitHub; no open PR at inspection.
 - Existing code: Rust edition 2024, `src/exchange.rs`, `src/lib.rs`, fixed `examples/exchange.rs`, three Rust test functions. Closed reversible constant-rate pair only. No executable CLI, network solver, SDK, runtime composer, CUDA backend, working cross-repo router, installed submodules or cell/galaxy simulator in this snapshot.
@@ -8,7 +39,7 @@
 - Licence: no LICENSE file in the inspected pre-adoption tree. Do not import or distribute third-party material before terms and compatibility review.
 - This change installs the roadmap and local graph tooling, not physical capabilities. Source code, Cargo files, original HYPOTHESIS and normative specs are unchanged.
 
-## Plan baseline
+### Plan baseline
 
 | Scope | Accepted | Total |
 |---|---:|---:|
@@ -18,18 +49,12 @@
 
 84 tasks, 166 dependency edges. `research/task-state.json` starts with no accepted dispositions. This is not a percentage of known physics. Graph revision: `0.2-proposed` (original supplied identifier). No task is closed by installing the plan.
 
-## Checked in the adoption preparation
+### Checked in the adoption preparation
 
 The supplied graph and full master plan were compared by Git blob hash to their local source artifacts. Local staged repository layout: graph validation passed (84/166); 10/10 Python unit tests passed; generated Mermaid output matched the supplied graph byte-for-byte; only G00.01 was ready. These are structural checks, not scientific validation or CI results. Cargo is unavailable in the preparation environment; no Rust run/test is claimed. Next agent must rerun the checks on its actual checkout, run Cargo where available, and record command outputs/exit codes.
 
-## Direction clarification
+### Direction clarification
 
 The prior roadmap adoption is at `0aec8d7a39cdc0edb249d8f716005cc941d267c9`. The new [direction decision](research/decisions/DIR-0001.md), [charter](docs/VISION.md), [development path](docs/DEVELOPMENT_PATH.md), [research strategy](docs/RESEARCH_STRATEGY.md), [product requirements](docs/APPLICATION.md) and [ecosystem map](docs/ECOSYSTEM_MAP.md) explain the intended framework without changing H1–H4 or any graph acceptance condition. The expanded candidate routing directory excludes GERG from active suggestions. Candidate references are not integrated models. No task is accepted by this clarification.
 
 Rechecked the existing graph and test files against Git blob hashes: 84 nodes, 166 edges; all 10 Python graph tests passed again in the local copy; G00.01 remains the only ready task. These are structural checks. Cargo is not installed here and no physical simulation or independent scientific review was performed.
-
-## Next bounded task
-
-G00.01 — Baseline and repository reconciliation. Produce `research/baseline.md` and refine `docs/MIGRATION.md`; include actual HEAD, toolchains, license inventory, tests and a reviewed mapping of old milestones. Stop at reviewed disposition or explicit blocker. Only then consider G00.02, G00.03 and G01.01. No upstream writes are authorized by adoption. GERG is reference-only and must never be modified.
-
-See [handoff](docs/AGENT_HANDOFF.md), [agent contract](AGENTS.md), and [master plan](docs/MASTER_GRAPH_PLAN.md).

@@ -1,0 +1,14 @@
+{
+  "cases": 4186,
+  "corpus_sha256": "d8d0641ae94d6d8a73ca9ee3fe0817dbb1cd244b0fe90325685edd95bdc8d6c4",
+  "counts": {
+    "below_domain": 1552,
+    "pass": 2634
+  },
+  "first_failure_by_category": {},
+  "max_relative_balance_residual": "1.819034301009250342875301823E-16",
+  "max_relative_component_error": "1.107001103264257399681231799E-13",
+  "optimized": false,
+  "results_sha256": "c400cb1a999d1b46a1c5eb5939f698baaafb19d4b3e29d09ac14647287b8d52b",
+  "source_sha256_lf": "70228121fa69488de10d50cf9befab5297580ca12d0a423f0df387b027e56ca5"
+}

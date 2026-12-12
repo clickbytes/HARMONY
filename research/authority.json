@@ -1,0 +1,23 @@
+{
+  "format": "harmony.local-scope/1",
+  "graph_revision": "0.2-proposed",
+  "workspace": "HARMONY",
+  "writer_limit": 1,
+  "independent_review_required": true,
+  "external_writes": [],
+  "historical_only": ["GERG"],
+  "local_output_paths": {
+    "G00.01": ["research/baseline.md", "docs/MIGRATION.md"],
+    "G00.02": ["AGENTS.md", "CLAUDE.md", "docs/ECOSYSTEM_PROTOCOL.md", "research/authority.json"],
+    "G00.03": ["registry/sources.lock.json", "registry/capabilities.json", "research/inventory.md"],
+    "G00.04": ["research/graph-plan.json", "research/task-events.jsonl", "tools/graph_plan.py"],
+    "G01.01": ["src/exchange.rs", "tests/exchange_extremes.rs", "research/protocols/exchange.md"],
+    "G01.02": ["docs/spec/", "docs/MODEL_CONTRACT.md", "tests/fixtures/"],
+    "G01.03": ["src/bin/harmony.rs", "src/runner/", "tests/cli.rs"],
+    "G01.04": ["examples/exchange/", "examples/thermal/", "research/runs/manifest-index.json"],
+    "G02.01": ["docs/KNOWLEDGE_CONTRACT.md", "schemas/knowledge/", "tests/knowledge/"],
+    "G02.02": ["knowledge/constants/", "registry/source-index.json", "tests/constants/"],
+    "G02.03": ["sdk/decoder/", "crates/harmony-knowledge/", "tests/decoders/"],
+    "G02.04": ["knowledge/decoders/reference/", "research/protocols/decoder-reference.md"]
+  }
+}

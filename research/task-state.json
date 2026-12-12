@@ -1,5 +1,188 @@
 {
   "format": "harmony.task-state/1-proposal",
   "graph_revision": "0.2-proposed",
-  "tasks": {}
+  "tasks": {
+    "G00.01": {
+      "status": "accepted",
+      "outcome": "engineering_only",
+      "review_ref": "research/reviews/G00.01.md",
+      "reviewer": "/root/review_baseline",
+      "reviewed_revision": "b4123c6abd8fa2eb746b839aa903013ecef026f1",
+      "evidence_refs": [
+        "research/baseline.md",
+        "docs/MIGRATION.md",
+        "research/evidence/G00.01/commands.jsonl",
+        "research/evidence/G00.01/probe.txt"
+      ]
+    },
+    "G00.02": {
+      "status": "accepted",
+      "outcome": "engineering_only",
+      "review_ref": "research/reviews/G00.02.md",
+      "reviewer": "/root/review_scope",
+      "reviewed_revision": "sha256:a7b596731442322cc85993615b75d4645b41ce2512db92467048d1a8af340290",
+      "evidence_refs": [
+        "research/authority.json",
+        "docs/ECOSYSTEM_PROTOCOL.md",
+        "research/evidence/G00.02/checks.jsonl",
+        "tools/test_preflight.py"
+      ]
+    },
+    "G01.01": {
+      "status": "accepted",
+      "outcome": "engineering_only",
+      "review_ref": "research/reviews/G01.01.md",
+      "reviewer": "/root/review_numeric",
+      "reviewed_revision": "sha256:70228121fa69488de10d50cf9befab5297580ca12d0a423f0df387b027e56ca5",
+      "evidence_refs": [
+        "research/protocols/exchange.md",
+        "tests/exchange_extremes.rs",
+        "research/evidence/G01.01/checks.jsonl",
+        "research/evidence/G01.01/oracle-70228121fa69-release.json"
+      ]
+    },
+    "G01.02": {
+      "status": "accepted",
+      "outcome": "engineering_only",
+      "review_ref": "research/reviews/G01.02.md",
+      "reviewer": "/root/review_scope",
+      "reviewed_revision": "sha256:6f4f3b88d03ff2e95a317b23ba32dd2d2f4f009d8e74d960de9d7cc448afadc6",
+      "evidence_refs": [
+        "docs/spec/run-v1.schema.json",
+        "docs/spec/status-v1.schema.json",
+        "docs/MODEL_CONTRACT.md",
+        "tests/scenario.rs",
+        "tools/test_contracts.py",
+        "research/evidence/G01.02/checks.jsonl"
+      ]
+    },
+    "G01.03": {
+      "status": "accepted",
+      "outcome": "engineering_only",
+      "review_ref": "research/reviews/G01.03.md",
+      "reviewer": "/root/review_baseline",
+      "reviewed_revision": "sha256:56ee631a0e4e06a144b595496349749035bde0f36caf965e1aa7f4595e0f0071",
+      "evidence_refs": [
+        "src/runner/manifest.rs",
+        "tests/cli.rs",
+        "tools/check_cli.py",
+        "research/evidence/G01.03/checks.jsonl",
+        "docs/CLI.md"
+      ]
+    },
+    "G00.03": {
+      "status": "accepted",
+      "outcome": "engineering_only",
+      "review_ref": "research/reviews/G00.03.md",
+      "reviewer": "/root/review_numeric",
+      "reviewed_revision": "sha256:fe4758e594638af29b3c1613f294d3533ef5f7f0dfa6de1d9358087ec7a6964f",
+      "evidence_refs": [
+        "registry/sources.lock.json",
+        "registry/capabilities.json",
+        "research/inventory.md",
+        "tools/test_inventory.py",
+        "research/evidence/G00.03/checks.jsonl"
+      ]
+    },
+    "G00.04": {
+      "status": "accepted",
+      "outcome": "engineering_only",
+      "review_ref": "research/reviews/G00.04.md",
+      "reviewer": "/root/review_scope",
+      "reviewed_revision": "sha256:5ff6dc98ee9bc92e676df6b8be82ae470b07e2922f2310e09f1d34ccec133e2a",
+      "evidence_refs": [
+        "research/task-events.jsonl",
+        "research/LEDGER.md",
+        "tools/test_task_events.py",
+        "research/evidence/G00.04/checks.jsonl"
+      ]
+    },
+    "G01.04": {
+      "status": "accepted",
+      "outcome": "engineering_only",
+      "review_ref": "research/reviews/G01.04.md",
+      "reviewer": "/root/review_numeric",
+      "reviewed_revision": "sha256:79c4c46ddc2172fe6973c385f205060139e3838192a2bac31332facd4e76590d",
+      "evidence_refs": [
+        "tools/compare_consumers.py",
+        "tools/test_consumers.py",
+        "research/runs/manifest-index.json",
+        "research/runs/report.html",
+        "research/runs/.gitattributes",
+        "examples/exchange/README.md",
+        "examples/thermal/README.md",
+        "examples/exchange/context.json",
+        "examples/thermal/context.json",
+        "research/evidence/G01.04/checks.jsonl"
+      ]
+    },
+    "G02.01": {
+      "status": "accepted",
+      "outcome": "engineering_only",
+      "review_ref": "research/reviews/G02.01.md",
+      "reviewer": "/root/review_baseline",
+      "reviewed_revision": "sha256:96542a9bb03c64c72ec06f50b3286ded9723cac1eea00efbe40fed33ceb1abdd",
+      "evidence_refs": [
+        "docs/KNOWLEDGE_CONTRACT.md",
+        "tools/check_knowledge.py",
+        "tools/test_knowledge.py",
+        "schemas/knowledge/artifact-v1.schema.json",
+        "tests/knowledge/exchange.json",
+        "tests/knowledge/thermal.json",
+        "tests/knowledge/invalid.json",
+        "research/evidence/G02.01/checks.jsonl"
+      ]
+    },
+    "G02.02": {
+      "status": "accepted",
+      "outcome": "engineering_only",
+      "review_ref": "research/reviews/G02.02.md",
+      "reviewer": "/root/review_numeric",
+      "reviewed_revision": "sha256:046b19bb31162b0ef643706545a5e0ead108fa44bbb7c30fb78ef50e4b48a7d7",
+      "evidence_refs": [
+        "knowledge/constants/README.md",
+        "knowledge/constants/si.json",
+        "knowledge/constants/codata.json",
+        "registry/source-index.json",
+        "tests/constants/reference.json",
+        "tools/constants.py",
+        "tools/test_constants.py",
+        "research/evidence/G02.02/checks.jsonl"
+      ]
+    },
+    "G02.03": {
+      "status": "accepted",
+      "outcome": "engineering_only",
+      "review_ref": "research/reviews/G02.03.md",
+      "reviewer": "/root/review_scope",
+      "reviewed_revision": "sha256:717c6a1ad0046bf4f750e7d573e8d9ead55f54b7b84306d83938317540f076c0",
+      "evidence_refs": [
+        "crates/harmony-knowledge/src/lib.rs",
+        "crates/harmony-knowledge/Cargo.toml",
+        "crates/harmony-knowledge/Cargo.lock",
+        "sdk/decoder/README.md",
+        "tests/decoders/pair.rs",
+        "research/evidence/G02.03/checks.jsonl"
+      ]
+    },
+    "G02.04": {
+      "status": "accepted",
+      "outcome": "engineering_only",
+      "review_ref": "research/reviews/G02.04.md",
+      "reviewer": "/root/review_numeric",
+      "reviewed_revision": "sha256:042a4bed1558b8eadeefbfa8320afd83038e824fe98de87877e53372eb4ab8e7",
+      "evidence_refs": [
+        "knowledge/decoders/reference/.gitignore",
+        "knowledge/decoders/reference/Cargo.toml",
+        "knowledge/decoders/reference/Cargo.lock",
+        "knowledge/decoders/reference/src/lib.rs",
+        "knowledge/decoders/reference/src/main.rs",
+        "knowledge/decoders/reference/README.md",
+        "knowledge/decoders/reference/audit.py",
+        "research/protocols/decoder-reference.md",
+        "research/evidence/G02.04/checks.jsonl",
+        "research/evidence/G02.04/central-values.json"
+      ]
+    }
+  }
 }

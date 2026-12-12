@@ -1,0 +1,18 @@
+[
+  {"field":["inputs",1,"id"], "value":"a", "error":"input signature"},
+  {"field":["inputs",2,"unit"], "value":"s", "error":"input signature"},
+  {"field":["inputs",3,"information"], "value":"unknown", "error":"schema"},
+  {"field":["inputs",0,"information"], "value":"measured", "error":"input signature"},
+  {"field":["inputs",4,"binding"], "value":"0", "error":"input signature"},
+  {"field":["outputs",0,"unit"], "value":"s", "error":"output signature"},
+  {"field":["implementation","entry"], "value":"run-a-command", "error":"untrusted"},
+  {"field":["source_refs",0,"path"], "value":"../unknown", "error":"provenance"},
+  {"field":["context","frame"], "value":"other", "error":"context"},
+  {"field":["checks","empirical"], "value":"supported", "error":"evidence"},
+  {"field":["checks","independent_prediction"], "value":"supported", "error":"evidence"},
+  {"field":["uncertainty","kind"], "value":"zero", "error":"uncertainty"},
+  {"field":["status"], "value":"invalidated", "error":"inadmissible"},
+  {"field":["id"], "value":"exchange", "error":"schema"},
+  {"field":["error","max"], "value":"1e-2", "error":"criterion"},
+  {"field":["validity","predicate"], "value":"unlimited", "error":"validity"}
+]

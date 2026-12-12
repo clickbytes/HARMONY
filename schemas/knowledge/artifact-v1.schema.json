@@ -1,0 +1,440 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "HARMONY local knowledge artifact v1 draft",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "format",
+    "id",
+    "version",
+    "kind",
+    "owner",
+    "status",
+    "profile",
+    "source_refs",
+    "implementation",
+    "context",
+    "inputs",
+    "outputs",
+    "assumptions",
+    "validity",
+    "dependencies",
+    "uncertainty",
+    "error",
+    "checks",
+    "supersedes"
+  ],
+  "properties": {
+    "format": {
+      "const": "harmony.knowledge/1-draft"
+    },
+    "id": {
+      "type": "string",
+      "pattern": "^knowledge:HARMONY/[a-z][a-z0-9-]{0,62}(?![\\s\\S])"
+    },
+    "version": {
+      "type": "string",
+      "pattern": "^(0|[1-9][0-9]*)\\.(0|[1-9][0-9]*)\\.(0|[1-9][0-9]*)(?![\\s\\S])"
+    },
+    "kind": {
+      "enum": [
+        "constant",
+        "parameter",
+        "dataset",
+        "law",
+        "decoder",
+        "interaction",
+        "evolution",
+        "solver",
+        "closure",
+        "bridge",
+        "observer",
+        "validator"
+      ]
+    },
+    "owner": {
+      "const": "HARMONY"
+    },
+    "status": {
+      "enum": [
+        "candidate",
+        "superseded",
+        "invalidated"
+      ]
+    },
+    "profile": {
+      "enum": [
+        "reference",
+        "experimental"
+      ]
+    },
+    "source_refs": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "path",
+          "sha256_lf",
+          "license"
+        ],
+        "properties": {
+          "path": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 256
+          },
+          "sha256_lf": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}(?![\\s\\S])"
+          },
+          "license": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 256
+          }
+        }
+      },
+      "minItems": 1,
+      "uniqueItems": true
+    },
+    "implementation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "entry",
+        "path",
+        "sha256_lf"
+      ],
+      "properties": {
+        "entry": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 256
+        },
+        "path": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 256
+        },
+        "sha256_lf": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}(?![\\s\\S])"
+        }
+      }
+    },
+    "context": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "scenario",
+        "frame",
+        "representation"
+      ],
+      "properties": {
+        "scenario": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 256
+        },
+        "frame": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 256
+        },
+        "representation": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 256
+        }
+      }
+    },
+    "inputs": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/input"
+      },
+      "minItems": 1,
+      "uniqueItems": true
+    },
+    "outputs": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "unit",
+          "information"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9_]{0,47}(?![\\s\\S])"
+          },
+          "unit": {
+            "enum": [
+              "mol",
+              "J",
+              "s",
+              "s^-1",
+              "K",
+              "J/K",
+              "W/K"
+            ]
+          },
+          "information": {
+            "const": "derived"
+          }
+        }
+      },
+      "minItems": 1,
+      "uniqueItems": true
+    },
+    "assumptions": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 256
+      },
+      "minItems": 1,
+      "uniqueItems": true
+    },
+    "validity": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "predicate",
+        "on_failure"
+      ],
+      "properties": {
+        "predicate": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 256
+        },
+        "on_failure": {
+          "const": "reject"
+        }
+      }
+    },
+    "dependencies": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "version"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^knowledge:HARMONY/[a-z][a-z0-9-]{0,62}(?![\\s\\S])"
+          },
+          "version": {
+            "type": "string",
+            "pattern": "^(0|[1-9][0-9]*)\\.(0|[1-9][0-9]*)\\.(0|[1-9][0-9]*)(?![\\s\\S])"
+          }
+        }
+      },
+      "minItems": 0,
+      "uniqueItems": true
+    },
+    "uncertainty": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "kind",
+        "scope"
+      ],
+      "properties": {
+        "kind": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 256
+        },
+        "scope": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 256
+        }
+      }
+    },
+    "error": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "metric",
+        "max",
+        "unit"
+      ],
+      "properties": {
+        "metric": {
+          "const": "absolute_per_stock"
+        },
+        "max": {
+          "type": "string",
+          "pattern": "^[1-9][0-9]*e-[1-9][0-9]*(?![\\s\\S])"
+        },
+        "unit": {
+          "enum": [
+            "mol",
+            "J",
+            "s",
+            "s^-1",
+            "K",
+            "J/K",
+            "W/K"
+          ]
+        }
+      }
+    },
+    "checks": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "structural",
+        "symbolic",
+        "numerical",
+        "empirical",
+        "independent_prediction",
+        "evidence"
+      ],
+      "properties": {
+        "structural": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 256
+        },
+        "symbolic": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 256
+        },
+        "numerical": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 256
+        },
+        "empirical": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 256
+        },
+        "independent_prediction": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 256
+        },
+        "evidence": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 256
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        }
+      }
+    },
+    "supersedes": {
+      "anyOf": [
+        {
+          "type": "null"
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "id",
+            "version"
+          ],
+          "properties": {
+            "id": {
+              "type": "string",
+              "pattern": "^knowledge:HARMONY/[a-z][a-z0-9-]{0,62}(?![\\s\\S])"
+            },
+            "version": {
+              "type": "string",
+              "pattern": "^(0|[1-9][0-9]*)\\.(0|[1-9][0-9]*)\\.(0|[1-9][0-9]*)(?![\\s\\S])"
+            }
+          }
+        }
+      ]
+    }
+  },
+  "$defs": {
+    "input": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "unit",
+        "information"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9_]{0,47}(?![\\s\\S])"
+        },
+        "unit": {
+          "enum": [
+            "mol",
+            "J",
+            "s",
+            "s^-1",
+            "K",
+            "J/K",
+            "W/K"
+          ]
+        },
+        "information": {
+          "enum": [
+            "defined",
+            "measured",
+            "derived",
+            "fitted",
+            "assumed",
+            "approximated",
+            "unknown",
+            "absent",
+            "inapplicable",
+            "contradictory"
+          ]
+        },
+        "binding": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 256
+        }
+      },
+      "if": {
+        "properties": {
+          "information": {
+            "enum": [
+              "unknown",
+              "absent",
+              "inapplicable",
+              "contradictory"
+            ]
+          }
+        }
+      },
+      "then": {
+        "not": {
+          "required": [
+            "binding"
+          ]
+        }
+      },
+      "else": {
+        "required": [
+          "binding"
+        ]
+      }
+    }
+  }
+}

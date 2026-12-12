@@ -1,0 +1,94 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "HARMONY CLI success and error responses",
+  "oneOf": [
+    {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "format",
+        "status",
+        "id",
+        "model",
+        "unit",
+        "rows",
+        "end_s"
+      ],
+      "properties": {
+        "format": { "const": "harmony.status/1-draft" },
+        "status": { "const": "valid" },
+        "id": {
+          "type": "string",
+          "maxLength": 64,
+          "pattern": "^[a-z]",
+          "not": { "pattern": "[^a-z0-9_-]" }
+        },
+        "model": { "const": "closed_pair/1" },
+        "unit": {
+          "enum": ["mol", "J"]
+        },
+        "rows": {
+          "type": "integer",
+          "minimum": 2,
+          "maximum": 1000001
+        },
+        "end_s": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        }
+      }
+    },
+    {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["format", "status", "run_id", "manifest", "rows", "unit"],
+      "properties": {
+        "format": { "const": "harmony.status/1-draft" },
+        "status": {
+          "enum": ["completed", "verified"]
+        },
+        "run_id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 96,
+          "not": { "pattern": "[^a-f0-9-]" }
+        },
+        "manifest": {
+          "type": "string",
+          "minLength": 1
+        },
+        "rows": {
+          "type": "integer",
+          "minimum": 2,
+          "maximum": 1000001
+        },
+        "unit": {
+          "enum": ["mol", "J"]
+        }
+      }
+    },
+    {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["format", "status", "error_code", "message"],
+      "properties": {
+        "format": { "const": "harmony.status/1-draft" },
+        "status": {
+          "enum": ["invalid_input", "io_error", "simulation_error"]
+        },
+        "error_code": {
+          "type": "string",
+          "minLength": 1
+        },
+        "message": {
+          "type": "string",
+          "minLength": 1
+        },
+        "field": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    }
+  ]
+}

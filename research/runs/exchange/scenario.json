@@ -1,0 +1,10 @@
+{
+  "format": "harmony.scenario/1-draft",
+  "id": "exchange",
+  "model": "closed_pair/1",
+  "provenance": "synthetic",
+  "unit": "mol",
+  "initial": { "a": 1, "b": 0 },
+  "rates_per_s": { "a_to_b": 0.15, "b_to_a": 0.05 },
+  "sampling": { "period_s": 1, "intervals": 30 }
+}

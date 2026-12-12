@@ -6,7 +6,9 @@
 
 HARMONY is a long-term application and research ecosystem, not a finished universal simulator. Its mission is to accumulate the most general, economical and independently adequate descriptions of matter and interactions available, to execute and compose them within declared regimes, and to expose what still prevents reliable predictions. It draws on established external science and the independent clickbytes programmes; their existing names and repository boundaries are not a fixed software module tree.
 
-**Status (2026-12-12):** strategic direction and graph roadmap installed. The implemented simulation is still the closed reversible two-state Rust example. The SDK, knowledge registry, model composer, multiscale execution, research routing and workbench are targets, not shipped capabilities. No fundamental generator, whole-cell simulation, optimized battery or new physical law is established.
+**Working snapshot, 12 December 2026.** A local Rust CLI now runs and verifies two synthetic examples. Both share one closed-pair law. No empirical, universal generator, cross-family or multiscale result is established. See the [current review record](STATUS.md) and [iteration log](research/iterations/2026-12-12.md).
+
+**[Open the interactive comparison in Polish](research/runs/report.html)** after downloading the project. Open the file locally in a browser. Move the time slider to see the amounts and temperatures side by side. The [run index](research/runs/manifest-index.json) and [comparison code](tools/compare_consumers.py) provide the data and numerical checks.
 
 ## One framework, three connected products
 
@@ -51,7 +53,7 @@ A common mathematical shape does not establish a common physical mechanism. Each
 | [Master graph plan](docs/MASTER_GRAPH_PLAN.md) | Original comprehensive roadmap and task packets |
 | [Canonical task DAG](research/graph-plan.json) / [Mermaid](research/graph.mmd) / [Task state](research/task-state.json) | Exact dependencies, task disposition; not a physics graph |
 | [Research strategy](docs/RESEARCH_STRATEGY.md) / [Hypotheses](HYPOTHESIS.md) | Scientific tests and existing H1–H4 |
-| [Knowledge contract](docs/KNOWLEDGE_CONTRACT.md) / [Application](docs/APPLICATION.md) | Proposed SDK/library and product requirements |
+| [Knowledge contract](docs/KNOWLEDGE_CONTRACT.md) / [Application](docs/APPLICATION.md) | Local candidate profile and product requirements |
 | [Ecosystem map](docs/ECOSYSTEM_MAP.md) / [References](REFERENCES.md) | Candidate sources and audited reference links |
 | [Ecosystem protocol](docs/ECOSYSTEM_PROTOCOL.md) / [Research interface](docs/RESEARCH_INTERFACE.md) | Gap routing, review, permission and replay |
 | [Direction decision](research/decisions/DIR-0001.md) / [Migration map](docs/MIGRATION.md) | Why the roadmap was adopted; previous milestones |
@@ -64,22 +66,41 @@ From the repository root, using Python 3 (standard library only):
 python tools/graph_plan.py --validate
 python -m unittest discover -s tools -p 'test_graph_plan.py' -v
 python tools/graph_plan.py --state research/task-state.json --ready
-python tools/graph_plan.py --state research/task-state.json --packet G00.01
+python tools/graph_plan.py --state research/task-state.json --events research/task-events.jsonl --validate
 python tools/graph_plan.py --state research/task-state.json --summary
 ```
 
-**Next task: G00.01 — Baseline and repository reconciliation.** Inspect the actual checkout and toolchains; record exact commands/results or blockers. No future capability is accepted by installing these plans. Partner tasks need separate authorization; GERG is permanently reference-only.
+Select an ID from the current queue and use `python tools/graph_plan.py --state research/task-state.json --packet TASK_ID`. Check [the ledger](research/LEDGER.md), evidence and local scope. Partner work needs separate authorization. GERG is permanently reference-only.
 
 ## What runs today
 
-With a stable Rust toolchain supporting edition 2024:
+Use Rust edition 2024 with the dependencies in Cargo.lock already cached for offline operation. The executable runs without Python. On Windows append .exe to the binary path. Choose a new output directory for each run.
 
 ```sh
 cargo test --locked --offline
-cargo run --locked --offline --example exchange
+cargo build --locked --offline --release --bin harmony
+target/release/harmony validate docs/spec/thermal.json --json
+target/release/harmony run docs/spec/thermal.json --out runs/thermal-001 --json
+target/release/harmony verify runs/thermal-001 --input docs/spec/thermal.json --json
+python tools/compare_consumers.py
+python tools/compare_consumers.py --binary target/release/harmony
 ```
 
-The example prints 31 samples of two synthetic stocks in mol, from 0 to 30 s. The expected final amounts are about 0.252 and 0.748 mol. See [model](docs/MODEL.md), [source](src/exchange.rs), [example](examples/exchange.rs) and [audit](docs/AUDIT.md). Extreme finite inputs have documented numerical limitations; repair or constrain them before public ingestion. The CLI, schema-based reader, general network solver, automatic scale selection, live integrations and GPU backend are not implemented. The Rust example requires no Python runtime, GPU, third-party crate or submodule.
+[CLI guide](docs/CLI.md) · [Exchange](examples/exchange/README.md) · [Heat transfer](examples/thermal/README.md) · [Known numerical limits](docs/MODEL_CONTRACT.md) · [Knowledge record checks](docs/KNOWLEDGE_CONTRACT.md)
+
+Both fixtures use 31 samples from 0 to 30 s. The Python audit uses 80-digit arithmetic and checks the retained data without running the original binary. Exact replay via the CLI requires the original executable bytes. Rebuilding can change that identity. The earlier `cargo run --locked --offline --example exchange` still prints a nine-place CSV. No general composition, automatic scale selection, live integrations or GPU solver is available.
+
+## Reference calculations and tests
+
+The [offline constants](knowledge/constants/README.md) keep SI definitions separate from CODATA adjustments. The [thermal SDK](sdk/decoder/README.md) takes explicit quantities. The [static reference calculations](knowledge/decoders/reference/README.md) compare reduced mass, hydrogen energy, free diffusion, unit conversion and thermal mapping. They do not evolve a coupled system.
+
+Run the remaining tests separately from the root suite. For all Python checks use Python 3.10+ with jsonschema (tested with 4.26.0). Without jsonschema the schema suites are skipped.
+
+```sh
+python -m unittest discover -s tools
+cargo test --manifest-path crates/harmony-knowledge/Cargo.toml --locked --offline
+cargo test --manifest-path knowledge/decoders/reference/Cargo.toml --locked --offline
+```
 
 ## Technical specifications and original engineering controls
 

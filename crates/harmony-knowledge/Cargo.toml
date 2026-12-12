@@ -1,0 +1,9 @@
+[package]
+name = "harmony-knowledge"
+version = "0.1.0"
+edition = "2024"
+publish = false
+
+[[test]]
+name = "pair"
+path = "../../tests/decoders/pair.rs"

@@ -1,0 +1,36 @@
+{
+  "task": "G00.01",
+  "owner": "HARMONY",
+  "actor": "Codex, sole local writer",
+  "reviewer": null,
+  "scope": "G00.01 local baseline and mapping only. No scientific review, state changes or remote writes. GERG immutable.",
+  "revision": "0.2-proposed",
+  "commit": "b4123c6abd8fa2eb746b839aa903013ecef026f1",
+  "tree": "a92013a9d17e5f354c3d278ac42ed28d411ea665",
+  "inputs_sha256": "fa4ea65f5a1aba3500a73e302e861c91786eeaf1cb7c0a633540b0083eea3fad",
+  "started": "2026-12-12T18:07:52.521879+00:00",
+  "expires": "2026-12-12T18:27:52.521879+00:00",
+  "question": "Does the checked-in prototype match its declared baseline, including the documented limitations? Inspect original milestones and compare to current task IDs.",
+  "controls": [
+    "Graph must validate with 84 tasks, 166 edges and only G00.01 ready. Compare generated Mermaid to checkout and LF to Git. Test graph in memory for invalid state or missing authority. Negative input should be rejected without a traceback.",
+    "Use existing Python and Rust test criteria, debug and release, fmt, clippy, offline metadata and package list. Check local fixture schemas, routing IDs and local Markdown file references. No dependency installs.",
+    "Example CSV exact header, 31 rows t=0..30 s inclusive, nonnegative finite A and B. Use 80-digit Decimal relaxation of A-0.25, B=1-A. Allow absolute 5e-10 + 1e-14 mol per printed component and 1.00002e-9 mol for balance. Unrounded demo values and balance each within 1e-14 mol.",
+    "Reproduce all three docs/AUDIT.md inputs in a separate Rust caller. Stationary MAX exact finite. B close to 1e-150 or 1e-100 mol within 1e-12 relative, or explicit rejection for unsupported inputs. Also test a late irreversible tail A=1e300 exp(-800) at 800 s, rate 1/s, same relative threshold or explicit rejection. Check zero time and rate, equilibrium, split interval, label symmetry (absolute 1e-13 mol for normal cases), invalid arguments and sums. Diagnostic cutoffs only, no production range defined.",
+    "Keep the prior diagnostic thresholds verbatim. Check the original roadmap against the current tree, task IDs and acceptance text. Check Git changes, exact input hashes and relative links after writing. Inspect the offline package from the clean baseline. Stop before G01.01 or any task approval."
+  ],
+  "budget": "One local check, CPU only, offline, 2 Cargo jobs, max 120 s per command and 20 minutes total. Stop at report or blocker, preserve failures and leave review to a different person.",
+  "allowed": [
+    "research/baseline.md",
+    "docs/MIGRATION.md"
+  ],
+  "prior": "36de06893c1c76f25e8352aae67d8e67d145e6586f66b715e20908f1884e9773",
+  "scripts": {
+    "audit_more.py": "45773f3a6512e7e498dbecd51be8b010da91121e4739b49f4f0bfc9e9ab59320",
+    "checks.py": "2d0a9bfdadda7f409be71fc61305a8731370cf31b0dd11876b3e79103f9be291",
+    "numerics.py": "cc1fa6ee241bf55d92bc0c8642e1e254a08d9477c336e198a7eeb5cffb35a79f",
+    "prepare.py": "79bca5b98628dedc84452ab2d550f000844042e21cb35df8e677440c050a143a",
+    "probe.rs": "af3a59065b664da289fc9797f785cee978cb356562e10bf847bc2a9db0732cf3",
+    "supplement.py": "db57cc12776e4e18183cedba164d92293d4c2d3e31cdaa5bfc0c0e5c4a45a5cc",
+    "verify.py": "d7c35b238d0f3c58570aed060920e6c9a35ac521c0c96339a502b7cdb59fac37"
+  }
+}

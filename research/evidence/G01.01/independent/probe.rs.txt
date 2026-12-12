@@ -1,0 +1,11 @@
+#[path = "src/exchange.rs"] mod pair;
+fn main(){
+ for line in std::io::stdin().lines() {
+  let bits: Vec<f64> = line.unwrap().split_whitespace().map(|w|f64::from_bits(w.parse().unwrap())).collect();
+  let [a,b,k,r,t] = bits[..] else {panic!()};
+  match pair::exchange(a,b,k,r,t) {
+    Some([x,y])=>println!("{} {}",x.to_bits(),y.to_bits()),
+    None=>println!("-"),
+  }
+ }
+}

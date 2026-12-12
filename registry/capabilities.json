@@ -1,0 +1,117 @@
+{
+  "format": "harmony.capability-inventory/1",
+  "source_inventory": "registry/sources.lock.json",
+  "command_policy": "documentation_only",
+  "entries": [
+    {
+      "id": "closed_pair",
+      "source": "HARMONY",
+      "status": "numerically_checked",
+      "description": "Stocks in mol and rates per second to two evolved stocks",
+      "command": "cargo test --locked --offline --test exchange_extremes",
+      "evidence": "research/reviews/G01.01.md",
+      "limit": "No full-domain proof or empirical observations"
+    },
+    {
+      "id": "synthetic_scenarios",
+      "source": "HARMONY",
+      "status": "engineering_checked",
+      "description": "Strict bytes to typed mol or J inputs, closed_pair/1",
+      "command": "cargo test --locked --offline --test scenario",
+      "evidence": "research/reviews/G01.02.md",
+      "limit": "The schema alone cannot certify magnitudes or duplicate keys"
+    },
+    {
+      "id": "external_replay",
+      "source": "HARMONY",
+      "status": "candidate",
+      "description": "One process per run and exact same-build verification",
+      "command": "cargo test --locked --offline --test cli",
+      "evidence": "research/evidence/G01.03/checks.jsonl",
+      "limit": "Independent review at inventory time pending. No cross-build replay claim"
+    },
+    {
+      "id": "thermal_mapping",
+      "source": "HARMONY",
+      "status": "reference_only",
+      "description": "Temperature and heat capacity to excess energy relative to 300 K",
+      "command": null,
+      "evidence": "docs/PROJECTS.md",
+      "limit": "Consumer execution and independent temperature comparison belong to G01.04"
+    },
+    {
+      "id": "derivation_input",
+      "source": "SEED-G",
+      "status": "candidate",
+      "description": "Document graph with sources, contexts, nodes and relations",
+      "command": null,
+      "evidence": "src/seed_g/graph.py",
+      "limit": "No compatible executable model or cross-repository replay demonstrated"
+    },
+    {
+      "id": "property_context",
+      "source": "MATTER",
+      "status": "candidate",
+      "description": "Proposed contextual facts, derivation and uncertainty",
+      "command": null,
+      "evidence": "docs/SEMANTICS.md",
+      "limit": "No executable adapter verified"
+    },
+    {
+      "id": "scale_loss",
+      "source": "FRACTALS",
+      "status": "candidate",
+      "description": "Restriction of additive stocks with regime-specific corrections",
+      "command": null,
+      "evidence": "docs/SCALE_BRIDGES.md",
+      "limit": "No approved numerical bridge, license unknown"
+    },
+    {
+      "id": "identifiability",
+      "source": "PRISM",
+      "status": "candidate",
+      "description": "Sensitivity matrix and spectrum for a separate problem",
+      "command": "python research/R01-qcd/analytic.py OUTDIR",
+      "evidence": "research/R01-qcd/analytic.py",
+      "limit": "The parameterization differs from the pair and license is unknown"
+    },
+    {
+      "id": "transport_consumer",
+      "source": "origins-of-organization",
+      "status": "candidate",
+      "description": "History, sampling and resolution in a proposed transport comparison",
+      "command": null,
+      "evidence": "docs/SIMULATION_FRAMEWORK.md",
+      "limit": "No shared transfer test executed"
+    },
+    {
+      "id": "device_consumer",
+      "source": "AMPERES",
+      "status": "candidate",
+      "description": "Synthetic fixed-current comparison and distinct power forecasts",
+      "command": null,
+      "evidence": "experiments/R03/I-0013/RESULT.md",
+      "limit": "No local replay, device law or right to import inferred"
+    }
+  ],
+  "gaps": [
+    {
+      "kind": "missing_input",
+      "requirement": "independent temperature mapping",
+      "task": "G01.04",
+      "disposition": "Preserve both heat capacities, conductance, reference and initial temperatures with the consumer."
+    },
+    {
+      "kind": "missing_interface",
+      "requirement": "decoder and property context interchange",
+      "task": "G02.01",
+      "disposition": "Define typed inputs, units and provenance before adapting external records."
+    },
+    {
+      "kind": "missing_evidence",
+      "requirement": "empirical predictions",
+      "task": "G13.02",
+      "disposition": "Exclude unsupported empirical claims. Synthetic replay alone cannot establish them."
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+"""Read-only comparison of local output scope and task readiness."""
+
+import argparse
+import json
+from pathlib import Path, PureWindowsPath
+import sys
+
+from graph_plan import load_json, ready, validate_graph, reviewed_state
+
+ROOT = Path(__file__).resolve().parents[1]
+
+
+def path_in_scope(path, outputs, root):
+    """Match a relative POSIX file label and reject traversal through links."""
+    parts = path.split("/")
+    if any(p in {"", ".", ".."} or p.endswith((" ", "."))
+           or any(c in p for c in '\\:*?"<>|\0') for p in parts):
+        return False
+    if PureWindowsPath(path).is_absolute():
+        return False
+    candidate = root.joinpath(*parts)
+    if candidate.resolve() != candidate or candidate.is_dir():
+        return False
+    return any(path == item or (item.endswith("/") and path.startswith(item))
+               for item in outputs)
+
+
+def inspect(task_id, repo="HARMONY", paths=(), root=ROOT):
+    graph = load_json(root / "research/graph-plan.json")
+    tasks, order = validate_graph(graph)
+    state = reviewed_state(root / "research/graph-plan.json", root / "research/task-state.json",
+                           graph, tasks, root / "research/task-events.jsonl")
+    scope = load_json(root / "research/authority.json")
+    eligible = ready(tasks, order, state)
+    if (scope["format"] != "harmony.local-scope/1"
+            or scope["graph_revision"] != graph["revision"]
+            or scope["workspace"] != "HARMONY"
+            or scope["writer_limit"] != 1
+            or scope["independent_review_required"] is not True
+            or scope["external_writes"] != []
+            or "GERG" not in scope["historical_only"]):
+        raise ValueError("unrecognized or incompatible local scope")
+    if repo.strip().casefold() in {r.casefold() for r in scope["historical_only"]}:
+        raise ValueError("historical reference only")
+    task = tasks[task_id]
+    if repo != "HARMONY" or task["owner"] != repo or task["external_authorization_required"]:
+        raise ValueError("external write outside local scope")
+    if task_id not in eligible:
+        raise ValueError(f"{task_id} is not ready. Dependency-ready tasks: {eligible}")
+    outputs = scope["local_output_paths"].get(task_id)
+    if not outputs or outputs != task["outputs"]:
+        raise ValueError("missing or inconsistent output scope")
+    for path in paths:
+        if not path_in_scope(path, outputs, root):
+            raise ValueError("path outside declared outputs")
+    return {
+        "task": task_id, "ready": eligible, "owner": repo,
+        "outputs": outputs, "stop": task["stop_rule"],
+        "permission_granted": False,
+        "still_required": "Check actual artifacts, independent review, lease and user authority.",
+    }
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("task")
+    parser.add_argument("--repo", default="HARMONY")
+    parser.add_argument("--path", action="append", default=[])
+    args = parser.parse_args()
+    try:
+        print(json.dumps(inspect(args.task, args.repo, args.path), indent=2))
+    except (OSError, ValueError, TypeError, KeyError) as exc:
+        print(f"DECLINED: {exc}", file=sys.stderr)
+        return 2
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

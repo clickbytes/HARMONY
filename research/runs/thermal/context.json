@@ -1,0 +1,10 @@
+{
+  "id": "thermal",
+  "source": "docs/PROJECTS.md",
+  "provenance": "synthetic",
+  "heat_capacity_J_per_K": [2, 6],
+  "conductance_W_per_K": 0.30,
+  "initial_K": [310, 300],
+  "reference_K": 300,
+  "assumptions": ["insulated pair", "uniform temperatures", "constant heat capacities and conductance", "no below-reference temperature"]
+}

@@ -28,20 +28,21 @@ For stochastic laws freeze the random generator, streams, number of independent 
 
 ## Numerical regression cases
 
-The [audit](AUDIT.md#counterexamples) records the first three failures in the current Rust function. They remain open. Before exposing arbitrary inputs, produce the stated answer within a justified tolerance or reject the unsupported domain explicitly. An accepted trajectory must never contain a nonfinite value.
+The [audit](AUDIT.md#counterexamples) records the first three failures at the [original baseline](../research/baseline.md). The [candidate repair](../research/protocols/exchange.md) must produce the stated answer within a justified tolerance or reject the unsupported domain explicitly. An accepted trajectory must never contain a nonfinite value.
 
 | Input to `exchange(a,b,forward,reverse,seconds)` | Required check |
 |---|---|
 | `(f64::MAX,0,0,1,0.086)` | A stationary state stays finite and unchanged. |
 | `(1e250,0,1e-200,1e200,1)` | Small B is approximately 10⁻¹⁵⁰. Detect underflow of the rate fraction. |
 | `(1e300,0,1e-200,0,1e-200)` | Small B is approximately 10⁻¹⁰⁰. Detect underflow of rate times time. |
+| `(1e300,0,1,0,800)` | Remaining A is approximately 3.66787 × 10⁻⁴⁸ mol. The exponential alone rounds to zero. |
 | Valid zero duration or both rates zero | Preserve both amounts, including unequal stocks. |
 | Initial state at equilibrium | Remain stationary over a range of times. Check the two components independently. |
 | Two consecutive intervals with identical rates | Match one interval of the combined duration. |
 | Exchange A and B and swap the rates | Exchange the output columns at each time. |
 | Negative input, NaN, infinity, nonfinite sum, unsupported magnitude | Reject before reporting a valid trajectory. |
 
-The supported numeric envelope and production tolerances are open decisions. Document the envelope with the implementation and regression results. A check for infinity alone misses the second and third failures.
+See the [working range](MODEL.md#rust-api), [stress tests](../tests/exchange_extremes.rs) and [Decimal comparison](../tools/check_exchange.py). Production support still requires independent review. A check for infinity alone misses three lost components.
 
 ## Coverage of the four research hypotheses
 

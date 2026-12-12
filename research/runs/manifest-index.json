@@ -1,0 +1,43 @@
+{
+  "format": "harmony.consumer-pair/1",
+  "task": "G01.04",
+  "family": "closed_pair/1",
+  "provenance": "synthetic",
+  "runs": {
+    "exchange": {
+      "run_id": "18f09648e23af4d8-ef20-0-ed3cc78f88fc5672ab9ab6c9840fcea6",
+      "binary_sha256": "ecf89a98745cd510127b2c7a1e0299994e6b9ffb0256b4d92c08196349a15aac",
+      "sha256": {
+        "context.json": "3d8b747ab81fe2af1d4a745aa5cb6016de93e1c84a0a4ae304a65a49a89f908b",
+        "scenario.json": "05fca20f1ecfd6aa184d367cdb30d451be01d6bd9c3b55e6d62ae7ec70d5727d",
+        "trace.csv": "ab4155c2c9dcc1116ef7e87dffd3e9ecc1ff1d39f908f807ef336da009969e41",
+        "run.json": "9570dd2f03f3b6f25e17b6389748f943e23735a7f075014a89915972c432cf7f"
+      },
+      "bytes": 2702
+    },
+    "thermal": {
+      "run_id": "18f09648e340f648-76e8-0-c328c51230636f26033f9dfabb404cee",
+      "binary_sha256": "ecf89a98745cd510127b2c7a1e0299994e6b9ffb0256b4d92c08196349a15aac",
+      "sha256": {
+        "context.json": "11ad2380889b35b126ab5a20ee38619b93cfb86e3ef4e7d348cba8157c3a47bf",
+        "scenario.json": "301b19f7a0b17a4f6b36c3cc2fc49ec6446e47746eab62a919c289960f842e75",
+        "trace.csv": "dde7d79ea84194830b8ce3b1546492860e45cbcce0712e1b2e07c9ddd1271c05",
+        "run.json": "d2693697ef4ba732bc45eaaf7c14f083376fc9e819da3a5c4e910d1e7383a8c2"
+      },
+      "bytes": 2743
+    }
+  },
+  "rows_per_run": 31,
+  "max_absolute_errors": {
+    "a_mol": "6.020294717630E-17",
+    "b_mol": "1.727177753793E-16",
+    "balance_mol": "1.665334536938E-16",
+    "legacy_mol": "4.959916555104E-10",
+    "t1_K": "9.781367008093E-16",
+    "t2_K": "4.784812692978E-16",
+    "a_J": "1.956273401619E-15",
+    "b_J": "2.870887615787E-15",
+    "balance_J": "2.664535259100E-15",
+    "scale_J": "2.664535259100E-15"
+  }
+}

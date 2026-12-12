@@ -1,0 +1,76 @@
+from decimal import Decimal as D, localcontext, getcontext
+from collections import Counter
+import math,sys,struct,hashlib,random,subprocess
+from pathlib import Path
+getcontext().prec=175
+M=sys.float_info.max
+N=sys.float_info.min
+U=math.ulp(0.)
+def reference(row):
+ a,b,k,r,t=map(D.from_float,row)
+ s=k+r
+ z=s*t
+ if not z:return a,b
+ if z>1600:
+  q=D(0)
+  p=D(1)
+ else:
+  with localcontext() as c:
+   c.prec+=max(0,-z.adjusted())
+   q=(-z).exp()
+   p=1-q
+ # apply complementary transition probabilities to both stocks
+ return ((a*(r+k*q)+b*r*p)/s,(b*(k+r*q)+a*k*p)/s)
+def generate():
+ for a,b,k,r,t in [(M,0.,0.,1.,.086),(1e250,0.,1e-200,1e200,1.),(1e300,0.,1e-200,0.,1e-200),(1e300,0.,1.,0.,800.)]:
+  yield a,b,k,r,t
+  yield b,a,r,k,t
+ for v in [U,N,1.,1e140,1e300,M]:
+  for w in [0.,U,N,1.,1e-140]:
+   for k,r in [(1.,0.),(1.,1.),(0.,1.),(1.,U),(U,1.),(U,N),(N,U),(1e-180,1e138),(1e-308,1.),(M,U)]:
+    for t in (0.,U,N,1e-100,1e-17,.086,1.,700.,math.nextafter(700.,math.inf),800.,1418.,M):
+     yield v,w,k,r,t
+ rng=random.Random(93811)
+ for i in range(5000):
+  a,b,k,r,t=(math.ldexp(rng.random()+1., rng.randint(-1074,1023)) for _ in range(5))
+  if i%2==0:b=0.
+  if i%3==0:r=0.
+  if i%5==0:
+   d=rng.uniform(650.,1420.)/max(k,r)
+   if math.isfinite(d):t=d
+  yield a,b,k,r,t
+rows=list(generate())
+def bits(v):return str(int.from_bytes(struct.pack('>d',v)))
+def value(x):return struct.unpack('>d',int(x).to_bytes(8))[0]
+data=''.join(' '.join(map(bits,row))+'\n' for row in rows).encode()
+actual=subprocess.check_output([r'.\probe.exe'],input=data,timeout=60)
+for f in [data,actual,Path('probe.rs').read_bytes(),Path('independent.py').read_bytes()]:
+ print(hashlib.sha256(f).hexdigest())
+counts=Counter()
+worst=balance=D(0)
+for i,(row,line) in enumerate(zip(rows,actual.splitlines(),strict=True)):
+ a,b,k,r,t=row
+ result=None if line==b'-' else tuple(map(value,line.split()))
+ ref=reference(row)
+ if i<8:print(row,result)
+ identity=not (t and (k or r) and ((a and k) or (b and r)))
+ if identity:
+  assert tuple(map(bits,result))==tuple(map(bits,row[:2]))
+  tag='identity'
+ elif result is None:
+  if min(ref)<D.from_float(N):tag='below'
+  elif a+b==M:tag='refused MAX total'
+  else:tag='unexpected refusal'
+ else:
+  assert all(math.isfinite(x) and x>=N for x in result)
+  out=tuple(map(D.from_float,result))
+  err=max(abs(p-q)/q for p,q in zip(out,ref))
+  residual=abs(sum(out)-sum(ref))/sum(ref)
+  worst=max(worst,err)
+  balance=max(balance,residual)
+  if err>D('1e-12') or residual>D('2e-15'):tag='accuracy'
+  elif min(ref)<D.from_float(N):tag='edge accepted'
+  else:tag='ok'
+ if tag in ('edge accepted','unexpected refusal','accuracy','refused MAX total') and counts[tag]<3:print(tag,row,result,tuple(float(x) for x in ref))
+ counts[tag]+=1
+print(counts, 'worst',float(worst),'balance',float(balance))

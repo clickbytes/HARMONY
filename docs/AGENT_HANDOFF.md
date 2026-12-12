@@ -10,7 +10,7 @@ The lab's research programs were created around different questions and often ov
 
 The long-term question is whether a compact set of physically adequate, general interaction rules can describe or predict more phenomena across regimes. Do not assume one true generator, one scalar SEED, exact microstate recovery, or automatic emergence. Known physics runs regardless of alternative generator results. Biology, AMPERES materials design, nuclear/astro and observations are independent tests. Use effective domain models and existing solvers when necessary; track which information was imported.
 
-## Cold start and first task
+## Cold start and current queue
 
 1. Read [AGENTS](../AGENTS.md), [README](../README.md), [STATUS](../STATUS.md), [HYPOTHESIS](../HYPOTHESIS.md) and this handoff. Inspect `git status --short`, `git rev-parse HEAD`, branch and pending local work. No reset or overwrite. The historical inspected baseline is `d787d48d7c0f656a07cf613f056a0eb1e09d1561`; current HEAD will differ after adoption.
 2. Run the exact commands below from the root and record results. If a toolchain is missing, record the blocker, not a passed result.
@@ -19,13 +19,19 @@ The long-term question is whether a compact set of physically adequate, general 
 python tools/graph_plan.py --validate
 python -m unittest discover -s tools -p 'test_graph_plan.py' -v
 python tools/graph_plan.py --state research/task-state.json --ready
-python tools/graph_plan.py --state research/task-state.json --packet G00.01
+python tools/graph_plan.py --state research/task-state.json --events research/task-events.jsonl --validate
+python -m unittest discover -s tools
+python tools/compare_consumers.py
+cargo test --manifest-path crates/harmony-knowledge/Cargo.toml --locked --offline
+cargo test --manifest-path knowledge/decoders/reference/Cargo.toml --locked --offline
 cargo test --locked --offline
 cargo run --locked --offline --example exchange
 ```
 
-3. Read [AUDIT](AUDIT.md), [original roadmap](ROADMAP.md), [migration draft](MIGRATION.md), [master plan](MASTER_GRAPH_PLAN.md) relevant sections and the G00.01 packet. Inspect Cargo/source/tests and exact licence status. Write `research/baseline.md` with actual environment, exact SHA, commands, exit codes, findings, old-to-new milestones and any conflicts. Update migration map only with verified facts.
-4. Stop at review/disposition or precise blocker; do not mark accepted merely because docs exist. No upstream mutation, new solver, GUI, GPU, speculative model or mass repo rewrite in G00.01. If independently reviewed and accepted under the protocol, next eligible local tasks are G00.02 (governance), G00.03 (inventory) and G01.01 (numerical repair). Verify actual artifacts and permissions before relying on statuses.
+3. Use [the current state](../STATUS.md), [12 December iteration](../research/iterations/2026-12-12.md), [decision history](../research/LEDGER.md) and actual review files. The adoption snapshot, [baseline](../research/baseline.md), [migration map](MIGRATION.md), [original audit](AUDIT.md) and first inventory preserve earlier observations. In particular, mentions of an absent CLI or an empty state there describe those earlier snapshots. The local code now includes a CLI, thermal SDK and reference checks. The archived runs retain the original Windows binary hash. Rebuilds can differ. Use the independent arithmetic audit on another build.
+4. Choose one task from the current queue. Use `python tools/graph_plan.py --state research/task-state.json --packet TASK_ID`. Verify dependencies, actual pins and local authority. The preflight map covers initial local outputs only. A later packet needs the same scoped review. Record any new map, protocol, input hashes, test budget and accountable writer. Keep the previous versions. Stop at independent review or an explicit blocker. Append the new decision and update the snapshot together only when the evidence warrants it. No upstream writes are authorized by readiness.
+
+For the full local suite use Python 3.10+ and jsonschema (tested with 4.26.0). The offline Rust commands require cached packages from Cargo.lock. Run the SDK and reference crates separately. The [clean replay script](../research/evidence/integration-2026-12-12/clean_replay.py.txt) creates a disposable snapshot of Git-listed tracked and nonignored files. Inspect the file list before use. It invokes only fixed local commands.
 
 ## Required reading by task (lazy context)
 

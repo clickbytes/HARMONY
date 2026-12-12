@@ -1,0 +1,16 @@
+# Exchange numerical experiment · revision 1
+
+Frozen before changing the implementation, 2026-12-12 UTC. HARMONY, local author Codex. Working question for G01.01 pending independent baseline review. This is a development corpus with known failures. No empirical claim or change to H1–H4.
+
+**Question.** Can the exact closed-pair law retain each representable stock for the four baseline stress cases without breaking the existing example, symmetries, input checks or the pure `Option<[f64; 2]>` API?
+
+**Source.** Start at `b4123c6abd8fa2eb746b839aa903013ecef026f1`. The [baseline](../baseline.md#evidence-identifiers) pins input hashes including the original implementation, example and Cargo files. Original [trace](../evidence/G00.01/exchange.csv) and [probe](../evidence/G00.01/probe.txt) must stay available. Use the same [physical assumptions](../../docs/MODEL.md). A and B in mol, rates in s⁻¹, elapsed time in s. Use CPU binary64 only for the implementation.
+
+## Controls and thresholds
+
+1. Preserve all original tests and the example CSV bytes on this host. On other hosts compare the 31 times with the frozen component limit 5.0001e−10 mol and balance limit 1.00002e−9 mol. Preserve valid zero time, both zero rates and unidirectional stationary endpoints bit for bit. Reject negative, nonfinite and overflowing sums in every argument position, even on identity paths.
+2. Require a finite result for each of the four [baseline failures](../baseline.md#four-local-arithmetic-failures) and its A/B mirror. The MAX stationary result is exact. Compare each positive component within 1e−12 relative to its own scale, never to the large stock. Check the equilibrium case and the split-time law at ordinary scales (absolute 1e−13 mol per component).
+3. Generate additional deterministic cases spanning stock, rate and clock exponents. Include subnormal inputs, small rate ratios, overflow of the dimensionless time, and late irreversible decay. Freeze the corpus in the oracle script before running it. Compare against Python Decimal with exact conversion of binary64 inputs and at least 100 significant digits. Compute the transition probabilities independently. For very small rate-time products use a convergent series, and for products above 2000 bound the transient by MAX exp(−2000), below the least subnormal.
+4. For this comparison require finite nonnegative results, component relative error at most 1e−12, exact structural zeros and relative total residual at most 2e−15. Do not normalize. The domain allows explicit refusal when a positive evolved stock is below the smallest normal binary64 number, or when a finite total cannot be represented after rounding. Identity returns may preserve subnormals. Count every refusal and fail unexpected refusals. Preserve all stress cases, including counterexamples to a candidate fix.
+
+**Budget and stop.** At most 120 seconds per local command, CPU only, two Cargo jobs. Keep the existing law and public function. Record controls, debug and optimized tests, measured errors and failures in the iteration log and evidence directory. Stop at a reproducible candidate or documented blocker, subject to the overall one-hour window. An independent reviewer must examine the range and tests before promotion.

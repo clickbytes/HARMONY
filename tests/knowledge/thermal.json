@@ -1,0 +1,124 @@
+{
+  "format": "harmony.knowledge/1-draft",
+  "id": "knowledge:HARMONY/closed-pair-thermal",
+  "version": "0.1.0",
+  "kind": "evolution",
+  "owner": "HARMONY",
+  "status": "candidate",
+  "profile": "reference",
+  "source_refs": [
+    {
+      "path": "docs/MODEL.md",
+      "sha256_lf": "43c76374049f260f4466e2d029e60bd14785f63518be96a352a4b79e3ff69ecb",
+      "license": "unspecified-local-only"
+    },
+    {
+      "path": "src/scenario.rs",
+      "sha256_lf": "6f4f3b88d03ff2e95a317b23ba32dd2d2f4f009d8e74d960de9d7cc448afadc6",
+      "license": "unspecified-local-only"
+    },
+    {
+      "path": "docs/spec/thermal.json",
+      "sha256_lf": "301b19f7a0b17a4f6b36c3cc2fc49ec6446e47746eab62a919c289960f842e75",
+      "license": "unspecified-local-only"
+    },
+    {
+      "path": "examples/thermal/context.json",
+      "sha256_lf": "11ad2380889b35b126ab5a20ee38619b93cfb86e3ef4e7d348cba8157c3a47bf",
+      "license": "unspecified-local-only"
+    },
+    {
+      "path": "research/protocols/closed-pair-cli.md",
+      "sha256_lf": "9351d3257c4cbb16ab9913e2240e43a60150884a10fc4f4967aa82cf318a162f",
+      "license": "unspecified-local-only"
+    }
+  ],
+  "implementation": {
+    "entry": "harmony_core::exchange",
+    "path": "src/exchange.rs",
+    "sha256_lf": "70228121fa69488de10d50cf9befab5297580ca12d0a423f0df387b027e56ca5"
+  },
+  "context": {
+    "scenario": "thermal",
+    "frame": "elapsed_seconds_from_initial_state",
+    "representation": "excess_energy_above_300_K"
+  },
+  "inputs": [
+    {
+      "id": "a",
+      "unit": "J",
+      "information": "derived",
+      "binding": "initial.a"
+    },
+    {
+      "id": "b",
+      "unit": "J",
+      "information": "derived",
+      "binding": "initial.b"
+    },
+    {
+      "id": "forward",
+      "unit": "s^-1",
+      "information": "derived",
+      "binding": "rates_per_s.a_to_b"
+    },
+    {
+      "id": "reverse",
+      "unit": "s^-1",
+      "information": "derived",
+      "binding": "rates_per_s.b_to_a"
+    },
+    {
+      "id": "seconds",
+      "unit": "s",
+      "information": "derived",
+      "binding": "sample_index * sampling.period_s"
+    }
+  ],
+  "outputs": [
+    {
+      "id": "a_at_t",
+      "unit": "J",
+      "information": "derived"
+    },
+    {
+      "id": "b_at_t",
+      "unit": "J",
+      "information": "derived"
+    }
+  ],
+  "assumptions": [
+    "closed_pair",
+    "constant_nonnegative_rates",
+    "synthetic_inputs_only",
+    "uniform_insulated_bodies",
+    "constant_capacities_and_conductance"
+  ],
+  "validity": {
+    "predicate": "pinned_scenario_integer_seconds_0_to_30",
+    "on_failure": "reject"
+  },
+  "dependencies": [],
+  "uncertainty": {
+    "kind": "unspecified",
+    "scope": "no_empirical_uncertainty_model"
+  },
+  "error": {
+    "metric": "absolute_per_stock",
+    "max": "1e-12",
+    "unit": "J"
+  },
+  "checks": {
+    "structural": "required",
+    "symbolic": "unreviewed",
+    "numerical": "synthetic_controls_only",
+    "empirical": "untested",
+    "independent_prediction": "untested",
+    "evidence": [
+      "research/reviews/G01.01.md",
+      "research/reviews/G01.02.md",
+      "research/runs/manifest-index.json"
+    ]
+  },
+  "supersedes": null
+}

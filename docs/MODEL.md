@@ -21,7 +21,9 @@ assert!((a + b - 1.0).abs() < 1e-12);
 | reverse | s⁻¹ | Rate constant for B → A |
 | seconds | s | Elapsed time since the supplied state |
 
-All inputs are f64. The return value is `Some([a, b])` in mol. Negative or nonfinite arguments and nonfinite sums of amounts or rates yield `None`. Handle that case explicitly for user data. Zero time or two zero rates preserve the initial state for valid inputs.
+All inputs are f64. The return value is `Some([a, b])` in mol. Negative or nonfinite arguments and nonfinite sums of amounts or rates yield `None`. Valid zero duration, both zero rates, an empty system and a stationary one-way endpoint preserve the initial state exactly. These identity paths can retain subnormal inputs.
+
+Otherwise both analytical stocks are strictly positive. The implementation returns `None` if either computed value is nonfinite or smaller than `f64::MIN_POSITIVE` (about 2.22507e−308 mol), or if the relative total residual exceeds eight binary64 epsilons. This rule deliberately declines some representable subnormal results. Treat refusal as unsupported and never substitute zero. The [numerical protocol](../research/protocols/exchange.md) specifies test error limits and separate controls for each component.
 
 ## Exact solution
 
@@ -34,7 +36,9 @@ A(t) = A₀ exp(−Kt) + N (k₋/K) [1 − exp(−Kt)]
 B(t) = B₀ exp(−Kt) + N (k₊/K) [1 − exp(−Kt)]
 ```
 
-The final two lines apply when K > 0. Kt is dimensionless. The implementation uses `exp_m1` to avoid subtracting nearly equal numbers for short steps. At very large Kt the transient can underflow to zero. Accuracy at extreme scales remains uncharacterized.
+The final two lines apply when K > 0. Kt is dimensionless. The implementation uses `exp_m1` for short steps. It scales a tiny rate fraction by a power of two before multiplying by the total, then scales back. When Kt is subnormal the first-order moved amount is N times the incoming rate times t, with a relative truncation error far below binary64 precision. For Kt above 700 the implementation applies two half-decays so that a very large initial stock can retain a representable tail.
+
+When a stock and its equilibrium value are within a factor of two, interpolate between them using a fused multiply-add. This reduces rounding loss when two small terms would separately become subnormal. Farther from equilibrium the implementation adds nonnegative contributions to avoid cancellation. Very close to a floating-point boundary a rounded value can still trigger refusal. In particular a finite total near f64::MAX can produce individually rounded stocks whose sum overflows.
 
 ## Reading the example
 
@@ -49,6 +53,6 @@ To switch rates after 10 s, run the first interval, then pass its final amounts 
 
 ## Verification limits
 
-The [readiness audit](AUDIT.md) reproduces a nonfinite output and loss of a representable small population for extreme finite inputs. The documented input checks alone do not guarantee a finite, accurate result.
+Reproduce the [historical failures](../research/baseline.md#four-local-arithmetic-failures) from the archive via `python tools/replay_baseline.py`. Check the current source with `cargo test --locked --offline --test exchange_extremes` and `python tools/check_exchange.py --release`. A fixed Decimal corpus tests the candidate repair against component and balance bounds. The sample does not prove a global relative-error bound for all f64 inputs.
 
-Tests cover irreversible half-life, nonnegativity and conservation at five times, the long-time limit, stationary rates and invalid forward rates and times. The source tolerances apply only to those fixtures. Further tests should cover overflow, extreme rate ratios and equivalence of one step and two substeps. No electrode potential, counter-reaction, temperature response or work law is present. A fraction of B alone cannot determine Wh.
+The scalar law contains no electrode potential, counter-reaction, temperature response or work law. A fraction of B alone cannot determine Wh.

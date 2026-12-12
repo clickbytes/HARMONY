@@ -1,0 +1,23 @@
+{
+  "format": "harmony.reference-sources/1",
+  "sources": [
+    {
+      "edition": "SI-2019",
+      "source": "BIPM",
+      "locator": "https://www.bipm.org/en/measurement-units/si-defining-constants",
+      "revision": "https://doi.org/10.59161/CGPM2018RES1E",
+      "records": "knowledge/constants/si.json",
+      "sha256_lf": "86b45aa14f0362d6dc1b872d59fc8b2dd212b3526b816de5a57c34aab068da19",
+      "covariance": "exact_definitions"
+    },
+    {
+      "edition": "CODATA-2022",
+      "source": "NIST SRD 121",
+      "locator": "https://physics.nist.gov/cuu/Constants/Table/allascii.txt",
+      "revision": "https://physics.nist.gov/cuu/pdf/RevModPhys.97.025002.pdf",
+      "records": "knowledge/constants/codata.json",
+      "sha256_lf": "5e9f2b5dbf913b25db178e361ad26bb18f9f40430618097f3a68b794de846b8d",
+      "covariance": "off_diagonal_unknown"
+    }
+  ]
+}

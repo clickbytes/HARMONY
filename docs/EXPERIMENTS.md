@@ -1,8 +1,10 @@
 # Reproducible experiments
 
-[Home](../README.md) · [Protocol template](PROTOCOL.md) · [Future CLI](CLI.md)
+[Home](../README.md) · [Protocol template](PROTOCOL.md) · [Local CLI](CLI.md)
 
-This procedure uses the fixed Cargo example. Its manually captured files predate the proposed CLI record format. The scenario reader and automatic run manifest are still planned.
+The [two-consumer experiment](../examples/exchange/README.md) uses the current CLI and automatic run manifests. Open the [interactive comparison](../research/runs/report.html) locally or run `python tools/compare_consumers.py` from the root to audit the retained data. See the [protocol](../research/protocols/closed-pair-cli.md) and [review](../research/reviews/G01.04.md).
+
+The original procedure below remains a separate control using the fixed Cargo example. Its manually captured files predate the CLI record format.
 
 ## Replay the example on Windows
 

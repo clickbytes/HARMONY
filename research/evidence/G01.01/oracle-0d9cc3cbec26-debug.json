@@ -1,0 +1,47 @@
+{
+  "cases": 4186,
+  "corpus_sha256": "d8d0641ae94d6d8a73ca9ee3fe0817dbb1cd244b0fe90325685edd95bdc8d6c4",
+  "counts": {
+    "invalid_result": 2,
+    "pass": 2300,
+    "tolerance": 332,
+    "unsupported_accepted": 1552
+  },
+  "first_failure_by_category": {
+    "invalid_result": {
+      "actual": "inf 0.0",
+      "input": [
+        1.7976931348623157e+308,
+        0.0,
+        0.0,
+        1.0,
+        0.086
+      ]
+    },
+    "tolerance": {
+      "actual": "1e250 0.0",
+      "input": [
+        1e+250,
+        0.0,
+        1e-200,
+        1e+200,
+        1.0
+      ]
+    },
+    "unsupported_accepted": {
+      "actual": "0.0 1.0",
+      "input": [
+        1.0,
+        0.0,
+        1.0,
+        0.0,
+        800.0
+      ]
+    }
+  },
+  "max_relative_balance_residual": "2.176541157137505329922932714E-16",
+  "max_relative_component_error": "1",
+  "optimized": false,
+  "results_sha256": "c800f8648cfcbd5315e08fc94adc71da3a8a881d09d9a4fc30c0229dcb74d4e6",
+  "source_sha256_lf": "0d9cc3cbec26bc4c260224bf459f3123be80f663fa9219dfb11085cc8c39277a"
+}

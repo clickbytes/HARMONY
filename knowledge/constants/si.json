@@ -1,0 +1,56 @@
+{
+  "format": "harmony.constants/1",
+  "edition": "SI-2019",
+  "values": [
+    {
+      "id": "c",
+      "name": "speed of light in vacuum",
+      "value": "299792458",
+      "unit": "m s^-1",
+      "origin": "definition",
+      "standard_uncertainty": "0",
+      "calibration": null,
+      "dependencies": []
+    },
+    {
+      "id": "h",
+      "name": "Planck constant",
+      "value": "6.62607015e-34",
+      "unit": "J s",
+      "origin": "definition",
+      "standard_uncertainty": "0",
+      "calibration": null,
+      "dependencies": []
+    },
+    {
+      "id": "e",
+      "name": "elementary charge",
+      "value": "1.602176634e-19",
+      "unit": "C",
+      "origin": "definition",
+      "standard_uncertainty": "0",
+      "calibration": null,
+      "dependencies": []
+    },
+    {
+      "id": "k_B",
+      "name": "Boltzmann constant",
+      "value": "1.380649e-23",
+      "unit": "J K^-1",
+      "origin": "definition",
+      "standard_uncertainty": "0",
+      "calibration": null,
+      "dependencies": []
+    },
+    {
+      "id": "N_A",
+      "name": "Avogadro constant",
+      "value": "6.02214076e23",
+      "unit": "mol^-1",
+      "origin": "definition",
+      "standard_uncertainty": "0",
+      "calibration": null,
+      "dependencies": []
+    }
+  ]
+}

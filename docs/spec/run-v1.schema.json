@@ -1,0 +1,155 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "HARMONY local closed-pair run",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "format",
+    "run_id",
+    "scenario_id",
+    "scenario_format",
+    "model",
+    "solver",
+    "command",
+    "platform",
+    "executable_version",
+    "executable_sha256",
+    "randomness",
+    "input_sha256",
+    "unit",
+    "status",
+    "rows",
+    "last_valid_s"
+  ],
+  "properties": {
+    "format": { "const": "harmony.run/1-draft" },
+    "run_id": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 96,
+      "not": { "pattern": "[^a-f0-9-]" }
+    },
+    "scenario_id": {
+      "type": "string",
+      "maxLength": 64,
+      "pattern": "^[a-z]",
+      "not": { "pattern": "[^a-z0-9_-]" }
+    },
+    "scenario_format": { "const": "harmony.scenario/1-draft" },
+    "model": { "const": "closed_pair/1" },
+    "solver": { "const": "closed_pair/exact-f64-v1" },
+    "command": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "type": "string" }
+    },
+    "platform": {
+      "type": "string",
+      "minLength": 1
+    },
+    "executable_version": {
+      "type": "string",
+      "minLength": 1
+    },
+    "executable_sha256": { "$ref": "#/$defs/sha256" },
+    "randomness": { "const": "none" },
+    "input_sha256": { "$ref": "#/$defs/sha256" },
+    "unit": {
+      "enum": ["mol", "J"]
+    },
+    "status": {
+      "enum": ["completed", "failed"]
+    },
+    "rows": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 1000001
+    },
+    "last_valid_s": {
+      "type": ["number", "null"],
+      "minimum": 0
+    },
+    "trace_sha256": { "$ref": "#/$defs/sha256" },
+    "max_abs_balance_residual": {
+      "type": "number",
+      "minimum": 0
+    },
+    "balance_unit": {
+      "enum": ["mol", "J"]
+    },
+    "error_code": {
+      "type": "string",
+      "minLength": 1
+    },
+    "message": {
+      "type": "string",
+      "minLength": 1
+    }
+  },
+  "oneOf": [
+    {
+      "properties": {
+        "status": { "const": "completed" },
+        "rows": {
+          "type": "integer",
+          "minimum": 2,
+          "maximum": 1000001
+        },
+        "last_valid_s": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "error_code": false,
+        "message": false
+      },
+      "required": ["trace_sha256", "max_abs_balance_residual", "balance_unit"],
+      "if": {
+        "properties": {
+          "unit": { "const": "mol" }
+        }
+      },
+      "then": {
+        "properties": {
+          "balance_unit": { "const": "mol" }
+        }
+      },
+      "else": {
+        "properties": {
+          "balance_unit": { "const": "J" }
+        }
+      }
+    },
+    {
+      "properties": {
+        "status": { "const": "failed" },
+        "trace_sha256": false,
+        "max_abs_balance_residual": false,
+        "balance_unit": false
+      },
+      "required": ["error_code", "message"],
+      "if": {
+        "properties": {
+          "rows": { "const": 0 }
+        }
+      },
+      "then": {
+        "properties": {
+          "last_valid_s": { "type": "null" }
+        }
+      },
+      "else": {
+        "if": { "properties": { "rows": { "const": 1 } } },
+        "then": { "properties": { "last_valid_s": { "const": 0 } } },
+        "else": { "properties": { "last_valid_s": { "type": "number", "exclusiveMinimum": 0 } } }
+      }
+    }
+  ],
+  "$defs": {
+    "sha256": {
+      "type": "string",
+      "minLength": 64,
+      "maxLength": 64,
+      "not": { "pattern": "[^a-f0-9]" }
+    }
+  }
+}

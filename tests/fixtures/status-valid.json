@@ -1,0 +1,9 @@
+{
+  "format": "harmony.status/1-draft",
+  "status": "valid",
+  "id": "exchange",
+  "model": "closed_pair/1",
+  "unit": "mol",
+  "rows": 31,
+  "end_s": 30
+}

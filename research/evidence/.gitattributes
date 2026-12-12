@@ -1,0 +1,2 @@
+# Preserve byte hashes of raw local evidence on CRLF and LF checkouts.
+* -text

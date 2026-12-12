@@ -1,0 +1,28 @@
+{
+  "format": "harmony.run/1-draft",
+  "run_id": "18f09648e340f648-76e8-0-c328c51230636f26033f9dfabb404cee",
+  "scenario_id": "thermal",
+  "scenario_format": "harmony.scenario/1-draft",
+  "model": "closed_pair/1",
+  "solver": "closed_pair/exact-f64-v1",
+  "status": "completed",
+  "command": [
+    "harmony",
+    "run",
+    "scenario.json",
+    "--out",
+    "run",
+    "--json"
+  ],
+  "platform": "x86_64-windows",
+  "executable_version": "0.1.0",
+  "executable_sha256": "ecf89a98745cd510127b2c7a1e0299994e6b9ffb0256b4d92c08196349a15aac",
+  "randomness": "none",
+  "input_sha256": "301b19f7a0b17a4f6b36c3cc2fc49ec6446e47746eab62a919c289960f842e75",
+  "unit": "J",
+  "trace_sha256": "dde7d79ea84194830b8ce3b1546492860e45cbcce0712e1b2e07c9ddd1271c05",
+  "rows": 31,
+  "last_valid_s": 30.0,
+  "max_abs_balance_residual": 3.552713678800501e-15,
+  "balance_unit": "J"
+}

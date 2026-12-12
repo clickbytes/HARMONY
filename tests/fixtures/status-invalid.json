@@ -1,0 +1,7 @@
+{
+  "format": "harmony.status/1-draft",
+  "status": "invalid_input",
+  "error_code": "underflow",
+  "message": "nonzero number rounded to zero",
+  "field": "rates_per_s.a_to_b"
+}
