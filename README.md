@@ -99,7 +99,7 @@ For example, [MATTER](research/interop/matter.md) helps distinguish a temperatur
 
 ### Run a simulation and verify it
 
-The main CLI saves and verifies closed-pair exchange and heat transfer. It also runs a three-compartment network directly to stdout. Other studies have their own commands in the [experiment guide](#experiment-guide). To check the saved examples without building Rust, run `python tools/compare_consumers.py` from the repository root.
+The main CLI saves and verifies closed-pair exchange and heat transfer. It can also print a three-compartment network run or a [two-process transfer ledger](docs/COMPOSITION_CLI.md) to stdout. Other studies have their own commands in the [experiment guide](#experiment-guide). To check the saved examples without building Rust, run `python tools/compare_consumers.py` from the repository root.
 
 Use Rust edition 2024 with the dependencies in `Cargo.lock` cached for offline operation. See the [build guide](docs/RELEASE.md) for cache preparation. The executable runs without Python. On Windows append `.exe` to the binary path. Choose a new output directory for each closed-pair run.
 
@@ -116,6 +116,17 @@ python tools/compare_consumers.py --binary target/release/harmony
 [CLI guide](docs/CLI.md) · [Exchange](examples/exchange/README.md) · [Heat transfer](examples/thermal/README.md) · [Known numerical limits](docs/MODEL_CONTRACT.md) · [Knowledge record checks](docs/KNOWLEDGE_CONTRACT.md)
 
 Both closed-pair fixtures use 31 samples from 0 to 30 s. The Python audit uses 80-digit arithmetic and checks the retained data without running the original binary. Exact replay via the CLI requires the original executable bytes. Rebuilding can change that identity. The earlier `cargo run --locked --offline --example exchange` still prints a nine-place CSV. No general composition, automatic scale selection, live integrations or GPU solver is available.
+
+### Follow two processes on a shared pair
+
+A meter moves 0.3 mol from A to B over 30 seconds. The final amount in B increases by only 0.049876 mol because the changing stocks alter the reversible exchange. Compare the last entries in `samples` and inspect each signed transfer under `postings`.
+
+```sh
+target/release/harmony compose exchange
+target/release/harmony compose metered
+```
+
+[Run all three cases and check the ledger](docs/COMPOSITION_CLI.md). Each row measures the change since time zero. Adding rows across time would count earlier transfers more than once.
 
 ### Follow a changing inflow
 
@@ -249,7 +260,7 @@ Similar equations may describe different physical mechanisms. Each capability mu
 
 **[Engine roadmap and multi-agent assignments](ROADMAP.md)** · [Dispatch one task](ROADMAP.md#dispatch-one-task) · [Proposed engine path](ROADMAP.md#proposed-engine-path)
 
-[Inspect the active engine step](research/coordination/ACTIVE.md) and [handoff trial](research/coordination/README.md). Run `python -B tools/engine_plan.py --next` to distinguish adopted tasks from proposals with accepted prerequisites. Check live scope through `python -B tools/preflight.py --summary`.
+[Inspect the active engine steps](research/coordination/ACTIVE.md) and [handoff trial](research/coordination/README.md). Run `python -B tools/engine_plan.py --next` to distinguish adopted tasks from proposals with accepted prerequisites. Check live scope through `python -B tools/preflight.py --summary`.
 
 Use `python tools/preflight.py --summary` to see which dependency-ready tasks have matching local scope. Follow the [handoff](docs/AGENT_HANDOFF.md#choosing-context) for CodeGraph, RTK and MCL. Check the [ledger](research/LEDGER.md), task packet, evidence and individual output paths before assignment. Partner work needs separate authorization. GERG is permanently reference-only.
 

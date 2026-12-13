@@ -1,0 +1,24 @@
+{
+  "format": "harmony.task-state/1-proposal",
+  "graph_revision": "engine-2",
+  "tasks": {
+    "G15.02": {
+      "status": "accepted",
+      "outcome": "engineering_only",
+      "reviewer": "/root/score_audit",
+      "review_ref": "research/reviews/G15.02.md",
+      "reviewed_revision": "sha256:dad872a582b663b200800c6e7c4453fb5960453bf0802b167cb4a33641bee261",
+      "evidence_refs": [
+        "src/bin/harmony.rs",
+        "src/runner/composition.rs",
+        "tests/cli_composition.rs",
+        "docs/COMPOSITION_CLI.md",
+        "research/reviews/G15.02-scope.md",
+        "research/iterations/2026-12-13-G15.02.md",
+        "research/evidence/G15.02/checks.jsonl",
+        "research/evidence/G15.02/replay.py",
+        "research/evidence/G15.02/results.json"
+      ]
+    }
+  }
+}

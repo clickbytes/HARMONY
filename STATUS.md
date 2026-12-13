@@ -12,7 +12,7 @@ Branch main, graph `0.2-proposed`. The [initial cycle](research/iterations/2026-
 
 The [reviewed state](research/task-state.json) replays against [task events](research/task-events.jsonl) and the original graph of 84 tasks and 166 edges. Records reflect independent technical agent reviews. No H1–H4 claim is accepted. No publication or empirical validation is implied.
 
-**Active engineering extension** — [G15.01](research/reviews/G15.01.md) connects the network solver to the CLI. The [joint replay](research/coordination/ACTIVE.md) adds one accepted extension, for 12 of 29 extension tasks, 36 of 38 core tasks and 0 of 18 partner tasks. The frozen table above and cockpit retain the original graph. G15.02, G15.03 and G15.05 now have accepted dependencies and still require scope review.
+**Active engineering extension** — [G15.01](research/reviews/G15.01.md) connects the network solver to the CLI. [G15.02](research/reviews/G15.02.md) adds two processes with a shared transfer ledger. The [joint replay](research/coordination/ACTIVE.md) now records 13 of 30 extension tasks, 36 of 38 core tasks and 0 of 18 partner tasks accepted. The frozen table above and cockpit retain the original graph. G15.03 and G15.05 have accepted prerequisites and require scope review.
 
 ### Working capabilities
 
@@ -35,7 +35,7 @@ The [reviewed state](research/task-state.json) replays against [task events](res
 
 - The [offline resolver](crates/harmony-registry/README.md) checks exact versions, all selected inputs and evidence, and explains unsuccessful choices for three targets. [Independent review](research/reviews/G02.05.md) confirmed 11 registry tests per profile and 260 process checks, including 146 expected failures. The previous missing-evidence defect and its correction are retained.
 
-- [Compose two processes](docs/COMPOSITION.md) on a closed pair with shared accounting. Both earlier scenarios and one metered example passed 93 numerical checks of sampled states. The [review](research/reviews/G03.01.md) found and resolved a rounding defect near depletion. The corrected engine can decline valid near-boundary inputs. See the [iteration log](research/iterations/2026-12-12-G03.01.md).
+- [Compose two processes](docs/COMPOSITION.md) on a closed pair with shared accounting. Both earlier scenarios and one metered example passed 93 numerical checks of sampled states. The [review](research/reviews/G03.01.md) found and resolved a rounding defect near depletion. The corrected engine can decline valid near-boundary inputs. See the [iteration log](research/iterations/2026-12-12-G03.01.md). [Use the main CLI](docs/COMPOSITION_CLI.md) to reproduce the three cases.
 
 - [Local research records](research/gaps/README.md) distinguish a numerical accuracy limit from a corrected schema defect. Both remain triaged. The [registry review](research/reviews/G04.01.md) covers the event lifecycle and the local evidence controls.
 - [Delayed observations](tests/observability/README.md) distinguish three preparations when the A channel first arrives at 7 s. Total-only messages remain identical. [Five uncertainty sources](research/uncertainty.md) stay separate.
@@ -63,7 +63,7 @@ The [reviewed state](research/task-state.json) replays against [task events](res
 
 The [scope summary](research/iterations/2026-12-13-coordination.md) groups the live queue in one pass. The [roadmap](ROADMAP.md) gives the assignment template. The [source guide](docs/RESEARCH_SOURCES.md) covers 13 scientific projects and one optional coordination experiment. The [MCL pilot](research/interop/mcl.md) reproduced 20 archived answers. HARMONY's local scoring checks preserve a failed accuracy decision even when balance passes. The effect on live agent cost remains unknown.
 
-The [engine graph](research/coordination/ACTIVE.md) includes G15.01. The other seven steps remain proposals. Both readers in the [routing experiment](research/coordination/README.md) matched 16/16 route keys. A table used about 27% fewer application tokens in this one batch. Client cost and transfer to new cases remain unknown.
+The [engine graph](research/coordination/ACTIVE.md) includes G15.01 and G15.02. The other six steps remain proposals. Both readers in the [routing experiment](research/coordination/README.md) matched 16/16 route keys. A table used about 27% fewer application tokens in this one batch. Client cost and transfer to new cases remain unknown.
 
 [Retaining MCL evidence](research/mcl/README.md) is a repository requirement. The first four records cover local message sizes, archived client costs, live routing decisions and a single-row counterexample. They do not establish one preferred language for all tasks.
 

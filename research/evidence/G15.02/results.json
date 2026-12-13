@@ -1,0 +1,117 @@
+{
+  "cli_sha256": "eccb919e690b2ff7dece0d4da099d01473da68bec60a455229139ea71bc95af0",
+  "reference_sha256": "852553c079144bf319cac14ec14f21cbfa0de66b54dc99e9a5801b7ae4d30d25",
+  "cases": {
+    "exchange": {
+      "samples": 31,
+      "max_absolute_errors": {
+        "stock_mol": "1.594301639231E-16",
+        "balance_mol": "5.551115123126E-17",
+        "reported_total_mol": "0",
+        "reported_residual_mol": "0",
+        "exchange_mol": "1.594301639231E-16",
+        "archive_mol": "2.198930880903E-16"
+      },
+      "endpoint": {
+        "kelvin": null,
+        "postings": [
+          {
+            "changes": [
+              -0.7481409358675002,
+              0.7481409358675002
+            ],
+            "law": "harmony.exchange/1"
+          }
+        ],
+        "residual": 0.0,
+        "seconds": 30,
+        "stocks": [
+          0.2518590641324998,
+          0.7481409358675002
+        ],
+        "total": 1.0
+      },
+      "reference_stdout_sha256": "6c61c39b998fb7574c084ae47724c7259a708b164df9f86355a6b7395d01a8f1",
+      "cli_stdout_sha256": "898f3a17fa1e53073d403ee85caecf9ff769eaaeb654d5d621a8192107322c19",
+      "missing_or_changed_refusals": 32
+    },
+    "metered": {
+      "samples": 31,
+      "max_absolute_errors": {
+        "stock_mol": "1.101206904728E-16",
+        "balance_mol": "5.551115123126E-17",
+        "reported_total_mol": "0",
+        "reported_residual_mol": "0",
+        "exchange_mol": "9.679904697995E-17",
+        "meter_mol": "2.602085213965E-17"
+      },
+      "endpoint": {
+        "kelvin": null,
+        "postings": [
+          {
+            "changes": [
+              -0.49801699825866685,
+              0.49801699825866685
+            ],
+            "law": "harmony.exchange/1"
+          },
+          {
+            "changes": [
+              -0.3,
+              0.3
+            ],
+            "law": "harmony.meter/1"
+          }
+        ],
+        "residual": 0.0,
+        "seconds": 30,
+        "stocks": [
+          0.2019830017413331,
+          0.7980169982586669
+        ],
+        "total": 1.0
+      },
+      "reference_stdout_sha256": "15b0801efb3d2229129ec47cb63f3364b0825cc76be0481b99b84cf9143837bb",
+      "cli_stdout_sha256": "20ce8327ffeff80edb575dd188132ba563c2d970a549d135d8d0a20c01814738",
+      "missing_or_changed_refusals": 32,
+      "balanced_duplicate_rejected": true
+    },
+    "thermal": {
+      "samples": 31,
+      "max_absolute_errors": {
+        "stock_J": "2.520915148680E-15",
+        "balance_J": "0",
+        "reported_total_J": "0",
+        "reported_residual_J": "0",
+        "exchange_J": "2.520915148680E-15",
+        "archive_J": "2.833198005334E-15",
+        "temperature_K": "2.773733230532E-14"
+      },
+      "endpoint": {
+        "kelvin": [
+          302.518590641325,
+          302.4938031195583
+        ],
+        "postings": [
+          {
+            "changes": [
+              -14.962818717350004,
+              14.962818717350004
+            ],
+            "law": "harmony.exchange/1"
+          }
+        ],
+        "residual": 0.0,
+        "seconds": 30,
+        "stocks": [
+          5.037181282649996,
+          14.962818717350004
+        ],
+        "total": 20.0
+      },
+      "reference_stdout_sha256": "cebe11ff3f62e5e05fdc0a6f5c8328069823474202579a210c517b55992e1a34",
+      "cli_stdout_sha256": "1c6231f1e23ec54d319b1a8a715951ef11560fe5522f4aec1d1fbb66cc6fddbb",
+      "missing_or_changed_refusals": 38
+    }
+  }
+}

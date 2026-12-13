@@ -3,11 +3,13 @@
 extern crate self as harmony_interactions;
 #[path = "../../crates/harmony-core/src/lib.rs"]
 pub mod interactions;
-pub use interactions::{Interaction, Parameters, State, Unit};
+pub use interactions::*;
+#[path = "../runner/composition.rs"]
+pub mod composition;
 #[path = "../../crates/harmony-solvers/src/lib.rs"]
 mod network;
 
-use harmony_core::runner::{self, Error};
+use harmony_core::runner::{self, Error as CliError};
 use harmony_core::scenario::{MAX_INPUT_BYTES, MODEL, Scenario};
 use serde::Deserialize;
 use serde_json::{Value, json};
@@ -21,6 +23,7 @@ const STATUS: &str = "harmony.status/1-draft";
 const COMPARISON: &str = "harmony.network-comparison/1";
 const HELP: &str = "\
 HARMONY | synthetic closed pair and three-stock network
+  harmony compose exchange|metered|thermal [--root CHECKOUT] [--json]
   harmony validate SCENARIO [--json]
   harmony run SCENARIO --out NEW_DIRECTORY [--json]
   harmony verify DIRECTORY [--input ORIGINAL_SCENARIO] [--json]
@@ -32,10 +35,10 @@ struct Header {
     format: String,
 }
 
-fn scenario_bytes(input: &Path) -> Result<Vec<u8>, Error> {
+fn scenario_bytes(input: &Path) -> Result<Vec<u8>, CliError> {
     const _: () = assert!(MAX_INPUT_BYTES == network::MAX_BYTES);
     if !input.metadata()?.is_file() {
-        return Err(Error::invalid(
+        return Err(CliError::invalid(
             "input_type",
             "expected a local scenario file",
         ));
@@ -45,16 +48,16 @@ fn scenario_bytes(input: &Path) -> Result<Vec<u8>, Error> {
         .take(MAX_INPUT_BYTES as u64 + 1)
         .read_to_end(&mut bytes)?;
     if bytes.len() > MAX_INPUT_BYTES {
-        return Err(Error::invalid("input_limit", "scenario exceeds 64 KiB"));
+        return Err(CliError::invalid("input_limit", "scenario exceeds 64 KiB"));
     }
     Ok(bytes)
 }
 
-fn parse_network(bytes: &[u8]) -> Result<network::Network, Error> {
-    network::Network::parse(bytes).map_err(|msg| Error::invalid("invalid_network", msg))
+fn parse_network(bytes: &[u8]) -> Result<network::Network, CliError> {
+    network::Network::parse(bytes).map_err(|msg| CliError::invalid("invalid_network", msg))
 }
 
-fn validate(input: &Path) -> Result<Value, Error> {
+fn validate(input: &Path) -> Result<Value, CliError> {
     let bytes = scenario_bytes(input)?;
     // Route by format only. Always give the strict parser the original tokens
     // so duplicate keys and very small nonzero coefficients stay detectable.
@@ -74,16 +77,16 @@ fn validate(input: &Path) -> Result<Value, Error> {
     }))
 }
 
-fn run_network(input: &Path, resolution: &str) -> Result<Value, Error> {
+fn run_network(input: &Path, resolution: &str) -> Result<Value, CliError> {
     let steps = resolution
         .parse::<u32>()
         .ok()
         .filter(|n| network::RESOLUTIONS.contains(n) && n.to_string() == resolution)
-        .ok_or_else(|| Error::invalid("resolution", "expected 1, 2, 4, 8, 16 or 32 steps/s"))?;
+        .ok_or_else(|| CliError::invalid("resolution", "expected 1, 2, 4, 8, 16 or 32 steps/s"))?;
     let bytes = scenario_bytes(input)?;
     let trajectory = parse_network(&bytes)?
         .simulate(steps)
-        .map_err(|message| Error {
+        .map_err(|message| CliError {
             code: "network_simulation",
             message: message.into(),
             field: None,
@@ -96,7 +99,7 @@ fn run_network(input: &Path, resolution: &str) -> Result<Value, Error> {
     }))
 }
 
-fn execute(argv: &[String]) -> Result<Value, Error> {
+fn execute(argv: &[String]) -> Result<Value, CliError> {
     let args: Vec<_> = argv
         .iter()
         .skip(1)
@@ -104,10 +107,16 @@ fn execute(argv: &[String]) -> Result<Value, Error> {
         .map(String::as_str)
         .collect();
     if argv.iter().skip(1).filter(|s| *s == "--json").count() > 1 {
-        return Err(Error::invalid("usage", "duplicate --json"));
+        return Err(CliError::invalid("usage", "duplicate --json"));
     }
     let path = |s: &'_ str| !s.is_empty() && !s.starts_with("--");
+    let compose = |case: &str, root: &str| {
+        composition::run(case, Path::new(root))
+            .map_err(|msg| CliError::invalid("invalid_composition", msg))
+    };
     let (receipt, dir, status) = match args.as_slice() {
+        ["compose", case] => return compose(case, "."),
+        ["compose", case, "--root", root] if path(root) => return compose(case, root),
         ["validate", input] if path(input) => return validate(Path::new(input)),
         ["run", input, "--steps-per-second", steps] if path(input) => {
             return run_network(Path::new(input), steps);
@@ -123,7 +132,7 @@ fn execute(argv: &[String]) -> Result<Value, Error> {
             *dir,
             "verified",
         ),
-        _ => return Err(Error::invalid("usage", HELP)),
+        _ => return Err(CliError::invalid("usage", HELP)),
     };
     Ok(json!({
         "format":STATUS,"status":status,"run_id":receipt.run_id,
@@ -136,7 +145,7 @@ fn main() -> ExitCode {
     let args = std::env::args_os()
         .map(|s| {
             s.into_string()
-                .map_err(|_| Error::invalid("encoding", "arguments must be UTF-8"))
+                .map_err(|_| CliError::invalid("encoding", "arguments must be UTF-8"))
         })
         .collect::<Result<Vec<_>, _>>();
     if let Ok(args) = &args
@@ -162,23 +171,24 @@ fn main() -> ExitCode {
         }
     };
     let mut out = io::stdout().lock();
-    let written = if json_mode || value["format"] == COMPARISON {
-        writeln!(out, "{value}")
-    } else if exit == 0 {
-        let target = value["manifest"]
-            .as_str()
-            .or(value["id"].as_str())
-            .unwrap_or_default();
-        writeln!(
-            out,
-            "{} {} · {} samples ({})",
-            value["status"].as_str().unwrap(),
-            target,
-            value["rows"],
-            value["unit"].as_str().unwrap()
-        )
-    } else {
-        Ok(())
-    };
+    let written =
+        if json_mode || value["format"] == COMPARISON || value["format"] == composition::FORMAT {
+            writeln!(out, "{value}")
+        } else if exit == 0 {
+            let target = value["manifest"]
+                .as_str()
+                .or(value["id"].as_str())
+                .unwrap_or_default();
+            writeln!(
+                out,
+                "{} {} · {} samples ({})",
+                value["status"].as_str().unwrap(),
+                target,
+                value["rows"],
+                value["unit"].as_str().unwrap()
+            )
+        } else {
+            Ok(())
+        };
     ExitCode::from(if written.is_err() { 3 } else { exit })
 }

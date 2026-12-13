@@ -35,7 +35,7 @@ Recompute before dispatch. The [original milestones](docs/ROADMAP.md) and [itera
 | Priority | Assignment | Stop or advance |
 |---|---|---|
 | Core · G13.01 | Compare the [release rehearsal](research/reviews/G13.01-rehearsal.md) with the [software release requirements](docs/RELEASE.md). | Record missing owner licensing, notices and Windows CI evidence. Handbook approval covers documentation only. G13.02 waits for accepted prerequisites. |
-| Engine · G15.02 proposal | Review the [metered exchange](docs/COMPOSITION.md) packet. The [network CLI](docs/NETWORK_CLI.md) is available for comparison. | Check 93 samples, require exactly one extra 0.3 mol transfer in 30 s and detect a duplicate. Review the paths and adopt the task before implementation. |
+| Engine · G15.03 proposal | Trace one reference decoder and one [SEED-G example](research/interop/seed-g.md) back to every required premise. | Review scope first. Require an unresolved result when a required input is missing and detect leaked target information. Keep candidate generators isolated. |
 | Physics · G08.01 | Check whether two preparations with the same observation retain different histories. Start from [transport](research/ecosystem/EI-0002/README.md) and [observation](research/uncertainty.md). | Dependencies accepted. Missing [local scope](research/authority.json) blocks implementation. Propose the exact packet paths for review. |
 | Other extensions | G09.01 covers isotope references. G11.02 and G11.03 need matched accuracy and measured cost. G12.02 covers exchange compatibility. | Select only for a concrete blocker. G12.03 automation depends on G12.02. Manual coordination works independently. |
 
@@ -53,12 +53,12 @@ Recompute before dispatch. The [original milestones](docs/ROADMAP.md) and [itera
 
 ## Proposed engine path
 
-[Review the graph and handoff experiment](research/coordination/README.md). Run `python -B tools/engine_plan.py --next`, then `python -B tools/engine_plan.py --packet G15.02`. The [active graph](research/coordination/ACTIVE.md) includes G15.01. The other seven steps are proposals. [Adoption](docs/DEVELOPMENT_PATH.md#d-how-the-plan-changes) precedes implementation.
+[Review the graph and handoff experiment](research/coordination/README.md). Run `python -B tools/engine_plan.py --next`, then `python -B tools/engine_plan.py --packet G15.03`. The [active graph](research/coordination/ACTIVE.md) includes G15.01 and G15.02. The other six steps are proposals. [Adoption](docs/DEVELOPMENT_PATH.md#d-how-the-plan-changes) precedes implementation.
 
 | Task | Change | Demonstration |
 |---|---|---|
 | [G15.01](research/iterations/2026-12-13-G15.01.md) | [Accepted for engineering](research/reviews/G15.01.md) | [Run the network](docs/NETWORK_CLI.md) and replay the [protocol](research/protocols/network.md). Both fixtures matched the dedicated solver across six resolutions. At 32 steps/s the worst stock or transfer difference was about 1 × 10⁻¹¹ mol. The higher-rate control still exceeds the limit. |
-| G15.02 | Compose scenarios | Reproduce [metered exchange](docs/COMPOSITION.md) without counting a transfer twice. |
+| [G15.02](research/iterations/2026-12-13-G15.02.md) | [Accepted for engineering](research/reviews/G15.02.md) | [Compare two fluxes](docs/COMPOSITION_CLI.md). All 93 observations agreed with the original composer. A repeated transfer was detected even though the total still balanced. |
 | G15.03 | Trace decoder inputs | Show the [SEED-G premises](research/interop/seed-g.md) and supplied values. Withhold an incomplete derivation. |
 | G15.04 | Build the workbench | Edit, run and replay one scenario against the same CLI output. |
 | G15.05 | Diagnose failed checks | Detect [GAP-0002](research/gaps/README.md) even when total balance passes. Preserve the counterexample. |

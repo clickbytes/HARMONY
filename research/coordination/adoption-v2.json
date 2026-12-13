@@ -1,0 +1,16 @@
+{
+  "revision": "engine-2",
+  "baseline_commit": "7dff61bd2377899f7cdad16d2ad3ee864b852634",
+  "previous_adoption_sha256_lf": "6f5b99e8a0570bf42a0188f4bfe206243b02c814dabbccdde4de572b9aa5907c",
+  "previous_events_sha256_lf": "23e00b5fccd2ddf8cbb095efdd41fe59b37e4586b0d420289456212e5cfb7ad2",
+  "previous_state_sha256_lf": "9987047b59fe01ad9c06b67e56c14f95f2fa0129dfeb9ff79c5ee25f37170696",
+  "scope_review_sha256_lf": "072294ff071a10ea1a5c6ae6870f18c122e3b9a89f5bc67e767d3d66a0d35115",
+  "local_output_paths": {
+    "G15.02": [
+      "src/runner/composition.rs",
+      "tests/cli_composition.rs",
+      "src/bin/harmony.rs",
+      "docs/COMPOSITION_CLI.md"
+    ]
+  }
+}

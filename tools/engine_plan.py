@@ -13,7 +13,10 @@ ROOT = Path(__file__).resolve().parents[1]
 BASE = ROOT / "research/graph-plan.json"
 DELTA = ROOT / "research/coordination/graph-plan.json"
 FIELDS = {"id", "title", "depends_on", "inputs", "outputs", "action", "acceptance", "stop_rule"}
-OUTPUTS = {"G15.01": ["src/bin/harmony.rs", "tests/cli_network.rs", "docs/NETWORK_CLI.md"]}
+NETWORK = {"G15.01": ["src/bin/harmony.rs", "tests/cli_network.rs", "docs/NETWORK_CLI.md"]}
+COMPOSITION = {"G15.02": ["src/runner/composition.rs", "tests/cli_composition.rs",
+                          "src/bin/harmony.rs", "docs/COMPOSITION_CLI.md"]}
+OUTPUTS = {**NETWORK, **COMPOSITION}
 
 
 def combine(base, proposal, root=ROOT):
@@ -50,24 +53,33 @@ def combine(base, proposal, root=ROOT):
 
 def active_graph(root=ROOT):
     directory = root / "research/coordination"
-    adoption = load_json(directory / "adoption.json")
+    prior = directory / "adoption.json"
+    adoption = load_json(prior)
+    migration = load_json(directory / "adoption-v2.json")
     delta = directory / "graph-plan.json"
-    if (adoption["revision"] != "engine-1" or adoption["local_output_paths"] != OUTPUTS
+    if (adoption["revision"] != "engine-1" or adoption["local_output_paths"] != NETWORK
             or adoption["proposal_sha256_lf"] != file_digest(delta)
             or adoption["scope_review_sha256_lf"] != file_digest(root / "research/reviews/G15.01-scope.md")):
         raise ValueError("unreviewed engine scope or proposal drift")
+    if (migration["revision"] != "engine-2" or migration["local_output_paths"] != COMPOSITION
+            or migration["previous_adoption_sha256_lf"] != file_digest(prior)
+            or migration["previous_events_sha256_lf"] != file_digest(directory / "task-events.jsonl")
+            or migration["previous_state_sha256_lf"] != file_digest(directory / "task-state.json")
+            or migration["scope_review_sha256_lf"] != file_digest(root / "research/reviews/G15.02-scope.md")):
+        raise ValueError("unreviewed composition scope or migration drift")
     base = load_json(root / "research/graph-plan.json")
     proposal = load_json(delta)
     selected = [dict(t, outputs=OUTPUTS[t["id"]]) for t in proposal["tasks"] if t["id"] in OUTPUTS]
     graph = combine(base, dict(proposal, tasks=selected), root)
-    graph.update(revision=adoption["revision"], baseline_commit=adoption["baseline_commit"],
+    graph.update(revision=migration["revision"], baseline_commit=migration["baseline_commit"],
                  meaning="Reviewed additive engine scope. Read dispositions from the joint replay.")
     return base, graph
 
 
-def journal(directory, allowed):
+def journal(directory, allowed, suffix=""):
     """Keep local sequence and timestamp checks before merging the two histories."""
-    events = [parse_json(line) for line in (directory / "task-events.jsonl").read_text("utf8").splitlines()]
+    path = directory / f"task-events{suffix}.jsonl"
+    events = [parse_json(line) for line in path.read_text("utf8").splitlines()]
     if not events:
         raise ValueError("missing ledger header")
     previous = ""
@@ -87,17 +99,25 @@ def active_queue(root=ROOT):
     research = root / "research"
     directory = research / "coordination"
     state = validate_state(load_json(research / "task-state.json"), base, original)
-    extra = load_json(directory / "task-state.json")
-    if not isinstance(extra["tasks"], dict) or extra["tasks"].keys() - OUTPUTS.keys():
-        raise ValueError("engine snapshot outside approved scope")
-    snapshot = validate_state(dict(extra, tasks={**state, **extra["tasks"]}), graph, tasks)
     old, history = journal(research, original)
     if old != ledger_header(base, research / "graph-plan.json", original):
         raise ValueError("base ledger mismatch")
-    header, additions = journal(directory, OUTPUTS)
-    merged = sorted(history + additions, key=lambda e: e["recorded_utc"])
+    snapshot = dict(state)
+    for suffix, allowed in (("", NETWORK), ("-v2", COMPOSITION)):
+        extra = load_json(directory / f"task-state{suffix}.json")
+        if not isinstance(extra["tasks"], dict) or extra["tasks"].keys() - allowed.keys():
+            raise ValueError("engine snapshot outside approved scope")
+        revision = load_json(directory / f"adoption{suffix}.json")["revision"]
+        current = dict(graph, revision=revision)
+        snapshot = validate_state(dict(extra, tasks={**snapshot, **extra["tasks"]}), current, tasks)
+        header, additions = journal(directory, allowed, suffix)
+        if not suffix and header != ledger_header(current, directory / "adoption.json",
+                                                  {**original, **{i: tasks[i] for i in NETWORK}}):
+            raise ValueError("engine-1 ledger mismatch")
+        history.extend(additions)
+    merged = sorted(history, key=lambda e: e["recorded_utc"])
     events = [header, *(dict(e, sequence=i) for i, e in enumerate(merged, 1))]
-    check_events(events, graph, directory / "adoption.json", tasks, snapshot, root)
+    check_events(events, graph, directory / "adoption-v2.json", tasks, snapshot, root)
     return base, graph, tasks, order, snapshot
 
 
@@ -124,7 +144,8 @@ def view(packet=None, export=False, active=False):
         return {**common, **task, "missing_acceptance": blockers[packet],
                 "input_sha256_lf": hashes, "owner": "HARMONY",
                 "review": "One writer and one independent reviewer after adoption and scope review."}
-    return {**common, "base_revision": base["revision"], "nodes": len(combined["tasks"]),
+    return {**common, "base_revision": base["revision"], "active_revision": graph["revision"],
+            "active_nodes": len(tasks), "nodes": len(combined["tasks"]),
             "edges": sum(len(t["depends_on"]) for t in combined["tasks"]),
             "adopted": {i: state.get(i, {}).get("status", "planned") for i in OUTPUTS},
             "proposed": len(additions.keys() - tasks.keys()),
