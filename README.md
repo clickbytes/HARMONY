@@ -52,6 +52,8 @@ HARMONY is a long-term application and research ecosystem, not a finished univer
 
 [Watch salt move at zero net current](research/evidence/G06.05/ports.html) and compare the same law with a neutral barrier. [Methods and limitations](research/ecosystem/EI-0002/).
 
+[Preview which experiments need replay](crates/harmony-research/impact/) after a source changes or a calibration is withdrawn.
+
 [Follow the iteration tree](docs/ITERATIONS.md) for the routes from the first transfer test to shared physical chemistry, the application and the independent research branches. The live queue comes from the [reviewed state](research/task-state.json).
 
 ## One framework, three connected products

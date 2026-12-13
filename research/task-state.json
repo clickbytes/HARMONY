@@ -907,6 +907,31 @@
         "research/evidence/G06.05/ports.html",
         "research/evidence/G06.05/verified.json"
       ]
+    },
+    "G04.05": {
+      "status": "accepted",
+      "outcome": "engineering_only",
+      "review_ref": "research/reviews/G04.05.md",
+      "reviewer": "/root/review_baseline",
+      "reviewed_revision": "sha256:9e989bebbe4ca19c97e4bf18a25bda645aa5b678b9ba8d13cfd27dff6b2aee6d",
+      "evidence_refs": [
+        "research/authority.json",
+        "crates/harmony-research/impact/.gitignore",
+        "crates/harmony-research/impact/Cargo.lock",
+        "crates/harmony-research/impact/Cargo.toml",
+        "crates/harmony-research/impact/README.md",
+        "crates/harmony-research/impact/src/lib.rs",
+        "crates/harmony-research/impact/src/main.rs",
+        "registry/consumers.json",
+        "research/evidence/G04.05/audit.json",
+        "research/evidence/G04.05/checks.jsonl",
+        "tests/invalidation/README.md",
+        "tests/invalidation/audit.py",
+        "tests/invalidation/derive.py",
+        "tests/invalidation/impact.rs",
+        "tests/invalidation/protocol.md",
+        "tests/invalidation/withdraw-exchange.json"
+      ]
     }
   }
 }

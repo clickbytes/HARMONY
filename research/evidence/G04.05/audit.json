@@ -1,0 +1,1554 @@
+{
+  "registry_sha256_lf": "6ef6feed179047989d2c04662058ea77c77749df286aa9a6dd8c786c9c8f07a9",
+  "snapshots": {
+    "exchange": {
+      "format": "harmony.replay-plan/1",
+      "revision": "f6ea2602056951745b76439dcdac609ad0280b93",
+      "registry_sha256_lf": "6ef6feed179047989d2c04662058ea77c77749df286aa9a6dd8c786c9c8f07a9",
+      "sources_checked": 82,
+      "records_checked": 26,
+      "changes": {
+        "src/exchange.rs": {
+          "role": "artifact",
+          "expected_sha256_lf": "70228121fa69488de10d50cf9befab5297580ca12d0a423f0df387b027e56ca5",
+          "observed_sha256_lf": "70228121fa69488de10d50cf9befab5297580ca12d0a423f0df387b027e56ca5",
+          "condition": "withdrawn",
+          "withdrawal_reason": "Mock withdrawal"
+        }
+      },
+      "stale": {
+        "exchange/knowledge:HARMONY/pair-replay@0.1.0": {
+          "blocking_parents": [
+            "exchange/knowledge:HARMONY/scalar-pair@0.1.0"
+          ],
+          "causes": [
+            "src/exchange.rs"
+          ],
+          "surviving_groups": []
+        },
+        "exchange/knowledge:HARMONY/scalar-pair@0.1.0": {
+          "blocking_parents": [
+            "src/exchange.rs"
+          ],
+          "causes": [
+            "src/exchange.rs"
+          ],
+          "surviving_groups": []
+        },
+        "knowledge:HARMONY/passive-interface/0.1.0": {
+          "blocking_parents": [
+            "src/exchange.rs"
+          ],
+          "causes": [
+            "src/exchange.rs"
+          ],
+          "surviving_groups": []
+        },
+        "run:EI-0001@1": {
+          "blocking_parents": [
+            "src/exchange.rs"
+          ],
+          "causes": [
+            "src/exchange.rs"
+          ],
+          "surviving_groups": []
+        },
+        "run:EI-0002@1": {
+          "blocking_parents": [
+            "knowledge:HARMONY/passive-interface/0.1.0"
+          ],
+          "causes": [
+            "src/exchange.rs"
+          ],
+          "surviving_groups": []
+        },
+        "run:exchange@0.1.0": {
+          "blocking_parents": [
+            "exchange/knowledge:HARMONY/pair-replay@0.1.0"
+          ],
+          "causes": [
+            "src/exchange.rs"
+          ],
+          "surviving_groups": []
+        },
+        "run:thermal@0.1.0": {
+          "blocking_parents": [
+            "thermal/knowledge:HARMONY/pair-replay@0.1.0"
+          ],
+          "causes": [
+            "src/exchange.rs"
+          ],
+          "surviving_groups": []
+        },
+        "thermal/knowledge:HARMONY/pair-replay@0.1.0": {
+          "blocking_parents": [
+            "thermal/knowledge:HARMONY/scalar-pair@0.1.0"
+          ],
+          "causes": [
+            "src/exchange.rs"
+          ],
+          "surviving_groups": []
+        },
+        "thermal/knowledge:HARMONY/scalar-pair@0.1.0": {
+          "blocking_parents": [
+            "src/exchange.rs"
+          ],
+          "causes": [
+            "src/exchange.rs"
+          ],
+          "surviving_groups": []
+        },
+        "view:EI-0001@1": {
+          "blocking_parents": [
+            "run:EI-0001@1"
+          ],
+          "causes": [
+            "src/exchange.rs"
+          ],
+          "surviving_groups": []
+        },
+        "view:EI-0002@1": {
+          "blocking_parents": [
+            "run:EI-0002@1"
+          ],
+          "causes": [
+            "src/exchange.rs"
+          ],
+          "surviving_groups": []
+        }
+      },
+      "retained": {
+        "conclusion:EI-0001/exclude-uniform-point@1": {
+          "blocking_parents": [
+            "run:EI-0001@1"
+          ],
+          "causes": [
+            "src/exchange.rs"
+          ],
+          "surviving_groups": [
+            1
+          ]
+        }
+      },
+      "pending": [
+        {
+          "id": "pending:f78cb548b4909b145566486a9c61e9c1955b8b57c98445e8d59c50cbd2322cc2/run:exchange@0.1.0",
+          "action": "replay",
+          "target": "run:exchange@0.1.0",
+          "causes": [
+            "src/exchange.rs"
+          ],
+          "after": []
+        },
+        {
+          "id": "pending:f78cb548b4909b145566486a9c61e9c1955b8b57c98445e8d59c50cbd2322cc2/run:thermal@0.1.0",
+          "action": "replay",
+          "target": "run:thermal@0.1.0",
+          "causes": [
+            "src/exchange.rs"
+          ],
+          "after": []
+        },
+        {
+          "id": "pending:f78cb548b4909b145566486a9c61e9c1955b8b57c98445e8d59c50cbd2322cc2/run:EI-0001@1",
+          "action": "replay",
+          "target": "run:EI-0001@1",
+          "causes": [
+            "src/exchange.rs"
+          ],
+          "after": []
+        },
+        {
+          "id": "pending:f78cb548b4909b145566486a9c61e9c1955b8b57c98445e8d59c50cbd2322cc2/view:EI-0001@1",
+          "action": "rebuild_display",
+          "target": "view:EI-0001@1",
+          "causes": [
+            "src/exchange.rs"
+          ],
+          "after": [
+            "pending:f78cb548b4909b145566486a9c61e9c1955b8b57c98445e8d59c50cbd2322cc2/run:EI-0001@1"
+          ]
+        },
+        {
+          "id": "pending:f78cb548b4909b145566486a9c61e9c1955b8b57c98445e8d59c50cbd2322cc2/run:EI-0002@1",
+          "action": "replay",
+          "target": "run:EI-0002@1",
+          "causes": [
+            "src/exchange.rs"
+          ],
+          "after": []
+        },
+        {
+          "id": "pending:f78cb548b4909b145566486a9c61e9c1955b8b57c98445e8d59c50cbd2322cc2/view:EI-0002@1",
+          "action": "rebuild_display",
+          "target": "view:EI-0002@1",
+          "causes": [
+            "src/exchange.rs"
+          ],
+          "after": [
+            "pending:f78cb548b4909b145566486a9c61e9c1955b8b57c98445e8d59c50cbd2322cc2/run:EI-0002@1"
+          ]
+        }
+      ]
+    },
+    "thermal_context": {
+      "format": "harmony.replay-plan/1",
+      "revision": "f6ea2602056951745b76439dcdac609ad0280b93",
+      "registry_sha256_lf": "6ef6feed179047989d2c04662058ea77c77749df286aa9a6dd8c786c9c8f07a9",
+      "sources_checked": 82,
+      "records_checked": 26,
+      "changes": {
+        "examples/thermal/context.json": {
+          "role": "context",
+          "expected_sha256_lf": "11ad2380889b35b126ab5a20ee38619b93cfb86e3ef4e7d348cba8157c3a47bf",
+          "observed_sha256_lf": "11ad2380889b35b126ab5a20ee38619b93cfb86e3ef4e7d348cba8157c3a47bf",
+          "condition": "withdrawn",
+          "withdrawal_reason": "Mock withdrawal"
+        }
+      },
+      "stale": {
+        "run:thermal@0.1.0": {
+          "blocking_parents": [
+            "thermal/knowledge:HARMONY/pair-replay@0.1.0"
+          ],
+          "causes": [
+            "examples/thermal/context.json"
+          ],
+          "surviving_groups": []
+        },
+        "thermal/knowledge:HARMONY/heat-input@0.1.0": {
+          "blocking_parents": [
+            "examples/thermal/context.json"
+          ],
+          "causes": [
+            "examples/thermal/context.json"
+          ],
+          "surviving_groups": []
+        },
+        "thermal/knowledge:HARMONY/pair-replay@0.1.0": {
+          "blocking_parents": [
+            "thermal/knowledge:HARMONY/heat-input@0.1.0"
+          ],
+          "causes": [
+            "examples/thermal/context.json"
+          ],
+          "surviving_groups": []
+        }
+      },
+      "retained": {},
+      "pending": [
+        {
+          "id": "pending:2dac2b874737184fad38d3ecbf8eaba54722d4c01f26b1529ceadfb846eff6be/run:thermal@0.1.0",
+          "action": "replay",
+          "target": "run:thermal@0.1.0",
+          "causes": [
+            "examples/thermal/context.json"
+          ],
+          "after": []
+        }
+      ]
+    },
+    "calibration": {
+      "format": "harmony.replay-plan/1",
+      "revision": "f6ea2602056951745b76439dcdac609ad0280b93",
+      "registry_sha256_lf": "6ef6feed179047989d2c04662058ea77c77749df286aa9a6dd8c786c9c8f07a9",
+      "sources_checked": 82,
+      "records_checked": 26,
+      "changes": {
+        "knowledge/constants/codata.json": {
+          "role": "calibration",
+          "expected_sha256_lf": "5e9f2b5dbf913b25db178e361ad26bb18f9f40430618097f3a68b794de846b8d",
+          "observed_sha256_lf": "5e9f2b5dbf913b25db178e361ad26bb18f9f40430618097f3a68b794de846b8d",
+          "condition": "withdrawn",
+          "withdrawal_reason": "Mock withdrawal"
+        }
+      },
+      "stale": {
+        "hydrogen/knowledge:HARMONY/codata-2022@0.1.0": {
+          "blocking_parents": [
+            "knowledge/constants/codata.json"
+          ],
+          "causes": [
+            "knowledge/constants/codata.json"
+          ],
+          "surviving_groups": []
+        },
+        "hydrogen/knowledge:HARMONY/hydrogen-ionization@0.1.0": {
+          "blocking_parents": [
+            "hydrogen/knowledge:HARMONY/hydrogen-level@0.1.0"
+          ],
+          "causes": [
+            "knowledge/constants/codata.json"
+          ],
+          "surviving_groups": []
+        },
+        "hydrogen/knowledge:HARMONY/hydrogen-level@0.1.0": {
+          "blocking_parents": [
+            "hydrogen/knowledge:HARMONY/codata-2022@0.1.0",
+            "hydrogen/knowledge:HARMONY/reduced-mass@0.1.0"
+          ],
+          "causes": [
+            "knowledge/constants/codata.json"
+          ],
+          "surviving_groups": []
+        },
+        "hydrogen/knowledge:HARMONY/reduced-mass@0.1.0": {
+          "blocking_parents": [
+            "hydrogen/knowledge:HARMONY/codata-2022@0.1.0"
+          ],
+          "causes": [
+            "knowledge/constants/codata.json"
+          ],
+          "surviving_groups": []
+        },
+        "run:hydrogen@0.1.0": {
+          "blocking_parents": [
+            "hydrogen/knowledge:HARMONY/hydrogen-ionization@0.1.0"
+          ],
+          "causes": [
+            "knowledge/constants/codata.json"
+          ],
+          "surviving_groups": []
+        }
+      },
+      "retained": {},
+      "pending": [
+        {
+          "id": "pending:fd51cf125caa3820735174a32ae1402805951071307350e34040c5173abd950f/run:hydrogen@0.1.0",
+          "action": "replay",
+          "target": "run:hydrogen@0.1.0",
+          "causes": [
+            "knowledge/constants/codata.json"
+          ],
+          "after": []
+        }
+      ]
+    },
+    "si": {
+      "format": "harmony.replay-plan/1",
+      "revision": "f6ea2602056951745b76439dcdac609ad0280b93",
+      "registry_sha256_lf": "6ef6feed179047989d2c04662058ea77c77749df286aa9a6dd8c786c9c8f07a9",
+      "sources_checked": 82,
+      "records_checked": 26,
+      "changes": {
+        "knowledge/constants/si.json": {
+          "role": "artifact",
+          "expected_sha256_lf": "86b45aa14f0362d6dc1b872d59fc8b2dd212b3526b816de5a57c34aab068da19",
+          "observed_sha256_lf": "86b45aa14f0362d6dc1b872d59fc8b2dd212b3526b816de5a57c34aab068da19",
+          "condition": "withdrawn",
+          "withdrawal_reason": "Mock withdrawal"
+        }
+      },
+      "stale": {
+        "hydrogen/knowledge:HARMONY/hydrogen-ionization@0.1.0": {
+          "blocking_parents": [
+            "hydrogen/knowledge:HARMONY/hydrogen-level@0.1.0",
+            "hydrogen/knowledge:HARMONY/joules-to-ev@0.1.0"
+          ],
+          "causes": [
+            "knowledge/constants/si.json"
+          ],
+          "surviving_groups": []
+        },
+        "hydrogen/knowledge:HARMONY/hydrogen-level@0.1.0": {
+          "blocking_parents": [
+            "hydrogen/knowledge:HARMONY/si-2019@0.1.0"
+          ],
+          "causes": [
+            "knowledge/constants/si.json"
+          ],
+          "surviving_groups": []
+        },
+        "hydrogen/knowledge:HARMONY/joules-to-ev@0.1.0": {
+          "blocking_parents": [
+            "hydrogen/knowledge:HARMONY/si-2019@0.1.0"
+          ],
+          "causes": [
+            "knowledge/constants/si.json"
+          ],
+          "surviving_groups": []
+        },
+        "hydrogen/knowledge:HARMONY/si-2019@0.1.0": {
+          "blocking_parents": [
+            "knowledge/constants/si.json"
+          ],
+          "causes": [
+            "knowledge/constants/si.json"
+          ],
+          "surviving_groups": []
+        },
+        "knowledge:HARMONY/passive-interface/0.1.0": {
+          "blocking_parents": [
+            "knowledge/constants/si.json"
+          ],
+          "causes": [
+            "knowledge/constants/si.json"
+          ],
+          "surviving_groups": []
+        },
+        "run:EI-0002@1": {
+          "blocking_parents": [
+            "knowledge:HARMONY/passive-interface/0.1.0"
+          ],
+          "causes": [
+            "knowledge/constants/si.json"
+          ],
+          "surviving_groups": []
+        },
+        "run:hydrogen@0.1.0": {
+          "blocking_parents": [
+            "hydrogen/knowledge:HARMONY/hydrogen-ionization@0.1.0"
+          ],
+          "causes": [
+            "knowledge/constants/si.json"
+          ],
+          "surviving_groups": []
+        },
+        "view:EI-0002@1": {
+          "blocking_parents": [
+            "run:EI-0002@1"
+          ],
+          "causes": [
+            "knowledge/constants/si.json"
+          ],
+          "surviving_groups": []
+        }
+      },
+      "retained": {},
+      "pending": [
+        {
+          "id": "pending:a90248134814630951096f61ca9b96eb687e47f6badf0f8217fbaea416ddd14d/run:hydrogen@0.1.0",
+          "action": "replay",
+          "target": "run:hydrogen@0.1.0",
+          "causes": [
+            "knowledge/constants/si.json"
+          ],
+          "after": []
+        },
+        {
+          "id": "pending:a90248134814630951096f61ca9b96eb687e47f6badf0f8217fbaea416ddd14d/run:EI-0002@1",
+          "action": "replay",
+          "target": "run:EI-0002@1",
+          "causes": [
+            "knowledge/constants/si.json"
+          ],
+          "after": []
+        },
+        {
+          "id": "pending:a90248134814630951096f61ca9b96eb687e47f6badf0f8217fbaea416ddd14d/view:EI-0002@1",
+          "action": "rebuild_display",
+          "target": "view:EI-0002@1",
+          "causes": [
+            "knowledge/constants/si.json"
+          ],
+          "after": [
+            "pending:a90248134814630951096f61ca9b96eb687e47f6badf0f8217fbaea416ddd14d/run:EI-0002@1"
+          ]
+        }
+      ]
+    },
+    "slab": {
+      "format": "harmony.replay-plan/1",
+      "revision": "f6ea2602056951745b76439dcdac609ad0280b93",
+      "registry_sha256_lf": "6ef6feed179047989d2c04662058ea77c77749df286aa9a6dd8c786c9c8f07a9",
+      "sources_checked": 82,
+      "records_checked": 26,
+      "changes": {
+        "knowledge/packages/transport/slab.json": {
+          "role": "context",
+          "expected_sha256_lf": "0011b8a22d41706dcabe174c913664afc7b8948ea7ffba5f4cbd8f20e8394962",
+          "observed_sha256_lf": "0011b8a22d41706dcabe174c913664afc7b8948ea7ffba5f4cbd8f20e8394962",
+          "condition": "withdrawn",
+          "withdrawal_reason": "Mock withdrawal"
+        }
+      },
+      "stale": {
+        "knowledge:HARMONY/passive-interface/0.1.0": {
+          "blocking_parents": [
+            "knowledge/packages/transport/slab.json"
+          ],
+          "causes": [
+            "knowledge/packages/transport/slab.json"
+          ],
+          "surviving_groups": []
+        },
+        "run:EI-0002@1": {
+          "blocking_parents": [
+            "knowledge:HARMONY/passive-interface/0.1.0"
+          ],
+          "causes": [
+            "knowledge/packages/transport/slab.json"
+          ],
+          "surviving_groups": []
+        },
+        "view:EI-0002@1": {
+          "blocking_parents": [
+            "run:EI-0002@1"
+          ],
+          "causes": [
+            "knowledge/packages/transport/slab.json"
+          ],
+          "surviving_groups": []
+        }
+      },
+      "retained": {},
+      "pending": [
+        {
+          "id": "pending:ed95cc4d32dc4876f23a975b5e323ccc3ce70ddac5229b8b33ca3684ec514757/run:EI-0002@1",
+          "action": "replay",
+          "target": "run:EI-0002@1",
+          "causes": [
+            "knowledge/packages/transport/slab.json"
+          ],
+          "after": []
+        },
+        {
+          "id": "pending:ed95cc4d32dc4876f23a975b5e323ccc3ce70ddac5229b8b33ca3684ec514757/view:EI-0002@1",
+          "action": "rebuild_display",
+          "target": "view:EI-0002@1",
+          "causes": [
+            "knowledge/packages/transport/slab.json"
+          ],
+          "after": [
+            "pending:ed95cc4d32dc4876f23a975b5e323ccc3ce70ddac5229b8b33ca3684ec514757/run:EI-0002@1"
+          ]
+        }
+      ]
+    },
+    "numeric": {
+      "format": "harmony.replay-plan/1",
+      "revision": "f6ea2602056951745b76439dcdac609ad0280b93",
+      "registry_sha256_lf": "6ef6feed179047989d2c04662058ea77c77749df286aa9a6dd8c786c9c8f07a9",
+      "sources_checked": 82,
+      "records_checked": 26,
+      "changes": {
+        "research/evidence/G04.04/audit.json": {
+          "role": "artifact",
+          "expected_sha256_lf": "2af8d3157cf51a1b3431b63a34893ab939fb052a65177b17e89764fea940f130",
+          "observed_sha256_lf": "2af8d3157cf51a1b3431b63a34893ab939fb052a65177b17e89764fea940f130",
+          "condition": "withdrawn",
+          "withdrawal_reason": "Mock withdrawal"
+        }
+      },
+      "stale": {
+        "run:EI-0001@1": {
+          "blocking_parents": [
+            "research/evidence/G04.04/audit.json"
+          ],
+          "causes": [
+            "research/evidence/G04.04/audit.json"
+          ],
+          "surviving_groups": []
+        },
+        "view:EI-0001@1": {
+          "blocking_parents": [
+            "run:EI-0001@1"
+          ],
+          "causes": [
+            "research/evidence/G04.04/audit.json"
+          ],
+          "surviving_groups": []
+        }
+      },
+      "retained": {
+        "conclusion:EI-0001/exclude-uniform-point@1": {
+          "blocking_parents": [
+            "run:EI-0001@1"
+          ],
+          "causes": [
+            "research/evidence/G04.04/audit.json"
+          ],
+          "surviving_groups": [
+            1
+          ]
+        }
+      },
+      "pending": [
+        {
+          "id": "pending:bb28dcfa64ef04250fa944a74b777afa481229783fa9d17a13081333b5c8fcd5/run:EI-0001@1",
+          "action": "replay",
+          "target": "run:EI-0001@1",
+          "causes": [
+            "research/evidence/G04.04/audit.json"
+          ],
+          "after": []
+        },
+        {
+          "id": "pending:bb28dcfa64ef04250fa944a74b777afa481229783fa9d17a13081333b5c8fcd5/view:EI-0001@1",
+          "action": "rebuild_display",
+          "target": "view:EI-0001@1",
+          "causes": [
+            "research/evidence/G04.04/audit.json"
+          ],
+          "after": [
+            "pending:bb28dcfa64ef04250fa944a74b777afa481229783fa9d17a13081333b5c8fcd5/run:EI-0001@1"
+          ]
+        }
+      ]
+    },
+    "proof": {
+      "format": "harmony.replay-plan/1",
+      "revision": "f6ea2602056951745b76439dcdac609ad0280b93",
+      "registry_sha256_lf": "6ef6feed179047989d2c04662058ea77c77749df286aa9a6dd8c786c9c8f07a9",
+      "sources_checked": 82,
+      "records_checked": 26,
+      "changes": {
+        "research/ecosystem/EI-0001/README.md": {
+          "role": "artifact",
+          "expected_sha256_lf": "5e5cd7eca03bc2670d2f61d92c7fdad7233dd43eb42e99ad05e2923467a0a146",
+          "observed_sha256_lf": "5e5cd7eca03bc2670d2f61d92c7fdad7233dd43eb42e99ad05e2923467a0a146",
+          "condition": "withdrawn",
+          "withdrawal_reason": "Mock withdrawal"
+        }
+      },
+      "stale": {
+        "proof:EI-0001/P@1": {
+          "blocking_parents": [
+            "research/ecosystem/EI-0001/README.md"
+          ],
+          "causes": [
+            "research/ecosystem/EI-0001/README.md"
+          ],
+          "surviving_groups": []
+        }
+      },
+      "retained": {
+        "conclusion:EI-0001/exclude-uniform-point@1": {
+          "blocking_parents": [
+            "proof:EI-0001/P@1"
+          ],
+          "causes": [
+            "research/ecosystem/EI-0001/README.md"
+          ],
+          "surviving_groups": [
+            0
+          ]
+        }
+      },
+      "pending": []
+    },
+    "common_premise": {
+      "format": "harmony.replay-plan/1",
+      "revision": "f6ea2602056951745b76439dcdac609ad0280b93",
+      "registry_sha256_lf": "6ef6feed179047989d2c04662058ea77c77749df286aa9a6dd8c786c9c8f07a9",
+      "sources_checked": 82,
+      "records_checked": 26,
+      "changes": {
+        "docs/spec/feedback/gap-0001.json": {
+          "role": "context",
+          "expected_sha256_lf": "f2027bea3bcf93fdd55fc9568590dd5553d354b1979c8c379d96c2ed14ac9a49",
+          "observed_sha256_lf": "f2027bea3bcf93fdd55fc9568590dd5553d354b1979c8c379d96c2ed14ac9a49",
+          "condition": "withdrawn",
+          "withdrawal_reason": "Mock withdrawal"
+        }
+      },
+      "stale": {
+        "conclusion:EI-0001/exclude-uniform-point@1": {
+          "blocking_parents": [
+            "proof:EI-0001/P@1",
+            "run:EI-0001@1"
+          ],
+          "causes": [
+            "docs/spec/feedback/gap-0001.json"
+          ],
+          "surviving_groups": []
+        },
+        "proof:EI-0001/P@1": {
+          "blocking_parents": [
+            "docs/spec/feedback/gap-0001.json"
+          ],
+          "causes": [
+            "docs/spec/feedback/gap-0001.json"
+          ],
+          "surviving_groups": []
+        },
+        "run:EI-0001@1": {
+          "blocking_parents": [
+            "docs/spec/feedback/gap-0001.json"
+          ],
+          "causes": [
+            "docs/spec/feedback/gap-0001.json"
+          ],
+          "surviving_groups": []
+        },
+        "view:EI-0001@1": {
+          "blocking_parents": [
+            "run:EI-0001@1"
+          ],
+          "causes": [
+            "docs/spec/feedback/gap-0001.json"
+          ],
+          "surviving_groups": []
+        }
+      },
+      "retained": {},
+      "pending": [
+        {
+          "id": "pending:94981e5d3d8de09a3ea6bd52521eb4b6bbbc0c4e804ef5c515ec546167b52958/run:EI-0001@1",
+          "action": "replay",
+          "target": "run:EI-0001@1",
+          "causes": [
+            "docs/spec/feedback/gap-0001.json"
+          ],
+          "after": []
+        },
+        {
+          "id": "pending:94981e5d3d8de09a3ea6bd52521eb4b6bbbc0c4e804ef5c515ec546167b52958/conclusion:EI-0001/exclude-uniform-point@1",
+          "action": "review",
+          "target": "conclusion:EI-0001/exclude-uniform-point@1",
+          "causes": [
+            "docs/spec/feedback/gap-0001.json"
+          ],
+          "after": [
+            "pending:94981e5d3d8de09a3ea6bd52521eb4b6bbbc0c4e804ef5c515ec546167b52958/run:EI-0001@1"
+          ]
+        },
+        {
+          "id": "pending:94981e5d3d8de09a3ea6bd52521eb4b6bbbc0c4e804ef5c515ec546167b52958/view:EI-0001@1",
+          "action": "rebuild_display",
+          "target": "view:EI-0001@1",
+          "causes": [
+            "docs/spec/feedback/gap-0001.json"
+          ],
+          "after": [
+            "pending:94981e5d3d8de09a3ea6bd52521eb4b6bbbc0c4e804ef5c515ec546167b52958/run:EI-0001@1"
+          ]
+        }
+      ]
+    },
+    "both": {
+      "format": "harmony.replay-plan/1",
+      "revision": "f6ea2602056951745b76439dcdac609ad0280b93",
+      "registry_sha256_lf": "6ef6feed179047989d2c04662058ea77c77749df286aa9a6dd8c786c9c8f07a9",
+      "sources_checked": 82,
+      "records_checked": 26,
+      "changes": {
+        "research/ecosystem/EI-0001/README.md": {
+          "role": "artifact",
+          "expected_sha256_lf": "5e5cd7eca03bc2670d2f61d92c7fdad7233dd43eb42e99ad05e2923467a0a146",
+          "observed_sha256_lf": "5e5cd7eca03bc2670d2f61d92c7fdad7233dd43eb42e99ad05e2923467a0a146",
+          "condition": "withdrawn",
+          "withdrawal_reason": "Mock withdrawal"
+        },
+        "research/evidence/G04.04/audit.json": {
+          "role": "artifact",
+          "expected_sha256_lf": "2af8d3157cf51a1b3431b63a34893ab939fb052a65177b17e89764fea940f130",
+          "observed_sha256_lf": "2af8d3157cf51a1b3431b63a34893ab939fb052a65177b17e89764fea940f130",
+          "condition": "withdrawn",
+          "withdrawal_reason": "Mock withdrawal"
+        }
+      },
+      "stale": {
+        "conclusion:EI-0001/exclude-uniform-point@1": {
+          "blocking_parents": [
+            "proof:EI-0001/P@1",
+            "run:EI-0001@1"
+          ],
+          "causes": [
+            "research/ecosystem/EI-0001/README.md",
+            "research/evidence/G04.04/audit.json"
+          ],
+          "surviving_groups": []
+        },
+        "proof:EI-0001/P@1": {
+          "blocking_parents": [
+            "research/ecosystem/EI-0001/README.md"
+          ],
+          "causes": [
+            "research/ecosystem/EI-0001/README.md"
+          ],
+          "surviving_groups": []
+        },
+        "run:EI-0001@1": {
+          "blocking_parents": [
+            "research/evidence/G04.04/audit.json"
+          ],
+          "causes": [
+            "research/evidence/G04.04/audit.json"
+          ],
+          "surviving_groups": []
+        },
+        "view:EI-0001@1": {
+          "blocking_parents": [
+            "run:EI-0001@1"
+          ],
+          "causes": [
+            "research/evidence/G04.04/audit.json"
+          ],
+          "surviving_groups": []
+        }
+      },
+      "retained": {},
+      "pending": [
+        {
+          "id": "pending:9ab2528aa2b28ba2df752cc1fee5d1d1416e18e1a17aa234f30af33ed88dca8c/run:EI-0001@1",
+          "action": "replay",
+          "target": "run:EI-0001@1",
+          "causes": [
+            "research/evidence/G04.04/audit.json"
+          ],
+          "after": []
+        },
+        {
+          "id": "pending:9ab2528aa2b28ba2df752cc1fee5d1d1416e18e1a17aa234f30af33ed88dca8c/conclusion:EI-0001/exclude-uniform-point@1",
+          "action": "review",
+          "target": "conclusion:EI-0001/exclude-uniform-point@1",
+          "causes": [
+            "research/ecosystem/EI-0001/README.md",
+            "research/evidence/G04.04/audit.json"
+          ],
+          "after": [
+            "pending:9ab2528aa2b28ba2df752cc1fee5d1d1416e18e1a17aa234f30af33ed88dca8c/run:EI-0001@1"
+          ]
+        },
+        {
+          "id": "pending:9ab2528aa2b28ba2df752cc1fee5d1d1416e18e1a17aa234f30af33ed88dca8c/view:EI-0001@1",
+          "action": "rebuild_display",
+          "target": "view:EI-0001@1",
+          "causes": [
+            "research/evidence/G04.04/audit.json"
+          ],
+          "after": [
+            "pending:9ab2528aa2b28ba2df752cc1fee5d1d1416e18e1a17aa234f30af33ed88dca8c/run:EI-0001@1"
+          ]
+        }
+      ]
+    },
+    "two_shared": {
+      "format": "harmony.replay-plan/1",
+      "revision": "f6ea2602056951745b76439dcdac609ad0280b93",
+      "registry_sha256_lf": "6ef6feed179047989d2c04662058ea77c77749df286aa9a6dd8c786c9c8f07a9",
+      "sources_checked": 82,
+      "records_checked": 26,
+      "changes": {
+        "knowledge/constants/si.json": {
+          "role": "artifact",
+          "expected_sha256_lf": "86b45aa14f0362d6dc1b872d59fc8b2dd212b3526b816de5a57c34aab068da19",
+          "observed_sha256_lf": "86b45aa14f0362d6dc1b872d59fc8b2dd212b3526b816de5a57c34aab068da19",
+          "condition": "withdrawn",
+          "withdrawal_reason": "Mock withdrawal"
+        },
+        "src/exchange.rs": {
+          "role": "artifact",
+          "expected_sha256_lf": "70228121fa69488de10d50cf9befab5297580ca12d0a423f0df387b027e56ca5",
+          "observed_sha256_lf": "70228121fa69488de10d50cf9befab5297580ca12d0a423f0df387b027e56ca5",
+          "condition": "withdrawn",
+          "withdrawal_reason": "Mock withdrawal"
+        }
+      },
+      "stale": {
+        "exchange/knowledge:HARMONY/pair-replay@0.1.0": {
+          "blocking_parents": [
+            "exchange/knowledge:HARMONY/scalar-pair@0.1.0"
+          ],
+          "causes": [
+            "src/exchange.rs"
+          ],
+          "surviving_groups": []
+        },
+        "exchange/knowledge:HARMONY/scalar-pair@0.1.0": {
+          "blocking_parents": [
+            "src/exchange.rs"
+          ],
+          "causes": [
+            "src/exchange.rs"
+          ],
+          "surviving_groups": []
+        },
+        "hydrogen/knowledge:HARMONY/hydrogen-ionization@0.1.0": {
+          "blocking_parents": [
+            "hydrogen/knowledge:HARMONY/hydrogen-level@0.1.0",
+            "hydrogen/knowledge:HARMONY/joules-to-ev@0.1.0"
+          ],
+          "causes": [
+            "knowledge/constants/si.json"
+          ],
+          "surviving_groups": []
+        },
+        "hydrogen/knowledge:HARMONY/hydrogen-level@0.1.0": {
+          "blocking_parents": [
+            "hydrogen/knowledge:HARMONY/si-2019@0.1.0"
+          ],
+          "causes": [
+            "knowledge/constants/si.json"
+          ],
+          "surviving_groups": []
+        },
+        "hydrogen/knowledge:HARMONY/joules-to-ev@0.1.0": {
+          "blocking_parents": [
+            "hydrogen/knowledge:HARMONY/si-2019@0.1.0"
+          ],
+          "causes": [
+            "knowledge/constants/si.json"
+          ],
+          "surviving_groups": []
+        },
+        "hydrogen/knowledge:HARMONY/si-2019@0.1.0": {
+          "blocking_parents": [
+            "knowledge/constants/si.json"
+          ],
+          "causes": [
+            "knowledge/constants/si.json"
+          ],
+          "surviving_groups": []
+        },
+        "knowledge:HARMONY/passive-interface/0.1.0": {
+          "blocking_parents": [
+            "knowledge/constants/si.json",
+            "src/exchange.rs"
+          ],
+          "causes": [
+            "knowledge/constants/si.json",
+            "src/exchange.rs"
+          ],
+          "surviving_groups": []
+        },
+        "run:EI-0001@1": {
+          "blocking_parents": [
+            "src/exchange.rs"
+          ],
+          "causes": [
+            "src/exchange.rs"
+          ],
+          "surviving_groups": []
+        },
+        "run:EI-0002@1": {
+          "blocking_parents": [
+            "knowledge:HARMONY/passive-interface/0.1.0"
+          ],
+          "causes": [
+            "knowledge/constants/si.json",
+            "src/exchange.rs"
+          ],
+          "surviving_groups": []
+        },
+        "run:exchange@0.1.0": {
+          "blocking_parents": [
+            "exchange/knowledge:HARMONY/pair-replay@0.1.0"
+          ],
+          "causes": [
+            "src/exchange.rs"
+          ],
+          "surviving_groups": []
+        },
+        "run:hydrogen@0.1.0": {
+          "blocking_parents": [
+            "hydrogen/knowledge:HARMONY/hydrogen-ionization@0.1.0"
+          ],
+          "causes": [
+            "knowledge/constants/si.json"
+          ],
+          "surviving_groups": []
+        },
+        "run:thermal@0.1.0": {
+          "blocking_parents": [
+            "thermal/knowledge:HARMONY/pair-replay@0.1.0"
+          ],
+          "causes": [
+            "src/exchange.rs"
+          ],
+          "surviving_groups": []
+        },
+        "thermal/knowledge:HARMONY/pair-replay@0.1.0": {
+          "blocking_parents": [
+            "thermal/knowledge:HARMONY/scalar-pair@0.1.0"
+          ],
+          "causes": [
+            "src/exchange.rs"
+          ],
+          "surviving_groups": []
+        },
+        "thermal/knowledge:HARMONY/scalar-pair@0.1.0": {
+          "blocking_parents": [
+            "src/exchange.rs"
+          ],
+          "causes": [
+            "src/exchange.rs"
+          ],
+          "surviving_groups": []
+        },
+        "view:EI-0001@1": {
+          "blocking_parents": [
+            "run:EI-0001@1"
+          ],
+          "causes": [
+            "src/exchange.rs"
+          ],
+          "surviving_groups": []
+        },
+        "view:EI-0002@1": {
+          "blocking_parents": [
+            "run:EI-0002@1"
+          ],
+          "causes": [
+            "knowledge/constants/si.json",
+            "src/exchange.rs"
+          ],
+          "surviving_groups": []
+        }
+      },
+      "retained": {
+        "conclusion:EI-0001/exclude-uniform-point@1": {
+          "blocking_parents": [
+            "run:EI-0001@1"
+          ],
+          "causes": [
+            "src/exchange.rs"
+          ],
+          "surviving_groups": [
+            1
+          ]
+        }
+      },
+      "pending": [
+        {
+          "id": "pending:e54e7eab645138877826b27af7bce85f843f67d5a6e85e87b83f21b2c63cbd1a/run:exchange@0.1.0",
+          "action": "replay",
+          "target": "run:exchange@0.1.0",
+          "causes": [
+            "src/exchange.rs"
+          ],
+          "after": []
+        },
+        {
+          "id": "pending:e54e7eab645138877826b27af7bce85f843f67d5a6e85e87b83f21b2c63cbd1a/run:thermal@0.1.0",
+          "action": "replay",
+          "target": "run:thermal@0.1.0",
+          "causes": [
+            "src/exchange.rs"
+          ],
+          "after": []
+        },
+        {
+          "id": "pending:e54e7eab645138877826b27af7bce85f843f67d5a6e85e87b83f21b2c63cbd1a/run:hydrogen@0.1.0",
+          "action": "replay",
+          "target": "run:hydrogen@0.1.0",
+          "causes": [
+            "knowledge/constants/si.json"
+          ],
+          "after": []
+        },
+        {
+          "id": "pending:e54e7eab645138877826b27af7bce85f843f67d5a6e85e87b83f21b2c63cbd1a/run:EI-0001@1",
+          "action": "replay",
+          "target": "run:EI-0001@1",
+          "causes": [
+            "src/exchange.rs"
+          ],
+          "after": []
+        },
+        {
+          "id": "pending:e54e7eab645138877826b27af7bce85f843f67d5a6e85e87b83f21b2c63cbd1a/view:EI-0001@1",
+          "action": "rebuild_display",
+          "target": "view:EI-0001@1",
+          "causes": [
+            "src/exchange.rs"
+          ],
+          "after": [
+            "pending:e54e7eab645138877826b27af7bce85f843f67d5a6e85e87b83f21b2c63cbd1a/run:EI-0001@1"
+          ]
+        },
+        {
+          "id": "pending:e54e7eab645138877826b27af7bce85f843f67d5a6e85e87b83f21b2c63cbd1a/run:EI-0002@1",
+          "action": "replay",
+          "target": "run:EI-0002@1",
+          "causes": [
+            "knowledge/constants/si.json",
+            "src/exchange.rs"
+          ],
+          "after": []
+        },
+        {
+          "id": "pending:e54e7eab645138877826b27af7bce85f843f67d5a6e85e87b83f21b2c63cbd1a/view:EI-0002@1",
+          "action": "rebuild_display",
+          "target": "view:EI-0002@1",
+          "causes": [
+            "knowledge/constants/si.json",
+            "src/exchange.rs"
+          ],
+          "after": [
+            "pending:e54e7eab645138877826b27af7bce85f843f67d5a6e85e87b83f21b2c63cbd1a/run:EI-0002@1"
+          ]
+        }
+      ]
+    },
+    "mixed": {
+      "format": "harmony.replay-plan/1",
+      "revision": "f6ea2602056951745b76439dcdac609ad0280b93",
+      "registry_sha256_lf": "6ef6feed179047989d2c04662058ea77c77749df286aa9a6dd8c786c9c8f07a9",
+      "sources_checked": 82,
+      "records_checked": 26,
+      "changes": {
+        "examples/thermal/context.json": {
+          "role": "context",
+          "expected_sha256_lf": "11ad2380889b35b126ab5a20ee38619b93cfb86e3ef4e7d348cba8157c3a47bf",
+          "observed_sha256_lf": "90e8965c1b7c37ee4a5f4bdcea08cac922ba27ac3263c9369e21255f77505abb",
+          "condition": "changed",
+          "withdrawal_reason": null
+        },
+        "knowledge/constants/codata.json": {
+          "role": "calibration",
+          "expected_sha256_lf": "5e9f2b5dbf913b25db178e361ad26bb18f9f40430618097f3a68b794de846b8d",
+          "observed_sha256_lf": "b9ba077c7efed27cd6389955e524f7af57238fac67bc78776cf81e124fbec66d",
+          "condition": "changed",
+          "withdrawal_reason": "Mock withdrawal"
+        },
+        "research/ecosystem/EI-0001/README.md": {
+          "role": "artifact",
+          "expected_sha256_lf": "5e5cd7eca03bc2670d2f61d92c7fdad7233dd43eb42e99ad05e2923467a0a146",
+          "observed_sha256_lf": "5e5cd7eca03bc2670d2f61d92c7fdad7233dd43eb42e99ad05e2923467a0a146",
+          "condition": "withdrawn",
+          "withdrawal_reason": "Mock withdrawal"
+        }
+      },
+      "stale": {
+        "hydrogen/knowledge:HARMONY/codata-2022@0.1.0": {
+          "blocking_parents": [
+            "knowledge/constants/codata.json"
+          ],
+          "causes": [
+            "knowledge/constants/codata.json"
+          ],
+          "surviving_groups": []
+        },
+        "hydrogen/knowledge:HARMONY/hydrogen-ionization@0.1.0": {
+          "blocking_parents": [
+            "hydrogen/knowledge:HARMONY/hydrogen-level@0.1.0"
+          ],
+          "causes": [
+            "knowledge/constants/codata.json"
+          ],
+          "surviving_groups": []
+        },
+        "hydrogen/knowledge:HARMONY/hydrogen-level@0.1.0": {
+          "blocking_parents": [
+            "hydrogen/knowledge:HARMONY/codata-2022@0.1.0",
+            "hydrogen/knowledge:HARMONY/reduced-mass@0.1.0"
+          ],
+          "causes": [
+            "knowledge/constants/codata.json"
+          ],
+          "surviving_groups": []
+        },
+        "hydrogen/knowledge:HARMONY/reduced-mass@0.1.0": {
+          "blocking_parents": [
+            "hydrogen/knowledge:HARMONY/codata-2022@0.1.0"
+          ],
+          "causes": [
+            "knowledge/constants/codata.json"
+          ],
+          "surviving_groups": []
+        },
+        "proof:EI-0001/P@1": {
+          "blocking_parents": [
+            "research/ecosystem/EI-0001/README.md"
+          ],
+          "causes": [
+            "research/ecosystem/EI-0001/README.md"
+          ],
+          "surviving_groups": []
+        },
+        "run:hydrogen@0.1.0": {
+          "blocking_parents": [
+            "hydrogen/knowledge:HARMONY/hydrogen-ionization@0.1.0"
+          ],
+          "causes": [
+            "knowledge/constants/codata.json"
+          ],
+          "surviving_groups": []
+        },
+        "run:thermal@0.1.0": {
+          "blocking_parents": [
+            "thermal/knowledge:HARMONY/pair-replay@0.1.0"
+          ],
+          "causes": [
+            "examples/thermal/context.json"
+          ],
+          "surviving_groups": []
+        },
+        "thermal/knowledge:HARMONY/heat-input@0.1.0": {
+          "blocking_parents": [
+            "examples/thermal/context.json"
+          ],
+          "causes": [
+            "examples/thermal/context.json"
+          ],
+          "surviving_groups": []
+        },
+        "thermal/knowledge:HARMONY/pair-replay@0.1.0": {
+          "blocking_parents": [
+            "thermal/knowledge:HARMONY/heat-input@0.1.0"
+          ],
+          "causes": [
+            "examples/thermal/context.json"
+          ],
+          "surviving_groups": []
+        }
+      },
+      "retained": {
+        "conclusion:EI-0001/exclude-uniform-point@1": {
+          "blocking_parents": [
+            "proof:EI-0001/P@1"
+          ],
+          "causes": [
+            "research/ecosystem/EI-0001/README.md"
+          ],
+          "surviving_groups": [
+            0
+          ]
+        }
+      },
+      "pending": [
+        {
+          "id": "pending:8a32749c86982249fd0eccfa21c139a51c90a2a593bd09a7f1c0474a42c50659/run:thermal@0.1.0",
+          "action": "replay",
+          "target": "run:thermal@0.1.0",
+          "causes": [
+            "examples/thermal/context.json"
+          ],
+          "after": []
+        },
+        {
+          "id": "pending:8a32749c86982249fd0eccfa21c139a51c90a2a593bd09a7f1c0474a42c50659/run:hydrogen@0.1.0",
+          "action": "replay",
+          "target": "run:hydrogen@0.1.0",
+          "causes": [
+            "knowledge/constants/codata.json"
+          ],
+          "after": []
+        }
+      ]
+    }
+  },
+  "single_file_impacts": {
+    "Cargo.lock": [
+      "run:exchange@0.1.0",
+      "run:thermal@0.1.0"
+    ],
+    "Cargo.toml": [
+      "run:exchange@0.1.0",
+      "run:thermal@0.1.0"
+    ],
+    "crates/harmony-knowledge/Cargo.toml": [
+      "run:thermal@0.1.0"
+    ],
+    "crates/harmony-knowledge/src/lib.rs": [
+      "run:thermal@0.1.0"
+    ],
+    "crates/harmony-registry/Cargo.lock": [
+      "run:exchange@0.1.0",
+      "run:hydrogen@0.1.0",
+      "run:thermal@0.1.0"
+    ],
+    "crates/harmony-registry/Cargo.toml": [
+      "run:exchange@0.1.0",
+      "run:hydrogen@0.1.0",
+      "run:thermal@0.1.0"
+    ],
+    "crates/harmony-registry/src/evaluate.rs": [
+      "run:exchange@0.1.0",
+      "run:hydrogen@0.1.0",
+      "run:thermal@0.1.0"
+    ],
+    "crates/harmony-registry/src/lib.rs": [
+      "run:exchange@0.1.0",
+      "run:hydrogen@0.1.0",
+      "run:thermal@0.1.0"
+    ],
+    "crates/harmony-registry/src/main.rs": [
+      "run:exchange@0.1.0",
+      "run:hydrogen@0.1.0",
+      "run:thermal@0.1.0"
+    ],
+    "crates/harmony-registry/src/plan.rs": [
+      "run:exchange@0.1.0",
+      "run:hydrogen@0.1.0",
+      "run:thermal@0.1.0"
+    ],
+    "crates/harmony-research/src/tutorial.rs": [
+      "run:EI-0001@1",
+      "view:EI-0001@1"
+    ],
+    "docs/GAP_EXAMPLE.md": [
+      "run:EI-0001@1",
+      "view:EI-0001@1"
+    ],
+    "docs/MODEL.md": [
+      "run:exchange@0.1.0",
+      "run:thermal@0.1.0"
+    ],
+    "docs/PROJECTS.md": [
+      "run:exchange@0.1.0",
+      "run:thermal@0.1.0"
+    ],
+    "docs/spec/exchange.json": [
+      "run:exchange@0.1.0"
+    ],
+    "docs/spec/feedback/capabilities.json": [
+      "run:EI-0001@1",
+      "view:EI-0001@1"
+    ],
+    "docs/spec/feedback/gap-0001.json": [
+      "conclusion:EI-0001/exclude-uniform-point@1",
+      "run:EI-0001@1",
+      "view:EI-0001@1"
+    ],
+    "docs/spec/feedback/gap-v1.schema.json": [
+      "run:EI-0001@1",
+      "view:EI-0001@1"
+    ],
+    "docs/spec/thermal.json": [
+      "run:thermal@0.1.0"
+    ],
+    "examples/exchange/context.json": [
+      "run:exchange@0.1.0"
+    ],
+    "examples/thermal/context.json": [
+      "run:thermal@0.1.0"
+    ],
+    "knowledge/constants/codata.json": [
+      "run:hydrogen@0.1.0"
+    ],
+    "knowledge/constants/si.json": [
+      "run:EI-0002@1",
+      "run:hydrogen@0.1.0",
+      "view:EI-0002@1"
+    ],
+    "knowledge/decoders/reference/Cargo.toml": [
+      "run:hydrogen@0.1.0"
+    ],
+    "knowledge/decoders/reference/src/lib.rs": [
+      "run:hydrogen@0.1.0"
+    ],
+    "knowledge/packages/transport/Cargo.lock": [
+      "run:EI-0002@1",
+      "view:EI-0002@1"
+    ],
+    "knowledge/packages/transport/Cargo.toml": [
+      "run:EI-0002@1",
+      "view:EI-0002@1"
+    ],
+    "knowledge/packages/transport/compartment.json": [
+      "run:EI-0002@1",
+      "view:EI-0002@1"
+    ],
+    "knowledge/packages/transport/package.json": [
+      "run:EI-0002@1",
+      "view:EI-0002@1"
+    ],
+    "knowledge/packages/transport/slab.json": [
+      "run:EI-0002@1",
+      "view:EI-0002@1"
+    ],
+    "knowledge/packages/transport/src/law.rs": [
+      "run:EI-0002@1",
+      "view:EI-0002@1"
+    ],
+    "knowledge/packages/transport/src/lib.rs": [
+      "run:EI-0002@1",
+      "view:EI-0002@1"
+    ],
+    "knowledge/packages/transport/src/main.rs": [
+      "run:EI-0002@1",
+      "view:EI-0002@1"
+    ],
+    "knowledge/scale/reduction-pair/Cargo.lock": [
+      "run:EI-0001@1",
+      "view:EI-0001@1"
+    ],
+    "knowledge/scale/reduction-pair/Cargo.toml": [
+      "run:EI-0001@1",
+      "view:EI-0001@1"
+    ],
+    "knowledge/scale/reduction-pair/interval.json": [
+      "run:EI-0001@1",
+      "view:EI-0001@1"
+    ],
+    "knowledge/scale/reduction-pair/src/lib.rs": [
+      "run:EI-0001@1",
+      "view:EI-0001@1"
+    ],
+    "knowledge/scale/reduction-pair/src/main.rs": [
+      "run:EI-0001@1",
+      "view:EI-0001@1"
+    ],
+    "knowledge/thermo/src/lib.rs": [
+      "run:EI-0002@1",
+      "view:EI-0002@1"
+    ],
+    "registry/capabilities.json": [
+      "run:EI-0001@1",
+      "view:EI-0001@1"
+    ],
+    "registry/models.lock.json": [
+      "run:exchange@0.1.0",
+      "run:hydrogen@0.1.0",
+      "run:thermal@0.1.0"
+    ],
+    "registry/source-index.json": [
+      "run:hydrogen@0.1.0"
+    ],
+    "registry/sources.lock.json": [
+      "run:EI-0001@1",
+      "view:EI-0001@1"
+    ],
+    "research/ecosystem/EI-0001/README.md": [],
+    "research/ecosystem/EI-0001/audit.py": [
+      "run:EI-0001@1",
+      "view:EI-0001@1"
+    ],
+    "research/ecosystem/EI-0001/protocol.md": [
+      "conclusion:EI-0001/exclude-uniform-point@1",
+      "run:EI-0001@1",
+      "view:EI-0001@1"
+    ],
+    "research/ecosystem/EI-0001/routing.json": [
+      "run:EI-0001@1",
+      "view:EI-0001@1"
+    ],
+    "research/ecosystem/EI-0002/audit.py": [
+      "run:EI-0002@1",
+      "view:EI-0002@1"
+    ],
+    "research/ecosystem/EI-0002/controls.py": [
+      "run:EI-0002@1",
+      "view:EI-0002@1"
+    ],
+    "research/ecosystem/EI-0002/input-review.md": [
+      "run:EI-0002@1",
+      "view:EI-0002@1"
+    ],
+    "research/ecosystem/EI-0002/protocol.md": [
+      "run:EI-0002@1",
+      "view:EI-0002@1"
+    ],
+    "research/ecosystem/EI-0002/reference.py": [
+      "run:EI-0002@1",
+      "view:EI-0002@1"
+    ],
+    "research/ecosystem/EI-0002/reply-review.md": [
+      "run:EI-0002@1",
+      "view:EI-0002@1"
+    ],
+    "research/ecosystem/EI-0002/transfer.rs": [
+      "run:EI-0002@1",
+      "view:EI-0002@1"
+    ],
+    "research/evidence/G02.04/central-values.json": [
+      "run:hydrogen@0.1.0"
+    ],
+    "research/evidence/G02.05/audit.json": [
+      "run:exchange@0.1.0",
+      "run:hydrogen@0.1.0",
+      "run:thermal@0.1.0"
+    ],
+    "research/evidence/G04.04/audit.json": [
+      "run:EI-0001@1",
+      "view:EI-0001@1"
+    ],
+    "research/evidence/G04.04/split.html": [
+      "view:EI-0001@1"
+    ],
+    "research/evidence/G06.05/confirmation.json": [
+      "run:EI-0002@1",
+      "view:EI-0002@1"
+    ],
+    "research/evidence/G06.05/final.json": [
+      "view:EI-0002@1"
+    ],
+    "research/evidence/G06.05/ports.html": [
+      "view:EI-0002@1"
+    ],
+    "research/protocols/closed-pair-cli.md": [
+      "run:exchange@0.1.0",
+      "run:thermal@0.1.0"
+    ],
+    "research/protocols/decoder-reference.md": [
+      "run:hydrogen@0.1.0"
+    ],
+    "research/replay-index.json": [
+      "run:EI-0001@1",
+      "view:EI-0001@1"
+    ],
+    "research/reviews/G01.01.md": [
+      "run:exchange@0.1.0",
+      "run:thermal@0.1.0"
+    ],
+    "research/reviews/G01.02.md": [
+      "run:exchange@0.1.0",
+      "run:thermal@0.1.0"
+    ],
+    "research/reviews/G01.04.md": [
+      "run:exchange@0.1.0",
+      "run:thermal@0.1.0"
+    ],
+    "research/reviews/G02.01.md": [
+      "run:exchange@0.1.0",
+      "run:thermal@0.1.0"
+    ],
+    "research/reviews/G02.02.md": [
+      "run:hydrogen@0.1.0"
+    ],
+    "research/reviews/G02.03.md": [
+      "run:thermal@0.1.0"
+    ],
+    "research/reviews/G02.04.md": [
+      "run:hydrogen@0.1.0"
+    ],
+    "research/reviews/G02.05.md": [
+      "run:exchange@0.1.0",
+      "run:hydrogen@0.1.0",
+      "run:thermal@0.1.0"
+    ],
+    "research/reviews/G04.04.md": [
+      "conclusion:EI-0001/exclude-uniform-point@1",
+      "run:EI-0001@1",
+      "view:EI-0001@1"
+    ],
+    "research/reviews/G06.03.md": [
+      "run:EI-0002@1",
+      "view:EI-0002@1"
+    ],
+    "research/reviews/G06.05.md": [
+      "run:EI-0002@1",
+      "view:EI-0002@1"
+    ],
+    "research/runs/manifest-index.json": [
+      "run:exchange@0.1.0",
+      "run:thermal@0.1.0"
+    ],
+    "schemas/knowledge/artifact-v1.schema.json": [
+      "run:EI-0001@1",
+      "view:EI-0001@1"
+    ],
+    "src/exchange.rs": [
+      "run:EI-0001@1",
+      "run:EI-0002@1",
+      "run:exchange@0.1.0",
+      "run:thermal@0.1.0",
+      "view:EI-0001@1",
+      "view:EI-0002@1"
+    ],
+    "src/scenario.rs": [
+      "run:exchange@0.1.0",
+      "run:thermal@0.1.0"
+    ],
+    "tests/knowledge/exchange.json": [
+      "run:exchange@0.1.0"
+    ],
+    "tests/knowledge/thermal.json": [
+      "run:thermal@0.1.0"
+    ],
+    "tools/packet.py": [
+      "run:EI-0001@1",
+      "view:EI-0001@1"
+    ]
+  },
+  "exit_counts": {
+    "0": 2,
+    "3": 267,
+    "2": 31
+  },
+  "calls": 300,
+  "transcript_sha256": "639fb75093d7a03cbabc744f7d1f131f6f1a5bd1ec5aceb4cca1deeab15f1047"
+}

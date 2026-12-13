@@ -1,0 +1,10 @@
+{
+  "registry_sha256_lf": "6ef6feed179047989d2c04662058ea77c77749df286aa9a6dd8c786c9c8f07a9",
+  "withdrawals": [
+    {
+      "path": "src/exchange.rs",
+      "sha256_lf": "70228121fa69488de10d50cf9befab5297580ca12d0a423f0df387b027e56ca5",
+      "reason": "Mock withdrawal"
+    }
+  ]
+}

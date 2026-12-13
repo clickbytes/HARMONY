@@ -48,6 +48,7 @@ cargo test --manifest-path knowledge/models/electrochemistry/Cargo.toml --offlin
 cargo test --manifest-path knowledge/closures/Cargo.toml --offline --locked
 cargo test --manifest-path crates/harmony-composer/selection/Cargo.toml --offline --locked
 cargo test --manifest-path knowledge/packages/transport/Cargo.toml --offline --locked
+cargo test --manifest-path crates/harmony-research/impact/Cargo.toml --offline --locked
 cargo test --manifest-path knowledge/decoders/reference/Cargo.toml --locked --offline
 cargo test --locked --offline
 cargo run --locked --offline --example exchange

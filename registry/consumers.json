@@ -1,0 +1,681 @@
+{
+  "format": "harmony.consumers/1",
+  "revision": "f6ea2602056951745b76439dcdac609ad0280b93",
+  "sources": {
+    "Cargo.lock": {
+      "role": "artifact",
+      "sha256_lf": "0906cd93c78fe598e34522ef068f6d4f53e03033cd94f62dbad6e2b92b1fd740"
+    },
+    "Cargo.toml": {
+      "role": "artifact",
+      "sha256_lf": "eeddebdb35931d516f1796dcc8a70703431862c6de7ea8c9f4fe42d818b4f1cb"
+    },
+    "crates/harmony-knowledge/Cargo.toml": {
+      "role": "artifact",
+      "sha256_lf": "0df59a360929306f454d8a23f9f329a09143f7da9a3522a617203104df54468b"
+    },
+    "crates/harmony-knowledge/src/lib.rs": {
+      "role": "artifact",
+      "sha256_lf": "717c6a1ad0046bf4f750e7d573e8d9ead55f54b7b84306d83938317540f076c0"
+    },
+    "crates/harmony-registry/Cargo.lock": {
+      "role": "artifact",
+      "sha256_lf": "36905bda56ecce4a4ec3d8743fe0c72a9d4885e4d48e8e55d6b8746365b4b84f"
+    },
+    "crates/harmony-registry/Cargo.toml": {
+      "role": "artifact",
+      "sha256_lf": "9e1d8b34c2d5015c4d92a1a3fe39ab976dce4b9cce86c73a5fb919685fafe279"
+    },
+    "crates/harmony-registry/src/evaluate.rs": {
+      "role": "artifact",
+      "sha256_lf": "eddc2392e50d9ddaf98ddda8cc26e33597e8d6b004d407d49a35a33e2c611c01"
+    },
+    "crates/harmony-registry/src/lib.rs": {
+      "role": "artifact",
+      "sha256_lf": "319e84b063ff27871a3092cfd9ad63412a1a2f76495364d2d22e3a487fc15d0f"
+    },
+    "crates/harmony-registry/src/main.rs": {
+      "role": "artifact",
+      "sha256_lf": "e489ad5e7519656542abeebc2cb7645c44ca99834f412513e7284f0b222a31aa"
+    },
+    "crates/harmony-registry/src/plan.rs": {
+      "role": "artifact",
+      "sha256_lf": "332fb22683bbe01eba0b910af4c9aeb2a5aa66ccfebefb0838815a05c065639d"
+    },
+    "crates/harmony-research/src/tutorial.rs": {
+      "role": "artifact",
+      "sha256_lf": "348829910e6872d5102b4237a4dc2a6bb3633f96ae4753a81e41fa4120ea2471"
+    },
+    "docs/GAP_EXAMPLE.md": {
+      "role": "artifact",
+      "sha256_lf": "c0ede685d95717891b9d5cc9c3f5548fefcf0bc0d2f52ed99bd71f4e04433a93"
+    },
+    "docs/MODEL.md": {
+      "role": "artifact",
+      "sha256_lf": "43c76374049f260f4466e2d029e60bd14785f63518be96a352a4b79e3ff69ecb"
+    },
+    "docs/PROJECTS.md": {
+      "role": "artifact",
+      "sha256_lf": "d14342018bce33283585099d370d9d69381b0d27dd4ab1624ff8f34a1700c98d"
+    },
+    "docs/spec/exchange.json": {
+      "role": "artifact",
+      "sha256_lf": "05fca20f1ecfd6aa184d367cdb30d451be01d6bd9c3b55e6d62ae7ec70d5727d"
+    },
+    "docs/spec/feedback/capabilities.json": {
+      "role": "artifact",
+      "sha256_lf": "aea472d0435237fa899d39a927e090d53a96f82e4c7fbc2e763d3215b8944473"
+    },
+    "docs/spec/feedback/gap-0001.json": {
+      "role": "context",
+      "sha256_lf": "f2027bea3bcf93fdd55fc9568590dd5553d354b1979c8c379d96c2ed14ac9a49"
+    },
+    "docs/spec/feedback/gap-v1.schema.json": {
+      "role": "artifact",
+      "sha256_lf": "3f5770423c2a7f6bc3f0b1cbcea3bf274d2c0dca07661c99bbb97e52a3be42cc"
+    },
+    "docs/spec/thermal.json": {
+      "role": "artifact",
+      "sha256_lf": "301b19f7a0b17a4f6b36c3cc2fc49ec6446e47746eab62a919c289960f842e75"
+    },
+    "examples/exchange/context.json": {
+      "role": "context",
+      "sha256_lf": "3d8b747ab81fe2af1d4a745aa5cb6016de93e1c84a0a4ae304a65a49a89f908b"
+    },
+    "examples/thermal/context.json": {
+      "role": "context",
+      "sha256_lf": "11ad2380889b35b126ab5a20ee38619b93cfb86e3ef4e7d348cba8157c3a47bf"
+    },
+    "knowledge/constants/codata.json": {
+      "role": "calibration",
+      "sha256_lf": "5e9f2b5dbf913b25db178e361ad26bb18f9f40430618097f3a68b794de846b8d"
+    },
+    "knowledge/constants/si.json": {
+      "role": "artifact",
+      "sha256_lf": "86b45aa14f0362d6dc1b872d59fc8b2dd212b3526b816de5a57c34aab068da19"
+    },
+    "knowledge/decoders/reference/Cargo.toml": {
+      "role": "artifact",
+      "sha256_lf": "753431a4e0906687aa32d32833ebd0381ef4e7aea720aa8f793a5e49ed1e51c3"
+    },
+    "knowledge/decoders/reference/src/lib.rs": {
+      "role": "artifact",
+      "sha256_lf": "042a4bed1558b8eadeefbfa8320afd83038e824fe98de87877e53372eb4ab8e7"
+    },
+    "knowledge/packages/transport/Cargo.lock": {
+      "role": "artifact",
+      "sha256_lf": "3709fcc1acca29ce00ba929ed6afc187a505578435b90a801135554e81be8b48"
+    },
+    "knowledge/packages/transport/Cargo.toml": {
+      "role": "artifact",
+      "sha256_lf": "f02ed4902d1667a48e1491ec0a09cb1b4daa31dbae054172d7b4f0f87dfc1e00"
+    },
+    "knowledge/packages/transport/compartment.json": {
+      "role": "context",
+      "sha256_lf": "5ecc089bfe751cadb00a96847b5434d7b13c240eaa2935b9f8145d82e12688c9"
+    },
+    "knowledge/packages/transport/package.json": {
+      "role": "artifact",
+      "sha256_lf": "339330d3105a7a67cdb451dfdb8611a00af07ca200cec79eb5befe7f428f20c9"
+    },
+    "knowledge/packages/transport/slab.json": {
+      "role": "context",
+      "sha256_lf": "0011b8a22d41706dcabe174c913664afc7b8948ea7ffba5f4cbd8f20e8394962"
+    },
+    "knowledge/packages/transport/src/law.rs": {
+      "role": "artifact",
+      "sha256_lf": "798d9d0bf6ab299e03cfeab3ba711a8fa34296a79f54d087420cf2670d78da8f"
+    },
+    "knowledge/packages/transport/src/lib.rs": {
+      "role": "artifact",
+      "sha256_lf": "557932951d7fe44978a608adec4af1a3ba4d31bebe9f9ccb6bea65691204bcb3"
+    },
+    "knowledge/packages/transport/src/main.rs": {
+      "role": "artifact",
+      "sha256_lf": "dca779352e89012d7b069af3998c09860164df0d74923f15c5d803882b29fbc7"
+    },
+    "knowledge/scale/reduction-pair/Cargo.lock": {
+      "role": "artifact",
+      "sha256_lf": "ea797c8f2cb10bb85b73bc2c70cef7c28cb3d70a686f0d461602d736259d8710"
+    },
+    "knowledge/scale/reduction-pair/Cargo.toml": {
+      "role": "artifact",
+      "sha256_lf": "58ce0818e8f342adda0e5e7d27853109c621c21fc012e65b97575a30a0e89f66"
+    },
+    "knowledge/scale/reduction-pair/interval.json": {
+      "role": "artifact",
+      "sha256_lf": "648f9acb27a04cf94e6f8fad59b19589be9e2eca9cd96beb05dd7c3736902f75"
+    },
+    "knowledge/scale/reduction-pair/src/lib.rs": {
+      "role": "artifact",
+      "sha256_lf": "c60e5737b61e532a19dfc5fd6360cb06e333348274c27d5360d0592da90a5d2d"
+    },
+    "knowledge/scale/reduction-pair/src/main.rs": {
+      "role": "artifact",
+      "sha256_lf": "3ab1688b2721b329c401b707530d053045a066e9d7f22dcb83a8024835083925"
+    },
+    "knowledge/thermo/src/lib.rs": {
+      "role": "artifact",
+      "sha256_lf": "09e7f36251d790e4a66f0e6d44013642f91466b0315f6d715866f4678dfe393a"
+    },
+    "registry/capabilities.json": {
+      "role": "artifact",
+      "sha256_lf": "ad1d2e2a5d3ea1215f4f6b4f0666323f1ddfb78e9f7a98d9c79f1ba8c68eb7ec"
+    },
+    "registry/models.lock.json": {
+      "role": "artifact",
+      "sha256_lf": "73b0b92090fbd767d6b7c10e107d228e8038a05dd8725f760b8d93f9dab02374"
+    },
+    "registry/source-index.json": {
+      "role": "artifact",
+      "sha256_lf": "046b19bb31162b0ef643706545a5e0ead108fa44bbb7c30fb78ef50e4b48a7d7"
+    },
+    "registry/sources.lock.json": {
+      "role": "artifact",
+      "sha256_lf": "fe4758e594638af29b3c1613f294d3533ef5f7f0dfa6de1d9358087ec7a6964f"
+    },
+    "research/ecosystem/EI-0001/README.md": {
+      "role": "artifact",
+      "sha256_lf": "5e5cd7eca03bc2670d2f61d92c7fdad7233dd43eb42e99ad05e2923467a0a146"
+    },
+    "research/ecosystem/EI-0001/audit.py": {
+      "role": "artifact",
+      "sha256_lf": "e2294354359a7564466e0e007655c9a3cb91ce89790640a49f343fbd4f081e68"
+    },
+    "research/ecosystem/EI-0001/protocol.md": {
+      "role": "artifact",
+      "sha256_lf": "83778f4cba652c3c3b3ec6fb978cd7f57c4dd15560e6453c2ec36c2b9fe57329"
+    },
+    "research/ecosystem/EI-0001/routing.json": {
+      "role": "artifact",
+      "sha256_lf": "4319e0f4f3d201dedcff57e3c4de7b6ed3b8cae29cb258cca7c9a4c900acbe22"
+    },
+    "research/ecosystem/EI-0002/audit.py": {
+      "role": "artifact",
+      "sha256_lf": "ce8715216e2888ea5810fb3c163d2c5b416c4e585a2253cac956e628a4aed80e"
+    },
+    "research/ecosystem/EI-0002/controls.py": {
+      "role": "artifact",
+      "sha256_lf": "7268f7cec3da752fbd4feaaaa9e97b0d152e42d5612e6281eb13b627a5bbbd9e"
+    },
+    "research/ecosystem/EI-0002/input-review.md": {
+      "role": "artifact",
+      "sha256_lf": "5581b4458304d2b8867b8c6d8aefecb77d5a87e05386bbf04cf0f5e707dc470a"
+    },
+    "research/ecosystem/EI-0002/protocol.md": {
+      "role": "artifact",
+      "sha256_lf": "2aa22097b955a4b9a163bf468cf676c8ce4537e54f8350bb763873922a3642f7"
+    },
+    "research/ecosystem/EI-0002/reference.py": {
+      "role": "artifact",
+      "sha256_lf": "b720aa1d69ba293dfdc818825d65fd493ea8db3aa3ec5421d27bda1c812df50b"
+    },
+    "research/ecosystem/EI-0002/reply-review.md": {
+      "role": "artifact",
+      "sha256_lf": "ba1e32563a4c3647f97cbd0b9d92981057188bfc3012a4486d7cce5914d76fe3"
+    },
+    "research/ecosystem/EI-0002/transfer.rs": {
+      "role": "artifact",
+      "sha256_lf": "fd0bdd68f562bf574183c73ae83ce0da11133627f43aba18502154fe447396eb"
+    },
+    "research/evidence/G02.04/central-values.json": {
+      "role": "calibration",
+      "sha256_lf": "8f296780107d02a3a5da5f48f6c9f02a662af6217ba8de8ffeb44a9d0145694e"
+    },
+    "research/evidence/G02.05/audit.json": {
+      "role": "artifact",
+      "sha256_lf": "a850d13a95218bc4f494520ff59bda9da60679b8fff169d1782cc1c36f2ea9c5"
+    },
+    "research/evidence/G04.04/audit.json": {
+      "role": "artifact",
+      "sha256_lf": "2af8d3157cf51a1b3431b63a34893ab939fb052a65177b17e89764fea940f130"
+    },
+    "research/evidence/G04.04/split.html": {
+      "role": "artifact",
+      "sha256_lf": "ca79c3ba02700fc0d4ac75563bab8a2f8ccb582f15aabf70d7f8744acbc667e5"
+    },
+    "research/evidence/G06.05/confirmation.json": {
+      "role": "artifact",
+      "sha256_lf": "c5e09e79156fe977110326c1c691109e08bc9c29b4048649cd6e0854646bd640"
+    },
+    "research/evidence/G06.05/final.json": {
+      "role": "artifact",
+      "sha256_lf": "dd2d1cb362794034134727761b9c328033c4183e0d86d9cf3f19710c7660ae95"
+    },
+    "research/evidence/G06.05/ports.html": {
+      "role": "artifact",
+      "sha256_lf": "77d584b590fe23af8349b196470e62b221545f09b2d03ccf1ea143ebcf262d1e"
+    },
+    "research/protocols/closed-pair-cli.md": {
+      "role": "artifact",
+      "sha256_lf": "9351d3257c4cbb16ab9913e2240e43a60150884a10fc4f4967aa82cf318a162f"
+    },
+    "research/protocols/decoder-reference.md": {
+      "role": "artifact",
+      "sha256_lf": "7f3c6a585458aa729be50b98f810f570b1e212a1ba0be666d0ca7758ca188f9f"
+    },
+    "research/replay-index.json": {
+      "role": "artifact",
+      "sha256_lf": "e50550e11be9893b2c851b79ab6c05b1fb1dacf9cf6d74d3338d278dce1f8694"
+    },
+    "research/reviews/G01.01.md": {
+      "role": "artifact",
+      "sha256_lf": "22d88ed75ba45f78f3683219c84fefef8db9260f730b7c04e72be967543acc14"
+    },
+    "research/reviews/G01.02.md": {
+      "role": "artifact",
+      "sha256_lf": "7e21eb0155569c7b822c698c94c555f2465c776174994280b1ab94b150f7da9c"
+    },
+    "research/reviews/G01.04.md": {
+      "role": "artifact",
+      "sha256_lf": "5c6998872511740066bb50addffb114bc4f3e13bdd295205c435274d348b2ffa"
+    },
+    "research/reviews/G02.01.md": {
+      "role": "artifact",
+      "sha256_lf": "cffc1d2faec40139404e3e3b5c8c0c5bdd8cb1887081ca1b522040124bdea649"
+    },
+    "research/reviews/G02.02.md": {
+      "role": "artifact",
+      "sha256_lf": "7c72a257a2bd6818dc71555c25302b4b656988879a2cd30837b2632a1cd06812"
+    },
+    "research/reviews/G02.03.md": {
+      "role": "artifact",
+      "sha256_lf": "1b727265f1a40c49542750a7ab8499896c47e1bf1050a80cd2f08ec73b3c6702"
+    },
+    "research/reviews/G02.04.md": {
+      "role": "artifact",
+      "sha256_lf": "153a65377cb16f98b7c1a700ba30bc5cbaf8c5a8fe1e0e2b28ad9f552fb3f13c"
+    },
+    "research/reviews/G02.05.md": {
+      "role": "artifact",
+      "sha256_lf": "3be2c53183ab06affb7afba476f60d47ca6dfe49506e0dcc78636fe56ffb2568"
+    },
+    "research/reviews/G04.04.md": {
+      "role": "artifact",
+      "sha256_lf": "29af6d3db82c1dbb6e00156b69f2a2af90bf6df8fc70aa0975648c018df42713"
+    },
+    "research/reviews/G06.03.md": {
+      "role": "artifact",
+      "sha256_lf": "a5da56c8d481053cb8327058d96123bffb5429a7b45d76fc8f197c3f6146a6c5"
+    },
+    "research/reviews/G06.05.md": {
+      "role": "artifact",
+      "sha256_lf": "d313235a3579afc22e19901963ec6bc7959198a73ccc090317cd0560b8b57fe3"
+    },
+    "research/runs/manifest-index.json": {
+      "role": "artifact",
+      "sha256_lf": "79c4c46ddc2172fe6973c385f205060139e3838192a2bac31332facd4e76590d"
+    },
+    "schemas/knowledge/artifact-v1.schema.json": {
+      "role": "artifact",
+      "sha256_lf": "96542a9bb03c64c72ec06f50b3286ded9723cac1eea00efbe40fed33ceb1abdd"
+    },
+    "src/exchange.rs": {
+      "role": "artifact",
+      "sha256_lf": "70228121fa69488de10d50cf9befab5297580ca12d0a423f0df387b027e56ca5"
+    },
+    "src/scenario.rs": {
+      "role": "artifact",
+      "sha256_lf": "6f4f3b88d03ff2e95a317b23ba32dd2d2f4f009d8e74d960de9d7cc448afadc6"
+    },
+    "tests/knowledge/exchange.json": {
+      "role": "artifact",
+      "sha256_lf": "c570600d2079f4a4b4b9d9d37b4890748175141b69ea22d941c07bab5c6a4d3e"
+    },
+    "tests/knowledge/thermal.json": {
+      "role": "artifact",
+      "sha256_lf": "c090de794f693d46654d4f9fc970b06c5cf659c71cbca04361ae59ef1f438bce"
+    },
+    "tools/packet.py": {
+      "role": "artifact",
+      "sha256_lf": "d24216d213e2118d193e64d8047691bea9be8dd369babf00a4abbffdc3b00a4a"
+    }
+  },
+  "records": [
+    {
+      "id": "resolver@0.1.0",
+      "kind": "binding",
+      "alternatives": [
+        [
+          "crates/harmony-registry/Cargo.lock",
+          "crates/harmony-registry/Cargo.toml",
+          "crates/harmony-registry/src/evaluate.rs",
+          "crates/harmony-registry/src/lib.rs",
+          "crates/harmony-registry/src/main.rs",
+          "crates/harmony-registry/src/plan.rs",
+          "registry/models.lock.json",
+          "research/evidence/G02.05/audit.json",
+          "research/reviews/G02.05.md"
+        ]
+      ]
+    },
+    {
+      "id": "exchange/knowledge:HARMONY/scalar-pair@0.1.0",
+      "kind": "binding",
+      "alternatives": [
+        [
+          "Cargo.lock",
+          "Cargo.toml",
+          "docs/MODEL.md",
+          "src/exchange.rs",
+          "src/scenario.rs"
+        ]
+      ]
+    },
+    {
+      "id": "exchange/knowledge:HARMONY/amount-input@0.1.0",
+      "kind": "binding",
+      "alternatives": [
+        [
+          "docs/PROJECTS.md",
+          "docs/spec/exchange.json",
+          "examples/exchange/context.json",
+          "tests/knowledge/exchange.json"
+        ]
+      ]
+    },
+    {
+      "id": "exchange/knowledge:HARMONY/pair-replay@0.1.0",
+      "kind": "binding",
+      "alternatives": [
+        [
+          "exchange/knowledge:HARMONY/amount-input@0.1.0",
+          "exchange/knowledge:HARMONY/scalar-pair@0.1.0",
+          "research/protocols/closed-pair-cli.md",
+          "research/reviews/G01.01.md",
+          "research/reviews/G01.02.md",
+          "research/reviews/G01.04.md",
+          "research/reviews/G02.01.md",
+          "research/runs/manifest-index.json"
+        ]
+      ]
+    },
+    {
+      "id": "run:exchange@0.1.0",
+      "kind": "run",
+      "alternatives": [
+        [
+          "exchange/knowledge:HARMONY/pair-replay@0.1.0",
+          "resolver@0.1.0"
+        ]
+      ]
+    },
+    {
+      "id": "thermal/knowledge:HARMONY/scalar-pair@0.1.0",
+      "kind": "binding",
+      "alternatives": [
+        [
+          "Cargo.lock",
+          "Cargo.toml",
+          "docs/MODEL.md",
+          "src/exchange.rs",
+          "src/scenario.rs"
+        ]
+      ]
+    },
+    {
+      "id": "thermal/knowledge:HARMONY/thermal-rate@0.1.0",
+      "kind": "binding",
+      "alternatives": [
+        [
+          "crates/harmony-knowledge/Cargo.toml",
+          "crates/harmony-knowledge/src/lib.rs",
+          "research/reviews/G02.03.md"
+        ]
+      ]
+    },
+    {
+      "id": "thermal/knowledge:HARMONY/temperature@0.1.0",
+      "kind": "binding",
+      "alternatives": [
+        [
+          "crates/harmony-knowledge/Cargo.toml",
+          "crates/harmony-knowledge/src/lib.rs",
+          "research/reviews/G02.03.md"
+        ]
+      ]
+    },
+    {
+      "id": "thermal/knowledge:HARMONY/heat-input@0.1.0",
+      "kind": "binding",
+      "alternatives": [
+        [
+          "docs/PROJECTS.md",
+          "docs/spec/thermal.json",
+          "examples/thermal/context.json",
+          "tests/knowledge/thermal.json",
+          "thermal/knowledge:HARMONY/temperature@0.1.0",
+          "thermal/knowledge:HARMONY/thermal-rate@0.1.0"
+        ]
+      ]
+    },
+    {
+      "id": "thermal/knowledge:HARMONY/pair-replay@0.1.0",
+      "kind": "binding",
+      "alternatives": [
+        [
+          "research/protocols/closed-pair-cli.md",
+          "research/reviews/G01.01.md",
+          "research/reviews/G01.02.md",
+          "research/reviews/G01.04.md",
+          "research/reviews/G02.01.md",
+          "research/runs/manifest-index.json",
+          "thermal/knowledge:HARMONY/heat-input@0.1.0",
+          "thermal/knowledge:HARMONY/scalar-pair@0.1.0"
+        ]
+      ]
+    },
+    {
+      "id": "run:thermal@0.1.0",
+      "kind": "run",
+      "alternatives": [
+        [
+          "resolver@0.1.0",
+          "thermal/knowledge:HARMONY/pair-replay@0.1.0"
+        ]
+      ]
+    },
+    {
+      "id": "hydrogen/knowledge:HARMONY/codata-2022@0.1.0",
+      "kind": "binding",
+      "alternatives": [
+        [
+          "knowledge/constants/codata.json",
+          "registry/source-index.json",
+          "research/reviews/G02.02.md"
+        ]
+      ]
+    },
+    {
+      "id": "hydrogen/knowledge:HARMONY/proton-mass@0.1.0",
+      "kind": "binding",
+      "alternatives": [
+        [
+          "research/evidence/G02.04/central-values.json",
+          "research/protocols/decoder-reference.md"
+        ]
+      ]
+    },
+    {
+      "id": "hydrogen/knowledge:HARMONY/reduced-mass@0.1.0",
+      "kind": "binding",
+      "alternatives": [
+        [
+          "hydrogen/knowledge:HARMONY/codata-2022@0.1.0",
+          "hydrogen/knowledge:HARMONY/proton-mass@0.1.0",
+          "knowledge/decoders/reference/Cargo.toml",
+          "knowledge/decoders/reference/src/lib.rs"
+        ]
+      ]
+    },
+    {
+      "id": "hydrogen/knowledge:HARMONY/si-2019@0.1.0",
+      "kind": "binding",
+      "alternatives": [
+        [
+          "knowledge/constants/si.json",
+          "registry/source-index.json",
+          "research/reviews/G02.02.md"
+        ]
+      ]
+    },
+    {
+      "id": "hydrogen/knowledge:HARMONY/hydrogen-level@0.1.0",
+      "kind": "binding",
+      "alternatives": [
+        [
+          "hydrogen/knowledge:HARMONY/codata-2022@0.1.0",
+          "hydrogen/knowledge:HARMONY/reduced-mass@0.1.0",
+          "hydrogen/knowledge:HARMONY/si-2019@0.1.0",
+          "knowledge/decoders/reference/Cargo.toml",
+          "knowledge/decoders/reference/src/lib.rs"
+        ]
+      ]
+    },
+    {
+      "id": "hydrogen/knowledge:HARMONY/joules-to-ev@0.1.0",
+      "kind": "binding",
+      "alternatives": [
+        [
+          "hydrogen/knowledge:HARMONY/si-2019@0.1.0",
+          "knowledge/decoders/reference/Cargo.toml",
+          "knowledge/decoders/reference/src/lib.rs"
+        ]
+      ]
+    },
+    {
+      "id": "hydrogen/knowledge:HARMONY/hydrogen-ionization@0.1.0",
+      "kind": "binding",
+      "alternatives": [
+        [
+          "hydrogen/knowledge:HARMONY/hydrogen-level@0.1.0",
+          "hydrogen/knowledge:HARMONY/joules-to-ev@0.1.0",
+          "research/protocols/decoder-reference.md",
+          "research/reviews/G02.04.md"
+        ]
+      ]
+    },
+    {
+      "id": "run:hydrogen@0.1.0",
+      "kind": "run",
+      "alternatives": [
+        [
+          "hydrogen/knowledge:HARMONY/hydrogen-ionization@0.1.0",
+          "resolver@0.1.0"
+        ]
+      ]
+    },
+    {
+      "id": "run:EI-0001@1",
+      "kind": "run",
+      "alternatives": [
+        [
+          "crates/harmony-research/src/tutorial.rs",
+          "docs/GAP_EXAMPLE.md",
+          "docs/spec/feedback/capabilities.json",
+          "docs/spec/feedback/gap-0001.json",
+          "docs/spec/feedback/gap-v1.schema.json",
+          "knowledge/scale/reduction-pair/Cargo.lock",
+          "knowledge/scale/reduction-pair/Cargo.toml",
+          "knowledge/scale/reduction-pair/interval.json",
+          "knowledge/scale/reduction-pair/src/lib.rs",
+          "knowledge/scale/reduction-pair/src/main.rs",
+          "registry/capabilities.json",
+          "registry/sources.lock.json",
+          "research/ecosystem/EI-0001/audit.py",
+          "research/ecosystem/EI-0001/protocol.md",
+          "research/ecosystem/EI-0001/routing.json",
+          "research/evidence/G04.04/audit.json",
+          "research/replay-index.json",
+          "research/reviews/G04.04.md",
+          "schemas/knowledge/artifact-v1.schema.json",
+          "src/exchange.rs",
+          "tools/packet.py"
+        ]
+      ]
+    },
+    {
+      "id": "proof:EI-0001/P@1",
+      "kind": "binding",
+      "alternatives": [
+        [
+          "docs/spec/feedback/gap-0001.json",
+          "research/ecosystem/EI-0001/README.md",
+          "research/ecosystem/EI-0001/protocol.md",
+          "research/reviews/G04.04.md"
+        ]
+      ]
+    },
+    {
+      "id": "conclusion:EI-0001/exclude-uniform-point@1",
+      "kind": "conclusion",
+      "alternatives": [
+        [
+          "run:EI-0001@1"
+        ],
+        [
+          "proof:EI-0001/P@1"
+        ]
+      ]
+    },
+    {
+      "id": "view:EI-0001@1",
+      "kind": "display",
+      "alternatives": [
+        [
+          "research/evidence/G04.04/split.html",
+          "run:EI-0001@1"
+        ]
+      ]
+    },
+    {
+      "id": "knowledge:HARMONY/passive-interface/0.1.0",
+      "kind": "binding",
+      "alternatives": [
+        [
+          "knowledge/constants/si.json",
+          "knowledge/packages/transport/Cargo.lock",
+          "knowledge/packages/transport/Cargo.toml",
+          "knowledge/packages/transport/compartment.json",
+          "knowledge/packages/transport/package.json",
+          "knowledge/packages/transport/slab.json",
+          "knowledge/packages/transport/src/law.rs",
+          "knowledge/packages/transport/src/lib.rs",
+          "knowledge/packages/transport/src/main.rs",
+          "knowledge/thermo/src/lib.rs",
+          "research/ecosystem/EI-0002/input-review.md",
+          "research/ecosystem/EI-0002/protocol.md",
+          "research/ecosystem/EI-0002/transfer.rs",
+          "src/exchange.rs"
+        ]
+      ]
+    },
+    {
+      "id": "run:EI-0002@1",
+      "kind": "run",
+      "alternatives": [
+        [
+          "knowledge:HARMONY/passive-interface/0.1.0",
+          "research/ecosystem/EI-0002/audit.py",
+          "research/ecosystem/EI-0002/controls.py",
+          "research/ecosystem/EI-0002/reference.py",
+          "research/ecosystem/EI-0002/reply-review.md",
+          "research/evidence/G06.05/confirmation.json",
+          "research/reviews/G06.03.md",
+          "research/reviews/G06.05.md"
+        ]
+      ]
+    },
+    {
+      "id": "view:EI-0002@1",
+      "kind": "display",
+      "alternatives": [
+        [
+          "research/evidence/G06.05/final.json",
+          "research/evidence/G06.05/ports.html",
+          "run:EI-0002@1"
+        ]
+      ]
+    }
+  ]
+}
