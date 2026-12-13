@@ -22,6 +22,7 @@ OUTPUTS = {
                "src/bin/harmony.rs", "docs/LINEAGE_CLI.md"],
     "G15.05": ["src/runner/diagnostics.rs", "tests/cli_diagnostics.rs", "src/bin/harmony.rs", "docs/DIAGNOSTICS_CLI.md"],
     "G15.04": ["apps/workbench/session.py", "apps/workbench/desktop.py", "apps/workbench/README.md", "tests/workbench/check.py", "tests/workbench/desktop.py"],
+    "G15.06": ["src/bin/harmony.rs", "src/runner/history.rs", "tests/cli_history.rs", "tests/engine_transport/replay.py", "research/results/engine-transport.md"],
 }
 
 

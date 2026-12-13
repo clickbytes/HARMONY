@@ -11,6 +11,9 @@ flowchart TD
   G15_05["G15.05 Expose a failed accuracy test despite conservation"]
   G12_01["G12.01 Research cockpit read-only view"]
   G15_04["G15.04 Edit and replay one workbench scenario"]
+  G06_05["G06.05 Shared transport package cross-domain gate"]
+  G08_01["G08.01 Nonliving compartment and history model"]
+  G15_06["G15.06 Replay a nonliving compartment with hidden history"]
   G01_03 --> G15_01
   G03_02 --> G15_01
   G15_01 --> G15_02
@@ -23,3 +26,7 @@ flowchart TD
   G15_02 --> G15_04
   G15_03 --> G15_04
   G12_01 --> G15_04
+  G15_02 --> G15_06
+  G15_05 --> G15_06
+  G06_05 --> G15_06
+  G08_01 --> G15_06

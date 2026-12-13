@@ -13,7 +13,7 @@
 | What evidence does one step need? | `python -B tools/engine_plan.py --packet G15.01` | Check the named sources, hashes, gates and stop rule. |
 | Did the two readers agree with the key? | `python -B tools/handoff_trial.py` | Replay first answers locally, with no inference. |
 
-The [canonical graph](../graph-plan.json) and its [review log](../task-events.jsonl) cover 84 tasks and 166 edges. The full proposal adds eight tasks and 21 edges. The [active extension](ACTIVE.md) includes 5 additions. Use `--active` for the 89-task baseline with 178 edges and `--export` for the 92-task proposal.
+The [canonical graph](../graph-plan.json) and its [review log](../task-events.jsonl) cover 84 tasks and 166 edges. The full proposal adds eight tasks and 21 edges. The [active extension](ACTIVE.md) includes 6 additions. Use `--active` for the 90-task baseline with 182 edges and `--export` for the 92-task proposal.
 
 The [reader](../../tools/engine_plan.py) checks headers, sequence numbers, timestamps and task ownership before combining the histories in memory by UTC time. Ties follow graph revision order. One replay checks the combined snapshot using the original dependency, lease and review rules. The [first header](task-events.jsonl) pins the [original adoption](adoption.json). The [second header](task-events-v2.jsonl) pins the [migration](adoption-v2.json), including hashes of the prior adoption, events and state. Each revision has a separate scope decision. [Preflight](../../tools/preflight.py) uses the combined replay and grants no permission.
 
@@ -36,7 +36,7 @@ flowchart TD
 
 This diagram omits already accepted prerequisites. The [machine-readable proposal](graph-plan.json) includes them. At the study revision the accepted **G01.03** CLI and **G03.02** network are separate. On the same ramp input the dedicated solver reaches 1.75 mol at 30 s. The CLI rejects the frame field. G15.01 asks for one compatible entry point and the original numerical controls. No solver rewrite is proposed.
 
-This diagram preserves the proposal at planning time. The [live graph](ACTIVE.md) and [G08.01 history review](../reviews/G08.01.md) now support a scope decision on G15.06. Keep its nonliving chamber distinct from the separate closed barrier control.
+This diagram preserves the proposal at planning time. The [live graph](ACTIVE.md) and [G08.01 review](../reviews/G08.01.md) support the [G15.06 observations](../results/engine-transport.md). Use the reviewed observations and frozen controls in any transfer challenge.
 
 For a full inspection, redirect `python -B tools/engine_plan.py --export` to a new UTF-8 file and pass it to `python -B tools/graph_plan.py --graph FILE --validate` or `--mermaid`. The exported graph has planned baseline statuses. Never use its stateless ready list to assign work. [Adoption](../../docs/DEVELOPMENT_PATH.md#d-how-the-plan-changes) requires separate review, a ledger migration preserving historical checksums, regenerated views and reviewed local output mappings. The release gates and G12.02 → G12.03 → G12.04 remain separate.
 

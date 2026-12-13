@@ -1,0 +1,73 @@
+{
+  "producer_sha256": "f13d0717e7f5e7f336f2c955f7af3bb9c5af845132fd6d545abf61c146c09c96",
+  "views": {
+    "pooled": {
+      "stdout_sha256": "976d9d58b2a312a31f3cc9dfe0291afb915057e76300aa1b0baf40f78dfe2dc9",
+      "rows": 6,
+      "at_15_s": {
+        "common_mol": 1e-18,
+        "seconds": 15,
+        "status": "unidentifiable"
+      }
+    },
+    "resolved": {
+      "stdout_sha256": "39596d054d3a30cf573b9fcb38b86118ff8d3b5fabd54d9fdb9e25b099115620",
+      "rows": 6,
+      "at_15_s": {
+        "difference_mol": 7.985162187593771e-19,
+        "left_mol": [
+          8.656774791729181e-19,
+          6.716126041354099e-20
+        ],
+        "seconds": 15,
+        "status": "distinct"
+      }
+    },
+    "carry-over": {
+      "stdout_sha256": "d1162afe8010d7e84d3c94930628ee82bea63fec5bdf09df5a775072b727bb5d",
+      "rows": 6,
+      "at_15_s": {
+        "cases": [
+          {
+            "cells": 1,
+            "outlet_amol": 0.616568204115966,
+            "status": "detected",
+            "steps_per_s": 50,
+            "stock_amol": 0.38343179588403403
+          },
+          {
+            "cells": 8,
+            "outlet_amol": 0.5209501770682826,
+            "status": "detected",
+            "steps_per_s": 20,
+            "stock_amol": 0.4790498229317176
+          },
+          {
+            "cells": 16,
+            "outlet_amol": 0.5081224242465948,
+            "status": "detected",
+            "steps_per_s": 20,
+            "stock_amol": 0.4918775757534057
+          },
+          {
+            "cells": 32,
+            "outlet_amol": 0.5024754009429495,
+            "status": "detected",
+            "steps_per_s": 20,
+            "stock_amol": 0.4975245990570507
+          },
+          {
+            "cells": 32,
+            "outlet_amol": 0.5027726236032206,
+            "status": "detected",
+            "steps_per_s": 40,
+            "stock_amol": 0.4972273763967791
+          }
+        ],
+        "seconds": 15
+      }
+    }
+  },
+  "refusals": 19,
+  "single_time_views": 18
+}

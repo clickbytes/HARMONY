@@ -1,0 +1,56 @@
+{
+  "revision": "engine-6",
+  "baseline_commit": "26ab9cd5068b674a20d0c4f3f7a4c6028e51ac9d",
+  "previous_adoption_sha256_lf": "0d84128bfb875ab694b79b947a728d3d29543295e0e6f39746e92a44f77b1d3e",
+  "previous_events_sha256_lf": "5c62ef42d3da1566c5026dacba2f287c08929e9a0c08f481cecbca9589ddcd9a",
+  "previous_state_sha256_lf": "c83284df9567ed4cea8cde47f5c04a2f1952a7ce5bbfe5e0a0721d82dc988e94",
+  "scope_review_sha256_lf": "d275483deba1463e8071453461f197c2a27e0d32b4bf3149373ef47bad5ca876",
+  "local_output_paths": {
+    "G15.06": [
+      "src/bin/harmony.rs",
+      "src/runner/history.rs",
+      "tests/cli_history.rs",
+      "tests/engine_transport/replay.py",
+      "research/results/engine-transport.md"
+    ]
+  },
+  "input_sha256_lf": {
+    "research/ecosystem/EI-0002/protocol.md": "2aa22097b955a4b9a163bf468cf676c8ce4537e54f8350bb763873922a3642f7",
+    "research/uncertainty.md": "5484edf8d1c7d554df38a595ceb6f8c4a389cc4b026e6dd44dbfbff41cd40e82",
+    "research/experiments/R-COMPARTMENT/protocol.md": "167f38c1be9e6e87325f396562443b3dcafd9fdc32b1eeab29c7d65f6b4c1fb4",
+    "research/experiments/R-COMPARTMENT/source.json": "12c8243390436e55c6937bb137602bdc63d73ae78e67d5c2513976f7b9a3bd99",
+    "research/experiments/R-COMPARTMENT/audit.py": "233e5f7ec4dc2c02a900eb786f3092b94dc8fb05e728c41051f930480489a05b",
+    "research/experiments/R-COMPARTMENT/comparison.json": "8b1eabe7301eec829437e7a5ca38adc86422f094fcdad5a0b5b28d9546cf0108",
+    "applications/organization/compartment/Cargo.toml": "ea721b60d4764c84580ee7ec1b5dd6a7285c4b575cd11778a527439afc9d70b8",
+    "applications/organization/compartment/Cargo.lock": "90f93d8672d418e837fe6d544d5d73e0bb8131954fe471172c39334380f5ee1a",
+    "applications/organization/compartment/src/lib.rs": "6e05acfe190285072c5ce322fe5ff240d82cd01c99d09b6ad8e15b33f863527e",
+    "applications/organization/compartment/src/main.rs": "afa48e228ad4c0d1f9e3ec287a9884490d08cdc4928ccf220ea63b876261b61d",
+    "knowledge/packages/transport/src/lib.rs": "557932951d7fe44978a608adec4af1a3ba4d31bebe9f9ccb6bea65691204bcb3",
+    "knowledge/packages/transport/src/law.rs": "798d9d0bf6ab299e03cfeab3ba711a8fa34296a79f54d087420cf2670d78da8f",
+    "knowledge/packages/transport/compartment.json": "5ecc089bfe751cadb00a96847b5434d7b13c240eaa2935b9f8145d82e12688c9",
+    "crates/harmony-observe/src/lib.rs": "d48ac6ad6da7093376fc18eb41c1900dfa4e7fa0767e7af26e10e5d286d28608",
+    "src/exchange.rs": "70228121fa69488de10d50cf9befab5297580ca12d0a423f0df387b027e56ca5",
+    "docs/CLI.md": "392d968a69d5128212c0b942367c3cc3e55e219967c7f3bc01156444abb5c31a",
+    "research/iterations/2026-12-13-G08.01.md": "28c3cc2e4b1c1eca57d5671332f73a0c4aec3583b50bb0b576e5d96b9359ae18"
+  },
+  "baseline_only_sha256_lf": {
+    "research/graph-plan.json": "49dc714059788bcb3139b3f3f573d26987545405199c6e96dd54ff4efb08f5b8",
+    "research/task-state.json": "840471a8aa1c09893a036cf142e0d8c90091e2262dd34fcb6959ab735dfb9b4d",
+    "research/task-events.jsonl": "97f1394597c516d6d389c73c812c6c1deea25dc155948d7217ac01367482d1d9",
+    "research/authority.json": "4a70b6e1c4d8c4dc2dab13541109f6e739c4351f7604f9ec3d9e508bb52f43b8",
+    "research/coordination/graph-plan.json": "d37265678721a68369ff095c82852cd1d73db4d11f3a593e3dfe361577d9d901",
+    "research/coordination/adoption-v5.json": "0d84128bfb875ab694b79b947a728d3d29543295e0e6f39746e92a44f77b1d3e",
+    "research/coordination/task-state-v5.json": "c83284df9567ed4cea8cde47f5c04a2f1952a7ce5bbfe5e0a0721d82dc988e94",
+    "research/coordination/task-events-v5.jsonl": "5c62ef42d3da1566c5026dacba2f287c08929e9a0c08f481cecbca9589ddcd9a",
+    "tools/graph_plan.py": "5ff6dc98ee9bc92e676df6b8be82ae470b07e2922f2310e09f1d34ccec133e2a",
+    "tools/engine_plan.py": "c9409343e755013d76d8cc1d2149b43646b159bfb08b87ec881c25a974bd3dde",
+    "tools/preflight.py": "79daf16b6ec3dcf7dc021019ca9821feef8ccf6377fba5b071032ebfef5d90a9",
+    "research/reviews/G15.02.md": "11791c596e8da2dca14075cdd079b8e9d3567f6e33dd13cf99eac2a11e65bab2",
+    "research/reviews/G15.05.md": "28e64d584303914143f84545885f6dcecb85538c7c80cb8db86ecfe37ea7f9f5",
+    "research/reviews/G06.05.md": "d313235a3579afc22e19901963ec6bc7959198a73ccc090317cd0560b8b57fe3",
+    "research/reviews/G08.01.md": "9f30fb90beb78372fb9c9893451b114477d19a53c2257cf6751d52c842aeae86",
+    "Cargo.toml": "eeddebdb35931d516f1796dcc8a70703431862c6de7ea8c9f4fe42d818b4f1cb",
+    "Cargo.lock": "0906cd93c78fe598e34522ef068f6d4f53e03033cd94f62dbad6e2b92b1fd740",
+    "src/bin/harmony.rs": "4fb3d8659c35ae525e3964a630cb17a6d574eb9b24801701660f0fd3d492c6dc"
+  }
+}

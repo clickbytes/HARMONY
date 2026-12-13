@@ -1,6 +1,6 @@
 # Active engine extension
 
-Graph `engine-5` builds on [the 84 base tasks](../graph-plan.json). The active graph has 89 tasks and 178 edges. The following table covers the additions only.
+Graph `engine-6` builds on [the 84 base tasks](../graph-plan.json). The active graph has 90 tasks and 182 edges. The following table covers the additions only.
 
 | Task | Prerequisites | Approved implementation outputs |
 |---|---|---|
@@ -9,6 +9,7 @@ Graph `engine-5` builds on [the 84 base tasks](../graph-plan.json). The active g
 | [G15.03](../iterations/2026-12-13-G15.03.md) Show each decoder premise | G15.01, G02.06, G10.02 | `src/runner/lineage.rs`, `tests/cli_lineage.rs`, `src/bin/harmony.rs`, `docs/LINEAGE_CLI.md` |
 | [G15.05](../iterations/2026-12-13-G15.05.md) Expose a failed accuracy test despite conservation | G15.01, G04.01 | `src/runner/diagnostics.rs`, `tests/cli_diagnostics.rs`, `src/bin/harmony.rs`, `docs/DIAGNOSTICS_CLI.md` |
 | [G15.04](../iterations/2026-12-13-G15.04.md) Edit and replay one workbench scenario | G15.02, G15.03, G12.01 | `apps/workbench/session.py`, `apps/workbench/desktop.py`, `apps/workbench/README.md`, `tests/workbench/check.py`, `tests/workbench/desktop.py` |
+| [G15.06](../iterations/2026-12-13-G15.06.md) Replay a nonliving compartment with hidden history | G15.02, G15.05, G06.05, G08.01 | `src/bin/harmony.rs`, `src/runner/history.rs`, `tests/cli_history.rs`, `tests/engine_transport/replay.py`, `research/results/engine-transport.md` |
 
 ## G15.01 acceptance
 
@@ -49,6 +50,14 @@ Round-trip one valid edit through the CLI with identical scenario identity and s
 Stop on hidden parameter changes, evidence mutation or network dependency.
 
 [Scope decision](../reviews/G15.04-scope.md)
+
+## G15.06 acceptance
+
+Replay two preparations with a shared observable. Preserve the controls, units and tolerances accepted under G08.01. Detect carry-over or report unidentifiability.
+
+Wait for G08.01 evidence. Stop before any inference of biological organization.
+
+[Scope decision](../reviews/G15.06-scope.md)
 
 [Dependency diagram](active.mmd) · [Engine roadmap](../../ROADMAP.md)
 

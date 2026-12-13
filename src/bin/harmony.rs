@@ -8,6 +8,8 @@ pub use interactions::*;
 pub mod composition;
 #[path = "../runner/diagnostics.rs"]
 mod diagnostics;
+#[path = "../runner/history.rs"]
+mod history;
 #[path = "../runner/lineage.rs"]
 mod lineage;
 #[path = "../../crates/harmony-solvers/src/lib.rs"]
@@ -26,7 +28,9 @@ use std::process::ExitCode;
 const STATUS: &str = "harmony.status/1-draft";
 const COMPARISON: &str = "harmony.network-comparison/1";
 const HELP: &str = "\
-HARMONY | synthetic closed pair and three-stock network
+HARMONY | synthetic exchange, network and compartment observations
+  harmony history pooled|resolved|carry-over [--at SECONDS] [--json]
+    Pipe the unmodified harmony-compartment report to standard input.
   harmony diagnose NETWORK [--reference FILE] [--json]
   harmony trace hartree|diffusion|alpha-pair|alpha-copy [--without ID] [--root CHECKOUT] [--json]
   harmony compose exchange|metered|thermal [--root CHECKOUT] [--json]
@@ -123,6 +127,7 @@ fn execute(argv: &[String]) -> Result<Value, CliError> {
             .map_err(|msg| CliError::invalid("invalid_composition", msg))
     };
     let (receipt, dir, status) = match args.as_slice() {
+        ["history", options @ ..] => return history::run(options, io::stdin().lock()),
         ["diagnose", input] if path(input) => return diagnostics::run(Path::new(input), None),
         ["diagnose", input, "--reference", reference] if path(input) && path(reference) => {
             return diagnostics::run(Path::new(input), Some(Path::new(reference)));
@@ -192,6 +197,7 @@ fn main() -> ExitCode {
         || value["format"] == composition::FORMAT
         || value["format"] == lineage::FORMAT
         || value["format"] == diagnostics::FORMAT
+        || value["format"] == history::FORMAT
     {
         writeln!(out, "{value}")
     } else if exit == 0 {
