@@ -5,7 +5,8 @@ import json
 from pathlib import Path, PureWindowsPath
 import sys
 
-from graph_plan import load_json, ready, validate_graph, reviewed_state
+from engine_plan import OUTPUTS, active_queue
+from graph_plan import load_json, ready
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -26,24 +27,23 @@ def path_in_scope(path, outputs, root):
 
 
 def load_queue(root, repo):
-    graph = load_json(root / "research/graph-plan.json")
-    tasks, order = validate_graph(graph)
-    state = reviewed_state(root / "research/graph-plan.json", root / "research/task-state.json",
-                           graph, tasks, root / "research/task-events.jsonl")
+    base, graph, tasks, order, state = active_queue(root)
     scope = load_json(root / "research/authority.json")
     eligible = ready(tasks, order, state)
     if (scope["format"] != "harmony.local-scope/1"
-            or scope["graph_revision"] != graph["revision"]
+            or scope["graph_revision"] != base["revision"]
             or scope["workspace"] != "HARMONY"
             or scope["writer_limit"] != 1
             or scope["independent_review_required"] is not True
             or scope["external_writes"] != []
             or not isinstance(scope["local_output_paths"], dict)
+            or scope["local_output_paths"].keys() & OUTPUTS.keys()
             or "GERG" not in scope["historical_only"]):
         raise ValueError("unrecognized or incompatible local scope")
     if repo.strip().casefold() in {r.casefold() for r in scope["historical_only"]}:
         raise ValueError("historical reference only")
-    return tasks, eligible, scope
+    return tasks, eligible, dict(scope, graph_revision=graph["revision"],
+                                 local_output_paths={**scope["local_output_paths"], **OUTPUTS})
 
 
 def scope_group(task, scope):

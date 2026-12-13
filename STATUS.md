@@ -12,6 +12,8 @@ Branch main, graph `0.2-proposed`. The [initial cycle](research/iterations/2026-
 
 The [reviewed state](research/task-state.json) replays against [task events](research/task-events.jsonl) and the original graph of 84 tasks and 166 edges. Records reflect independent technical agent reviews. No H1–H4 claim is accepted. No publication or empirical validation is implied.
 
+**Active engineering extension** — [G15.01](research/reviews/G15.01.md) connects the network solver to the CLI. The [joint replay](research/coordination/ACTIVE.md) adds one accepted extension, for 12 of 29 extension tasks, 36 of 38 core tasks and 0 of 18 partner tasks. The frozen table above and cockpit retain the original graph. G15.02, G15.03 and G15.05 now have accepted dependencies and still require scope review.
+
 ### Working capabilities
 
 - [Open the research cockpit](apps/cockpit/index.html) locally. Use [the reader](apps/cockpit/README.md) to check current inputs and regenerate a view from the reviewed ledger. The HTML export reflects its generation time.
@@ -55,13 +57,13 @@ The [reviewed state](research/task-state.json) replays against [task events](res
 - [Model selection](research/experiments/R-H2-H3/) agreed with exhaustive search for all 12,480 decisions. The [comparison](research/evidence/G05.03/choice.html) records a failed H3 saving against the best fixed representation, reproduced in a separate build.
 - [Compare the two passive interfaces](research/evidence/G06.05/ports.html). The same Rust law drives 48 ideal cases. Zero current can coexist with salt transfer. Voltage clamp fails the shared law and neutral permeability is assigned. [Reproduce the comparison](research/ecosystem/EI-0002/).
 - [Check the impact of an input change](crates/harmony-research/impact/). The offline planner covers 82 files and 26 records. An analytical argument can survive loss of a numerical check. [Tests and limits](tests/invalidation/).
-- [Three-compartment transport](knowledge/models/networks/README.md) includes two internal edges and a changing source. The [offline report](research/evidence/G03.02/network.html) shows six resolutions. Both fixtures meet the stock error target at 16 and 32 steps per second. A larger control fails even at 32. See the [iteration log](research/iterations/2026-12-12-G03.02.md).
+- [Three-compartment transport](knowledge/models/networks/README.md) includes two internal edges and a changing source. The [offline report](research/evidence/G03.02/network.html) shows six resolutions. Both fixtures meet the stock error target at 16 and 32 steps per second. A larger control fails even at 32. See the [iteration log](research/iterations/2026-12-12-G03.02.md). [Run it through the main CLI](docs/NETWORK_CLI.md) and [check the new comparison](research/evidence/G15.01/results.json).
 
 ### Agent coordination and replay
 
 The [scope summary](research/iterations/2026-12-13-coordination.md) groups the live queue in one pass. The [roadmap](ROADMAP.md) gives the assignment template. The [source guide](docs/RESEARCH_SOURCES.md) covers 13 scientific projects and one optional coordination experiment. The [MCL pilot](research/interop/mcl.md) reproduced 20 archived answers. HARMONY's local scoring checks preserve a failed accuracy decision even when balance passes. The effect on live agent cost remains unknown.
 
-The [engine proposal and routing experiment](research/coordination/README.md) add eight review candidates outside the accepted counts. Both fresh readers matched 16/16 route keys. A table used about 27% fewer application tokens in this one batch. Client cost and transfer to new cases remain unknown. The first proposed change connects the existing network solver to the main CLI.
+The [engine graph](research/coordination/ACTIVE.md) includes G15.01. The other seven steps remain proposals. Both readers in the [routing experiment](research/coordination/README.md) matched 16/16 route keys. A table used about 27% fewer application tokens in this one batch. Client cost and transfer to new cases remain unknown.
 
 [Retaining MCL evidence](research/mcl/README.md) is a repository requirement. The first four records cover local message sizes, archived client costs, live routing decisions and a single-row counterexample. They do not establish one preferred language for all tasks.
 

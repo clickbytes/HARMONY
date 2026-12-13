@@ -1,4 +1,4 @@
-"""Read-only projection of the proposed engine steps onto the reviewed HARMONY DAG."""
+"""Validate the active engine extension and inspect the remaining proposals."""
 
 import argparse
 import json
@@ -6,18 +6,20 @@ from pathlib import Path
 import re
 import sys
 
-from graph_plan import file_digest, load_json, reviewed_state, validate_graph
+from graph_plan import (check_events, file_digest, ledger_header, load_json,
+                        parse_json, validate_graph, validate_state)
 
 ROOT = Path(__file__).resolve().parents[1]
 BASE = ROOT / "research/graph-plan.json"
 DELTA = ROOT / "research/coordination/graph-plan.json"
 FIELDS = {"id", "title", "depends_on", "inputs", "outputs", "action", "acceptance", "stop_rule"}
+OUTPUTS = {"G15.01": ["src/bin/harmony.rs", "tests/cli_network.rs", "docs/NETWORK_CLI.md"]}
 
 
-def combine(base, proposal):
+def combine(base, proposal, root=ROOT):
     """Expand only G15. Never attach the reviewed ledger to a different graph."""
     if (proposal["format"] != "harmony.graph-extension/1-proposal"
-            or proposal["base_sha256_lf"] != file_digest(BASE)
+            or proposal["base_sha256_lf"] != file_digest(root / "research/graph-plan.json")
             or proposal["base_revision"] != base["revision"]
             or proposal["revision"] == base["revision"]
             or proposal["phase"]["id"] != "G15" or not proposal["tasks"]):
@@ -32,7 +34,7 @@ def combine(base, proposal):
             parts = name.removesuffix("/").split("/")
             if any(not re.fullmatch(r"[a-zA-Z0-9_][a-zA-Z0-9_.-]*", p) for p in parts):
                 raise ValueError("invalid relative file label")
-            path = ROOT / name
+            path = root / name
             if (path.resolve() != path or parts[0] == "related"
                     or (name in task["inputs"] and not path.is_file())):
                 raise ValueError(f"unavailable or redirected path: {name}")
@@ -46,10 +48,63 @@ def combine(base, proposal):
     return result
 
 
-def view(packet=None, export=False):
-    base = load_json(BASE)
-    tasks, _ = validate_graph(base)
-    state = reviewed_state(BASE, ROOT / "research/task-state.json", base, tasks)
+def active_graph(root=ROOT):
+    directory = root / "research/coordination"
+    adoption = load_json(directory / "adoption.json")
+    delta = directory / "graph-plan.json"
+    if (adoption["revision"] != "engine-1" or adoption["local_output_paths"] != OUTPUTS
+            or adoption["proposal_sha256_lf"] != file_digest(delta)
+            or adoption["scope_review_sha256_lf"] != file_digest(root / "research/reviews/G15.01-scope.md")):
+        raise ValueError("unreviewed engine scope or proposal drift")
+    base = load_json(root / "research/graph-plan.json")
+    proposal = load_json(delta)
+    selected = [dict(t, outputs=OUTPUTS[t["id"]]) for t in proposal["tasks"] if t["id"] in OUTPUTS]
+    graph = combine(base, dict(proposal, tasks=selected), root)
+    graph.update(revision=adoption["revision"], baseline_commit=adoption["baseline_commit"],
+                 meaning="Reviewed additive engine scope. Read dispositions from the joint replay.")
+    return base, graph
+
+
+def journal(directory, allowed):
+    """Keep local sequence and timestamp checks before merging the two histories."""
+    events = [parse_json(line) for line in (directory / "task-events.jsonl").read_text("utf8").splitlines()]
+    if not events:
+        raise ValueError("missing ledger header")
+    previous = ""
+    for i, event in enumerate(events[1:], 1):
+        if (type(event["sequence"]) is not int or event["sequence"] != i
+                or event["task"] not in allowed or event["recorded_utc"] < previous):
+            raise ValueError("invalid ledger order or task scope")
+        previous = event["recorded_utc"]
+    return events[0], events[1:]
+
+
+def active_queue(root=ROOT):
+    """Migrate in memory. Replay once, including cross-scope dependencies and writer leases."""
+    base, graph = active_graph(root)
+    original, _ = validate_graph(base)
+    tasks, order = validate_graph(graph)
+    research = root / "research"
+    directory = research / "coordination"
+    state = validate_state(load_json(research / "task-state.json"), base, original)
+    extra = load_json(directory / "task-state.json")
+    if not isinstance(extra["tasks"], dict) or extra["tasks"].keys() - OUTPUTS.keys():
+        raise ValueError("engine snapshot outside approved scope")
+    snapshot = validate_state(dict(extra, tasks={**state, **extra["tasks"]}), graph, tasks)
+    old, history = journal(research, original)
+    if old != ledger_header(base, research / "graph-plan.json", original):
+        raise ValueError("base ledger mismatch")
+    header, additions = journal(directory, OUTPUTS)
+    merged = sorted(history + additions, key=lambda e: e["recorded_utc"])
+    events = [header, *(dict(e, sequence=i) for i, e in enumerate(merged, 1))]
+    check_events(events, graph, directory / "adoption.json", tasks, snapshot, root)
+    return base, graph, tasks, order, snapshot
+
+
+def view(packet=None, export=False, active=False):
+    base, graph, tasks, _, state = active_queue()
+    if active:
+        return graph
     proposal = load_json(DELTA)
     combined = combine(base, proposal)
     if export:
@@ -61,16 +116,20 @@ def view(packet=None, export=False):
     if packet is not None:
         if packet not in additions:
             raise ValueError("use a proposed G15 ID, or tools/graph_plan.py for the live graph")
-        task = additions[packet]
+        task = tasks.get(packet, additions[packet])
+        if packet in tasks:
+            common.update(proposal_only=False, revision=graph["revision"],
+                          recorded_state=state.get(packet, {}).get("status", "planned"))
         hashes = {name: file_digest(ROOT / name) for name in task["inputs"]}
         return {**common, **task, "missing_acceptance": blockers[packet],
                 "input_sha256_lf": hashes, "owner": "HARMONY",
                 "review": "One writer and one independent reviewer after adoption and scope review."}
     return {**common, "base_revision": base["revision"], "nodes": len(combined["tasks"]),
             "edges": sum(len(t["depends_on"]) for t in combined["tasks"]),
-            "proposed": len(additions),
-            "prerequisites_accepted": [i for i, pending in blockers.items() if not pending],
-            "stop": "Proposal review only. No implementation lease."}
+            "adopted": {i: state.get(i, {}).get("status", "planned") for i in OUTPUTS},
+            "proposed": len(additions.keys() - tasks.keys()),
+            "prerequisites_accepted": [i for i, pending in blockers.items() if not pending and i not in tasks],
+            "stop": "Use preflight for adopted work. Review proposals before adoption."}
 
 
 def main():
@@ -79,9 +138,10 @@ def main():
     mode.add_argument("--next", action="store_true", help="validate and show the proposal frontier")
     mode.add_argument("--packet", metavar="ID", help="inspect one proposal and missing acceptances")
     mode.add_argument("--export", action="store_true", help="print the combined proposal for validation")
+    mode.add_argument("--active", action="store_true", help="print the active graph with baseline statuses")
     args = parser.parse_args()
     try:
-        print(json.dumps(view(args.packet, args.export), ensure_ascii=False, separators=(",", ":")))
+        print(json.dumps(view(args.packet, args.export, args.active), separators=(",", ":")))
     except (OSError, KeyError, TypeError, ValueError, AttributeError) as exc:
         print(f"Plan refused: {exc}", file=sys.stderr)
         sys.exit(2)

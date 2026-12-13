@@ -13,7 +13,9 @@
 | What evidence does one step need? | `python -B tools/engine_plan.py --packet G15.01` | Check the named sources, hashes, gates and stop rule. |
 | Did the two readers agree with the key? | `python -B tools/handoff_trial.py` | Replay first answers locally, with no inference. |
 
-The [canonical graph](../graph-plan.json) and its [review log](../task-events.jsonl) cover 84 tasks and 166 edges. The extension adds eight proposed nodes and 21 edges. The [reader](../../tools/engine_plan.py) checks the base digest, replays the original state against its own graph, and validates the combined proposal in memory. All proposed work remains outside the accepted counts. Only the canonical preflight handles live scope.
+The [canonical graph](../graph-plan.json) and its [review log](../task-events.jsonl) cover 84 tasks and 166 edges. The full proposal adds eight tasks and 21 edges. The [active extension](ACTIVE.md) adds only G15.01 and its two prerequisite edges. Seven steps await review. Use `--active` for the 85-task baseline and `--export` for the 92-task proposal.
+
+The [reader](../../tools/engine_plan.py) checks the base and extension headers, local sequences, timestamps and task ownership. It merges the histories in memory by UTC time, with base entries first on ties, then checks the combined snapshot using the original dependency, lease and review rules. The [extension header](task-events.jsonl) hashes the [adoption record](adoption.json), which binds the reviewed output scope and proposal. The proposal pins the base graph. [Preflight](../../tools/preflight.py) uses this replay and grants no permission.
 
 ```mermaid
 flowchart TD

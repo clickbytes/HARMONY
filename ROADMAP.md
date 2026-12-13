@@ -14,7 +14,7 @@ python tools/graph_plan.py --state research/task-state.json --packet G13.01
 python tools/preflight.py G13.01 --path docs/RELEASE.md
 ```
 
-The [graph](research/graph-plan.json) defines the gate. The [state](research/task-state.json) replays the [events](research/task-events.jsonl). [Summary groups](docs/ECOSYSTEM_PROTOCOL.md#local-preflight-and-source-comparison) show scope only. Verify evidence, authority and leases. Repeat `--path` for every output. No command grants permission.
+The [base graph](research/graph-plan.json) defines the gate. The [state](research/task-state.json) replays the [events](research/task-events.jsonl). The [active extension](research/coordination/ACTIVE.md) adds G15.01 in a joint replay. [Summary groups](docs/ECOSYSTEM_PROTOCOL.md#local-preflight-and-source-comparison) show scope only. Verify evidence, authority and leases. Repeat `--path` for every output. No command grants permission.
 
 Send the packet ID and a short assignment. Workers read only the rules, packet and named inputs needed for their role.
 
@@ -30,12 +30,12 @@ Use [current priorities](#current-priorities) to choose work, [coordination rule
 
 ## Current priorities
 
-Snapshot at [3be1df0](https://github.com/clickbytes/HARMONY/commit/3be1df082de978bdb56e75ec003f78c132c13dde). Recompute before dispatch. The [original milestones](docs/ROADMAP.md) and [iteration tree](docs/ITERATIONS.md) preserve earlier decisions.
+Recompute before dispatch. The [original milestones](docs/ROADMAP.md) and [iteration tree](docs/ITERATIONS.md) preserve earlier decisions.
 
 | Priority | Assignment | Stop or advance |
 |---|---|---|
 | Core · G13.01 | Compare the [release rehearsal](research/reviews/G13.01-rehearsal.md) with the [software release requirements](docs/RELEASE.md). | Record missing owner licensing, notices and Windows CI evidence. Handbook approval covers documentation only. G13.02 waits for accepted prerequisites. |
-| Engine · proposal | Reproduce the [three-compartment scenario](knowledge/models/networks/README.md) through the dedicated solver and the [main CLI](docs/CLI.md). | The solver runs it. The CLI rejects its format. Submit the first change below for review before coding. |
+| Engine · G15.02 proposal | Review the [metered exchange](docs/COMPOSITION.md) packet. The [network CLI](docs/NETWORK_CLI.md) is available for comparison. | Check 93 samples, require exactly one extra 0.3 mol transfer in 30 s and detect a duplicate. Review the paths and adopt the task before implementation. |
 | Physics · G08.01 | Check whether two preparations with the same observation retain different histories. Start from [transport](research/ecosystem/EI-0002/README.md) and [observation](research/uncertainty.md). | Dependencies accepted. Missing [local scope](research/authority.json) blocks implementation. Propose the exact packet paths for review. |
 | Other extensions | G09.01 covers isotope references. G11.02 and G11.03 need matched accuracy and measured cost. G12.02 covers exchange compatibility. | Select only for a concrete blocker. G12.03 automation depends on G12.02. Manual coordination works independently. |
 
@@ -53,11 +53,11 @@ Snapshot at [3be1df0](https://github.com/clickbytes/HARMONY/commit/3be1df082de97
 
 ## Proposed engine path
 
-[Review the graph and handoff experiment](research/coordination/README.md). Run `python -B tools/engine_plan.py --next`, then `python -B tools/engine_plan.py --packet G15.01`. [Adoption](docs/DEVELOPMENT_PATH.md#d-how-the-plan-changes) precedes implementation.
+[Review the graph and handoff experiment](research/coordination/README.md). Run `python -B tools/engine_plan.py --next`, then `python -B tools/engine_plan.py --packet G15.02`. The [active graph](research/coordination/ACTIVE.md) includes G15.01. The other seven steps are proposals. [Adoption](docs/DEVELOPMENT_PATH.md#d-how-the-plan-changes) precedes implementation.
 
-| Proposal | Change | Demonstration |
+| Task | Change | Demonstration |
 |---|---|---|
-| G15.01 | Dispatch by scenario format | Route [ramp.json](knowledge/models/networks/ramp.json) through the main CLI to the existing solver. Replay the [network protocol](research/protocols/network.md), including ≤ 5 × 10⁻¹⁰ mol per stock and transfer at 32 steps/s against both references. Preserve both closed-pair fixtures. Reject unknown formats. |
+| [G15.01](research/iterations/2026-12-13-G15.01.md) | [Accepted for engineering](research/reviews/G15.01.md) | [Run the network](docs/NETWORK_CLI.md) and replay the [protocol](research/protocols/network.md). Both fixtures matched the dedicated solver across six resolutions. At 32 steps/s the worst stock or transfer difference was about 1 × 10⁻¹¹ mol. The higher-rate control still exceeds the limit. |
 | G15.02 | Compose scenarios | Reproduce [metered exchange](docs/COMPOSITION.md) without counting a transfer twice. |
 | G15.03 | Trace decoder inputs | Show the [SEED-G premises](research/interop/seed-g.md) and supplied values. Withhold an incomplete derivation. |
 | G15.04 | Build the workbench | Edit, run and replay one scenario against the same CLI output. |

@@ -1,0 +1,242 @@
+{
+  "cli_sha256": "ccc0f0cc9e452193c471db28dea16d0345440bb98af6b74ad7c5ba21c8eceb4a",
+  "solver_sha256": "d61a6bb89607b64b10e7a4cc0aee2566be8092bab97259db13e9956f179eaa89",
+  "cases": {
+    "pair": {
+      "input_sha256": "23a7887660313f2c8ec066a379dd922d66019849d6ab2865c9adcb05de2e9b36",
+      "input_sha256_lf": "9a8132236f50a55137f8048c3e1ead71329cc4c2f775b07355f28da04d3e4e11",
+      "reference_difference_mol": 6.122324869295426e-13,
+      "runs": [
+        {
+          "steps_per_s": 1,
+          "evaluations": 120,
+          "stdout_sha256": "9a2ec0f054154ae8b5efdcba86f1ac44acec3b7772fddc3f35f90e3040c34385",
+          "max_error_mol": {
+            "inflow": 0.0,
+            "total": 1.6653345369377348e-16,
+            "reported_total": 2.220446049250313e-16,
+            "reported_residual": 2.220446049250313e-16,
+            "component_balance": 2.220446049250313e-16,
+            "matrix_stock": 4.3477153947590885e-06,
+            "matrix_transfer": 4.3477153947590885e-06,
+            "matrix_input": 0.0,
+            "scipy_stock": 4.347715730157464e-06,
+            "scipy_transfer": 4.347715730157464e-06,
+            "scipy_input": 0.0,
+            "pair_formula": 4.3477153947590885e-06
+          }
+        },
+        {
+          "steps_per_s": 2,
+          "evaluations": 240,
+          "stdout_sha256": "0c5ca924a8a550ccca92075d8db8cf40769e43943ca1c2510bca95419396d175",
+          "max_error_mol": {
+            "inflow": 0.0,
+            "total": 1.6653345369377348e-16,
+            "reported_total": 2.220446049250313e-16,
+            "reported_residual": 2.220446049250313e-16,
+            "component_balance": 2.220446049250313e-16,
+            "matrix_stock": 2.4993079206225843e-07,
+            "matrix_transfer": 2.4993079206225843e-07,
+            "matrix_input": 0.0,
+            "scipy_stock": 2.4993112746063417e-07,
+            "scipy_transfer": 2.4993112746063417e-07,
+            "scipy_input": 0.0,
+            "pair_formula": 2.4993079206225843e-07
+          }
+        },
+        {
+          "steps_per_s": 4,
+          "evaluations": 480,
+          "stdout_sha256": "8ea5a13feecd7f4253cd486b3d7625580efd46cc34583da3e21d40f5127bb986",
+          "max_error_mol": {
+            "inflow": 0.0,
+            "total": 3.885780586188048e-16,
+            "reported_total": 4.440892098500626e-16,
+            "reported_residual": 4.440892098500626e-16,
+            "component_balance": 4.440892098500626e-16,
+            "matrix_stock": 1.498207302663701e-08,
+            "matrix_transfer": 1.4982072915614708e-08,
+            "matrix_input": 0.0,
+            "scipy_stock": 1.498240842501275e-08,
+            "scipy_transfer": 1.4982408313990447e-08,
+            "scipy_input": 0.0,
+            "pair_formula": 1.498207302663701e-08
+          }
+        },
+        {
+          "steps_per_s": 8,
+          "evaluations": 960,
+          "stdout_sha256": "a43e870bd77ad968237c5e65cca66b2353e559ae1acb77f8a295d746e7654c17",
+          "max_error_mol": {
+            "inflow": 0.0,
+            "total": 6.661338147750939e-16,
+            "reported_total": 6.661338147750939e-16,
+            "reported_residual": 6.661338147750939e-16,
+            "component_balance": 6.661338147750939e-16,
+            "matrix_stock": 9.170564863048014e-10,
+            "matrix_transfer": 9.170564863048014e-10,
+            "matrix_input": 0.0,
+            "scipy_stock": 9.173918846805407e-10,
+            "scipy_transfer": 9.173918846805407e-10,
+            "scipy_input": 0.0,
+            "pair_formula": 9.170564863048014e-10
+          }
+        },
+        {
+          "steps_per_s": 16,
+          "evaluations": 1920,
+          "stdout_sha256": "5604f26950988478e7d7fa7713646eec8c1370dfc52a3dd2b706195ce5b7fd3a",
+          "max_error_mol": {
+            "inflow": 0.0,
+            "total": 4.996003610813204e-16,
+            "reported_total": 4.440892098500626e-16,
+            "reported_residual": 4.440892098500626e-16,
+            "component_balance": 4.996003610813204e-16,
+            "matrix_stock": 5.672184943961156e-11,
+            "matrix_transfer": 5.672184943961156e-11,
+            "matrix_input": 0.0,
+            "scipy_stock": 5.705724781535082e-11,
+            "scipy_transfer": 5.705724781535082e-11,
+            "scipy_input": 0.0,
+            "pair_formula": 5.672184943961156e-11
+          }
+        },
+        {
+          "steps_per_s": 32,
+          "evaluations": 3840,
+          "stdout_sha256": "1020bb7a051daaa7e3e7f5ced35b4f939bf36a86bbc9f070570d82e560b95e80",
+          "max_error_mol": {
+            "inflow": 0.0,
+            "total": 7.771561172376096e-16,
+            "reported_total": 8.881784197001252e-16,
+            "reported_residual": 8.881784197001252e-16,
+            "component_balance": 7.771561172376096e-16,
+            "matrix_stock": 3.526900993477966e-12,
+            "matrix_transfer": 3.526900993477966e-12,
+            "matrix_input": 0.0,
+            "scipy_stock": 3.969102824186166e-12,
+            "scipy_transfer": 3.969102824186166e-12,
+            "scipy_input": 0.0,
+            "pair_formula": 3.526900993477966e-12
+          }
+        }
+      ]
+    },
+    "ramp": {
+      "input_sha256": "962f3fd59a1cd8c773770ebbaa6fad729e4b0087189d7bcc6805ec11a3a28b0c",
+      "input_sha256_lf": "fa5fd8176d73e7c1bbafaaea9aa4311a64233548c2f8ae4ecf82a2cf06fff634",
+      "reference_difference_mol": 5.863087793045452e-13,
+      "runs": [
+        {
+          "steps_per_s": 1,
+          "evaluations": 120,
+          "stdout_sha256": "a881069d728119873eb564c9735a93edba3d4d984ab4f6d01d15d7b17ff4cc00",
+          "max_error_mol": {
+            "inflow": 1.1102230246251565e-16,
+            "total": 1.1102230246251565e-16,
+            "reported_total": 2.220446049250313e-16,
+            "reported_residual": 2.220446049250313e-16,
+            "component_balance": 2.220446049250313e-16,
+            "matrix_stock": 1.29212505970977e-05,
+            "matrix_transfer": 6.696506084383214e-06,
+            "matrix_input": 1.1102230246251565e-16,
+            "scipy_stock": 1.2921250586550581e-05,
+            "scipy_transfer": 6.696506078804343e-06,
+            "scipy_input": 1.6653345369377348e-16
+          }
+        },
+        {
+          "steps_per_s": 2,
+          "evaluations": 240,
+          "stdout_sha256": "2c3c964ba7dbef6a15fce94ea2c86406ba06df04d87d34fa2ef106c5d2234765",
+          "max_error_mol": {
+            "inflow": 1.1102230246251565e-16,
+            "total": 3.885780586188048e-16,
+            "reported_total": 4.440892098500626e-16,
+            "reported_residual": 4.440892098500626e-16,
+            "component_balance": 6.661338147750939e-16,
+            "matrix_stock": 7.249462369296467e-07,
+            "matrix_transfer": 3.750975706845461e-07,
+            "matrix_input": 1.1102230246251565e-16,
+            "scipy_stock": 7.249462263825279e-07,
+            "scipy_transfer": 3.750975651056754e-07,
+            "scipy_input": 1.6653345369377348e-16
+          }
+        },
+        {
+          "steps_per_s": 4,
+          "evaluations": 480,
+          "stdout_sha256": "272e13c75190a4af453036b5b181b1df72e4d7ac35e9a50ca98fac634f81e1cb",
+          "max_error_mol": {
+            "inflow": 3.3306690738754696e-16,
+            "total": 7.216449660063518e-16,
+            "reported_total": 7.771561172376096e-16,
+            "reported_residual": 9.43689570931383e-16,
+            "component_balance": 1.3322676295501878e-15,
+            "matrix_stock": 4.2933338884054706e-08,
+            "matrix_transfer": 2.219537176273434e-08,
+            "matrix_input": 2.220446049250313e-16,
+            "scipy_stock": 4.293332833693597e-08,
+            "scipy_transfer": 2.219536618386364e-08,
+            "scipy_input": 3.3306690738754696e-16
+          }
+        },
+        {
+          "steps_per_s": 8,
+          "evaluations": 960,
+          "stdout_sha256": "768176eb5d34942719dcc5fbb11e01f1db0cb4b60326a94fefebba23931fceea",
+          "max_error_mol": {
+            "inflow": 2.220446049250313e-16,
+            "total": 8.881784197001252e-16,
+            "reported_total": 8.881784197001252e-16,
+            "reported_residual": 8.881784197001252e-16,
+            "component_balance": 1.5543122344752192e-15,
+            "matrix_stock": 2.6121054763628138e-09,
+            "matrix_transfer": 1.3497968853748432e-09,
+            "matrix_input": 2.220446049250313e-16,
+            "scipy_stock": 2.61209492924408e-09,
+            "scipy_transfer": 1.3497913065041445e-09,
+            "scipy_input": 2.220446049250313e-16
+          }
+        },
+        {
+          "steps_per_s": 16,
+          "evaluations": 1920,
+          "stdout_sha256": "7ddb9ea8fab7317e9d96a87d0351e772828ff7d26cabc8bdd6caa8ea87482a4e",
+          "max_error_mol": {
+            "inflow": 2.220446049250313e-16,
+            "total": 1.2212453270876722e-15,
+            "reported_total": 1.2212453270876722e-15,
+            "reported_residual": 9.992007221626409e-16,
+            "component_balance": 1.6653345369377348e-15,
+            "matrix_stock": 1.6107626343853099e-10,
+            "matrix_transfer": 8.321721089998846e-11,
+            "matrix_input": 2.220446049250313e-16,
+            "scipy_stock": 1.6106571631979705e-10,
+            "scipy_transfer": 8.321163202928972e-11,
+            "scipy_input": 2.220446049250313e-16
+          }
+        },
+        {
+          "steps_per_s": 32,
+          "evaluations": 3840,
+          "stdout_sha256": "8983ea73e808f29ec38d0f49cf2b3c6ab146375fdde6625810f1d40cfca1e886",
+          "max_error_mol": {
+            "inflow": 2.220446049250313e-16,
+            "total": 1.4432899320127035e-15,
+            "reported_total": 1.3322676295501878e-15,
+            "reported_residual": 1.4432899320127035e-15,
+            "component_balance": 1.7763568394002505e-15,
+            "matrix_stock": 9.999667760496322e-12,
+            "matrix_transfer": 5.16570120012716e-12,
+            "matrix_input": 2.220446049250313e-16,
+            "scipy_stock": 9.989120641762383e-12,
+            "scipy_transfer": 5.160122329428418e-12,
+            "scipy_input": 2.220446049250313e-16
+          }
+        }
+      ]
+    }
+  }
+}

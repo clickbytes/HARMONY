@@ -12,7 +12,7 @@ import preflight
 
 class QueueSummary(unittest.TestCase):
     def test_partitions_reviewed_queue_once(self):
-        with patch.object(preflight, "reviewed_state", wraps=preflight.reviewed_state) as replay:
+        with patch.object(preflight, "active_queue", wraps=preflight.active_queue) as replay:
             result = preflight.summary()
             replay.assert_called_once()
         tasks, eligible, scope = preflight.load_queue(preflight.ROOT, "HARMONY")
@@ -56,7 +56,7 @@ class QueueSummary(unittest.TestCase):
                 self.assertEqual([data[k] for k in ("scope_matches", "scope_review", "external")],
                                  [[], [], []])
                 self.assertIs(data["permission_granted"], False)
-            with patch.object(preflight, "reviewed_state", side_effect=ValueError("drift")), \
+            with patch.object(preflight, "active_queue", side_effect=ValueError("drift")), \
                     contextlib.redirect_stdout(io.StringIO()) as out, \
                     contextlib.redirect_stderr(io.StringIO()) as err:
                 self.assertEqual(preflight.main(), 2)

@@ -95,13 +95,13 @@ For example, [MATTER](research/interop/matter.md) helps distinguish a temperatur
 
 **Working snapshot, 13 December 2026.** The Rust tools cover exchange networks, time integration, thermal and chemical balances, diffusion and steady ion transport in controlled examples. Empirical validation, cross-family generality, multiscale predictions and a universal generator remain open. See [current status](STATUS.md) and [iteration records](research/iterations/).
 
-**[Open the offline research cockpit](apps/cockpit/index.html)** from a checkout. Compare synthetic runs, explore all 84 tasks and trace a failed check to its evidence. For a current terminal report run `python -I -B apps/cockpit/report.py`. [Reader and verification guide](apps/cockpit/README.md).
+**[Open the offline research cockpit](apps/cockpit/index.html)** from a checkout. Compare synthetic runs, explore the 84 base tasks and trace a failed check to its evidence. For a current terminal report run `python -I -B apps/cockpit/report.py`. [Reader and verification guide](apps/cockpit/README.md).
 
 ### Run a simulation and verify it
 
-The main CLI supports two synthetic examples, exchange and heat transfer. Other studies have their own commands in the [experiment guide](#experiment-guide). To check the saved examples without building Rust, run `python tools/compare_consumers.py` from the repository root.
+The main CLI saves and verifies closed-pair exchange and heat transfer. It also runs a three-compartment network directly to stdout. Other studies have their own commands in the [experiment guide](#experiment-guide). To check the saved examples without building Rust, run `python tools/compare_consumers.py` from the repository root.
 
-Use Rust edition 2024 with the dependencies in `Cargo.lock` cached for offline operation. See the [build guide](docs/RELEASE.md) for cache preparation. The executable runs without Python. On Windows append `.exe` to the binary path. Choose a new output directory for each run.
+Use Rust edition 2024 with the dependencies in `Cargo.lock` cached for offline operation. See the [build guide](docs/RELEASE.md) for cache preparation. The executable runs without Python. On Windows append `.exe` to the binary path. Choose a new output directory for each closed-pair run.
 
 ```sh
 cargo test --locked --offline
@@ -115,7 +115,18 @@ python tools/compare_consumers.py --binary target/release/harmony
 
 [CLI guide](docs/CLI.md) · [Exchange](examples/exchange/README.md) · [Heat transfer](examples/thermal/README.md) · [Known numerical limits](docs/MODEL_CONTRACT.md) · [Knowledge record checks](docs/KNOWLEDGE_CONTRACT.md)
 
-Both fixtures use 31 samples from 0 to 30 s. The Python audit uses 80-digit arithmetic and checks the retained data without running the original binary. Exact replay via the CLI requires the original executable bytes. Rebuilding can change that identity. The earlier `cargo run --locked --offline --example exchange` still prints a nine-place CSV. No general composition, automatic scale selection, live integrations or GPU solver is available.
+Both closed-pair fixtures use 31 samples from 0 to 30 s. The Python audit uses 80-digit arithmetic and checks the retained data without running the original binary. Exact replay via the CLI requires the original executable bytes. Rebuilding can change that identity. The earlier `cargo run --locked --offline --example exchange` still prints a nine-place CSV. No general composition, automatic scale selection, live integrations or GPU solver is available.
+
+### Follow a changing inflow
+
+Start with 1 mol in A. The source adds another 0.75 mol over 30 s. How much reaches C? Read the last sample’s third stock and compare it with the signed transfer from B to C.
+
+```sh
+target/release/harmony validate knowledge/models/networks/ramp.json --json
+target/release/harmony run knowledge/models/networks/ramp.json --steps-per-second 32 --json
+```
+
+[Read the network output and reproduce the comparison](docs/NETWORK_CLI.md). At 32 steps/s both fixtures passed the numerical checks. The higher-rate control shows why an accepted input can still miss the error target.
 
 <details>
 <summary>Trace a result to its inputs and run the reference tests</summary>
@@ -238,7 +249,7 @@ Similar equations may describe different physical mechanisms. Each capability mu
 
 **[Engine roadmap and multi-agent assignments](ROADMAP.md)** · [Dispatch one task](ROADMAP.md#dispatch-one-task) · [Proposed engine path](ROADMAP.md#proposed-engine-path)
 
-[Inspect the proposed engine graph and handoff trial](research/coordination/README.md). Run `python -B tools/engine_plan.py --next` to see which proposed steps have accepted prerequisites. The reviewed graph remains the authority for live assignments.
+[Inspect the active engine step](research/coordination/ACTIVE.md) and [handoff trial](research/coordination/README.md). Run `python -B tools/engine_plan.py --next` to distinguish adopted tasks from proposals with accepted prerequisites. Check live scope through `python -B tools/preflight.py --summary`.
 
 Use `python tools/preflight.py --summary` to see which dependency-ready tasks have matching local scope. Follow the [handoff](docs/AGENT_HANDOFF.md#choosing-context) for CodeGraph, RTK and MCL. Check the [ledger](research/LEDGER.md), task packet, evidence and individual output paths before assignment. Partner work needs separate authorization. GERG is permanently reference-only.
 

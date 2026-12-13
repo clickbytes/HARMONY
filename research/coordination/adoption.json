@@ -1,0 +1,13 @@
+{
+  "revision": "engine-1",
+  "baseline_commit": "17180038f15ac17436109125823e12d2711bbe89",
+  "proposal_sha256_lf": "d37265678721a68369ff095c82852cd1d73db4d11f3a593e3dfe361577d9d901",
+  "scope_review_sha256_lf": "6ef47ee46637232c7a3752315b4fe5027db3fa5e8179ca32ac768492834af7a7",
+  "local_output_paths": {
+    "G15.01": [
+      "src/bin/harmony.rs",
+      "tests/cli_network.rs",
+      "docs/NETWORK_CLI.md"
+    ]
+  }
+}

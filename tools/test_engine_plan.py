@@ -2,10 +2,15 @@
 
 import copy
 import json
+import os
+import subprocess
+import sys
 import unittest
+from unittest.mock import patch
 
 import engine_plan as plan
 import handoff_trial as trial
+import preflight
 from graph_plan import load_json, validate_graph
 
 
@@ -25,12 +30,17 @@ class EngineProjection(unittest.TestCase):
                              ("planned", "HARMONY", "extension"))
             self.assertFalse(task["external_authorization_required"])
 
-    def test_one_bounded_proposal_without_write_rights(self):
+    def test_one_adopted_task_without_write_rights(self):
         result = plan.view()
-        self.assertEqual(result["prerequisites_accepted"], ["G15.01"])
+        self.assertEqual(list(result["adopted"]), ["G15.01"])
+        self.assertEqual(result["proposed"], 7)
         first = plan.view("G15.01")
+        self.assertFalse(first["proposal_only"])
+        self.assertTrue(plan.view("G15.02")["proposal_only"])
+        self.assertEqual(first["recorded_state"], result["adopted"]["G15.01"])
+        self.assertEqual(result["prerequisites_accepted"],
+                         ["G15.02", "G15.03", "G15.05"] if first["recorded_state"] == "accepted" else [])
         for view, cap in ((result, 512), (first, 2048)):
-            self.assertTrue(view["proposal_only"])
             self.assertIs(view["permission_granted"], False)
             self.assertLessEqual(len(json.dumps(view, separators=(",", ":")).encode()) + 1, cap)
         self.assertEqual(first["missing_acceptance"], [])
@@ -38,6 +48,41 @@ class EngineProjection(unittest.TestCase):
         self.assertIn("G15.02", plan.view("G15.06")["missing_acceptance"])
         with self.assertRaises(ValueError):
             plan.view("G13.01")
+
+    def test_active_projection_and_scope(self):
+        graph = plan.view(active=True)
+        tasks, _ = validate_graph(graph)
+        self.assertEqual(graph["tasks"][:84], self.base["tasks"])
+        self.assertEqual(len(tasks), 85)
+        self.assertEqual(sum(len(t["depends_on"]) for t in tasks.values()), 168)
+        paths = ["src/bin/harmony.rs", "tests/cli_network.rs", "docs/NETWORK_CLI.md"]
+        self.assertEqual(tasks["G15.01"]["outputs"], paths)
+        with patch.object(preflight, "ready", return_value=["G15.01"]):
+            self.assertFalse(preflight.inspect("G15.01", paths=paths)["permission_granted"])
+            for name in ("Cargo.toml", "Cargo.lock", "docs/CLI.md", "src/lib.rs"):
+                with self.assertRaisesRegex(ValueError, "outside"):
+                    preflight.inspect("G15.01", paths=[name])
+        with self.assertRaises(KeyError):
+            preflight.inspect("G15.02")
+
+    def test_graph_exports_on_legacy_console(self):
+        for flag, size in (("--active", 85), ("--export", 92)):
+            data = subprocess.check_output(
+                [sys.executable, "-B", plan.__file__, flag],
+                env={**os.environ, "PYTHONIOENCODING": "cp1252"})
+            self.assertEqual(len(json.loads(data)["tasks"]), size)
+
+    def test_refuse_unreviewed_adoption_and_history(self):
+        def altered(path):
+            data = load_json(path)
+            if path.name == "adoption.json":
+                data["local_output_paths"]["G15.01"].append("Cargo.toml")
+            return data
+
+        with patch.object(plan, "load_json", side_effect=altered), self.assertRaises(ValueError):
+            plan.active_queue()
+        with self.assertRaisesRegex(ValueError, "scope"):
+            plan.journal(plan.BASE.parent, plan.OUTPUTS)
 
     def test_reject_graph_drift_and_scope_overrides(self):
         for change in ({"id": "G15.02"}, {"id": "G01.03"}, {"depends_on": ["G15.08"]},
