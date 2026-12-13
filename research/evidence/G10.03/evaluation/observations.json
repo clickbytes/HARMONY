@@ -1,0 +1,3747 @@
+{
+  "checkpoint": "3fc0929af2ad6d3c504a448cf48f877b1188b5d5",
+  "forecast_sha256": "2f6a29db9f6eeebbddd0be96a73012a39efcc94d9b9a0ea686302bb19255beb4",
+  "bytes_lf": {
+    "research/graph-plan.json": 92877,
+    "research/seed-audit/sources.json": 5682,
+    "research/seed-audit/account.py": 8248,
+    "research/evidence/G10.02/audit.json": 4036,
+    "registry/generator-candidates.json": 10481,
+    "registry/models.lock.json": 11486,
+    "crates/harmony-registry/src/lib.rs": 3521,
+    "crates/harmony-observe/src/lib.rs": 4985,
+    "knowledge/constants/si.json": 1270,
+    "knowledge/constants/codata.json": 618,
+    "knowledge/decoders/reference/src/lib.rs": 3910,
+    "knowledge/decoders/reference/Cargo.toml": 171,
+    "crates/harmony-knowledge/src/lib.rs": 5922,
+    "research/evidence/G10.03/checks.jsonl": 7067,
+    "research/experiments/R-GENERATOR/controls.py": 2958,
+    "research/experiments/R-GENERATOR/protocol.md": 10201,
+    "sdk/generator/.gitignore": 9,
+    "sdk/generator/Cargo.lock": 2854,
+    "sdk/generator/Cargo.toml": 284,
+    "sdk/generator/src/lib.rs": 8040,
+    "sdk/generator/src/main.rs": 2433,
+    "research/experiments/R-GENERATOR/forecast.json": 4036,
+    "research/experiments/R-GENERATOR/audit.py": 12030
+  },
+  "modes": {
+    "direct": {
+      "cost": {
+        "tokens": 2,
+        "description_bits": 13,
+        "history_root_bits": 0,
+        "case_bits": 128,
+        "partial_total_bits": 8333
+      },
+      "stream_sha256": "fd4edc7494d358bb46c3fb418686e89592e7ce256ba9ec4d09586ec54cea3f48",
+      "bytes": 23490,
+      "peak": {
+        "numeric": 3.24500364416718e-16,
+        "energy": 3.24500364416718e-16,
+        "radius": 1.90133851612046e-16
+      },
+      "energy": 65,
+      "joint": 65,
+      "forecast_matched": true,
+      "rejections": 19,
+      "scores": [
+        {
+          "kind": "nominal",
+          "ppm": 0,
+          "numeric": 2.056031348818016e-16,
+          "energy": 2.056031348818016e-16,
+          "radius": 4.454602447602584e-17,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "alpha",
+          "ppm": -912,
+          "numeric": 1.8276010053651637e-16,
+          "energy": 1.8276010053651637e-16,
+          "radius": 9.578395756031101e-17,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "moment",
+          "ppm": 390,
+          "numeric": 2.056031348818016e-16,
+          "energy": 2.056031348818016e-16,
+          "radius": 4.454602447602584e-17,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "mass",
+          "ppm": -429,
+          "numeric": 7.854754369709124e-17,
+          "energy": 2.7504391467165702e-17,
+          "radius": 2.5273792242322853e-17,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "null",
+          "ppm": -862,
+          "numeric": 3.24500364416718e-16,
+          "energy": 3.24500364416718e-16,
+          "radius": 1.0287961166042203e-16,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "alpha",
+          "ppm": -812,
+          "numeric": 9.056891567334319e-17,
+          "energy": 6.163931040541057e-17,
+          "radius": 9.056891567334319e-17,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "moment",
+          "ppm": 890,
+          "numeric": 2.056031348818016e-16,
+          "energy": 2.056031348818016e-16,
+          "radius": 4.454602447602584e-17,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "mass",
+          "ppm": -280,
+          "numeric": 1.0662983720271843e-16,
+          "energy": 1.0662983720271843e-16,
+          "radius": 8.324851311451031e-17,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "null",
+          "ppm": 743,
+          "numeric": 1.0421369555267248e-16,
+          "energy": 2.8901968448961726e-17,
+          "radius": 1.0421369555267248e-16,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "alpha",
+          "ppm": -915,
+          "numeric": 1.1958843079364552e-16,
+          "energy": 1.1958843079364552e-16,
+          "radius": 9.811548574750634e-17,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "moment",
+          "ppm": 381,
+          "numeric": 2.056031348818016e-16,
+          "energy": 2.056031348818016e-16,
+          "radius": 4.454602447602584e-17,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "mass",
+          "ppm": -888,
+          "numeric": 1.643923406990527e-16,
+          "energy": 1.643923406990527e-16,
+          "radius": 1.0879127634695198e-16,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "null",
+          "ppm": 242,
+          "numeric": 2.056031348818016e-16,
+          "energy": 2.056031348818016e-16,
+          "radius": 1.90133851612046e-16,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "alpha",
+          "ppm": 947,
+          "numeric": 7.711633789802432e-17,
+          "energy": 7.711633789802432e-17,
+          "radius": 6.155181884956969e-17,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "moment",
+          "ppm": 256,
+          "numeric": 2.056031348818016e-16,
+          "energy": 2.056031348818016e-16,
+          "radius": 4.454602447602584e-17,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "mass",
+          "ppm": 666,
+          "numeric": 1.0402555997019878e-16,
+          "energy": 1.0402555997019878e-16,
+          "radius": 3.450636089047093e-17,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "null",
+          "ppm": 992,
+          "numeric": 3.24500364416718e-16,
+          "energy": 3.24500364416718e-16,
+          "radius": 9.917543682562054e-17,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "alpha",
+          "ppm": 135,
+          "numeric": 2.678728681646404e-16,
+          "energy": 2.678728681646404e-16,
+          "radius": 5.94630665913574e-17,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "moment",
+          "ppm": 243,
+          "numeric": 2.056031348818016e-16,
+          "energy": 2.056031348818016e-16,
+          "radius": 4.454602447602584e-17,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "mass",
+          "ppm": -509,
+          "numeric": 2.2200705560725477e-16,
+          "energy": 2.2200705560725477e-16,
+          "radius": 1.9835880445469736e-17,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "null",
+          "ppm": 517,
+          "numeric": 2.056031348818016e-16,
+          "energy": 2.056031348818016e-16,
+          "radius": 3.9248969408623326e-17,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "alpha",
+          "ppm": -376,
+          "numeric": 2.222387169403219e-16,
+          "energy": 2.222387169403219e-16,
+          "radius": 8.252165077582465e-17,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "moment",
+          "ppm": -668,
+          "numeric": 2.056031348818016e-16,
+          "energy": 2.056031348818016e-16,
+          "radius": 4.454602447602584e-17,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "mass",
+          "ppm": 848,
+          "numeric": 1.0651116139855395e-16,
+          "energy": 1.0651116139855395e-16,
+          "radius": 8.066773694868705e-17,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "null",
+          "ppm": 187,
+          "numeric": 4.8294499320003694e-17,
+          "energy": 2.8901968448961726e-17,
+          "radius": 4.8294499320003694e-17,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "alpha",
+          "ppm": -470,
+          "numeric": 9.24050005736461e-17,
+          "energy": 2.6378527668699695e-17,
+          "radius": 9.24050005736461e-17,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "moment",
+          "ppm": 987,
+          "numeric": 2.056031348818016e-16,
+          "energy": 2.056031348818016e-16,
+          "radius": 4.454602447602584e-17,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "mass",
+          "ppm": -188,
+          "numeric": 1.4673008099022808e-16,
+          "energy": 1.4673008099022808e-16,
+          "radius": 1.5875994649319658e-17,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "null",
+          "ppm": -780,
+          "numeric": 1.6257101541115732e-16,
+          "energy": 2.8901968448961726e-17,
+          "radius": 1.6257101541115732e-16,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "alpha",
+          "ppm": 895,
+          "numeric": 5.345554425034005e-17,
+          "energy": 5.345554425034005e-17,
+          "radius": 2.866667133434297e-17,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "moment",
+          "ppm": -289,
+          "numeric": 2.056031348818016e-16,
+          "energy": 2.056031348818016e-16,
+          "radius": 4.454602447602584e-17,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "mass",
+          "ppm": 923,
+          "numeric": 5.88635309774541e-17,
+          "energy": 1.6356103188880586e-17,
+          "radius": 5.725182728245599e-17,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "null",
+          "ppm": 627,
+          "numeric": 2.056031348818016e-16,
+          "energy": 2.056031348818016e-16,
+          "radius": 2.7735905011339213e-17,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "alpha",
+          "ppm": 441,
+          "numeric": 1.7942462868315116e-16,
+          "energy": 1.7942462868315116e-16,
+          "radius": 2.7744538014548708e-17,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "moment",
+          "ppm": -254,
+          "numeric": 2.056031348818016e-16,
+          "energy": 2.056031348818016e-16,
+          "radius": 4.454602447602584e-17,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "mass",
+          "ppm": -861,
+          "numeric": 1.0794436937134966e-16,
+          "energy": 2.3754020248687825e-17,
+          "radius": 1.0794436937134966e-16,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "null",
+          "ppm": 231,
+          "numeric": 1.4779919798387814e-16,
+          "energy": 1.4779919798387814e-16,
+          "radius": 4.477629090322463e-17,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "alpha",
+          "ppm": 675,
+          "numeric": 8.844645845192304e-17,
+          "energy": 1.2174562057454393e-17,
+          "radius": 8.844645845192304e-17,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "moment",
+          "ppm": 786,
+          "numeric": 2.056031348818016e-16,
+          "energy": 2.056031348818016e-16,
+          "radius": 4.454602447602584e-17,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "mass",
+          "ppm": 923,
+          "numeric": 5.88635309774541e-17,
+          "energy": 1.6356103188880586e-17,
+          "radius": 5.725182728245599e-17,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "null",
+          "ppm": -535,
+          "numeric": 3.24500364416718e-16,
+          "energy": 3.24500364416718e-16,
+          "radius": 7.71158554988298e-17,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "alpha",
+          "ppm": -351,
+          "numeric": 1.594302716586002e-16,
+          "energy": 1.594302716586002e-16,
+          "radius": 1.7422897412110526e-17,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "moment",
+          "ppm": -502,
+          "numeric": 2.056031348818016e-16,
+          "energy": 2.056031348818016e-16,
+          "radius": 4.454602447602584e-17,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "mass",
+          "ppm": -340,
+          "numeric": 2.4954952065149593e-16,
+          "energy": 2.4954952065149593e-16,
+          "radius": 8.193681514486001e-17,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "null",
+          "ppm": -752,
+          "numeric": 4.081034856252152e-17,
+          "energy": 2.8901968448961726e-17,
+          "radius": 7.819673880824269e-18,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "alpha",
+          "ppm": -618,
+          "numeric": 1.4641910292555174e-16,
+          "energy": 8.973141723240381e-17,
+          "radius": 1.4641910292555174e-16,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "moment",
+          "ppm": 959,
+          "numeric": 2.056031348818016e-16,
+          "energy": 2.056031348818016e-16,
+          "radius": 4.454602447602584e-17,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "mass",
+          "ppm": 980,
+          "numeric": 1.5910744247350877e-16,
+          "energy": 1.1025320977137569e-16,
+          "radius": 1.5910744247350877e-16,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "null",
+          "ppm": -103,
+          "numeric": 1.4779919798387814e-16,
+          "energy": 1.4779919798387814e-16,
+          "radius": 3.757001645441609e-17,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "alpha",
+          "ppm": -961,
+          "numeric": 1.3393940335074541e-16,
+          "energy": 1.3393940335074541e-16,
+          "radius": 3.993340429288873e-17,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "moment",
+          "ppm": 352,
+          "numeric": 2.056031348818016e-16,
+          "energy": 2.056031348818016e-16,
+          "radius": 4.454602447602584e-17,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "mass",
+          "ppm": -586,
+          "numeric": 2.345634032584366e-16,
+          "energy": 2.345634032584366e-16,
+          "radius": 2.3824464256594124e-17,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "null",
+          "ppm": 951,
+          "numeric": 1.1362579623570557e-16,
+          "energy": 2.8901968448961726e-17,
+          "radius": 1.1362579623570557e-16,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "alpha",
+          "ppm": -322,
+          "numeric": 5.711616392226457e-17,
+          "energy": 8.145063844219101e-19,
+          "radius": 3.714257984892915e-17,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "moment",
+          "ppm": 362,
+          "numeric": 2.056031348818016e-16,
+          "energy": 2.056031348818016e-16,
+          "radius": 4.454602447602584e-17,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "mass",
+          "ppm": -412,
+          "numeric": 1.0288259342326035e-16,
+          "energy": 1.0288259342326035e-16,
+          "radius": 7.242312501835334e-17,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "null",
+          "ppm": 843,
+          "numeric": 1.4779919798387814e-16,
+          "energy": 1.4779919798387814e-16,
+          "radius": 8.500201135763644e-17,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "alpha",
+          "ppm": -210,
+          "numeric": 1.9753434418131323e-16,
+          "energy": 1.9753434418131323e-16,
+          "radius": 9.252357941544714e-17,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "moment",
+          "ppm": 848,
+          "numeric": 2.056031348818016e-16,
+          "energy": 2.056031348818016e-16,
+          "radius": 4.454602447602584e-17,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "mass",
+          "ppm": 219,
+          "numeric": 6.336531107562515e-17,
+          "energy": 5.520736465137612e-17,
+          "radius": 6.336531107562515e-17,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "null",
+          "ppm": 879,
+          "numeric": 1.4779919798387814e-16,
+          "energy": 1.4779919798387814e-16,
+          "radius": 2.7469479459368912e-17,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "alpha",
+          "ppm": 293,
+          "numeric": 1.116479680837091e-16,
+          "energy": 1.116479680837091e-16,
+          "radius": 5.584133332885729e-17,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "moment",
+          "ppm": -781,
+          "numeric": 2.056031348818016e-16,
+          "energy": 2.056031348818016e-16,
+          "radius": 4.454602447602584e-17,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "mass",
+          "ppm": 655,
+          "numeric": 2.0672180404285315e-16,
+          "energy": 2.0672180404285315e-16,
+          "radius": 3.224663932133392e-17,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "null",
+          "ppm": 140,
+          "numeric": 2.056031348818016e-16,
+          "energy": 2.056031348818016e-16,
+          "radius": 1.630890777915702e-16,
+          "levels_ok": true,
+          "joint_ok": true
+        }
+      ]
+    },
+    "spectral": {
+      "cost": {
+        "tokens": 11,
+        "description_bits": 58,
+        "history_root_bits": 0,
+        "case_bits": 128,
+        "partial_total_bits": 8378
+      },
+      "stream_sha256": "a97661f9017760207da571dee06490d409ca2a806bcf21c4ce2cc0334928524a",
+      "bytes": 24093,
+      "peak": {
+        "numeric": 3.774608947332988e-16,
+        "energy": 3.774608947332988e-16,
+        "radius": 2.8134780937162247e-16
+      },
+      "energy": 65,
+      "joint": 65,
+      "forecast_matched": true,
+      "rejections": 19,
+      "scores": [
+        {
+          "kind": "nominal",
+          "ppm": 0,
+          "numeric": 2.056031348818016e-16,
+          "energy": 2.056031348818016e-16,
+          "radius": 4.454602447602584e-17,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "alpha",
+          "ppm": -912,
+          "numeric": 1.8276010053651637e-16,
+          "energy": 1.8276010053651637e-16,
+          "radius": 9.578395756031101e-17,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "moment",
+          "ppm": 390,
+          "numeric": 2.056031348818016e-16,
+          "energy": 2.056031348818016e-16,
+          "radius": 4.454602447602584e-17,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "mass",
+          "ppm": -429,
+          "numeric": 1.4734209109016636e-16,
+          "energy": 2.7504391467165702e-17,
+          "radius": 1.4734209109016636e-16,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "null",
+          "ppm": -862,
+          "numeric": 3.24500364416718e-16,
+          "energy": 3.24500364416718e-16,
+          "radius": 1.0287961166042203e-16,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "alpha",
+          "ppm": -812,
+          "numeric": 9.056891567334319e-17,
+          "energy": 6.163931040541057e-17,
+          "radius": 9.056891567334319e-17,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "moment",
+          "ppm": 890,
+          "numeric": 2.056031348818016e-16,
+          "energy": 2.056031348818016e-16,
+          "radius": 4.454602447602584e-17,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "mass",
+          "ppm": -280,
+          "numeric": 2.053350079449587e-16,
+          "energy": 1.0662983720271843e-16,
+          "radius": 2.053350079449587e-16,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "null",
+          "ppm": 743,
+          "numeric": 1.0421369555267248e-16,
+          "energy": 2.8901968448961726e-17,
+          "radius": 1.0421369555267248e-16,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "alpha",
+          "ppm": -915,
+          "numeric": 1.1958843079364552e-16,
+          "energy": 1.1958843079364552e-16,
+          "radius": 9.811548574750634e-17,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "moment",
+          "ppm": 381,
+          "numeric": 2.056031348818016e-16,
+          "energy": 2.056031348818016e-16,
+          "radius": 4.454602447602584e-17,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "mass",
+          "ppm": -888,
+          "numeric": 1.643923406990527e-16,
+          "energy": 1.643923406990527e-16,
+          "radius": 1.0879127634695198e-16,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "null",
+          "ppm": 242,
+          "numeric": 1.4779919798387814e-16,
+          "energy": 1.4779919798387814e-16,
+          "radius": 6.804270904528427e-17,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "alpha",
+          "ppm": 947,
+          "numeric": 7.711633789802432e-17,
+          "energy": 7.711633789802432e-17,
+          "radius": 6.155181884956969e-17,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "moment",
+          "ppm": 256,
+          "numeric": 2.056031348818016e-16,
+          "energy": 2.056031348818016e-16,
+          "radius": 4.454602447602584e-17,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "mass",
+          "ppm": 666,
+          "numeric": 1.2404816649990618e-16,
+          "energy": 1.0402555997019878e-16,
+          "radius": 8.769566011141506e-17,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "null",
+          "ppm": 992,
+          "numeric": 3.24500364416718e-16,
+          "energy": 3.24500364416718e-16,
+          "radius": 9.917543682562054e-17,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "alpha",
+          "ppm": 135,
+          "numeric": 2.678728681646404e-16,
+          "energy": 2.678728681646404e-16,
+          "radius": 5.94630665913574e-17,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "moment",
+          "ppm": 243,
+          "numeric": 2.056031348818016e-16,
+          "energy": 2.056031348818016e-16,
+          "radius": 4.454602447602584e-17,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "mass",
+          "ppm": -509,
+          "numeric": 2.2200705560725477e-16,
+          "energy": 2.2200705560725477e-16,
+          "radius": 1.9835880445469736e-17,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "null",
+          "ppm": 517,
+          "numeric": 2.056031348818016e-16,
+          "energy": 2.056031348818016e-16,
+          "radius": 3.9248969408623326e-17,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "alpha",
+          "ppm": -376,
+          "numeric": 2.222387169403219e-16,
+          "energy": 2.222387169403219e-16,
+          "radius": 8.252165077582465e-17,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "moment",
+          "ppm": -668,
+          "numeric": 2.056031348818016e-16,
+          "energy": 2.056031348818016e-16,
+          "radius": 4.454602447602584e-17,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "mass",
+          "ppm": 848,
+          "numeric": 1.0651116139855395e-16,
+          "energy": 1.0651116139855395e-16,
+          "radius": 8.066773694868705e-17,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "null",
+          "ppm": 187,
+          "numeric": 4.8294499320003694e-17,
+          "energy": 2.8901968448961726e-17,
+          "radius": 4.8294499320003694e-17,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "alpha",
+          "ppm": -470,
+          "numeric": 3.273562377364512e-16,
+          "energy": 3.273562377364512e-16,
+          "radius": 1.5172158322557381e-16,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "moment",
+          "ppm": 987,
+          "numeric": 2.056031348818016e-16,
+          "energy": 2.056031348818016e-16,
+          "radius": 4.454602447602584e-17,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "mass",
+          "ppm": -188,
+          "numeric": 1.4673008099022808e-16,
+          "energy": 1.4673008099022808e-16,
+          "radius": 1.5875994649319658e-17,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "null",
+          "ppm": -780,
+          "numeric": 1.6257101541115732e-16,
+          "energy": 2.8901968448961726e-17,
+          "radius": 1.6257101541115732e-16,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "alpha",
+          "ppm": 895,
+          "numeric": 2.9931504667951263e-16,
+          "energy": 2.9931504667951263e-16,
+          "radius": 2.731266446135044e-16,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "moment",
+          "ppm": -289,
+          "numeric": 2.056031348818016e-16,
+          "energy": 2.056031348818016e-16,
+          "radius": 4.454602447602584e-17,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "mass",
+          "ppm": 923,
+          "numeric": 5.88635309774541e-17,
+          "energy": 1.6356103188880586e-17,
+          "radius": 5.725182728245599e-17,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "null",
+          "ppm": 627,
+          "numeric": 3.24500364416718e-16,
+          "energy": 3.24500364416718e-16,
+          "radius": 9.430826191925819e-17,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "alpha",
+          "ppm": 441,
+          "numeric": 1.7942462868315116e-16,
+          "energy": 1.7942462868315116e-16,
+          "radius": 2.7744538014548708e-17,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "moment",
+          "ppm": -254,
+          "numeric": 2.056031348818016e-16,
+          "energy": 2.056031348818016e-16,
+          "radius": 4.454602447602584e-17,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "mass",
+          "ppm": -861,
+          "numeric": 3.774608947332988e-16,
+          "energy": 3.774608947332988e-16,
+          "radius": 1.3608671604936687e-16,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "null",
+          "ppm": 231,
+          "numeric": 1.4779919798387814e-16,
+          "energy": 1.4779919798387814e-16,
+          "radius": 7.73161943559434e-17,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "alpha",
+          "ppm": 675,
+          "numeric": 7.498031118716264e-17,
+          "energy": 1.2174562057454393e-17,
+          "radius": 3.375666163616056e-17,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "moment",
+          "ppm": 786,
+          "numeric": 2.056031348818016e-16,
+          "energy": 2.056031348818016e-16,
+          "radius": 4.454602447602584e-17,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "mass",
+          "ppm": 923,
+          "numeric": 5.88635309774541e-17,
+          "energy": 1.6356103188880586e-17,
+          "radius": 5.725182728245599e-17,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "null",
+          "ppm": -535,
+          "numeric": 3.24500364416718e-16,
+          "energy": 3.24500364416718e-16,
+          "radius": 7.71158554988298e-17,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "alpha",
+          "ppm": -351,
+          "numeric": 1.594302716586002e-16,
+          "energy": 1.594302716586002e-16,
+          "radius": 1.7422897412110526e-17,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "moment",
+          "ppm": -502,
+          "numeric": 2.056031348818016e-16,
+          "energy": 2.056031348818016e-16,
+          "radius": 4.454602447602584e-17,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "mass",
+          "ppm": -340,
+          "numeric": 1.1367139832739785e-16,
+          "energy": 1.0397300987456265e-16,
+          "radius": 8.193681514486001e-17,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "null",
+          "ppm": -752,
+          "numeric": 3.24500364416718e-16,
+          "energy": 3.24500364416718e-16,
+          "radius": 7.819673880824269e-18,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "alpha",
+          "ppm": -618,
+          "numeric": 1.4641910292555174e-16,
+          "energy": 8.973141723240381e-17,
+          "radius": 1.4641910292555174e-16,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "moment",
+          "ppm": 959,
+          "numeric": 2.056031348818016e-16,
+          "energy": 2.056031348818016e-16,
+          "radius": 4.454602447602584e-17,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "mass",
+          "ppm": 980,
+          "numeric": 2.8134780937162247e-16,
+          "energy": 1.1025320977137569e-16,
+          "radius": 2.8134780937162247e-16,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "null",
+          "ppm": -103,
+          "numeric": 1.4779919798387814e-16,
+          "energy": 1.4779919798387814e-16,
+          "radius": 8.456325189548685e-17,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "alpha",
+          "ppm": -961,
+          "numeric": 2.0407325699010315e-16,
+          "energy": 1.3393940335074541e-16,
+          "radius": 2.0407325699010315e-16,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "moment",
+          "ppm": 352,
+          "numeric": 2.056031348818016e-16,
+          "energy": 2.056031348818016e-16,
+          "radius": 4.454602447602584e-17,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "mass",
+          "ppm": -586,
+          "numeric": 2.345634032584366e-16,
+          "energy": 2.345634032584366e-16,
+          "radius": 2.3824464256594124e-17,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "null",
+          "ppm": 951,
+          "numeric": 1.1362579623570557e-16,
+          "energy": 2.8901968448961726e-17,
+          "radius": 1.1362579623570557e-16,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "alpha",
+          "ppm": -322,
+          "numeric": 5.711616392226457e-17,
+          "energy": 8.145063844219101e-19,
+          "radius": 3.714257984892915e-17,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "moment",
+          "ppm": 362,
+          "numeric": 2.056031348818016e-16,
+          "energy": 2.056031348818016e-16,
+          "radius": 4.454602447602584e-17,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "mass",
+          "ppm": -412,
+          "numeric": 1.0288259342326035e-16,
+          "energy": 1.0288259342326035e-16,
+          "radius": 7.242312501835334e-17,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "null",
+          "ppm": 843,
+          "numeric": 1.4779919798387814e-16,
+          "energy": 1.4779919798387814e-16,
+          "radius": 8.500201135763644e-17,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "alpha",
+          "ppm": -210,
+          "numeric": 1.9753434418131323e-16,
+          "energy": 1.9753434418131323e-16,
+          "radius": 9.252357941544714e-17,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "moment",
+          "ppm": 848,
+          "numeric": 2.056031348818016e-16,
+          "energy": 2.056031348818016e-16,
+          "radius": 4.454602447602584e-17,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "mass",
+          "ppm": 219,
+          "numeric": 2.9811759004922417e-16,
+          "energy": 2.9811759004922417e-16,
+          "radius": 5.878212197844624e-17,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "null",
+          "ppm": 879,
+          "numeric": 1.4779919798387814e-16,
+          "energy": 1.4779919798387814e-16,
+          "radius": 2.7469479459368912e-17,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "alpha",
+          "ppm": 293,
+          "numeric": 1.116479680837091e-16,
+          "energy": 1.116479680837091e-16,
+          "radius": 5.584133332885729e-17,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "moment",
+          "ppm": -781,
+          "numeric": 2.056031348818016e-16,
+          "energy": 2.056031348818016e-16,
+          "radius": 4.454602447602584e-17,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "mass",
+          "ppm": 655,
+          "numeric": 2.0672180404285315e-16,
+          "energy": 2.0672180404285315e-16,
+          "radius": 1.5444731699564505e-16,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "null",
+          "ppm": 140,
+          "numeric": 3.24500364416718e-16,
+          "energy": 3.24500364416718e-16,
+          "radius": 4.0985483671484127e-17,
+          "levels_ok": true,
+          "joint_ok": true
+        }
+      ]
+    },
+    "moment": {
+      "cost": {
+        "tokens": 16,
+        "description_bits": 83,
+        "history_root_bits": 128,
+        "case_bits": 128,
+        "partial_total_bits": 8531
+      },
+      "stream_sha256": "5618c16b8b7987441504de6daa63d55d1e76c381d241100b8c01612ecd2173a7",
+      "bytes": 24775,
+      "peak": {
+        "numeric": 5.602737062240056e-16,
+        "energy": 0.0019810515245568686,
+        "radius": 0.0009919999080403713
+      },
+      "energy": 17,
+      "joint": 17,
+      "forecast_matched": true,
+      "rejections": 19,
+      "scores": [
+        {
+          "kind": "nominal",
+          "ppm": 0,
+          "numeric": 3.646719854804806e-16,
+          "energy": 1.837368478747278e-10,
+          "radius": 9.186829648804062e-11,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "alpha",
+          "ppm": -912,
+          "numeric": 3.646719854804806e-16,
+          "energy": 0.0018264984537373348,
+          "radius": 0.0009120000917845125,
+          "levels_ok": false,
+          "joint_ok": false
+        },
+        {
+          "kind": "moment",
+          "ppm": 390,
+          "numeric": 2.704583500387997e-16,
+          "energy": 0.000779543753566671,
+          "radius": 0.0003899999080957814,
+          "levels_ok": false,
+          "joint_ok": false
+        },
+        {
+          "kind": "mass",
+          "ppm": -429,
+          "numeric": 2.9385953720934276e-16,
+          "energy": 1.8373691868717608e-10,
+          "radius": 9.186833230249709e-11,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "null",
+          "ppm": -862,
+          "numeric": 3.4895098093189736e-16,
+          "energy": 0.0017262318808331783,
+          "radius": 0.0008620000917891963,
+          "levels_ok": false,
+          "joint_ok": false
+        },
+        {
+          "kind": "alpha",
+          "ppm": -812,
+          "numeric": 3.646719854804806e-16,
+          "energy": 0.001625980359760705,
+          "radius": 0.0008120000917936994,
+          "levels_ok": false,
+          "joint_ok": false
+        },
+        {
+          "kind": "moment",
+          "ppm": 890,
+          "numeric": 1.6015198635139632e-16,
+          "energy": 0.0017776263333317984,
+          "radius": 0.0008899999080497117,
+          "levels_ok": false,
+          "joint_ok": false
+        },
+        {
+          "kind": "mass",
+          "ppm": -280,
+          "numeric": 3.1136022527521735e-16,
+          "energy": 1.8373697319094333e-10,
+          "radius": 9.186829490047167e-11,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "null",
+          "ppm": 743,
+          "numeric": 3.6644990168834435e-16,
+          "energy": 0.0014843453087030778,
+          "radius": 0.0007429999080633761,
+          "levels_ok": false,
+          "joint_ok": false
+        },
+        {
+          "kind": "alpha",
+          "ppm": -915,
+          "numeric": 3.646719854804806e-16,
+          "energy": 0.0018325149268256292,
+          "radius": 0.000915000091784237,
+          "levels_ok": false,
+          "joint_ok": false
+        },
+        {
+          "kind": "moment",
+          "ppm": 381,
+          "numeric": 1.325754313439203e-16,
+          "energy": 0.0007615645545226363,
+          "radius": 0.00038099990809645066,
+          "levels_ok": false,
+          "joint_ok": false
+        },
+        {
+          "kind": "mass",
+          "ppm": -888,
+          "numeric": 4.489247846771704e-16,
+          "energy": 1.8373677561046052e-10,
+          "radius": 9.186815733591227e-11,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "null",
+          "ppm": 242,
+          "numeric": 5.602737062240056e-16,
+          "energy": 0.00048382418102505226,
+          "radius": 0.00024199990810962522,
+          "levels_ok": false,
+          "joint_ok": false
+        },
+        {
+          "kind": "alpha",
+          "ppm": 947,
+          "numeric": 3.646719854804806e-16,
+          "energy": 0.0018913127827063809,
+          "radius": 0.0009469999080447042,
+          "levels_ok": false,
+          "joint_ok": false
+        },
+        {
+          "kind": "moment",
+          "ppm": 256,
+          "numeric": 2.4746548556391557e-16,
+          "energy": 0.0005118032754444679,
+          "radius": 0.0002559999081078765,
+          "levels_ok": false,
+          "joint_ok": false
+        },
+        {
+          "kind": "mass",
+          "ppm": 666,
+          "numeric": 3.547038434197919e-16,
+          "energy": 1.8373685784286987e-10,
+          "radius": 9.186845884505373e-11,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "null",
+          "ppm": 992,
+          "numeric": 2.8948505287982445e-16,
+          "energy": 0.0019810515245568686,
+          "radius": 0.0009919999080403713,
+          "levels_ok": false,
+          "joint_ok": false
+        },
+        {
+          "kind": "alpha",
+          "ppm": 135,
+          "numeric": 3.646719854804806e-16,
+          "energy": 0.00026994515115259056,
+          "radius": 0.0001349999081193013,
+          "levels_ok": false,
+          "joint_ok": false
+        },
+        {
+          "kind": "moment",
+          "ppm": 243,
+          "numeric": 2.891127801042291e-16,
+          "energy": 0.00048582272673037625,
+          "radius": 0.00024299990810935885,
+          "levels_ok": false,
+          "joint_ok": false
+        },
+        {
+          "kind": "mass",
+          "ppm": -509,
+          "numeric": 5.105998230258193e-16,
+          "energy": 1.8373670194689022e-10,
+          "radius": 9.186834830104002e-11,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "null",
+          "ppm": 517,
+          "numeric": 4.477350706858519e-16,
+          "energy": 0.0010331985018497282,
+          "radius": 0.0005169999080840815,
+          "levels_ok": false,
+          "joint_ok": false
+        },
+        {
+          "kind": "alpha",
+          "ppm": -376,
+          "numeric": 3.646719854804806e-16,
+          "energy": 0.0007524245246045809,
+          "radius": 0.000376000091833754,
+          "levels_ok": false,
+          "joint_ok": false
+        },
+        {
+          "kind": "moment",
+          "ppm": -668,
+          "numeric": 1.4765667286545231e-16,
+          "energy": 0.0013373400492896897,
+          "radius": 0.0006680000918071285,
+          "levels_ok": false,
+          "joint_ok": false
+        },
+        {
+          "kind": "mass",
+          "ppm": 848,
+          "numeric": 2.2420765124777292e-16,
+          "energy": 1.8373698833906205e-10,
+          "radius": 9.186859143392778e-11,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "null",
+          "ppm": 187,
+          "numeric": 3.3939515243221233e-16,
+          "energy": 0.0003738949354824442,
+          "radius": 0.00018699990811455377,
+          "levels_ok": false,
+          "joint_ok": false
+        },
+        {
+          "kind": "alpha",
+          "ppm": -470,
+          "numeric": 3.646719854804806e-16,
+          "energy": 0.0009406632994458041,
+          "radius": 0.0004700000918251184,
+          "levels_ok": false,
+          "joint_ok": false
+        },
+        {
+          "kind": "moment",
+          "ppm": 987,
+          "numeric": 1.9022028798914293e-16,
+          "energy": 0.001971081150904938,
+          "radius": 0.0009869999080408024,
+          "levels_ok": false,
+          "joint_ok": false
+        },
+        {
+          "kind": "mass",
+          "ppm": -188,
+          "numeric": 2.2159305538842467e-16,
+          "energy": 1.8373699260252182e-10,
+          "radius": 9.186839178760663e-11,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "null",
+          "ppm": -780,
+          "numeric": 4.1543897753847845e-16,
+          "energy": 0.001561827284084249,
+          "radius": 0.000780000091796828,
+          "levels_ok": false,
+          "joint_ok": false
+        },
+        {
+          "kind": "alpha",
+          "ppm": 895,
+          "numeric": 3.646719854804806e-16,
+          "energy": 0.0017875996060563368,
+          "radius": 0.0008949999080494814,
+          "levels_ok": false,
+          "joint_ok": false
+        },
+        {
+          "kind": "moment",
+          "ppm": -289,
+          "numeric": 1.1790316959394018e-16,
+          "energy": 0.00057825084342863,
+          "radius": 0.0002890000918420969,
+          "levels_ok": false,
+          "joint_ok": false
+        },
+        {
+          "kind": "mass",
+          "ppm": 923,
+          "numeric": 3.081841680170399e-16,
+          "energy": 1.8373690436254527e-10,
+          "radius": 9.186837051064118e-11,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "null",
+          "ppm": 627,
+          "numeric": 4.25891693735292e-16,
+          "energy": 0.0012528214146887637,
+          "radius": 0.0006269999080741273,
+          "levels_ok": false,
+          "joint_ok": false
+        },
+        {
+          "kind": "alpha",
+          "ppm": 441,
+          "numeric": 3.646719854804806e-16,
+          "energy": 0.0008814167163005706,
+          "radius": 0.0004409999080911896,
+          "levels_ok": false,
+          "joint_ok": false
+        },
+        {
+          "kind": "moment",
+          "ppm": -254,
+          "numeric": 2.4515323750501963e-16,
+          "energy": 0.0005081937973994153,
+          "radius": 0.00025400009184512026,
+          "levels_ok": false,
+          "joint_ok": false
+        },
+        {
+          "kind": "mass",
+          "ppm": -861,
+          "numeric": 2.837254125234318e-16,
+          "energy": 1.8373695048067076e-10,
+          "radius": 9.186832253528441e-11,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "null",
+          "ppm": 231,
+          "numeric": 3.16148312480844e-16,
+          "energy": 0.0004618397826392916,
+          "radius": 0.00023099990811034518,
+          "levels_ok": false,
+          "joint_ok": false
+        },
+        {
+          "kind": "alpha",
+          "ppm": 675,
+          "numeric": 3.646719854804806e-16,
+          "energy": 0.0013486341706613154,
+          "radius": 0.0006749999080696924,
+          "levels_ok": false,
+          "joint_ok": false
+        },
+        {
+          "kind": "moment",
+          "ppm": 786,
+          "numeric": 2.4167027072517206e-16,
+          "energy": 0.0015701483689955862,
+          "radius": 0.0007859999080592503,
+          "levels_ok": false,
+          "joint_ok": false
+        },
+        {
+          "kind": "mass",
+          "ppm": 923,
+          "numeric": 3.081841680170399e-16,
+          "energy": 1.8373690436254527e-10,
+          "radius": 9.186837051064118e-11,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "null",
+          "ppm": -535,
+          "numeric": 2.51436411989037e-16,
+          "energy": 0.0010708594718651706,
+          "radius": 0.0005350000918192052,
+          "levels_ok": false,
+          "joint_ok": false
+        },
+        {
+          "kind": "alpha",
+          "ppm": -351,
+          "numeric": 3.646719854804806e-16,
+          "energy": 0.0007023699599160275,
+          "radius": 0.0003510000918360507,
+          "levels_ok": false,
+          "joint_ok": false
+        },
+        {
+          "kind": "moment",
+          "ppm": -502,
+          "numeric": 9.658568879770572e-17,
+          "energy": 0.0010047567022634805,
+          "radius": 0.000502000091822553,
+          "levels_ok": false,
+          "joint_ok": false
+        },
+        {
+          "kind": "mass",
+          "ppm": -340,
+          "numeric": 4.902608644267876e-16,
+          "energy": 1.8373672228584884e-10,
+          "radius": 9.186844000183147e-11,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "null",
+          "ppm": -752,
+          "numeric": 2.8961054266684846e-16,
+          "energy": 0.0015056983986500253,
+          "radius": 0.0007520000917992944,
+          "levels_ok": false,
+          "joint_ok": false
+        },
+        {
+          "kind": "alpha",
+          "ppm": -618,
+          "numeric": 3.646719854804806e-16,
+          "energy": 0.0012371469008101562,
+          "radius": 0.0006180000918115219,
+          "levels_ok": false,
+          "joint_ok": false
+        },
+        {
+          "kind": "moment",
+          "ppm": 959,
+          "numeric": 1.5730251378842017e-16,
+          "energy": 0.0019152442972869578,
+          "radius": 0.0009589999080434409,
+          "levels_ok": false,
+          "joint_ok": false
+        },
+        {
+          "kind": "mass",
+          "ppm": 980,
+          "numeric": 2.7314212996029683e-16,
+          "energy": 1.8373693940458334e-10,
+          "radius": 9.186848847153279e-11,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "null",
+          "ppm": -103,
+          "numeric": 4.312467985850152e-16,
+          "energy": 0.00020603201514610774,
+          "radius": 0.00010300009185885715,
+          "levels_ok": false,
+          "joint_ok": false
+        },
+        {
+          "kind": "alpha",
+          "ppm": -961,
+          "numeric": 3.646719854804806e-16,
+          "energy": 0.0019247743013746023,
+          "radius": 0.000961000091780011,
+          "levels_ok": false,
+          "joint_ok": false
+        },
+        {
+          "kind": "moment",
+          "ppm": 352,
+          "numeric": 2.9743206403877063e-16,
+          "energy": 0.0007036282787724357,
+          "radius": 0.0003519999080993535,
+          "levels_ok": false,
+          "joint_ok": false
+        },
+        {
+          "kind": "mass",
+          "ppm": -586,
+          "numeric": 3.3469473604913053e-16,
+          "energy": 1.8373687785197724e-10,
+          "radius": 9.186835367520518e-11,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "null",
+          "ppm": 951,
+          "numeric": 4.595062448088327e-16,
+          "energy": 0.0018992900498685766,
+          "radius": 0.0009509999080444279,
+          "levels_ok": false,
+          "joint_ok": false
+        },
+        {
+          "kind": "alpha",
+          "ppm": -322,
+          "numeric": 3.646719854804806e-16,
+          "energy": 0.0006443113694539962,
+          "radius": 0.0003220000918387149,
+          "levels_ok": false,
+          "joint_ok": false
+        },
+        {
+          "kind": "moment",
+          "ppm": 362,
+          "numeric": 2.8251566023862174e-16,
+          "energy": 0.0007236068740619035,
+          "radius": 0.0003619999080984199,
+          "levels_ok": false,
+          "joint_ok": false
+        },
+        {
+          "kind": "mass",
+          "ppm": -412,
+          "numeric": 2.2159305538842467e-16,
+          "energy": 1.8373702219156655e-10,
+          "radius": 9.186840551690293e-11,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "null",
+          "ppm": 843,
+          "numeric": 2.458503969966171e-16,
+          "energy": 0.0016838702633581982,
+          "radius": 0.0008429999080541945,
+          "levels_ok": false,
+          "joint_ok": false
+        },
+        {
+          "kind": "alpha",
+          "ppm": -210,
+          "numeric": 3.646719854804806e-16,
+          "energy": 0.00042013252086776817,
+          "radius": 0.00021000009184900413,
+          "levels_ok": false,
+          "joint_ok": false
+        },
+        {
+          "kind": "moment",
+          "ppm": 848,
+          "numeric": 1.7752864108909818e-16,
+          "energy": 0.0016938449411916762,
+          "radius": 0.0008479999080534864,
+          "levels_ok": false,
+          "joint_ok": false
+        },
+        {
+          "kind": "mass",
+          "ppm": 219,
+          "numeric": 3.4149828501831285e-16,
+          "energy": 1.8373687104842826e-10,
+          "radius": 9.18683646564196e-11,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "null",
+          "ppm": 879,
+          "numeric": 2.2159305538842467e-16,
+          "energy": 0.0017556846072095727,
+          "radius": 0.0008789999080508022,
+          "levels_ok": false,
+          "joint_ok": false
+        },
+        {
+          "kind": "alpha",
+          "ppm": 293,
+          "numeric": 3.646719854804806e-16,
+          "energy": 0.0005857423699489653,
+          "radius": 0.0002929999081047861,
+          "levels_ok": false,
+          "joint_ok": false
+        },
+        {
+          "kind": "moment",
+          "ppm": -781,
+          "numeric": 1.2482001760681088e-16,
+          "energy": 0.0015638319744045927,
+          "radius": 0.0007810000917967986,
+          "levels_ok": false,
+          "joint_ok": false
+        },
+        {
+          "kind": "mass",
+          "ppm": 655,
+          "numeric": 3.8005699742029256e-16,
+          "energy": 1.8373683248971585e-10,
+          "radius": 9.186835981738733e-11,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "null",
+          "ppm": 140,
+          "numeric": 5.015876573942713e-16,
+          "energy": 0.00027994102728880405,
+          "radius": 0.00013999990811880216,
+          "levels_ok": false,
+          "joint_ok": false
+        }
+      ]
+    },
+    "pair": {
+      "cost": {
+        "tokens": 27,
+        "description_bits": 138,
+        "history_root_bits": 128,
+        "case_bits": 64,
+        "partial_total_bits": 4426
+      },
+      "stream_sha256": "bc6ccb33bded0aac242f3de698da61158ceb0fe5b6ccccabca9877959cb39782",
+      "bytes": 22767,
+      "peak": {
+        "numeric": 5.245049463844522e-16,
+        "energy": 0.0019810514747101763,
+        "radius": 0.000991999883042884
+      },
+      "energy": 33,
+      "joint": 33,
+      "forecast_matched": true,
+      "rejections": 19,
+      "scores": [
+        {
+          "kind": "nominal",
+          "ppm": 0,
+          "numeric": 2.440839704699678e-16,
+          "energy": 2.336824927739686e-10,
+          "radius": 1.168411224666775e-10,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "alpha",
+          "ppm": -912,
+          "numeric": 2.440839704699678e-16,
+          "energy": 0.0018264985037742055,
+          "radius": 0.0009120001167345634,
+          "levels_ok": false,
+          "joint_ok": false
+        },
+        {
+          "kind": "moment",
+          "ppm": 390,
+          "numeric": 2.440839704699678e-16,
+          "energy": 2.336824927739686e-10,
+          "radius": 1.168411224666775e-10,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "mass",
+          "ppm": -429,
+          "numeric": 1.8502376296875893e-16,
+          "energy": 2.336826094466143e-10,
+          "radius": 1.1684118694908776e-10,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "null",
+          "ppm": -862,
+          "numeric": 3.886514575445047e-16,
+          "energy": 0.0017262319308648767,
+          "radius": 0.0008620001167404217,
+          "levels_ok": false,
+          "joint_ok": false
+        },
+        {
+          "kind": "alpha",
+          "ppm": -812,
+          "numeric": 2.440839704699678e-16,
+          "energy": 0.0016259804097875604,
+          "radius": 0.0008120001167462474,
+          "levels_ok": false,
+          "joint_ok": false
+        },
+        {
+          "kind": "moment",
+          "ppm": 890,
+          "numeric": 2.440839704699678e-16,
+          "energy": 2.336824927739686e-10,
+          "radius": 1.168411224666775e-10,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "mass",
+          "ppm": -280,
+          "numeric": 1.8502376296875893e-16,
+          "energy": 2.3368264348571846e-10,
+          "radius": 1.168412095045347e-10,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "null",
+          "ppm": 743,
+          "numeric": 2.9551168516516493e-16,
+          "energy": 0.0014843452588314708,
+          "radius": 0.000742999883072116,
+          "levels_ok": false,
+          "joint_ok": false
+        },
+        {
+          "kind": "alpha",
+          "ppm": -915,
+          "numeric": 2.440839704699678e-16,
+          "energy": 0.0018325149768628002,
+          "radius": 0.0009150001167342128,
+          "levels_ok": false,
+          "joint_ok": false
+        },
+        {
+          "kind": "moment",
+          "ppm": 381,
+          "numeric": 2.440839704699678e-16,
+          "energy": 2.336824927739686e-10,
+          "radius": 1.168411224666775e-10,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "mass",
+          "ppm": -888,
+          "numeric": 3.5287689563235385e-16,
+          "energy": 2.33682420249366e-10,
+          "radius": 1.1684101367375238e-10,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "null",
+          "ppm": 242,
+          "numeric": 3.962428816655992e-16,
+          "energy": 0.0004838241311034387,
+          "radius": 0.00024199988313075417,
+          "levels_ok": false,
+          "joint_ok": false
+        },
+        {
+          "kind": "alpha",
+          "ppm": 947,
+          "numeric": 2.440839704699678e-16,
+          "energy": 0.0018913127328551989,
+          "radius": 0.000946999883048229,
+          "levels_ok": false,
+          "joint_ok": false
+        },
+        {
+          "kind": "moment",
+          "ppm": 256,
+          "numeric": 2.440839704699678e-16,
+          "energy": 2.336824927739686e-10,
+          "radius": 1.168411224666775e-10,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "mass",
+          "ppm": 666,
+          "numeric": 2.7435108311364717e-16,
+          "energy": 2.3368245879116845e-10,
+          "radius": 1.1684129725093615e-10,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "null",
+          "ppm": 992,
+          "numeric": 1.8502376296875893e-16,
+          "energy": 0.0019810514747101763,
+          "radius": 0.000991999883042884,
+          "levels_ok": false,
+          "joint_ok": false
+        },
+        {
+          "kind": "alpha",
+          "ppm": 135,
+          "numeric": 2.440839704699678e-16,
+          "energy": 0.00026994510122042826,
+          "radius": 0.000134999883143104,
+          "levels_ok": false,
+          "joint_ok": false
+        },
+        {
+          "kind": "moment",
+          "ppm": 243,
+          "numeric": 2.440839704699678e-16,
+          "energy": 2.336824927739686e-10,
+          "radius": 1.168411224666775e-10,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "mass",
+          "ppm": -509,
+          "numeric": 4.0894236007521184e-16,
+          "energy": 2.3368232419989144e-10,
+          "radius": 1.1684115719828985e-10,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "null",
+          "ppm": 517,
+          "numeric": 3.1639004030873713e-16,
+          "energy": 0.00103319845195568,
+          "radius": 0.0005169998830984057,
+          "levels_ok": false,
+          "joint_ok": false
+        },
+        {
+          "kind": "alpha",
+          "ppm": -376,
+          "numeric": 2.440839704699678e-16,
+          "energy": 0.0007524245745878062,
+          "radius": 0.0003760001167971902,
+          "levels_ok": false,
+          "joint_ok": false
+        },
+        {
+          "kind": "moment",
+          "ppm": -668,
+          "numeric": 2.440839704699678e-16,
+          "energy": 2.336824927739686e-10,
+          "radius": 1.168411224666775e-10,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "mass",
+          "ppm": 848,
+          "numeric": 2.221283995100893e-16,
+          "energy": 2.336825110138521e-10,
+          "radius": 1.168412051257753e-10,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "null",
+          "ppm": 187,
+          "numeric": 1.9079624719825025e-16,
+          "energy": 0.0003738948855555296,
+          "radius": 0.0001869998831368732,
+          "levels_ok": false,
+          "joint_ok": false
+        },
+        {
+          "kind": "alpha",
+          "ppm": -470,
+          "numeric": 2.440839704699678e-16,
+          "energy": 0.000940663349438431,
+          "radius": 0.00047000011678620716,
+          "levels_ok": false,
+          "joint_ok": false
+        },
+        {
+          "kind": "moment",
+          "ppm": 987,
+          "numeric": 2.440839704699678e-16,
+          "energy": 2.336824927739686e-10,
+          "radius": 1.168411224666775e-10,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "mass",
+          "ppm": -188,
+          "numeric": 2.477508320328685e-16,
+          "energy": 2.3368248539141956e-10,
+          "radius": 1.1684128468642696e-10,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "null",
+          "ppm": -780,
+          "numeric": 1.9583029528592336e-16,
+          "energy": 0.0015618273341079956,
+          "radius": 0.0007800001167501611,
+          "levels_ok": false,
+          "joint_ok": false
+        },
+        {
+          "kind": "alpha",
+          "ppm": 895,
+          "numeric": 2.440839704699678e-16,
+          "energy": 0.0017875995561999747,
+          "radius": 0.0008949998830543048,
+          "levels_ok": false,
+          "joint_ok": false
+        },
+        {
+          "kind": "moment",
+          "ppm": -289,
+          "numeric": 2.440839704699678e-16,
+          "energy": 2.336824927739686e-10,
+          "radius": 1.168411224666775e-10,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "mass",
+          "ppm": 923,
+          "numeric": 1.8502376296875893e-16,
+          "energy": 2.3368256841830156e-10,
+          "radius": 1.1684126652732482e-10,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "null",
+          "ppm": 627,
+          "numeric": 4.577150085991968e-16,
+          "energy": 0.0012528213648058477,
+          "radius": 0.0006269998830857062,
+          "levels_ok": false,
+          "joint_ok": false
+        },
+        {
+          "kind": "alpha",
+          "ppm": 441,
+          "numeric": 2.440839704699678e-16,
+          "energy": 0.0008814166663989486,
+          "radius": 0.0004409998831073506,
+          "levels_ok": false,
+          "joint_ok": false
+        },
+        {
+          "kind": "moment",
+          "ppm": -254,
+          "numeric": 2.440839704699678e-16,
+          "energy": 2.336824927739686e-10,
+          "radius": 1.168411224666775e-10,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "mass",
+          "ppm": -861,
+          "numeric": 2.4974310684372756e-16,
+          "energy": 2.336824833991447e-10,
+          "radius": 1.1684112164627073e-10,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "null",
+          "ppm": 231,
+          "numeric": 2.7283986285773376e-16,
+          "energy": 0.00046183973271679454,
+          "radius": 0.00023099988313180988,
+          "levels_ok": false,
+          "joint_ok": false
+        },
+        {
+          "kind": "alpha",
+          "ppm": 675,
+          "numeric": 2.440839704699678e-16,
+          "energy": 0.0013486341207830288,
+          "radius": 0.0006749998830800097,
+          "levels_ok": false,
+          "joint_ok": false
+        },
+        {
+          "kind": "moment",
+          "ppm": 786,
+          "numeric": 2.440839704699678e-16,
+          "energy": 2.336824927739686e-10,
+          "radius": 1.168411224666775e-10,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "mass",
+          "ppm": 923,
+          "numeric": 1.8502376296875893e-16,
+          "energy": 2.3368256841830156e-10,
+          "radius": 1.1684126652732482e-10,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "null",
+          "ppm": -535,
+          "numeric": 1.8502376296875893e-16,
+          "energy": 0.0010708595218641792,
+          "radius": 0.0005350001167787623,
+          "levels_ok": false,
+          "joint_ok": false
+        },
+        {
+          "kind": "alpha",
+          "ppm": -351,
+          "numeric": 2.440839704699678e-16,
+          "energy": 0.0007023700098967527,
+          "radius": 0.0003510001168001112,
+          "levels_ok": false,
+          "joint_ok": false
+        },
+        {
+          "kind": "moment",
+          "ppm": -502,
+          "numeric": 2.440839704699678e-16,
+          "energy": 2.336824927739686e-10,
+          "radius": 1.168411224666775e-10,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "mass",
+          "ppm": -340,
+          "numeric": 5.245049463844522e-16,
+          "energy": 2.336822086373051e-10,
+          "radius": 1.1684119868219928e-10,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "null",
+          "ppm": -752,
+          "numeric": 2.702214900517303e-16,
+          "energy": 0.0015056984486707683,
+          "radius": 0.0007520001167533948,
+          "levels_ok": false,
+          "joint_ok": false
+        },
+        {
+          "kind": "alpha",
+          "ppm": -618,
+          "numeric": 2.440839704699678e-16,
+          "energy": 0.0012371469508175913,
+          "radius": 0.0006180001167689147,
+          "levels_ok": false,
+          "joint_ok": false
+        },
+        {
+          "kind": "moment",
+          "ppm": 959,
+          "numeric": 2.440839704699678e-16,
+          "energy": 2.336824927739686e-10,
+          "radius": 1.168411224666775e-10,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "mass",
+          "ppm": 980,
+          "numeric": 3.258749973877702e-16,
+          "energy": 2.3368240726725416e-10,
+          "radius": 1.1684109526551533e-10,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "null",
+          "ppm": -103,
+          "numeric": 2.0592209357985012e-16,
+          "energy": 0.00020603206510217802,
+          "radius": 0.00010300011682912599,
+          "levels_ok": false,
+          "joint_ok": false
+        },
+        {
+          "kind": "alpha",
+          "ppm": -961,
+          "numeric": 2.440839704699678e-16,
+          "energy": 0.0019247743514163812,
+          "radius": 0.0009610001167288381,
+          "levels_ok": false,
+          "joint_ok": false
+        },
+        {
+          "kind": "moment",
+          "ppm": 352,
+          "numeric": 2.440839704699678e-16,
+          "energy": 2.336824927739686e-10,
+          "radius": 1.168411224666775e-10,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "mass",
+          "ppm": -586,
+          "numeric": 2.7467442050734305e-16,
+          "energy": 2.3368245846783104e-10,
+          "radius": 1.1684119147292656e-10,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "null",
+          "ppm": 951,
+          "numeric": 3.6250522163720973e-16,
+          "energy": 0.0018992900000178203,
+          "radius": 0.0009509998830478687,
+          "levels_ok": false,
+          "joint_ok": false
+        },
+        {
+          "kind": "alpha",
+          "ppm": -322,
+          "numeric": 2.440839704699678e-16,
+          "energy": 0.0006443114194318217,
+          "radius": 0.0003220001168034996,
+          "levels_ok": false,
+          "joint_ok": false
+        },
+        {
+          "kind": "moment",
+          "ppm": 362,
+          "numeric": 2.440839704699678e-16,
+          "energy": 2.336824927739686e-10,
+          "radius": 1.168411224666775e-10,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "mass",
+          "ppm": -412,
+          "numeric": 1.8502376296875893e-16,
+          "energy": 2.336825706202873e-10,
+          "radius": 1.168413186731031e-10,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "null",
+          "ppm": 843,
+          "numeric": 2.1185967986175293e-16,
+          "energy": 0.0016838702134968396,
+          "radius": 0.0008429998830603068,
+          "levels_ok": false,
+          "joint_ok": false
+        },
+        {
+          "kind": "alpha",
+          "ppm": -210,
+          "numeric": 2.440839704699678e-16,
+          "energy": 0.0004201325708343968,
+          "radius": 0.00021000011681658582,
+          "levels_ok": false,
+          "joint_ok": false
+        },
+        {
+          "kind": "moment",
+          "ppm": 848,
+          "numeric": 2.440839704699678e-16,
+          "energy": 2.336824927739686e-10,
+          "radius": 1.168411224666775e-10,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "mass",
+          "ppm": 219,
+          "numeric": 2.0350118958400923e-16,
+          "energy": 2.336825333199504e-10,
+          "radius": 1.168411630494584e-10,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "null",
+          "ppm": 879,
+          "numeric": 1.8502376296875893e-16,
+          "energy": 0.0017556845573517483,
+          "radius": 0.0008789998830561052,
+          "levels_ok": false,
+          "joint_ok": false
+        },
+        {
+          "kind": "alpha",
+          "ppm": 293,
+          "numeric": 2.440839704699678e-16,
+          "energy": 0.0005857423200325757,
+          "radius": 0.0002929998831246431,
+          "levels_ok": false,
+          "joint_ok": false
+        },
+        {
+          "kind": "moment",
+          "ppm": -781,
+          "numeric": 2.440839704699678e-16,
+          "energy": 2.336824927739686e-10,
+          "radius": 1.168411224666775e-10,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "mass",
+          "ppm": 655,
+          "numeric": 2.8041875797346254e-16,
+          "energy": 2.336824527234936e-10,
+          "radius": 1.1684116810623187e-10,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "null",
+          "ppm": 140,
+          "numeric": 3.5482550007582645e-16,
+          "energy": 0.00027994097735711853,
+          "radius": 0.000139999883142512,
+          "levels_ok": false,
+          "joint_ok": false
+        }
+      ]
+    },
+    "lookup": {
+      "cost": {
+        "tokens": 2,
+        "description_bits": 77,
+        "history_root_bits": 64,
+        "case_bits": 64,
+        "partial_total_bits": 4301
+      },
+      "stream_sha256": "77fc1785b36c664eb23413f6cf7591105267ba072ae71f4b6bc89e962b7b4787",
+      "bytes": 22019,
+      "peak": {
+        "numeric": 2.4954952065149593e-16,
+        "energy": 0.0019810517079299175,
+        "radius": 0.0009919999999999367
+      },
+      "energy": 33,
+      "joint": 33,
+      "forecast_matched": true,
+      "rejections": 19,
+      "scores": [
+        {
+          "kind": "nominal",
+          "ppm": 0,
+          "numeric": 2.056031348818016e-16,
+          "energy": 2.056031348818016e-16,
+          "radius": 4.454602447602584e-17,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "alpha",
+          "ppm": -912,
+          "numeric": 2.056031348818016e-16,
+          "energy": 0.001826498269664686,
+          "radius": 0.0009119999999999555,
+          "levels_ok": false,
+          "joint_ok": false
+        },
+        {
+          "kind": "moment",
+          "ppm": 390,
+          "numeric": 2.056031348818016e-16,
+          "energy": 2.056031348818016e-16,
+          "radius": 4.454602447602584e-17,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "mass",
+          "ppm": -429,
+          "numeric": 7.854754369709124e-17,
+          "energy": 2.7504391467165702e-17,
+          "radius": 2.5273792242322853e-17,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "null",
+          "ppm": -862,
+          "numeric": 1.9574017863830197e-16,
+          "energy": 0.0017262316967789463,
+          "radius": 0.0008619999999998792,
+          "levels_ok": false,
+          "joint_ok": false
+        },
+        {
+          "kind": "alpha",
+          "ppm": -812,
+          "numeric": 2.056031348818016e-16,
+          "energy": 0.0016259801757248986,
+          "radius": 0.0008119999999999554,
+          "levels_ok": false,
+          "joint_ok": false
+        },
+        {
+          "kind": "moment",
+          "ppm": 890,
+          "numeric": 2.056031348818016e-16,
+          "energy": 2.056031348818016e-16,
+          "radius": 4.454602447602584e-17,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "mass",
+          "ppm": -280,
+          "numeric": 1.0662983720271843e-16,
+          "energy": 1.0662983720271843e-16,
+          "radius": 8.324851311451031e-17,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "null",
+          "ppm": 743,
+          "numeric": 1.0990246082750264e-16,
+          "energy": 0.0014843454921673047,
+          "radius": 0.0007430000000000612,
+          "levels_ok": false,
+          "joint_ok": false
+        },
+        {
+          "kind": "alpha",
+          "ppm": -915,
+          "numeric": 2.056031348818016e-16,
+          "energy": 0.001832514742751875,
+          "radius": 0.0009149999999999555,
+          "levels_ok": false,
+          "joint_ok": false
+        },
+        {
+          "kind": "moment",
+          "ppm": 381,
+          "numeric": 2.056031348818016e-16,
+          "energy": 2.056031348818016e-16,
+          "radius": 4.454602447602584e-17,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "mass",
+          "ppm": -888,
+          "numeric": 1.643923406990527e-16,
+          "energy": 1.643923406990527e-16,
+          "radius": 1.0879127634695198e-16,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "null",
+          "ppm": 242,
+          "numeric": 1.8062403207099853e-16,
+          "energy": 0.00048382436467287165,
+          "radius": 0.00024200000000018066,
+          "levels_ok": false,
+          "joint_ok": false
+        },
+        {
+          "kind": "alpha",
+          "ppm": 947,
+          "numeric": 2.056031348818016e-16,
+          "energy": 0.00189131296609593,
+          "radius": 0.0009470000000000446,
+          "levels_ok": false,
+          "joint_ok": false
+        },
+        {
+          "kind": "moment",
+          "ppm": 256,
+          "numeric": 2.056031348818016e-16,
+          "energy": 2.056031348818016e-16,
+          "radius": 4.454602447602584e-17,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "mass",
+          "ppm": 666,
+          "numeric": 1.0402555997019878e-16,
+          "energy": 1.0402555997019878e-16,
+          "radius": 3.450636089047093e-17,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "null",
+          "ppm": 992,
+          "numeric": 1.1859353160404925e-16,
+          "energy": 0.0019810517079299175,
+          "radius": 0.0009919999999999367,
+          "levels_ok": false,
+          "joint_ok": false
+        },
+        {
+          "kind": "alpha",
+          "ppm": 135,
+          "numeric": 2.056031348818016e-16,
+          "energy": 0.00026994533484004507,
+          "radius": 0.00013500000000004456,
+          "levels_ok": false,
+          "joint_ok": false
+        },
+        {
+          "kind": "moment",
+          "ppm": 243,
+          "numeric": 2.056031348818016e-16,
+          "energy": 2.056031348818016e-16,
+          "radius": 4.454602447602584e-17,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "mass",
+          "ppm": -509,
+          "numeric": 2.2200705560725477e-16,
+          "energy": 2.2200705560725477e-16,
+          "radius": 1.9835880445469736e-17,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "null",
+          "ppm": 517,
+          "numeric": 1.7167354009928472e-16,
+          "energy": 0.001033198685396828,
+          "radius": 0.000517000000000034,
+          "levels_ok": false,
+          "joint_ok": false
+        },
+        {
+          "kind": "alpha",
+          "ppm": -376,
+          "numeric": 2.056031348818016e-16,
+          "energy": 0.0007524243407292792,
+          "radius": 0.00037599999999995547,
+          "levels_ok": false,
+          "joint_ok": false
+        },
+        {
+          "kind": "moment",
+          "ppm": -668,
+          "numeric": 2.056031348818016e-16,
+          "energy": 2.056031348818016e-16,
+          "radius": 4.454602447602584e-17,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "mass",
+          "ppm": 848,
+          "numeric": 1.0651116139855395e-16,
+          "energy": 1.0651116139855395e-16,
+          "radius": 8.066773694868705e-17,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "null",
+          "ppm": 187,
+          "numeric": 6.173881255989872e-17,
+          "energy": 0.00037389511915076094,
+          "radius": 0.00018700000000002813,
+          "levels_ok": false,
+          "joint_ok": false
+        },
+        {
+          "kind": "alpha",
+          "ppm": -470,
+          "numeric": 2.056031348818016e-16,
+          "energy": 0.0009406631155359159,
+          "radius": 0.0004699999999999555,
+          "levels_ok": false,
+          "joint_ok": false
+        },
+        {
+          "kind": "moment",
+          "ppm": 987,
+          "numeric": 2.056031348818016e-16,
+          "energy": 2.056031348818016e-16,
+          "radius": 4.454602447602584e-17,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "mass",
+          "ppm": -188,
+          "numeric": 1.4673008099022808e-16,
+          "energy": 1.4673008099022808e-16,
+          "radius": 1.5875994649319658e-17,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "null",
+          "ppm": -780,
+          "numeric": 9.00475256764746e-17,
+          "energy": 0.0015618271000604094,
+          "radius": 0.0007800000000000109,
+          "levels_ok": false,
+          "joint_ok": false
+        },
+        {
+          "kind": "alpha",
+          "ppm": 895,
+          "numeric": 2.056031348818016e-16,
+          "energy": 0.001787599789464942,
+          "radius": 0.0008950000000000446,
+          "levels_ok": false,
+          "joint_ok": false
+        },
+        {
+          "kind": "moment",
+          "ppm": -289,
+          "numeric": 2.056031348818016e-16,
+          "energy": 2.056031348818016e-16,
+          "radius": 4.454602447602584e-17,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "mass",
+          "ppm": 923,
+          "numeric": 5.88635309774541e-17,
+          "energy": 1.6356103188880586e-17,
+          "radius": 5.725182728245599e-17,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "null",
+          "ppm": 627,
+          "numeric": 2.1488690052930946e-16,
+          "energy": 0.0012528215981955756,
+          "radius": 0.0006270000000001127,
+          "levels_ok": false,
+          "joint_ok": false
+        },
+        {
+          "kind": "alpha",
+          "ppm": 441,
+          "numeric": 2.056031348818016e-16,
+          "energy": 0.0008814168998756752,
+          "radius": 0.00044100000000004455,
+          "levels_ok": false,
+          "joint_ok": false
+        },
+        {
+          "kind": "moment",
+          "ppm": -254,
+          "numeric": 2.056031348818016e-16,
+          "energy": 2.056031348818016e-16,
+          "radius": 4.454602447602584e-17,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "mass",
+          "ppm": -861,
+          "numeric": 1.0794436937134966e-16,
+          "energy": 2.3754020248687825e-17,
+          "radius": 1.0794436937134966e-16,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "null",
+          "ppm": 231,
+          "numeric": 1.9765289722870715e-16,
+          "energy": 0.00046183996629152853,
+          "radius": 0.00023099999999995772,
+          "levels_ok": false,
+          "joint_ok": false
+        },
+        {
+          "kind": "alpha",
+          "ppm": 675,
+          "numeric": 2.056031348818016e-16,
+          "energy": 0.0013486343541505748,
+          "radius": 0.0006750000000000446,
+          "levels_ok": false,
+          "joint_ok": false
+        },
+        {
+          "kind": "moment",
+          "ppm": 786,
+          "numeric": 2.056031348818016e-16,
+          "energy": 2.056031348818016e-16,
+          "radius": 4.454602447602584e-17,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "mass",
+          "ppm": 923,
+          "numeric": 5.88635309774541e-17,
+          "energy": 1.6356103188880586e-17,
+          "radius": 5.725182728245599e-17,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "null",
+          "ppm": -535,
+          "numeric": 1.1470026155215384e-16,
+          "energy": 0.001070859287931272,
+          "radius": 0.0005349999999999259,
+          "levels_ok": false,
+          "joint_ok": false
+        },
+        {
+          "kind": "alpha",
+          "ppm": -351,
+          "numeric": 2.056031348818016e-16,
+          "energy": 0.0007023697760499227,
+          "radius": 0.00035099999999995546,
+          "levels_ok": false,
+          "joint_ok": false
+        },
+        {
+          "kind": "moment",
+          "ppm": -502,
+          "numeric": 2.056031348818016e-16,
+          "energy": 2.056031348818016e-16,
+          "radius": 4.454602447602584e-17,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "mass",
+          "ppm": -340,
+          "numeric": 2.4954952065149593e-16,
+          "energy": 2.4954952065149593e-16,
+          "radius": 8.193681514486001e-17,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "null",
+          "ppm": -752,
+          "numeric": 3.888179038234435e-17,
+          "energy": 0.0015056982146364345,
+          "radius": 0.0007520000000000388,
+          "levels_ok": false,
+          "joint_ok": false
+        },
+        {
+          "kind": "alpha",
+          "ppm": -618,
+          "numeric": 2.056031348818016e-16,
+          "energy": 0.0012371467168457932,
+          "radius": 0.0006179999999999555,
+          "levels_ok": false,
+          "joint_ok": false
+        },
+        {
+          "kind": "moment",
+          "ppm": 959,
+          "numeric": 2.056031348818016e-16,
+          "energy": 2.056031348818016e-16,
+          "radius": 4.454602447602584e-17,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "mass",
+          "ppm": 980,
+          "numeric": 1.5910744247350877e-16,
+          "energy": 1.1025320977137569e-16,
+          "radius": 1.5910744247350877e-16,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "null",
+          "ppm": -103,
+          "numeric": 2.3055452153516064e-16,
+          "energy": 0.0002060318313712402,
+          "radius": 0.00010299999999986122,
+          "levels_ok": false,
+          "joint_ok": false
+        },
+        {
+          "kind": "alpha",
+          "ppm": -961,
+          "numeric": 2.056031348818016e-16,
+          "energy": 0.0019247741172838965,
+          "radius": 0.0009609999999999555,
+          "levels_ok": false,
+          "joint_ok": false
+        },
+        {
+          "kind": "moment",
+          "ppm": 352,
+          "numeric": 2.056031348818016e-16,
+          "energy": 2.056031348818016e-16,
+          "radius": 4.454602447602584e-17,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "mass",
+          "ppm": -586,
+          "numeric": 2.345634032584366e-16,
+          "energy": 2.345634032584366e-16,
+          "radius": 2.3824464256594124e-17,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "null",
+          "ppm": 951,
+          "numeric": 1.0855924845389647e-16,
+          "energy": 0.0018992902332564685,
+          "radius": 0.0009510000000000737,
+          "levels_ok": false,
+          "joint_ok": false
+        },
+        {
+          "kind": "alpha",
+          "ppm": -322,
+          "numeric": 2.056031348818016e-16,
+          "energy": 0.0006443111855985589,
+          "radius": 0.00032199999999995546,
+          "levels_ok": false,
+          "joint_ok": false
+        },
+        {
+          "kind": "moment",
+          "ppm": 362,
+          "numeric": 2.056031348818016e-16,
+          "energy": 2.056031348818016e-16,
+          "radius": 4.454602447602584e-17,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "mass",
+          "ppm": -412,
+          "numeric": 1.0288259342326035e-16,
+          "energy": 1.0288259342326035e-16,
+          "radius": 7.242312501835334e-17,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "null",
+          "ppm": 843,
+          "numeric": 5.1651968675016277e-17,
+          "energy": 0.001683870446785848,
+          "radius": 0.0008429999999999964,
+          "levels_ok": false,
+          "joint_ok": false
+        },
+        {
+          "kind": "alpha",
+          "ppm": -210,
+          "numeric": 2.056031348818016e-16,
+          "energy": 0.0004201323370535208,
+          "radius": 0.00020999999999995548,
+          "levels_ok": false,
+          "joint_ok": false
+        },
+        {
+          "kind": "moment",
+          "ppm": 848,
+          "numeric": 2.056031348818016e-16,
+          "energy": 2.056031348818016e-16,
+          "radius": 4.454602447602584e-17,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "mass",
+          "ppm": 219,
+          "numeric": 6.336531107562515e-17,
+          "energy": 5.520736465137612e-17,
+          "radius": 6.336531107562515e-17,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "null",
+          "ppm": 879,
+          "numeric": 8.758816388082056e-17,
+          "energy": 0.00175568479062397,
+          "radius": 0.0008790000000000077,
+          "levels_ok": false,
+          "joint_ok": false
+        },
+        {
+          "kind": "alpha",
+          "ppm": 293,
+          "numeric": 2.056031348818016e-16,
+          "energy": 0.0005857425535783962,
+          "radius": 0.0002930000000000446,
+          "levels_ok": false,
+          "joint_ok": false
+        },
+        {
+          "kind": "moment",
+          "ppm": -781,
+          "numeric": 2.056031348818016e-16,
+          "energy": 2.056031348818016e-16,
+          "radius": 4.454602447602584e-17,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "mass",
+          "ppm": 655,
+          "numeric": 2.0672180404285315e-16,
+          "energy": 2.0672180404285315e-16,
+          "radius": 3.224663932133392e-17,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "null",
+          "ppm": 140,
+          "numeric": 1.8130632981756076e-16,
+          "energy": 0.00027994121097426076,
+          "radius": 0.00014000000000004729,
+          "levels_ok": false,
+          "joint_ok": false
+        }
+      ]
+    },
+    "compensated": {
+      "cost": {
+        "tokens": 62,
+        "description_bits": 313,
+        "history_root_bits": 128,
+        "case_bits": 64,
+        "partial_total_bits": 4601
+      },
+      "stream_sha256": "16d60febf9840be79ceaf97d5e31defcce3b8b7a9a4695c043f84296d86e8857",
+      "bytes": 23543,
+      "peak": {
+        "numeric": 4.133328786812179e-16,
+        "energy": 2.465917402065646e-16,
+        "radius": 0.0009910167944986459
+      },
+      "energy": 65,
+      "joint": 33,
+      "forecast_matched": true,
+      "rejections": 19,
+      "scores": [
+        {
+          "kind": "nominal",
+          "ppm": 0,
+          "numeric": 3.855403956815825e-16,
+          "energy": 2.8901968448961726e-17,
+          "radius": 1.1684121155872647e-10,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "alpha",
+          "ppm": -912,
+          "numeric": 2.0028522624683084e-16,
+          "energy": 5.736189728939149e-18,
+          "radius": 0.0009128326201909376,
+          "levels_ok": true,
+          "joint_ok": false
+        },
+        {
+          "kind": "moment",
+          "ppm": 390,
+          "numeric": 3.855403956815825e-16,
+          "energy": 2.8901968448961726e-17,
+          "radius": 1.1684121155872647e-10,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "mass",
+          "ppm": -429,
+          "numeric": 2.240484169878531e-16,
+          "energy": 2.7504391467165702e-17,
+          "radius": 1.168413595649711e-10,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "null",
+          "ppm": -862,
+          "numeric": 3.855403956815825e-16,
+          "energy": 2.8901968448961726e-17,
+          "radius": 0.0008627438019985343,
+          "levels_ok": true,
+          "joint_ok": false
+        },
+        {
+          "kind": "alpha",
+          "ppm": -812,
+          "numeric": 2.494230558032032e-16,
+          "energy": 1.153491686210766e-16,
+          "radius": 0.0008126599967586795,
+          "levels_ok": true,
+          "joint_ok": false
+        },
+        {
+          "kind": "moment",
+          "ppm": 890,
+          "numeric": 3.855403956815825e-16,
+          "energy": 2.8901968448961726e-17,
+          "radius": 1.1684121155872647e-10,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "mass",
+          "ppm": -280,
+          "numeric": 2.0662421545676427e-16,
+          "energy": 1.0662983720271843e-16,
+          "radius": 1.1684137600156094e-10,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "null",
+          "ppm": 743,
+          "numeric": 3.855403956815825e-16,
+          "energy": 2.8901968448961726e-17,
+          "radius": 0.0007424482441134121,
+          "levels_ok": true,
+          "joint_ok": false
+        },
+        {
+          "kind": "alpha",
+          "ppm": -915,
+          "numeric": 2.24829455151187e-16,
+          "energy": 1.1958843079364552e-16,
+          "radius": 0.0009158381087108356,
+          "levels_ok": true,
+          "joint_ok": false
+        },
+        {
+          "kind": "moment",
+          "ppm": 381,
+          "numeric": 3.855403956815825e-16,
+          "energy": 2.8901968448961726e-17,
+          "radius": 1.1684121155872647e-10,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "mass",
+          "ppm": -888,
+          "numeric": 2.9067366641621026e-16,
+          "energy": 1.2465875830065023e-17,
+          "radius": 1.1684135326855053e-10,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "null",
+          "ppm": 242,
+          "numeric": 3.855403956815825e-16,
+          "energy": 2.8901968448961726e-17,
+          "radius": 0.00024194133335611625,
+          "levels_ok": true,
+          "joint_ok": false
+        },
+        {
+          "kind": "alpha",
+          "ppm": 947,
+          "numeric": 3.142656325605678e-16,
+          "energy": 9.925063132761687e-17,
+          "radius": 0.000946103922743872,
+          "levels_ok": true,
+          "joint_ok": false
+        },
+        {
+          "kind": "moment",
+          "ppm": 256,
+          "numeric": 3.855403956815825e-16,
+          "energy": 2.8901968448961726e-17,
+          "radius": 1.1684121155872647e-10,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "mass",
+          "ppm": 666,
+          "numeric": 3.605000532352984e-16,
+          "energy": 7.255800181049514e-17,
+          "radius": 1.1684122823821436e-10,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "null",
+          "ppm": 992,
+          "numeric": 3.855403956815825e-16,
+          "energy": 2.8901968448961726e-17,
+          "radius": 0.0009910167944986459,
+          "levels_ok": true,
+          "joint_ok": false
+        },
+        {
+          "kind": "alpha",
+          "ppm": 135,
+          "numeric": 2.9650144890691515e-16,
+          "energy": 8.543406538996072e-17,
+          "radius": 0.0001349816606344716,
+          "levels_ok": true,
+          "joint_ok": false
+        },
+        {
+          "kind": "moment",
+          "ppm": 243,
+          "numeric": 3.855403956815825e-16,
+          "energy": 2.8901968448961726e-17,
+          "radius": 1.1684121155872647e-10,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "mass",
+          "ppm": -509,
+          "numeric": 2.5535588209235867e-16,
+          "energy": 4.5215902477471836e-17,
+          "radius": 1.1684136164358734e-10,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "null",
+          "ppm": 517,
+          "numeric": 3.855403956815825e-16,
+          "energy": 2.8901968448961726e-17,
+          "radius": 0.0005167327323361707,
+          "levels_ok": true,
+          "joint_ok": false
+        },
+        {
+          "kind": "alpha",
+          "ppm": -376,
+          "numeric": 2.830704805600932e-16,
+          "energy": 4.5404596248822687e-17,
+          "radius": 0.00037614154606262603,
+          "levels_ok": true,
+          "joint_ok": false
+        },
+        {
+          "kind": "moment",
+          "ppm": -668,
+          "numeric": 3.855403956815825e-16,
+          "energy": 2.8901968448961726e-17,
+          "radius": 1.1684121155872647e-10,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "mass",
+          "ppm": 848,
+          "numeric": 3.9981911439773543e-16,
+          "energy": 2.465917402065646e-16,
+          "radius": 1.1684116601454837e-10,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "null",
+          "ppm": 187,
+          "numeric": 3.855403956815825e-16,
+          "energy": 2.8901968448961726e-17,
+          "radius": 0.00018696492071861406,
+          "levels_ok": true,
+          "joint_ok": false
+        },
+        {
+          "kind": "alpha",
+          "ppm": -470,
+          "numeric": 1.8502376296875893e-16,
+          "energy": 1.5048885503387575e-16,
+          "radius": 0.000470221120768102,
+          "levels_ok": true,
+          "joint_ok": false
+        },
+        {
+          "kind": "moment",
+          "ppm": 987,
+          "numeric": 3.855403956815825e-16,
+          "energy": 2.8901968448961726e-17,
+          "radius": 1.1684121155872647e-10,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "mass",
+          "ppm": -188,
+          "numeric": 3.533415238330117e-16,
+          "energy": 2.0673870400703112e-16,
+          "radius": 1.168410722429564e-10,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "null",
+          "ppm": -780,
+          "numeric": 3.855403956815825e-16,
+          "energy": 2.8901968448961726e-17,
+          "radius": 0.0007806089918548584,
+          "levels_ok": true,
+          "joint_ok": false
+        },
+        {
+          "kind": "alpha",
+          "ppm": 895,
+          "numeric": 1.8502376296875893e-16,
+          "energy": 1.2292975121458629e-16,
+          "radius": 0.000894199574539337,
+          "levels_ok": true,
+          "joint_ok": false
+        },
+        {
+          "kind": "moment",
+          "ppm": -289,
+          "numeric": 3.855403956815825e-16,
+          "energy": 2.8901968448961726e-17,
+          "radius": 1.1684121155872647e-10,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "mass",
+          "ppm": 923,
+          "numeric": 2.1440744440211725e-16,
+          "energy": 1.6356103188880586e-17,
+          "radius": 1.1684138103097938e-10,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "null",
+          "ppm": 627,
+          "numeric": 3.855403956815825e-16,
+          "energy": 2.8901968448961726e-17,
+          "radius": 0.0006266070005694314,
+          "levels_ok": true,
+          "joint_ok": false
+        },
+        {
+          "kind": "alpha",
+          "ppm": 441,
+          "numeric": 4.133328786812179e-16,
+          "energy": 1.7366620939388534e-16,
+          "radius": 0.0004408054879386604,
+          "levels_ok": true,
+          "joint_ok": false
+        },
+        {
+          "kind": "moment",
+          "ppm": -254,
+          "numeric": 3.855403956815825e-16,
+          "energy": 2.8901968448961726e-17,
+          "radius": 1.1684121155872647e-10,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "mass",
+          "ppm": -861,
+          "numeric": 3.546775945668155e-16,
+          "energy": 2.0060745749099331e-16,
+          "radius": 1.1684121551946675e-10,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "null",
+          "ppm": 231,
+          "numeric": 3.855403956815825e-16,
+          "energy": 2.8901968448961726e-17,
+          "radius": 0.0002309465345093168,
+          "levels_ok": true,
+          "joint_ok": false
+        },
+        {
+          "kind": "alpha",
+          "ppm": 675,
+          "numeric": 3.68183302867856e-16,
+          "energy": 1.8863742322682448e-16,
+          "radius": 0.000674544565577102,
+          "levels_ok": true,
+          "joint_ok": false
+        },
+        {
+          "kind": "moment",
+          "ppm": 786,
+          "numeric": 3.855403956815825e-16,
+          "energy": 2.8901968448961726e-17,
+          "radius": 1.1684121155872647e-10,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "mass",
+          "ppm": 923,
+          "numeric": 2.1440744440211725e-16,
+          "energy": 1.6356103188880586e-17,
+          "radius": 1.1684138103097938e-10,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "null",
+          "ppm": -535,
+          "numeric": 3.855403956815825e-16,
+          "energy": 2.8901968448961726e-17,
+          "radius": 0.0005352864951160987,
+          "levels_ok": true,
+          "joint_ok": false
+        },
+        {
+          "kind": "alpha",
+          "ppm": -351,
+          "numeric": 2.5888489079646714e-16,
+          "energy": 1.594302716586002e-16,
+          "radius": 0.0003511233611410106,
+          "levels_ok": true,
+          "joint_ok": false
+        },
+        {
+          "kind": "moment",
+          "ppm": -502,
+          "numeric": 3.855403956815825e-16,
+          "energy": 2.8901968448961726e-17,
+          "radius": 1.1684121155872647e-10,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "mass",
+          "ppm": -340,
+          "numeric": 2.78188091436927e-16,
+          "energy": 1.0397300987456265e-16,
+          "radius": 1.1684127896690417e-10,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "null",
+          "ppm": -752,
+          "numeric": 3.855403956815825e-16,
+          "energy": 2.8901968448961726e-17,
+          "radius": 0.0007525660465081857,
+          "levels_ok": true,
+          "joint_ok": false
+        },
+        {
+          "kind": "alpha",
+          "ppm": -618,
+          "numeric": 3.1697227366165836e-16,
+          "energy": 8.71883544683513e-17,
+          "radius": 0.0006183822770883523,
+          "levels_ok": true,
+          "joint_ok": false
+        },
+        {
+          "kind": "moment",
+          "ppm": 959,
+          "numeric": 3.855403956815825e-16,
+          "energy": 2.8901968448961726e-17,
+          "radius": 1.1684121155872647e-10,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "mass",
+          "ppm": 980,
+          "numeric": 2.4256072851211826e-16,
+          "energy": 1.1025320977137569e-16,
+          "radius": 1.1684129124003337e-10,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "null",
+          "ppm": -103,
+          "numeric": 3.855403956815825e-16,
+          "energy": 2.8901968448961726e-17,
+          "radius": 0.000103010726946087,
+          "levels_ok": true,
+          "joint_ok": false
+        },
+        {
+          "kind": "alpha",
+          "ppm": -961,
+          "numeric": 2.1246210380091956e-16,
+          "energy": 4.3101872913738294e-17,
+          "radius": 0.0009619245263111494,
+          "levels_ok": true,
+          "joint_ok": false
+        },
+        {
+          "kind": "moment",
+          "ppm": 352,
+          "numeric": 3.855403956815825e-16,
+          "energy": 2.8901968448961726e-17,
+          "radius": 1.1684121155872647e-10,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "mass",
+          "ppm": -586,
+          "numeric": 3.7928930289249856e-16,
+          "energy": 1.1904614480240677e-16,
+          "radius": 1.1684114382399804e-10,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "null",
+          "ppm": 951,
+          "numeric": 3.855403956815825e-16,
+          "energy": 2.8901968448961726e-17,
+          "radius": 0.0009500963415379858,
+          "levels_ok": true,
+          "joint_ok": false
+        },
+        {
+          "kind": "alpha",
+          "ppm": -322,
+          "numeric": 2.9076642492160965e-16,
+          "energy": 8.145063844219101e-19,
+          "radius": 0.00032210383427595346,
+          "levels_ok": true,
+          "joint_ok": false
+        },
+        {
+          "kind": "moment",
+          "ppm": 362,
+          "numeric": 3.855403956815825e-16,
+          "energy": 2.8901968448961726e-17,
+          "radius": 1.1684121155872647e-10,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "mass",
+          "ppm": -412,
+          "numeric": 3.640760830033183e-16,
+          "energy": 7.389140389647525e-17,
+          "radius": 1.1684117382685305e-10,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "null",
+          "ppm": 843,
+          "numeric": 3.855403956815825e-16,
+          "energy": 2.8901968448961726e-17,
+          "radius": 0.000842289832829713,
+          "levels_ok": true,
+          "joint_ok": false
+        },
+        {
+          "kind": "alpha",
+          "ppm": -210,
+          "numeric": 3.0097065889786184e-16,
+          "energy": 1.560164644323936e-16,
+          "radius": 0.00021004422612883,
+          "levels_ok": true,
+          "joint_ok": false
+        },
+        {
+          "kind": "moment",
+          "ppm": 848,
+          "numeric": 3.855403956815825e-16,
+          "energy": 2.8901968448961726e-17,
+          "radius": 1.1684121155872647e-10,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "mass",
+          "ppm": 219,
+          "numeric": 4.12807560036692e-16,
+          "energy": 1.2145511269892402e-16,
+          "radius": 1.1684104548521444e-10,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "null",
+          "ppm": 879,
+          "numeric": 3.855403956815825e-16,
+          "energy": 2.8901968448961726e-17,
+          "radius": 0.0008782279208163908,
+          "levels_ok": true,
+          "joint_ok": false
+        },
+        {
+          "kind": "alpha",
+          "ppm": 293,
+          "numeric": 2.9985329857928555e-16,
+          "energy": 6.494969695668415e-17,
+          "radius": 0.00029291405933934975,
+          "levels_ok": true,
+          "joint_ok": false
+        },
+        {
+          "kind": "moment",
+          "ppm": -781,
+          "numeric": 3.855403956815825e-16,
+          "energy": 2.8901968448961726e-17,
+          "radius": 1.1684121155872647e-10,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "mass",
+          "ppm": 655,
+          "numeric": 2.134738227957261e-16,
+          "energy": 3.0136301114431396e-17,
+          "radius": 1.1684147700086585e-10,
+          "levels_ok": true,
+          "joint_ok": true
+        },
+        {
+          "kind": "null",
+          "ppm": 140,
+          "numeric": 3.855403956815825e-16,
+          "energy": 2.8901968448961726e-17,
+          "radius": 0.0001399802859187598,
+          "levels_ok": true,
+          "joint_ok": false
+        }
+      ]
+    }
+  },
+  "rank_test": {
+    "svd": [
+      {
+        "singular_values": [
+          4.47213595499958,
+          0.0
+        ],
+        "ranks": [
+          1,
+          1,
+          1
+        ],
+        "orthogonal_axes": [
+          [
+            -0.447213595499958,
+            -0.894427190999916
+          ],
+          [
+            -0.894427190999916,
+            0.447213595499958
+          ]
+        ]
+      },
+      {
+        "singular_values": [
+          4.670830100356034,
+          0.4281894132367498
+        ],
+        "ranks": [
+          2,
+          2,
+          2
+        ],
+        "orthogonal_axes": [
+          [
+            -0.47185792553202444,
+            -0.8816745987679436
+          ],
+          [
+            0.8816745987679436,
+            -0.47185792553202444
+          ]
+        ]
+      }
+    ],
+    "scaling_residual": 4.440892098500626e-16
+  },
+  "pin_controls": 2,
+  "subprocess_ns": {
+    "direct": [
+      3348900,
+      2699000
+    ],
+    "spectral": [
+      3087800,
+      2827300
+    ],
+    "moment": [
+      2548600,
+      2520600
+    ],
+    "pair": [
+      2909500,
+      2597500
+    ],
+    "lookup": [
+      3117600,
+      2683600
+    ],
+    "compensated": [
+      2650200,
+      2761200
+    ]
+  }
+}

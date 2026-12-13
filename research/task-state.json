@@ -1099,6 +1099,33 @@
         "research/seed-audit/protocol.md",
         "research/seed-audit/sources.json"
       ]
+    },
+    "G10.03": {
+      "status": "accepted",
+      "outcome": "engineering_only",
+      "review_ref": "research/reviews/G10.03.md",
+      "reviewer": "/root/review_baseline",
+      "reviewed_revision": "sha256:177432bdd9c020075465bf6617a1cdfdabe932a934f46ffb0d6a37bab3671bd3",
+      "evidence_refs": [
+        "research/authority.json",
+        "research/evidence/G10.03/checks.jsonl",
+        "research/experiments/R-GENERATOR/checkpoint.md",
+        "research/experiments/R-GENERATOR/controls.py",
+        "research/experiments/R-GENERATOR/forecast.json",
+        "research/experiments/R-GENERATOR/protocol.md",
+        "sdk/generator/.gitignore",
+        "sdk/generator/Cargo.lock",
+        "sdk/generator/Cargo.toml",
+        "sdk/generator/README.md",
+        "sdk/generator/src/lib.rs",
+        "sdk/generator/src/main.rs",
+        "research/evidence/G10.03/evaluation/checks.jsonl",
+        "research/evidence/G10.03/evaluation/observations.json",
+        "research/evidence/G10.03/measure.html",
+        "research/experiments/R-GENERATOR/README.md",
+        "research/experiments/R-GENERATOR/audit.py",
+        "research/experiments/R-GENERATOR/browser.py"
+      ]
     }
   }
 }

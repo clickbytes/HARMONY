@@ -66,6 +66,8 @@ HARMONY is a long-term application and research ecosystem, not a finished univer
 
 [Where did the numbers come from?](research/seed-audit/README.md) Follow the measurements and formula choices behind the atomic and diffusion examples.
 
+[The missing measurement](research/evidence/G10.03/measure.html) shows why a match on four hydrogen energy levels can hide an error. [Try six isolated input routes](sdk/generator/README.md).
+
 [Follow the iteration tree](docs/ITERATIONS.md) for the routes from the first transfer test to shared physical chemistry, the application and the independent research branches. The live queue comes from the [reviewed state](research/task-state.json).
 
 ## One framework, three connected products

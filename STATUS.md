@@ -7,7 +7,7 @@ Branch main, graph `0.2-proposed`. The [initial cycle](research/iterations/2026-
 | Scope | Accepted | Frozen total | Meaning |
 |---|---:|---:|---|
 | Core | 36 | 38 | G00.01–04, G01.01–04, G02.01–07, G03.01–06, G04.01–05, G05.01–04, G06.01–05 and G12.01, engineering only |
-| Extension | 5 | 28 | G07.01–03 and G10.01–02, engineering only |
+| Extension | 6 | 28 | G07.01–03 and G10.01–03, engineering only |
 | Partner | 0 | 18 | No upstream modification or permission |
 
 The [reviewed state](research/task-state.json) replays against [task events](research/task-events.jsonl) and the original graph of 84 tasks and 166 edges. Records reflect independent technical agent reviews. No H1–H4 claim is accepted. No publication or empirical validation is implied.
@@ -20,6 +20,7 @@ The [reviewed state](research/task-state.json) replays against [task events](res
 - [Compare the measured traces](research/evidence/G07.03/evidence.html) and inspect [GAP-0004](research/results/battery.md). Three M50 cells supply constant-current observations. The separate 9 W thermal decision stays unverified.
 - [Compare the two spin preparations](research/evidence/G10.01/phase.html) across three measurement axes. The finest time step passed all 35 cases. Coarser steps conserve probability yet miss the phase in 21 cases per resolution. [Reproduce the grid](tests/quantum/README.md).
 - [Trace 11 decoder outputs](research/seed-audit/README.md) to their supplied measurements and selection data. Two short expressions retain the target α through their selection history. Both remain isolated.
+- [Switch the hydrogen inputs](research/evidence/G10.03/measure.html) and add a radius measurement. A route using the Rydberg scale passes all 65 energy tests but only 33 joint checks. [Replay the forecast](research/experiments/R-GENERATOR/README.md).
 - Run [the CLI](docs/CLI.md) to validate, simulate and verify a single closed reversible pair. A verified run requires the exact binary and platform. The CPU reference rejects inputs outside its numerical contract. CLI execution and publication were tested on Windows. The non-Windows publication path received source inspection.
 - [Open the offline report](research/runs/report.html) in a browser. Two synthetic scenarios share one law. The [consumer audit](examples/exchange/README.md) checks both traces without the original executable. It cannot authenticate provenance.
 - Check two pinned [knowledge candidates](docs/KNOWLEDGE_CONTRACT.md), look up seven [constants](knowledge/constants/README.md) offline and use [two typed Rust mappings](sdk/decoder/README.md). These are separate local tools. Unknown covariance blocks joint uncertainty propagation.
@@ -55,7 +56,7 @@ The [reviewed state](research/task-state.json) replays against [task events](res
 
 The [integration log](research/evidence/integration-2026-12-12/checks.jsonl) records 24 successful commands. The [clean replay](research/evidence/integration-2026-12-12/clean-replay.jsonl) covered 11 commands in a new directory with cached packages. See [startup](docs/AGENT_HANDOFF.md) and [ledger instructions](research/LEDGER.md).
 
-Recompute readiness with `python tools/graph_plan.py --state research/task-state.json --ready`. G13.01 remains the ready core task pending a license decision. G10.03 is the next recommended extension. G08.01, G09.01, G09.03, G11.01 and G12.02 are also eligible locally. Review local scope before proceeding. No upstream writes are authorized by readiness. GERG remains immutable.
+Recompute readiness with `python tools/graph_plan.py --state research/task-state.json --ready`. G13.01 remains the ready core task pending a license decision. G10.04 is the next recommended extension. G10.05, G08.01, G09.01, G09.03, G11.01 and G12.02 are also eligible locally. Review local scope before proceeding. No upstream writes are authorized by readiness. GERG remains immutable.
 
 General composition, cross-family execution, automatic scale changes, measured biochemical systems, prediction of emergence, an interactive scenario editor and accelerator backends remain open. No repository-wide license was found. Check rights before redistribution.
 
