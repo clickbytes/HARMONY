@@ -1,0 +1,18 @@
+{
+  "current": "f8dd7fee44badc864bd256c2fc0d4aa1a7a6b311",
+  "editions": {
+    "f8dd7fee44badc864bd256c2fc0d4aa1a7a6b311": {
+      "bundle_sha256": "3109f3ac3d80b508afae1bdcfc090f6b88d9fc411dc75175e61bc45b56a962e7",
+      "review_sha256": "f9cb9c0536f7f3a938f0ff406017169a9cbc146ce22669edcdc778c0faa865be",
+      "zip_sha256": "66770d143b2a0441bf5d204fe29d529971efa7317691d6b71020baf7b06cd6ec"
+    }
+  },
+  "format": "harmony.pages/1",
+  "history": [
+    {
+      "action": "install",
+      "current": "f8dd7fee44badc864bd256c2fc0d4aa1a7a6b311",
+      "previous": null
+    }
+  ]
+}

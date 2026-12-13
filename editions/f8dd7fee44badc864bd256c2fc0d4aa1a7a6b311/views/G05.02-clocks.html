@@ -1,0 +1,149 @@
+<meta content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'" http-equiv="Content-Security-Policy"/><!DOCTYPE html>
+
+<html lang="en"><meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'" http-equiv="Content-Security-Policy"/>
+<title>Two clocks, one boundary · HARMONY</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f4f6f1;color:#122f38;font:16px/1.48 system-ui,sans-serif}
+main{max-width:1070px;margin:auto;padding:28px 30px}
+header,.spread,.toolbar,.line,label{display:flex;align-items:center;justify-content:space-between;gap:12px}
+header{padding-bottom:18px;border-bottom:1px solid #c7d7d4;font-size:.88rem;color:#465e64}
+header b,small{font:700 .8rem/1.4 ui-monospace,monospace;text-transform:uppercase;letter-spacing:.1em;color:#006956}
+header b{font-size:.92rem;color:#122f38;letter-spacing:.14em}
+h1,h2,p{margin:0}
+h1{font:500 clamp(2.15rem,4.7vw,3.8rem)/1.07 Georgia,serif;letter-spacing:-.04em;margin:28px 0 12px}
+h2{font-size:1.2rem;letter-spacing:-.025em;margin:5px 0}
+p,footer{max-width:82ch;color:#465e64}
+section{background:white;border:1px solid #c7d7d4;border-radius:16px;margin-top:22px;overflow:hidden}
+.toolbar{padding:14px 22px;background:#e6eeea}
+select,input,button{font:inherit;cursor:pointer;color:inherit;accent-color:#006956}
+button,select{background:white;border:1px solid #b1c8c0;border-radius:8px;padding:8px 12px;font-size:.94rem;font-weight:600;max-width:100%}
+button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid #b85a28;outline-offset:3px}
+.grid{display:grid;grid-template-columns:1fr 1.15fr;gap:30px;padding:22px}
+.line,label{border-bottom:1px solid #dfe8e3;font-variant-numeric:tabular-nums;padding:9px 0}
+.line b{text-align:right}
+label{cursor:pointer;justify-content:flex-start}label:last-child,.line:last-child{border:0}
+input{width:18px;height:18px;margin:0}
+.result{border-radius:11px;background:#eff6f2;padding:18px 22px}
+.result[data-blocked=true]{background:#fff4ea}
+.result[data-blocked=true] small,.result[data-blocked=true] strong{color:#934210}
+strong{font:500 1.7rem/1.2 Georgia,serif;display:block;margin:10px 0;color:#006956}
+.note{background:#f5f8f6;padding:14px 22px;color:#405860;font-size:.93rem;border-top:1px solid #c7d7d4}
+
+footer{margin-top:22px;font-size:.87rem}a{color:#006956}
+@media(max-width:740px){main{padding:18px 14px 26px}.toolbar{flex-wrap:wrap;padding:12px}
+.grid{display:block;padding:14px}.grid>div+div{margin-top:16px}
+.note{padding:14px}.result{padding:16px}select,button{font-size:.89rem}.line{font-size:.92rem}}
+
+label{border-bottom:0;justify-content:space-between;font-weight:600;min-width:0}
+input{width:100%;margin:8px 0}
+.grid{grid-template-columns:1.55fr 1fr}
+.grid>div{min-width:0}
+.toolbar{flex-wrap:wrap}
+.toolbar label{display:flex;flex-wrap:wrap;gap:6px 12px}
+#chart{display:block;width:100%;height:auto;margin:8px 0 2px}
+#chart text{fill:#3e565c;font:14px ui-monospace,monospace}
+.key{display:flex;flex-wrap:wrap;gap:6px 22px;align-items:center;font-size:.89rem}
+.key span:first-child{color:#006956}
+.key span:last-child{color:#96420c}
+.readout{padding:14px 16px;border-radius:10px;background:#eff6f2}
+.readout+.readout{margin-top:12px;background:#fff2e6}
+.readout+.readout h2{color:#96420c}
+.readout h2{color:#006956;display:flex;align-items:center;justify-content:space-between;gap:10px}
+.readout h2 span{font:600 .85rem/1.1 system-ui;color:#304e59}
+.readout p{font-size:.9rem}
+.line{font-size:.92rem;padding:6px 0;border-color:#17353d26}
+.range{display:flex;justify-content:space-between;font: .84rem ui-monospace,monospace;color:#465e64}
+#window{font-variant-numeric:tabular-nums;color:#006956}
+#detail{color:#35535b;font-size:.92rem;margin:10px 0}
+@media(max-width:740px){.grid{display:block}.toolbar label{width:100%;padding:0}.toolbar select{width:100%}.readout{padding:10px 12px}#chart text{font-size:17px}}
+</style>
+<main>
+<header><b>HARMONY</b><span>G05.02 · Coupled transport</span></header>
+<h1>Two clocks, one boundary</h1>
+<p>Material flows between A and B. Each side can take several local steps before the next exchange. How often do they need to synchronize to predict the right amount?</p>
+<section>
+<div class="toolbar">
+<label>Experiment
+<select id="case"><option value="ramp">Rising inflow · A ⇌ B ⇌ C</option><option value="switch">Rate switch at 7.5 s</option><option value="pair">Isolated pair · A ⇌ B</option></select></label>
+<label>Local steps per window
+<select id="local"><option value="1,1">1 left · 1 right</option><option selected="" value="2,4">2 left · 4 right</option><option value="4,2">4 left · 2 right</option><option value="8,8">8 left · 8 right</option></select></label>
+</div>
+<div class="grid">
+<div>
+<small>Peak absolute error in mol</small>
+<p id="detail"></p>
+<svg aria-label="Peak errors for two methods on a logarithmic scale. The points at the selected exchange frequency are highlighted." id="chart" role="img" viewbox="0 0 522 274"></svg>
+<div class="key"><span>● Explicit</span><span>◆ Implicit</span></div>
+<label for="frequency">Exchanges per second<span id="window"></span></label>
+<input id="frequency" max="7" min="0" step="1" type="range" value="4"/>
+<div aria-hidden="true" class="range"><span>1</span><span>2</span><span>4</span><span>8</span><span>16</span><span>32</span><span>64</span><span>128</span></div>
+</div>
+<div aria-live="polite">
+<div class="readout"><h2>Explicit <span id="status0"></span></h2>
+<p>Uses the rate at the start of each window.</p>
+<div class="line"><span>Peak error</span><b id="error0"></b></div>
+<div class="line"><span>Limit</span><b>0.001 mol</b></div>
+<div class="line"><span>Window trials</span><b id="trials0"></b></div></div>
+<div class="readout"><h2>Implicit <span id="status1"></span></h2>
+<p>Repeats the window to reconcile the transfer with the average endpoint rate.</p>
+<div class="line"><span>Peak error</span><b id="error1"></b></div>
+<div class="line"><span>Limit</span><b>0.000001 mol</b></div>
+<div class="line"><span>Window trials</span><b id="trials1"></b></div></div>
+</div>
+</div>
+<div class="note">Each row on the plot represents a tenfold change. Lower means closer to the independent solution. The two methods have different accuracy limits. Trials count computational work. The switch can split a window to keep the event on time.</div>
+</section>
+<footer>These 192 recorded synthetic runs compare amounts and cumulative transfers at the same physical times. In a separate stress test both methods refused a one-second window that would have made A negative. <a href="https://github.com/clickbytes/HARMONY/blob/f8dd7fee44badc864bd256c2fc0d4aa1a7a6b311/research/evidence/G05.02/verified.json" title="Online source">Inspect the numerical evidence ↗</a> · <a href="../index.html#tests/coupling/README.md">Read the comparison</a></footer>
+</main>
+<script id="data" type="application/json">[{"at_limit":[false,false,false,false,false,true,true,true],"case":"pair","local":[1,1],"order_last":1.0009405408169694,"peak_errors_mol":[0.030149580878581772,0.014400750803581774,0.007045139072175022,0.003485250962671327,0.0017334728432440438,0.00086446983963262,0.00043167093823776037,0.00021569480466437918],"scheme":"explicit","trials":[30,60,120,240,480,960,1920,3840]},{"at_limit":[false,false,false,false,false,true,true,true],"case":"pair","local":[2,4],"order_last":1.0009405408152976,"peak_errors_mol":[0.030149580878581772,0.01440075080358183,0.007045139072175244,0.003485250962671327,0.0017334728432444324,0.0008644698396328976,0.00043167093823825997,0.00021569480466487878],"scheme":"explicit","trials":[30,60,120,240,480,960,1920,3840]},{"at_limit":[false,false,false,false,false,true,true,true],"case":"pair","local":[4,2],"order_last":1.0009405408106569,"peak_errors_mol":[0.03014958087858194,0.014400750803582274,0.00704513907217541,0.003485250962671216,0.0017334728432444324,0.0008644698396326755,0.0004316709382379824,0.0002156948046654339],"scheme":"explicit","trials":[30,60,120,240,480,960,1920,3840]},{"at_limit":[false,false,false,false,false,true,true,true],"case":"pair","local":[8,8],"order_last":1.0009405408167817,"peak_errors_mol":[0.030149580878581994,0.014400750803582607,0.00704513907217591,0.003485250962672437,0.0017334728432457647,0.00086446983963262,0.00043167093823870406,0.00021569480466487878],"scheme":"explicit","trials":[30,60,120,240,480,960,1920,3840]},{"at_limit":[false,false,false,false,false,true,true,true],"case":"pair","local":[1,1],"order_last":2.0000037942792157,"peak_errors_mol":[0.0009237068386782621,0.0002301740914313899,0.00005749673604948935,0.000014371263759360708,0.0000035926334643887614,8.981470501767674e-7,2.2453603187866378e-7,5.6133860337759245e-8],"scheme":"implicit","trials":[393,596,957,1584,2704,4706,8302,15125]},{"at_limit":[false,false,false,false,false,true,true,true],"case":"pair","local":[2,4],"order_last":2.0000038071194144,"peak_errors_mol":[0.0009237068386783176,0.00023017409143133438,0.00005749673604943384,0.000014371263759360708,0.0000035926334643332503,8.981470510094347e-7,2.245360329888868e-7,5.613386011571464e-8],"scheme":"implicit","trials":[393,597,957,1584,2705,4706,8302,15125]},{"at_limit":[false,false,false,false,false,true,true,true],"case":"pair","local":[4,2],"order_last":2.000003717237907,"peak_errors_mol":[0.0009237068386783176,0.0002301740914313899,0.00005749673604937833,0.000014371263759638264,0.000003592633464610806,8.981470506208566e-7,2.24536032322753e-7,5.6133863446383714e-8],"scheme":"implicit","trials":[392,596,957,1584,2704,4706,8303,15125]},{"at_limit":[false,false,false,false,false,true,true,true],"case":"pair","local":[8,8],"order_last":2.0000037757321425,"peak_errors_mol":[0.0009237068386790392,0.00023017409143177847,0.00005749673604993344,0.000014371263759360708,0.0000035926334650548952,8.98147050731879e-7,2.245360374297789e-7,5.613386244718299e-8],"scheme":"implicit","trials":[393,596,957,1584,2705,4706,8302,15125]},{"at_limit":[false,false,false,false,false,true,true,true],"case":"ramp","local":[1,1],"order_last":1.000962593713441,"peak_errors_mol":[0.027162522046506155,0.012960523525197387,0.0063373452776284145,0.003134323671445838,0.001558738620130895,0.0007772835084742802,0.00038812277369226766,0.00019393194856531792],"scheme":"explicit","trials":[30,60,120,240,480,960,1920,3840]},{"at_limit":[false,false,false,false,false,true,true,true],"case":"ramp","local":[2,4],"order_last":1.0009250372544969,"peak_errors_mol":[0.027066054974938303,0.012938227693904958,0.0063319842229248025,0.0031330091246790648,0.0015584131430207426,0.0007772025307376529,0.0003881025779887137,0.00019392690571806703],"scheme":"explicit","trials":[30,60,120,240,480,960,1920,3840]},{"at_limit":[false,false,false,false,false,true,true,true],"case":"ramp","local":[4,2],"order_last":1.0009325395419157,"peak_errors_mol":[0.027084345622862993,0.01294257021703249,0.00633304238101795,0.003133270309773395,0.0015584780249109365,0.0007772186997176966,0.00038810661381571965,0.00019392791387362607],"scheme":"explicit","trials":[30,60,120,240,480,960,1920,3840]},{"at_limit":[false,false,false,false,false,true,true,true],"case":"ramp","local":[8,8],"order_last":1.000923163104184,"peak_errors_mol":[0.027061630776108014,0.012937159788914077,0.006331721848481631,0.003132944095922019,0.0015583969557938504,0.000777198492636133,0.0003881015695484935,0.00019392665374373674],"scheme":"explicit","trials":[30,60,120,240,480,960,1920,3840]},{"at_limit":[false,false,false,false,false,true,true,true],"case":"ramp","local":[1,1],"order_last":2.0001175077993665,"peak_errors_mol":[0.0009937693379242774,0.00024631517203210773,0.00006136838256354249,0.000015319269125346757,0.000003827181575433158,9.56479630942475e-7,2.390812636754447e-7,5.97654478129428e-8],"scheme":"implicit","trials":[389,594,957,1557,2647,4724,8200,15116]},{"at_limit":[false,false,false,false,false,false,true,true],"case":"ramp","local":[2,4],"order_last":1.9999929086594073,"peak_errors_mol":[0.0011547271101363665,0.00028738642624215327,0.00007177441997485712,0.00001794011970152054,0.000004484939380100528,0.0000011212451428432857,2.8031390114646726e-7,7.007881974718799e-8],"scheme":"implicit","trials":[389,594,957,1557,2647,4724,8200,15116]},{"at_limit":[false,false,false,false,false,false,true,true],"case":"ramp","local":[4,2],"order_last":1.9999125408326495,"peak_errors_mol":[0.001034982899345227,0.00025861027801543646,0.00006470925083268408,0.00001618898770666677,0.00000404899375155976,0.000001012484848683659,2.5315187102137315e-7,6.329180451958294e-8],"scheme":"implicit","trials":[389,594,957,1557,2647,4724,8200,15116]},{"at_limit":[false,false,false,false,false,false,true,true],"case":"ramp","local":[8,8],"order_last":2.0000018379765288,"peak_errors_mol":[0.0011836878910678195,0.00029446283094797243,0.00007352624667528174,0.000018376108543827208,0.000004593702368382857,0.000001148407341500235,2.871009279759029e-7,7.177514055323186e-8],"scheme":"implicit","trials":[389,594,957,1557,2647,4724,8200,15116]},{"at_limit":[false,false,false,false,false,true,true,true],"case":"switch","local":[1,1],"order_last":1.0009405408169694,"peak_errors_mol":[0.030149580878581772,0.014400750803581774,0.007045139072175022,0.003485250962671327,0.0017334728432440438,0.00086446983963262,0.00043167093823776037,0.00021569480466437918],"scheme":"explicit","trials":[16,30,60,120,240,480,960,1920]},{"at_limit":[false,false,false,false,false,true,true,true],"case":"switch","local":[2,4],"order_last":1.0009405408152976,"peak_errors_mol":[0.030149580878581772,0.01440075080358183,0.007045139072175244,0.003485250962671327,0.0017334728432444324,0.0008644698396328976,0.00043167093823825997,0.00021569480466487878],"scheme":"explicit","trials":[16,30,60,120,240,480,960,1920]},{"at_limit":[false,false,false,false,false,true,true,true],"case":"switch","local":[4,2],"order_last":1.0009405408106569,"peak_errors_mol":[0.03014958087858194,0.014400750803582274,0.00704513907217541,0.003485250962671216,0.0017334728432444324,0.0008644698396326755,0.0004316709382379824,0.0002156948046654339],"scheme":"explicit","trials":[16,30,60,120,240,480,960,1920]},{"at_limit":[false,false,false,false,false,true,true,true],"case":"switch","local":[8,8],"order_last":1.0009405408167817,"peak_errors_mol":[0.030149580878581994,0.014400750803582607,0.00704513907217591,0.003485250962672437,0.0017334728432457647,0.00086446983963262,0.00043167093823870406,0.00021569480466487878],"scheme":"explicit","trials":[16,30,60,120,240,480,960,1920]},{"at_limit":[false,false,false,false,false,true,true,true],"case":"switch","local":[1,1],"order_last":2.0000037942792157,"peak_errors_mol":[0.0009237068386782621,0.0002301740914313899,0.00005749673604948935,0.000014371263759360708,0.0000035926334643887614,8.981470501767674e-7,2.2453603187866378e-7,5.6133860337759245e-8],"scheme":"implicit","trials":[216,318,507,840,1440,2400,4682,7680]},{"at_limit":[false,false,false,false,false,true,true,true],"case":"switch","local":[2,4],"order_last":2.0000038071194144,"peak_errors_mol":[0.0009237068386783176,0.00023017409143133438,0.00005749673604943384,0.000014371263759360708,0.0000035926334643332503,8.981470510094347e-7,2.245360329888868e-7,5.613386011571464e-8],"scheme":"implicit","trials":[216,319,507,840,1440,2400,4682,7680]},{"at_limit":[false,false,false,false,false,true,true,true],"case":"switch","local":[4,2],"order_last":2.000003717237907,"peak_errors_mol":[0.0009237068386783176,0.0002301740914313899,0.00005749673604937833,0.000014371263759638264,0.000003592633464610806,8.981470506208566e-7,2.24536032322753e-7,5.6133863446383714e-8],"scheme":"implicit","trials":[216,318,507,840,1440,2400,4682,7680]},{"at_limit":[false,false,false,false,false,true,true,true],"case":"switch","local":[8,8],"order_last":2.0000037757321425,"peak_errors_mol":[0.0009237068386790392,0.00023017409143177847,0.00005749673604993344,0.000014371263759360708,0.0000035926334650548952,8.98147050731879e-7,2.245360374297789e-7,5.613386244718299e-8],"scheme":"implicit","trials":[216,318,507,840,1440,2400,4682,7680]}]</script>
+<script>
+"use strict";
+const el=id=>document.getElementById(id);
+const put=(id,t)=>{el(id).textContent=t};
+const series=JSON.parse(el("data").textContent);
+function render(){
+  const profile=el('case').value, pair=el('local').value;
+  const i=Number(el('frequency').value),freq=2**i;
+  el('frequency').setAttribute("aria-valuetext",freq+" exchanges per second");
+  put('window',String(freq));
+  put("detail",{
+     ramp:"A receives more material over time. B and C also exchange material on the right clock.",
+     switch:"The direction of net flow reverses after a change in rates. Both clocks must stop at 7.5 s.",
+     pair:"Only A and B exchange material. A separate analytical solution checks the transfer."
+  }[profile]);
+  const x=j=>62+j*62, y=v=>14+(-Math.log10(v)-1)*33;
+  const svg=el('chart');svg.replaceChildren();
+  function draw(name,attrs,text){
+    const tag=document.createElementNS("http://www.w3.org/2000/svg",name);
+    for(const [k,v] of Object.entries(attrs))tag.setAttribute(k,v);
+    if(text)tag.textContent=text;
+    svg.appendChild(tag);
+  }
+  for(let j=1;j<=8;j++){
+    const py=y(10**(-j));
+    draw('line',{x1:55,x2:504,y1:py,y2:py,stroke:'#d6e0dd'});
+    draw('text',{x:46,y:py+5,'text-anchor':'end'},'1e−'+j);
+  }
+  for(let j=0;j<8;j++)draw('text',{x:x(j),y:268,'text-anchor':'middle'},String(2**j));
+  draw('line',{x1:x(i),x2:x(i),y1:9,y2:246,stroke:'#132f38','stroke-dasharray':'4 4'});
+  ['explicit','implicit'].forEach((scheme,j)=>{
+    const row=series.find(t=>t.case===profile&&t.scheme===scheme&&t.local.join(',')===pair);
+    const pts=row.peak_errors_mol.map((v,k)=>[x(k),y(v)]);
+    const color=j?'#a9490d':'#006956';
+    draw('polyline',{points:pts.map(p=>p.join(',')).join(' '),fill:'none',stroke:color,'stroke-width':3});
+    pts.forEach(([cx,cy],k)=>{
+      if(i===k)draw('circle',{cx,cy,r:10,stroke:color,'stroke-width':2,fill:'white'});
+      if(j)draw('path',{d:'M'+cx+' '+(cy-6)+'l6 6 -6 6 -6 -6z',fill:color});
+      else draw('circle',{cx,cy,r:4.5,fill:color});
+    });
+    put("error"+j,row.peak_errors_mol[i].toExponential(4)+" mol");
+    put("trials"+j,row.trials[i].toLocaleString('en-US'));
+    put("status"+j,row.at_limit[i]?"Within limit":"Above limit");
+  });
+}
+el('case').onchange=el('local').onchange=el('frequency').oninput=render;render();
+</script>
+</html>

@@ -1,0 +1,143 @@
+<meta content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'" http-equiv="Content-Security-Policy"/><!DOCTYPE html>
+
+<html lang="en"><meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'" http-equiv="Content-Security-Policy"/>
+<title>Where does diffusion work? · HARMONY</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f4f6f1;color:#122f38;font:16px/1.48 system-ui,sans-serif}
+main{max-width:1070px;margin:auto;padding:28px 30px}
+header,.toolbar,.line,.legend,nav{display:flex;align-items:center;justify-content:space-between;gap:12px}
+header{padding-bottom:18px;border-bottom:1px solid #c7d7d4;font-size:.88rem;color:#465e64}
+header b,small{font:700 .8rem/1.4 ui-monospace,monospace;text-transform:uppercase;letter-spacing:.1em;color:#006956}
+header b{font-size:.92rem;color:#122f38;letter-spacing:.14em}
+h1,h2,p{margin:0}
+h1{font:500 clamp(2.15rem,4.7vw,3.8rem)/1.07 Georgia,serif;letter-spacing:-.04em;margin:28px 0 12px}
+h2{font-size:1.16rem;letter-spacing:-.025em;margin:5px 0}
+p,footer{max-width:84ch;color:#465e64}
+section{background:white;border:1px solid #c7d7d4;border-radius:16px;margin-top:22px;overflow:hidden}
+.toolbar{padding:14px 22px;background:#e6eeea}
+nav{gap:6px;flex-wrap:wrap}
+#where{text-transform:none}
+button{color:#20414b;background:white;border:1px solid #b6cbc7;padding:8px 17px;border-radius:8px;cursor:pointer;font:600 .94rem system-ui}
+button[aria-pressed=true]{background:#114f51;color:white;border-color:#114f51}
+button:focus-visible,input:focus-visible{outline:3px solid #b4531b;outline-offset:2px}
+label{display:flex;align-items:center;gap:6px;cursor:pointer;font-size:.92rem}
+input{width:18px;height:18px;accent-color:#006956}
+.spread{display:grid;grid-template-columns:1.65fr 1fr}
+article,aside{padding:22px;min-width:0}
+aside{border-left:1px solid #dde7e3;background:#fafbf8}
+aside p,.legend,footer{font-size:.9rem}
+.legend{margin-top:8px;justify-content:flex-start;flex-wrap:wrap;gap:6px 16px}
+.legend span{white-space:nowrap}
+#chart{display:block;width:100%;margin-top:12px}
+.line{font-size:.94rem;padding:8px 0;border-bottom:1px solid #dfe7e4;font-variant-numeric:tabular-nums}
+.line:last-of-type{margin-bottom:14px}
+.teal{color:#006956}
+.orange,.outside small{color:#9e4117}
+.blue{color:#3f5299}
+#finding{padding:15px 22px;background:#e5f2eb;color:#174e40;font-size:.96rem}
+.outside #finding{color:#81350e;background:#fff0df}
+footer{padding:18px 0;max-width:98ch}
+a{color:#005d58}
+@media(max-width:800px){
+main{padding:14px 16px}
+header{font-size:.76rem}
+.toolbar{align-items:flex-start;flex-direction:column}
+.spread{grid-template-columns:1fr}
+aside{border-top:1px solid #dde7e3;border-left:0}
+article,aside,.toolbar,#finding{padding:15px}
+button{padding:8px 11px;font-size:.88rem}
+nav{display:grid;grid-template-columns:repeat(3,1fr);width:100%}
+nav button:last-child{grid-column:1/-1}
+.legend{font-size:.83rem}
+}
+</style>
+<main>
+<header><b>HARMONY</b><span>G06.04   /   Molecular motion</span></header>
+<h1>Where does diffusion work?</h1>
+<p>We used particle displacements to calculate how much of a hypothetical density wave would remain. A value of 1 means no change. Compare 12 molecular runs with a diffusion forecast and an exact model that includes inertia.</p>
+<section id="panel">
+<div class="toolbar">
+<nav aria-label="Molecular observation">
+<button>4 ps</button><button>8 ps</button><button>16 ps</button><button>0.2 ps · short wave</button>
+</nav>
+<label><input checked="" id="zoom" type="checkbox"/>Expand the local scale</label>
+</div>
+<div class="spread">
+<article>
+<small id="where"></small>
+<h2>Remaining amplitude by seed</h2>
+<svg aria-label="Amplitude on the horizontal axis, one observation per row" id="chart" role="img"></svg>
+<div class="legend"><span class="teal">● Molecular runs</span><span class="orange">┃ Diffusion</span><span class="blue">┇ With inertia</span></div>
+</article>
+<aside aria-live="polite">
+<small id="status"></small>
+<h2 id="time"></h2>
+<div class="line"><span class="teal">Molecular mean</span><b id="mean"></b></div>
+<div class="line"><span>Standard error</span><b id="se"></b></div>
+<div class="line"><span class="orange">Diffusion</span><b id="pred"></b></div>
+<div class="line"><span class="blue">With inertia</span><b id="exact"></b></div>
+<div class="line"><span>Diffusion error</span><b id="error"></b></div>
+<div class="line"><span>Sampling band</span><b id="band"></b></div>
+<p id="note"></p>
+</aside>
+</div>
+<div id="finding"></div>
+</section>
+<footer>OpenMM Reference · 512 independent spring pairs per run · 300 K · synthetic data. Coefficient estimated from 12 separate seeds. The shaded band propagates only the uncertainty in that estimate. The static control stays at 1. <a href="../index.html#research/experiments/R-MD/README.md">Methods and limits</a> · <a href="https://github.com/clickbytes/HARMONY/blob/f8dd7fee44badc864bd256c2fc0d4aa1a7a6b311/research/evidence/G06.04/audit.json" title="Online source">Audit data ↗</a></footer>
+</main>
+<script id="data" type="application/json">[[4,0.6302758871836338,0.002733721675337619,0.6122607407896009,0.6264134866728246,0.0180151463940329,[0.6074334723507808,0.6171263714880613],[0.6221577611644477,0.626217232559788,0.6235725169709743,0.617985995814662,0.6261442848473204,0.633751692449933,0.6306829051075261,0.6366475615016354,0.6224060309584102,0.6456696821784877,0.6293999752619478,0.6486750073884728]],[8,0.38039134938892216,0.004824099999739278,0.37486321471223094,0.38285178649399604,0.005528134676691221,[0.3689754233321268,0.3808449583860206],[0.3687478867283656,0.37174005912129804,0.39208705479158973,0.36626062935912734,0.3798138868954238,0.3779738656878557,0.4138542363479644,0.38121318353111233,0.34867949300702805,0.380346825686335,0.38412452494052185,0.39985454657044395]],[16,0.14002311914423585,0.0032208701139203404,0.14052242974438817,0.14301112889397666,0.0004993106001523195,[0.13614286302312217,0.1450428823280498],[0.14887327239171438,0.12615741468060201,0.1276049310234657,0.1302762257784056,0.13081283807466243,0.16105060043277108,0.14138717210181287,0.14652229403228242,0.13477782799793,0.13338364784292556,0.14663307346031726,0.15279813191394082]],[0.2,0.8649687491174416,0.0016912884862690864,0.6753282221933646,0.8651052492336215,0.18964052692407696,null,[0.8672773914533823,0.8679580102791796,0.8619543711726209,0.8534624386680901,0.8724577877474151,0.8691619164563883,0.8600603661471752,0.8648052144494603,0.8669229272530687,0.8714385079637221,0.8676075213760995,0.8565185364426965]]]</script>
+<script>
+"use strict";
+const el=id=>document.getElementById(id);
+const data=JSON.parse(el("data").textContent);
+const buttons=Array.from(document.querySelectorAll("nav button"));
+let chosen=0;
+function render(){
+  const [t,y,se,p,a,error,band,dots]=data[chosen];
+  const short=band===null;
+  const zoom=el("zoom").checked;
+  const width=Math.max(210,Math.floor(el("chart").getBoundingClientRect().width));
+  const pad=41, right=width-18;
+  const range=[...dots, p, a,...(band||[])];
+  const low=zoom? Math.floor(100*(Math.min(...range)-0.007))/100:0;
+  const high=zoom? Math.ceil(100*(Math.max(...range)+0.007))/100:1;
+  const x=v=>pad+(right-pad)*(v-low)/(high-low);
+  const marker=(v,c,style)=>'<line x1="'+x(v)+'" x2="'+x(v)+'" y1="8" y2="224" stroke="'+c+'" '+style+'/>';
+  let ink="";
+  if(band)ink+='<rect x="'+x(band[0])+'" width="'+(x(band[1])-x(band[0]))+'" y="8" height="216" fill="#fae8d7"/>';
+  for(let i=0;i<=4;i++){
+    const v=low+(high-low)*i/4;
+    ink+=marker(v,"#dbe6e2","")+'<text x="'+x(v)+'" y="243" text-anchor="middle">'+v.toFixed(zoom?3:2)+'</text>';
+  }
+  ink+=marker(p,"#b34913",'stroke-width="2.5"')+marker(a,"#4458a4",'stroke-width="2.5" stroke-dasharray="5 4"');
+  dots.forEach((v,i)=>{
+    const row=17+i*18;
+    ink+='<text x="0" y="'+(row+4)+'">'+(i+301)+'</text><circle cx="'+x(v)+'" cy="'+row+'" r="5" stroke="white" fill="#006956"><title>Seed '+(301+i)+' · '+v.toFixed(6)+'</title></circle>';
+  });
+  const svg=el("chart");
+  svg.setAttribute("viewBox","0 0 "+width+" 250");
+  svg.innerHTML='<g font-family="system-ui,sans-serif" font-size="12" fill="#485f64">'+ink+'</g>';
+  el("panel").classList.toggle("outside",short);
+  buttons.forEach((b,i)=>b.setAttribute("aria-pressed",i===chosen));
+  el("where").textContent=(short?"0.5 nm":"2 nm")+" wavelength";
+  el("time").textContent=t+" ps after equilibration";
+  el("status").textContent=short?"Outside the model":"Within the 0.04 limit";
+  ["mean","se","pred","exact","error"].forEach((id,i)=>el(id).textContent=[y,se,p,a,error][i].toFixed(5));
+  el("band").textContent=short?"Excluded":band.map(v=>v.toFixed(4)).join(" – ");
+  el("note").textContent=short?"The short wave is a control. The Rust closure accepts only the 2 nm wave at 4, 8 and 16 ps.":"The mean falls "+(y<band[0]||y>band[1]?"outside":"inside")+" the approximate 95% band from the fitted coefficient. This band leaves out model error and noise in the test runs.";
+  el("finding").textContent=[
+    "Early motion takes time to become diffusive. At 4 ps this initial delay still matters, and the diffusion model predicts slightly too much spreading.",
+    "At 8 ps the forecast is closer to the molecular mean. The exact model still accounts for the time it takes to lose velocity memory.",
+    "At 16 ps about 14% of the initial amplitude remains. Agreement at this time alone cannot establish the coefficient on other scales.",
+    "At 0.2 ps the particles have had only one velocity relaxation time. Including inertia reduces the amplitude error from 0.190 to about 0.00014."
+  ][chosen];
+}
+buttons.forEach((b,i)=>b.addEventListener("click",()=>{chosen=i;render()}));
+el("zoom").addEventListener("change",render);
+window.addEventListener("resize",render);
+render();
+</script>
+</html>

@@ -1,0 +1,113 @@
+<meta content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'" http-equiv="Content-Security-Policy"/><!DOCTYPE html>
+
+<html lang="en"><meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'" http-equiv="Content-Security-Policy"/>
+<title>What can the measurements tell us? · HARMONY</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f4f6f1;color:#122f38;font:16px/1.48 system-ui,sans-serif}
+main{max-width:1070px;margin:auto;padding:28px 30px}
+header,.toolbar,.line,.legend,nav{display:flex;align-items:center;justify-content:space-between;gap:12px}
+header{padding-bottom:18px;border-bottom:1px solid #c7d7d4;font-size:.88rem;color:#465e64}
+header b,small{font:700 .8rem/1.4 ui-monospace,monospace;text-transform:uppercase;letter-spacing:.1em;color:#006956}
+header b{font-size:.92rem;color:#122f38;letter-spacing:.14em}
+h1,h2,p{margin:0}
+h1{font:500 clamp(2.15rem,4.7vw,3.8rem)/1.07 Georgia,serif;letter-spacing:-.04em;margin:28px 0 12px}
+h2{font-size:1.16rem;letter-spacing:-.025em;margin:5px 0}
+p,footer{max-width:84ch;color:#465e64}
+section{background:white;border:1px solid #d5dfda;border-radius:16px;margin:19px 0 16px;overflow:hidden}
+.toolbar{padding:12px 22px;background:#e2eee8}
+select,button{font:600 .94rem system-ui;color:#12383d;background:white;border:1px solid #a4b9b4;border-radius:7px;padding:8px 12px;cursor:pointer}
+#body,#test{padding:16px 22px}
+small{font-size:.77rem}
+#axis,.bar{display:grid;grid-template-columns:68px 1fr 103px;gap:12px;align-items:center;margin:10px 0;font-size:.95rem;font-variant-numeric:tabular-nums}
+#axis{color:#54646a;font-size:.82rem}
+#axis div{display:flex;justify-content:space-between}
+#bars>div b,#axis>span:last-child{text-align:right}
+.track{height:20px;position:relative;background:linear-gradient(to right,#f0f3f1 49.8%,#456267 49.8%,#456267 50.2%,#f0f3f1 50.2%);border-radius:4px}
+.track i{position:absolute;height:100%;border-radius:3px}
+#elapsed{padding-top:8px}
+#explain{margin:8px 0 4px}
+#test{background:#173942;color:white}
+#test p,#test small{color:#dbece8}
+#test h2{color:#f5fbf7;font-size:1.55rem;font-weight:550}
+#test .line{margin:9px 0 12px}
+#test input{flex:1;cursor:pointer;accent-color:#83d7bf}
+#test output{width:7em;font-weight:600;text-align:right;font-variant-numeric:tabular-nums}
+#test button{padding:6px 10px}
+footer{margin-top:16px;color:#465e64;font-size:.91rem}
+a{color:#006956;font-weight:600}
+@media(max-width:670px){
+ main{padding:16px}
+ .toolbar{align-items:flex-start;flex-direction:column;gap:7px}
+ .toolbar,#body,#test{padding:12px 14px}
+ .toolbar label{width:100%;display:flex;justify-content:space-between;align-items:center}
+ select{width:63%}
+ #axis,.bar{font-size:.82rem;grid-template-columns:55px 1fr 85px;gap:5px}
+ #axis{font-size:.71rem}
+ small{font-size:.7rem}
+ #test .line{flex-wrap:wrap;gap:7px}
+ #test input{min-width:80px}
+ #test button{font-size:.82rem}
+}
+</style>
+<main>
+<header><b>HARMONY</b><span>G07.03   /   GAP-0004</span></header>
+<h1>What can the measurements tell us?</h1>
+<p>Three M50 cells were measured under constant current. Compare their voltage with a particle diffusion model at four elapsed times. A separate simulation asks how a thermal error could change a power decision.</p>
+<section>
+<div class="toolbar">
+<label>Measured cell   <select id="cell"><option value="02">Cell 02</option><option value="03">Cell 03</option><option value="04">Cell 04</option></select></label>
+<label>Nominal current   <select id="drive"><option value="5">5 A</option><option value="0.5">0.5 A</option></select></label>
+</div>
+<div id="body">
+<small>Constant current · measured data</small>
+<h2>Measured voltage minus model voltage</h2>
+<p>Negative values mean the measurement was lower. The scale adjusts to the current.</p>
+<div id="axis"><span>Time</span><div><span id="low"></span><span>0</span><span id="high"></span></div><span>Difference</span></div>
+<div id="bars"></div>
+<p id="elapsed"></p>
+</div>
+<div id="test">
+<small>Constant power · hypothetical sensitivity</small>
+<h2 id="policy"></h2>
+<p id="explain">Add the same amount to each simulated peak temperature. The selection uses the original energy criteria and a 303.150 K ceiling. No measured offset is available.</p>
+<label for="margin">Added temperature in millikelvin</label>
+<div class="line"><input id="margin" max="2000" min="0" step="1" type="range" value="0"/><output for="margin" id="value"></output></div>
+<div class="line" id="buttons"><button>0 mK</button><button>26 mK</button><button>27 mK</button><button>1647 mK</button></div>
+</div>
+</section>
+<p>All 15 discharge groups have a different load from the 9 W case. The cell-surface channel also needs a validated mapping to the modeled volume mean. The 9 W decision remains unverified.</p>
+<footer>Measured values derived from <a href="https://doi.org/10.5281/zenodo.4032561">Chen et al. (2020)</a>, CC BY 4.0, with interpolation and model subtraction. <a href="../index.html#research/ecosystem/EI-AMPERES/SOURCES.md">Attribution and source files</a> · <a href="../index.html#research/results/battery.md">Study results</a></footer>
+</main>
+<script id="data" type="application/json">{"reports":[{"source":"LGM50_cell02.csv","nominal_a":0.5,"signed_voltage_v":[0.0038419335045034586,0.0000656041942228569,-0.002901875058572756,-0.004715804203800467],"cut_s":34499.29002,"model_cut_s":35271.65725196166,"signed_time_s":-772.3672319616599},{"source":"LGM50_cell02.csv","nominal_a":5,"signed_voltage_v":[-0.09132420552607812,-0.07064857180296613,-0.10343571378492022,-0.09692608484052823],"cut_s":3272.444124705882,"model_cut_s":3377.4687809468637,"signed_time_s":-105.02465624098159},{"source":"LGM50_cell03.csv","nominal_a":0.5,"signed_voltage_v":[0.003942733904503726,0.0000656041942228569,-0.0027021418585730927,-0.004915537403801018],"cut_s":34516.54002,"model_cut_s":35271.65725196166,"signed_time_s":-755.1172319616599},{"source":"LGM50_cell03.csv","nominal_a":5,"signed_voltage_v":[-0.083333011926078,-0.06303331640296594,-0.09603292538492036,-0.09001309624052833],"cut_s":3279.962155882353,"model_cut_s":3377.4687809468637,"signed_time_s":-97.5066250645109},{"source":"LGM50_cell04.csv","nominal_a":0.5,"signed_voltage_v":[0.003642867304503028,0.00006573759422323633,-0.0027021418585730927,-0.004715537403800596],"cut_s":34470.77172731707,"model_cut_s":35271.65725196166,"signed_time_s":-800.8855246445892},{"source":"LGM50_cell04.csv","nominal_a":5,"signed_voltage_v":[-0.08360247212607819,-0.0630245052029661,-0.09560951378492044,-0.08889328504052818],"cut_s":3280.3290144,"model_cut_s":3377.4687809468637,"signed_time_s":-97.13976654686394}],"thermal":{"cases":2001,"changes":[{"choice":[9000,3000],"from_mk":0},{"choice":[7000,3000],"from_mk":27},{"choice":[5000,3000],"from_mk":1647}],"margin_mk":26,"objective_mk":303150,"upper_mk":303124}}</script>
+<script>
+"use strict";
+const el=id=>document.getElementById(id);
+const show=(id,x)=>{el(id).textContent=x};
+const archive=JSON.parse(el("data").textContent);
+function refresh(){
+ const amps=Number(el("drive").value), bound=amps===5?110:5;
+ const row=archive.reports.find(r=>r.source.endsWith(el("cell").value+".csv")&&r.nominal_a===amps);
+ show("low","−"+bound);show("high","+"+bound);
+ el("bars").replaceChildren();
+ row.signed_voltage_v.forEach((v,i)=>{
+    const mv=1000*v, width=Math.abs(mv)/bound*50;
+    const bar=document.createElement("div");bar.className="bar";
+    bar.innerHTML="<span>"+(i+1)*5+" min</span><div class='track'><i></i></div><b>"+(mv<0?"":"+")+mv.toFixed(2)+" mV</b>";
+    const s=bar.querySelector("i").style;
+    s.width=width+"%";s.left=(mv<0?50-width:50)+"%";s.background=mv<0?"#ae4e27":"#0b806d";
+    el("bars").append(bar);
+ });
+ show("elapsed","The measured trace crossed 3 V about "+Math.abs(row.signed_time_s).toFixed(1)+" s "+(row.signed_time_s<0?"earlier":"later")+" than the model. The crossing time is interpolated.");
+}
+function choose(){
+ const x=Number(el("margin").value);
+ const best=archive.thermal.changes.filter(r=>r.from_mk<=x).at(-1).choice;
+ show("value","+"+x+" mK");show("policy","The screen selects "+best[0]/1000+" W to "+best[1]/1000+" V");
+}
+el("drive").onchange=refresh;el("cell").onchange=refresh;el("margin").oninput=choose;
+for(const b of document.querySelectorAll("button"))b.onclick=()=>{el("margin").value=parseInt(b.textContent);choose()};
+refresh();choose();
+</script></html>

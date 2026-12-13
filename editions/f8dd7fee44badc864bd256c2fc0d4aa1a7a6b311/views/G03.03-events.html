@@ -1,0 +1,149 @@
+<meta content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'" http-equiv="Content-Security-Policy"/><!DOCTYPE html>
+
+<html lang="en"><meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'" http-equiv="Content-Security-Policy"/>
+<title>Between samples · HARMONY</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f4f6f1;color:#122f38;font:16px/1.48 system-ui,sans-serif}
+main{max-width:1070px;margin:auto;padding:28px 30px}
+header,.spread,.toolbar,.times,.line{display:flex;align-items:center;justify-content:space-between;gap:12px}
+header{padding-bottom:18px;border-bottom:1px solid #c7d7d4;font-size:.88rem;color:#465e64}
+header b,small{font:700 .8rem/1.4 ui-monospace,monospace;text-transform:uppercase;letter-spacing:.1em;color:#006956}
+header b{font-size:.92rem;color:#122f38;letter-spacing:.14em}
+h1,h2,p{margin:0}
+h1{font:500 clamp(2.15rem,4.7vw,3.8rem)/1.07 Georgia,serif;letter-spacing:-.04em;margin:28px 0 12px}
+h2{font-size:1.22rem;letter-spacing:-.025em;margin:5px 0}
+p,footer{max-width:82ch;color:#465e64}
+.box{background:white;border:1px solid #c7d7d4;border-radius:16px;margin-top:22px;overflow:hidden}
+.toolbar{padding:14px 22px;background:#e6eeea}
+button,select,input{font:inherit;cursor:pointer;color:inherit;accent-color:#006956}
+button,select{background:white;border:none;border-radius:8px;padding:8px 14px;font-size:.94rem;font-weight:600;white-space:nowrap}
+button[aria-pressed=true],#play{background:#122f38;color:white}
+button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid #b85a28;outline-offset:3px}
+.choice{display:flex;gap:4px;padding:4px;border-radius:11px;background:white}
+.chart{padding:20px 24px 6px}
+.readout{font-weight:650;font-size:1.15rem;font-variant-numeric:tabular-nums}
+svg{display:block;width:100%;margin:12px 0 0;overflow:visible}
+svg text{font:14px system-ui,sans-serif;fill:#465e64;font-variant-numeric:tabular-nums}
+#curve{stroke:#007863;stroke-width:3;fill:none;stroke-linejoin:round}
+#cursor{stroke:#132b38;stroke-width:1.35}
+#line{stroke:#b85a28;stroke-dasharray:6 4;stroke-width:1.6}
+#dots circle{stroke:#fff;stroke-width:2;fill:#194681}
+#pin{fill:#fff;stroke:#122f38;stroke-width:2}
+.times{padding:6px 24px 16px}
+#step{width:100%;min-width:30px}
+#time{min-width:9ch;text-align:right;font:600 1rem ui-monospace,monospace}
+#play{min-width:78px}
+.note{background:#f5f8f6;padding:14px 24px;color:#405860;font-size:.93rem;border-top:1px solid #c7d7d4}
+.queue{padding:20px 24px;display:grid;grid-template-columns:1.05fr 1fr;gap:24px}
+.line{display:grid;grid-template-columns:55px 1fr 1fr;gap:10px;padding:7px 0;border-bottom:1px solid #dfe8e3;font-size:.93rem}
+.line span:last-child{text-align:right;font-weight:600}
+#outcome{font-weight:650;margin-top:12px;color:#006956}
+#order{border:1px solid #c7d7d4;margin-top:14px}
+footer{margin-top:22px;font-size:.87rem}
+a{color:#006956}
+@media(max-width:740px){
+main{padding:18px 14px 26px}.toolbar{flex-wrap:wrap;padding:12px}
+.queue{display:block;padding:18px}.line:first-child{margin-top:15px}
+.chart{padding:16px 14px 6px}.note{padding:14px}
+button,select{font-size:.88rem;padding:8px 10px}
+.times{padding:10px 12px;gap:7px}
+#play{min-width:60px}.readout{font-size:1rem}
+.choice{flex:1}.choice button{flex:1}header{font-size:.8rem}
+}
+</style>
+<main>
+<header><b>HARMONY</b><span>G03.03   /   Event replay</span></header>
+<h1>What happened between samples?</h1>
+<p>In a closed pair, transfer reverses at 7.5 seconds. The blue dots show readings five seconds apart. The green trace shows the same model sampled every tenth of a second.</p>
+<section class="box">
+<div class="toolbar">
+<div aria-label="Cutoff policy" class="choice" role="group"><button aria-pressed="true" id="free">No cutoff</button><button aria-pressed="false" id="stop">Stop at 0.5 mol</button></div>
+<label>Playback <select id="speed"><option value="1">1×</option><option value="2">2×</option><option selected="" value="5">5×</option></select></label>
+</div>
+<div class="chart">
+<div class="spread"><small>Amount in A</small><output class="readout" id="amount"></output></div>
+<svg aria-label="Amount of A versus time in seconds. Without a stop, A dips below half a mole between two regular samples." id="plot" role="img">
+<g id="axes"></g><line id="line"></line><path id="curve"></path><g id="dots"></g><line id="cursor"></line><circle id="pin" r="5"></circle>
+</svg></div>
+<div class="times"><button id="play">Play</button><input aria-label="Playback position" id="step" max="150" min="0" step="1" type="range" value="75"/><output id="time"></output></div>
+<div class="note" id="detail"></div>
+</section>
+<section class="box queue">
+<div><small>Integer state</small><h2>One place, two simultaneous events</h2>
+<p>An item arrives at 0 s. A second arrival coincides with a departure at 1 s. Change which event has priority.</p>
+<select aria-label="Queue priority" id="order"><option value="departure-first">Departure first</option><option value="arrival-first">Arrival first</option></select></div>
+<div><div id="queue"></div><div aria-live="polite" id="outcome"></div></div>
+</section>
+<footer>Playback uses saved synthetic results. It cannot change the event order, stored timestamps or calculated values. <a href="https://github.com/clickbytes/HARMONY/blob/f8dd7fee44badc864bd256c2fc0d4aa1a7a6b311/research/evidence/G03.03/audit.json" title="Online source">Inspect the primary runs ↗</a> · <a href="../index.html#tests/events/README.md">Replay guide</a></footer>
+</main>
+<script id="data" type="application/json">{"cases":{"arrival-first":{"events":[{"action":"arrive","after":{"arrivals":1,"departures":0,"occupancy":1,"rejected":0},"at_ms":0,"before":{"arrivals":0,"departures":0,"occupancy":0,"rejected":0},"outcome":"admitted","priority":0},{"action":"arrive","after":{"arrivals":2,"departures":0,"occupancy":1,"rejected":1},"at_ms":1000,"before":{"arrivals":1,"departures":0,"occupancy":1,"rejected":0},"outcome":"rejected","priority":0},{"action":"depart","after":{"arrivals":2,"departures":1,"occupancy":0,"rejected":1},"at_ms":1000,"before":{"arrivals":2,"departures":0,"occupancy":1,"rejected":1},"outcome":"departed","priority":1}],"final":{"arrivals":2,"departures":1,"occupancy":0,"rejected":1},"samples":[{"at_ms":0,"state":{"arrivals":1,"departures":0,"occupancy":1,"rejected":0}},{"at_ms":500,"state":{"arrivals":1,"departures":0,"occupancy":1,"rejected":0}},{"at_ms":1000,"state":{"arrivals":2,"departures":1,"occupancy":0,"rejected":1}}],"termination":"horizon"},"departure-first":{"events":[{"action":"arrive","after":{"arrivals":1,"departures":0,"occupancy":1,"rejected":0},"at_ms":0,"before":{"arrivals":0,"departures":0,"occupancy":0,"rejected":0},"outcome":"admitted","priority":0},{"action":"depart","after":{"arrivals":1,"departures":1,"occupancy":0,"rejected":0},"at_ms":1000,"before":{"arrivals":1,"departures":0,"occupancy":1,"rejected":0},"outcome":"departed","priority":0},{"action":"arrive","after":{"arrivals":2,"departures":1,"occupancy":1,"rejected":0},"at_ms":1000,"before":{"arrivals":1,"departures":1,"occupancy":0,"rejected":0},"outcome":"admitted","priority":1}],"final":{"arrivals":2,"departures":1,"occupancy":1,"rejected":0},"samples":[{"at_ms":0,"state":{"arrivals":1,"departures":0,"occupancy":1,"rejected":0}},{"at_ms":500,"state":{"arrivals":1,"departures":0,"occupancy":1,"rejected":0}},{"at_ms":1000,"state":{"arrivals":2,"departures":1,"occupancy":1,"rejected":0}}],"termination":"horizon"},"switch":{"events":[{"after_mol":[0.4173476201113224,0.5826523798886776],"after_rates":{"forward_per_ks":50,"meter_mmol_per_s":0,"reverse_per_ks":150},"before_mol":[0.4173476201113224,0.5826523798886776],"before_rates":{"forward_per_ks":150,"meter_mmol_per_s":0,"reverse_per_ks":50},"kind":"rates","priority":0,"seconds":7.5}],"final":{"seconds":15,"stock_mol":[0.675775221201683,0.32422477879831696]},"interval_solves":4,"samples":[{"at_ms":0,"stock_mol":[1,0]},{"at_ms":5000,"stock_mol":[0.5259095808785818,0.47409041912141825]},{"at_ms":10000,"stock_mol":[0.5482361325711429,0.45176386742885716]},{"at_ms":15000,"stock_mol":[0.675775221201683,0.32422477879831696]}],"stationary_evaluations":0,"termination":"horizon"},"crossing":{"events":[{"after_mol":[0.5,0.5],"before_mol":[0.5,0.5],"kind":"cutoff","rates":{"forward_per_ks":150,"meter_mmol_per_s":0,"reverse_per_ks":50},"seconds":5.493061443340549}],"final":{"seconds":5.493061443340549,"stock_mol":[0.5,0.5]},"interval_solves":2,"samples":[{"at_ms":0,"stock_mol":[1,0]},{"at_ms":5000,"stock_mol":[0.5259095808785818,0.47409041912141825]}],"stationary_evaluations":0,"termination":"cutoff"},"tie":{"events":[{"after_mol":[0.625,0.375],"before_mol":[0.625,0.375],"kind":"cutoff","rates":{"forward_per_ks":0,"meter_mmol_per_s":125,"reverse_per_ks":0},"seconds":3}],"final":{"seconds":3,"stock_mol":[0.625,0.375]},"interval_solves":3,"samples":[{"at_ms":0,"stock_mol":[1,0]},{"at_ms":1000,"stock_mol":[0.875,0.125]},{"at_ms":2000,"stock_mol":[0.75,0.25]},{"at_ms":3000,"stock_mol":[0.625,0.375]}],"stationary_evaluations":0,"termination":"cutoff"}},"switch":[1,0.9851490049800665,0.9705920793642424,0.9563234001881865,0.9423372597899768,0.9286280635269697,0.9151903275378681,0.9020186765491044,0.8891078417246585,0.876452658558454,0.8640480648084864,0.8518890984718589,0.8399708957999151,0.8282886893526747,0.8168378060917941,0.8056136655112884,0.7946117778052681,0.7838277420719573,0.7732572445532733,0.762896056909267,0.7527400345267294,0.7427851148612925,0.733027315812356,0.7234627341301945,0.7140875438546057,0.7048979947844751,0.6958904109776458,0.6870611892804923,0.6784067978866113,0.6699237749240515,0.6616087270705199,0.6534583281960058,0.6454693180322864,0.6376385008687744,0.6299627442741922,0.6224389778435571,0.6150641919699789,0.6078354366407759,0.600749820257432,0.5938045084789176,0.5869967230879162,0.5803237408794995,0.5737828925718098,0.5673715617383117,0.561087183761186,0.5549272448054494,0.5488892808133856,0.5429708765188909,0.5371696644813342,0.5314833241385496,0.5259095808785818,0.5204462051298088,0.5150910114690852,0.5098418577475431,0.5046966442337044,0.4996533127735596,0.49470984596727974,0.4898642663622279,0.485114635661954,0.4804590539508484,0.47589565893415153,0.4714226251930107,0.46703816345428795,0.4627405198748279,0.45852797533989564,0.4543988447755094,0.4503514764743878,0.4463842514352445,0.44249558271516687,0.4386839147948174,0.4349477229562049,0.43128551267277737,0.42769581901159126,0.4241772060473191,0.42072826628785953,0.4173476201113224,0.4239345785607835,0.4303911064940719,0.43671978660844923,0.44292315046034475,0.4490036794780118,0.45496380595413227,0.460805914018766,0.4665323405930348,0.4721453763239215,0.4776472665005601,0.4830402119523807,0.488326369929471,0.49350785496550476,0.4985867397235839,0.5035650558253311,0.5084447946635652,0.5132279081988858,0.5179163097404825,0.522511874711485,0.5270164413991567,0.5314318116902342,0.5357597517917065,0.5400019929373208,0.5441602320800992,0.5482361325711429,0.5522313248249942,0.5561474069718246,0.5599859454967081,0.5637484758662359,0.5674365031427232,0.5710515025862554,0.5745949202448102,0.5780681735326973,0.5814726517975426,0.5848097168760457,0.5880807036387327,0.5912869205239224,0.5944296500611191,0.5975101493840413,0.6005296507334921,0.6034893619502715,0.6063904669583299,0.6092341262383523,0.6120214772919668,0.6147536350967598,0.6174316925522827,0.6200567209172254,0.6226297702379349,0.6251518697684473,0.627624028382203,0.6300472349756101,0.6324224588636161,0.634750650167446,0.6370327401946645,0.6392696418117106,0.641462249809057,0.6436114412591376,0.6457180758671889,0.6477829963151428,0.6498070285987113,0.6517909823577951,0.653735651200351,0.6556418130198454,0.6575102303064216,0.6593416504519072,0.6611368060487793,0.6628964151832126,0.6646211817223227,0.6663117955957221,0.6679689330715022,0.6695932570267488,0.6711854172127019,0.672746050514665,0.6742757812067675,0.675775221201683],"crossing":[1,0.9851490049800665,0.9705920793642424,0.9563234001881865,0.9423372597899768,0.9286280635269697,0.9151903275378681,0.9020186765491044,0.8891078417246585,0.876452658558454,0.8640480648084864,0.8518890984718589,0.8399708957999151,0.8282886893526747,0.8168378060917941,0.8056136655112884,0.7946117778052681,0.7838277420719573,0.7732572445532733,0.762896056909267,0.7527400345267294,0.7427851148612925,0.733027315812356,0.7234627341301945,0.7140875438546057,0.7048979947844751,0.6958904109776458,0.6870611892804923,0.6784067978866113,0.6699237749240515,0.6616087270705199,0.6534583281960058,0.6454693180322864,0.6376385008687744,0.6299627442741922,0.6224389778435571,0.6150641919699789,0.6078354366407759,0.600749820257432,0.5938045084789176,0.5869967230879162,0.5803237408794995,0.5737828925718098,0.5673715617383117,0.561087183761186,0.5549272448054494,0.5488892808133856,0.5429708765188909,0.5371696644813342,0.5314833241385496,0.5259095808785818,0.5204462051298088,0.5150910114690852,0.5098418577475431,0.5046966442337044],"max_error_mol":1.687916357267893e-16}</script>
+<script>
+"use strict";
+const data=JSON.parse(document.getElementById('data').textContent);
+const el=id=>document.getElementById(id);
+const put=(id,t)=>{el(id).textContent=t};
+let key='switch', points=[], x,y,frame;
+function pause(){
+ cancelAnimationFrame(frame);frame=null;put('play','Play');
+}
+function pick(i){
+ const [t,a]=points[i];
+ el('step').value=i;put('time',t.toFixed(i===points.length-1&&key==='crossing'?5:1)+' s');
+ el('step').setAttribute('aria-valuetext',el('time').textContent);
+ put('amount',a.toFixed(6)+' mol');
+ el('pin').setAttribute('cx',x(t));el('pin').setAttribute('cy',y(a));
+ el('cursor').setAttribute('x1',x(t));el('cursor').setAttribute('x2',x(t));
+}
+function draw(){
+ const w=el('plot').clientWidth,h=w<530?210:245;
+ const svg=el('plot');svg.setAttribute('viewBox','0 0 '+w+' '+h);
+ x=t=>42+t/15*(w-65); y=a=>12+(1-a)*(h-45)/.65;
+ const tick=(px,py,t,anchor)=>'<text x="'+px+'" y="'+py+'" text-anchor="'+anchor+'">'+t+'</text>';
+ let labels='';
+ for(const a of [1,.75,.5,.4]){
+   labels+='<path d="M42 '+y(a)+'H'+x(15)+'" stroke="#d7e0df"/>'+tick(34,y(a)+4,a.toFixed(2),'end');
+ }
+ for(const t of [0,5,10,15])labels+=tick(x(t),h-7,t+' s','middle');
+ el('axes').innerHTML=labels;
+ for(const [id,attrs] of [['line',{x1:x(0),x2:x(15),y1:y(.5),y2:y(.5)}],['cursor',{y1:y(1),y2:y(.35)}]]){
+  for(const [a,b] of Object.entries(attrs))el(id).setAttribute(a,b);
+ }
+ el('curve').setAttribute('d',points.map(([t,a],i)=>(i?'L':'M')+x(t)+' '+y(a)).join(' '));
+ el('dots').innerHTML=data.cases[key].samples.map(r=>'<circle r="5.5" cx="'+x(r.at_ms/1000)+'" cy="'+y(r.stock_mol[0])+'"/>').join('');
+ pick(+el('step').value);
+}
+function choose(next){
+ pause();key=next;const stop=key==='crossing';
+ points=data[key].map((a,i)=>[i/10,a]);
+ const finish=data.cases[key].final;
+ if(stop)points.push([finish.seconds,finish.stock_mol[0]]);
+ el('step').max=points.length-1;el('step').value=stop?points.length-1:75;
+ el('free').setAttribute('aria-pressed',String(!stop));el('stop').setAttribute('aria-pressed',String(stop));
+ put('detail',stop?'The first crossing ends this run at '+finish.seconds.toFixed(6)+' s. The scheduled rate switch never takes effect. The final event is recorded separately from regular samples.':'A is above 0.5 mol at both 5 s and 10 s. The dashed line marks the threshold. A reaches its minimum at the rate switch, below that line.');
+ draw();
+}
+function showQueue(){
+ const q=data.cases[el('order').value];
+ el('queue').innerHTML=q.events.map(e=>'<div class="line"><span>'+e.at_ms/1000+' s</span><span>'+(e.action==='arrive'?'Arrival':'Departure')+'</span><span>'+e.outcome+'</span></div>').join('');
+ put('outcome','Final occupancy '+q.final.occupancy+' / 1  ·  Rejected arrivals '+q.final.rejected);
+}
+el('order').onchange=showQueue;el('step').oninput=e=>{pause();pick(+e.target.value)};
+el('free').onclick=()=>choose('switch');el('stop').onclick=()=>choose('crossing');
+el('play').onclick=()=>{
+ if(frame){pause();return}
+ let i=+el('step').value;
+ if(i===points.length-1){i=0;pick(i)}
+ let last=performance.now(),time=points[i][0];put('play','Pause');
+ function advance(stamp){
+  time+=(stamp-last)/1000*Number(el('speed').value);last=stamp;
+  while(i+1<points.length && points[i+1][0]<=time)i++;
+  pick(i);
+  if(i===points.length-1)pause();else frame=requestAnimationFrame(advance);
+ }
+ frame=requestAnimationFrame(advance);
+};
+window.addEventListener('resize',draw);choose('switch');showQueue();
+</script></html>

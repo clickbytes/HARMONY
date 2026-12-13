@@ -1,0 +1,124 @@
+<meta content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'" http-equiv="Content-Security-Policy"/><!DOCTYPE html>
+
+<html lang="en"><meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'" http-equiv="Content-Security-Policy"/>
+<title>Dynamic equilibrium · HARMONY</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f4f6f1;color:#122f38;font:16px/1.48 system-ui,sans-serif}
+main{max-width:1070px;margin:auto;padding:28px 30px}
+header,.spread,.toolbar,.line,label{display:flex;align-items:center;justify-content:space-between;gap:12px}
+header{padding-bottom:18px;border-bottom:1px solid #c7d7d4;font-size:.88rem;color:#465e64}
+header b,small{font:700 .8rem/1.4 ui-monospace,monospace;text-transform:uppercase;letter-spacing:.1em;color:#006956}
+header b{font-size:.92rem;color:#122f38;letter-spacing:.14em}
+h1,h2,p{margin:0}
+h1{font:500 clamp(2.15rem,4.7vw,3.8rem)/1.07 Georgia,serif;letter-spacing:-.04em;margin:28px 0 12px}
+h2{font-size:1.2rem;letter-spacing:-.025em;margin:5px 0}
+p,footer{max-width:82ch;color:#465e64}
+section{background:white;border:1px solid #c7d7d4;border-radius:16px;margin-top:22px;overflow:hidden}
+.toolbar{padding:14px 22px;background:#e6eeea}
+select,input,button{font:inherit;cursor:pointer;color:inherit;accent-color:#006956}
+button,select{background:white;border:1px solid #b1c8c0;border-radius:8px;padding:8px 12px;font-size:.94rem;font-weight:600;max-width:100%}
+button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid #b85a28;outline-offset:3px}
+.grid{display:grid;grid-template-columns:1fr 1.15fr;gap:30px;padding:22px}
+.line,label{border-bottom:1px solid #dfe8e3;font-variant-numeric:tabular-nums;padding:9px 0}
+.line b{text-align:right}
+label{cursor:pointer;justify-content:flex-start}label:last-child,.line:last-child{border:0}
+input{width:18px;height:18px;margin:0}
+.result{border-radius:11px;background:#eff6f2;padding:18px 22px}
+.result[data-blocked=true]{background:#fff4ea}
+.result[data-blocked=true] small,.result[data-blocked=true] strong{color:#934210}
+strong{font:500 1.7rem/1.2 Georgia,serif;display:block;margin:10px 0;color:#006956}
+.note{background:#f5f8f6;padding:14px 22px;color:#405860;font-size:.93rem;border-top:1px solid #c7d7d4}
+
+footer{margin-top:22px;font-size:.87rem}a{color:#006956}
+@media(max-width:740px){main{padding:18px 14px 26px}.toolbar{flex-wrap:wrap;padding:12px}
+.grid{display:block;padding:14px}.grid>div+div{margin-top:16px}
+.note{padding:14px}.result{padding:16px}select,button{font-size:.89rem}.line{font-size:.92rem}}
+input[type=range]{width:100%;margin:12px 0}
+.grid{grid-template-columns:1fr 1fr}
+.grid>div{min-width:0}
+.line{font-size:.95rem;flex-wrap:wrap;gap:4px}
+.toolbar label{padding:0;border-bottom:0}
+.scale{height:14px;background:#e6eeea;border-radius:4px;margin:6px 0 16px}
+.scale i{display:block;background:#00755f;border-radius:4px;height:100%;transform-origin:left center}
+.result small{text-transform:none}
+#rbar{background:#a75a20}
+#element{font-size:1.04rem}
+.rate{display:flex;justify-content:space-between;font-variant-numeric:tabular-nums}
+#caption{font-size:.94rem;margin-top:12px}
+#elapsed{color:#006956;font-weight:650}
+@media(max-width:740px){.toolbar label,.toolbar select{width:100%}.toolbar label{flex-wrap:wrap;gap:6px}.line{font-size:.88rem}}
+</style>
+<main>
+<header><b>HARMONY</b><span>G06.01 · Physical chemistry</span></header>
+<h1>Reactions at equilibrium</h1>
+<p>Forward and reverse reactions can continue at equal rates while the mixture stays the same. Change the initial mixture to see which direction wins and where the heat goes.</p>
+<section>
+<div class="toolbar">
+<label>Reaction <select id="case"><option value="association">X⁺ + Y⁻ ⇌ XY</option><option value="isomer">P ⇌ Q</option></select></label>
+<label>Initial mixture <select id="prep"><option value="0">Reactants only</option><option selected="" value="1">At equilibrium</option><option value="2">Product only</option></select></label>
+</div>
+<div class="grid">
+<div>
+<small>Elapsed time · 11 samples</small>
+<h2 class="spread"><span id="element">Product formation</span><output for="clock" id="elapsed"></output></h2>
+<input aria-label="Sample time" id="clock" max="10" min="0" step="1" type="range" value="6"/>
+<div class="line"><span>Product concentration</span><b id="product"></b></div>
+<div class="line"><span>Reaction Gibbs energy</span><b id="dg"></b></div>
+<div class="line"><span>Heat into solution</span><b id="q"></b></div>
+<div class="line"><span>Heat into bath</span><b id="bath"></b></div>
+<p id="caption"></p>
+</div>
+<div class="result">
+<small>Rates · mol m⁻³ s⁻¹</small>
+<strong aria-live="polite" id="direction"></strong>
+<div class="rate"><span>Forward</span><b id="forward"></b></div>
+<div class="scale"><i id="fbar"></i></div>
+<div class="rate"><span>Reverse</span><b id="reverse"></b></div>
+<div class="scale"><i id="rbar"></i></div>
+<div class="line"><span>Net rate</span><b id="net"></b></div>
+<p>Both bars use a scale from 0 to 0.25. Heat is cumulative from the selected preparation.</p>
+</div>
+</div>
+<div class="note">Two synthetic, ideal mixtures at 298.15 K in 1 m³. An absent species gives a logarithmic limit, shown as ±∞. The clock steps through recorded samples at uneven intervals.</div>
+</section>
+<footer>These six trajectories come from the <a href="https://github.com/clickbytes/HARMONY/blob/f8dd7fee44badc864bd256c2fc0d4aa1a7a6b311/research/evidence/G06.01/audit.json" title="Online source">saved numerical checks ↗</a>. Values are rounded for display. See the <a href="../index.html#tests/chemistry/protocol.md">protocol</a> for assumptions and error limits. No measured reaction data were used.</footer>
+</main>
+<script id="data" type="application/json">{"association":[[[0,0,0.25,0,0.25,0,0,"negative_infinity"],[0.001,0.0002499218964785782,0.2498750546669993,0.00003124023705982227,0.24984381442993947,-1.2390912842542634,1.2390912842542634,-22278.410070947495],[0.1,0.02423966979904915,0.23802705549846717,0.003029958724881144,0.23499709677358602,-120.1781996871872,120.1781996871872,-10817.760313187711],[0.5,0.10783503740122101,0.19898958012222018,0.013479379675152626,0.18551020044706756,-534.6368480063865,534.6368480063865,-6673.578840612288],[1,0.18879446322128537,0.16451360572511065,0.023599307902660672,0.14091429782244996,-936.0267235048298,936.0267235048298,-4813.578994701689],[2,0.2991430119639913,0.12280012941972651,0.03739287649549891,0.0854072529242276,-1483.125344729135,1483.125344729135,-2947.672898409808],[5,0.4401992000081388,0.07834423391788196,0.05502490000101735,0.023319333916864617,-2182.4698025710463,2182.4698025710463,-875.8813649115691],[10,0.4911286869827594,0.06473750330297262,0.061391085872844926,0.0033464174301276947,-2434.9738220706045,2434.9738220706045,-131.57322092886898],[20,0.4997925646788861,0.06255186958763158,0.062474070584860764,0.00007779900277081475,-2477.9285831074617,2477.9285831074617,-3.0851263256481616],[30,0.49999512224751813,0.0625012194440686,0.062499390280939766,0.00000182916312883169,-2478.932846124781,2478.932846124781,-0.07255031486420194],[60,0.49999999993655375,0.06250000001586156,0.06249999999206922,2.3792343095685453e-11,-2478.957029287827,2478.957029287827,-9.436844266019762e-7]],[[0,0.5,0.0625,0.0625,0,0,0,0],[0.001,0.5,0.0625,0.0625,0,0,0,0],[0.1,0.5,0.0625,0.0625,0,0,0,0],[0.5,0.5,0.0625,0.0625,0,0,0,0],[1,0.5,0.0625,0.0625,0,0,0,0],[2,0.5,0.0625,0.0625,0,0,0,0],[5,0.5,0.0625,0.0625,0,0,0,0],[10,0.5,0.0625,0.0625,0,0,0,0],[20,0.5,0.0625,0.0625,0,0,0,0],[30,0.5,0.0625,0.0625,0,0,0,0],[60,0.5,0.0625,0.0625,0,0,0,0]],[[0,1,0,0.125,-0.125,0,0,"positive_infinity"],[0.001,0.9998750078134764,3.905761672986984e-9,0.12498437597668455,-0.12498437207092288,0.6197005188562029,-0.6197005188562029,42839.46744261943],[0.1,0.9875790862526369,0.000038569774579858596,0.12344738578157961,-0.12340881600699975,61.58182289622136,-61.58182289622136,20007.913528500765],[0.5,0.9395655277208436,0.0009130813599150307,0.11744569096510545,-0.11653260960519042,299.628919773451,-299.628919773451,12040.062043801714],[1,0.8836333982809181,0.0033852964989118575,0.11045417478511477,-0.10706887828620291,576.9356106849186,-576.9356106849186,8639.55997891225],[2,0.7865876940156713,0.011386203086387185,0.09832346175195891,-0.08693725866557173,1058.079872247015,-1058.079872247015,5344.285062381641],[5,0.6068251420732707,0.03864661722642595,0.07585314275915883,-0.03720652553273288,1949.3271558407719,-1949.3271558407719,1671.6596127731173],[10,0.5174333132764746,0.05821765178383028,0.06467916415955932,-0.006461512375729041,2392.5241606104337,-2392.5241606104337,260.91148646447255],[20,0.5004146985959549,0.06239636834474265,0.06255183732449436,-0.0001554689797517092,2476.9009896031707,-2476.9009896031707,6.1689740491929115],[30,0.5000097554097949,0.0624975611713433,0.06250121942622436,-0.0000036582548810573656,2478.908663119013,-2478.908663119013,0.14509992197417887],[60,0.5000000001268923,0.06249999996827692,0.06250000001586153,-4.758461680243187e-11,2478.957028973267,-2478.957028973267,0.0000018873615772463381]]],"isomer":[[[0,0,0.15,0,0.15,0,0,"negative_infinity"],[0.001,0.00014998500099994998,0.14997750224985001,0.0000074992500499975,0.1499700029998,0.3718063725637472,-0.3718063725637472,-24550.19614325251],[0.1,0.014850995019933524,0.14777235074700995,0.0007425497509966762,0.1470298009960133,36.81497850125427,-36.81497850125427,-13121.958250271018],[0.5,0.0713719364730303,0.13929420952904542,0.0035685968236515153,0.1357256127053939,176.92796363615355,-176.92796363615355,-9083.929405064238],[1,0.13595193519151358,0.12960720972127296,0.00679759675957568,0.12280961296169728,337.01900543105086,-337.01900543105086,-7307.814803303387],[2,0.24725996547327048,0.11291100517900941,0.012362998273663524,0.10054800690534589,612.9468295492076,-612.9468295492076,-5483.185078949871],[5,0.4740904191214182,0.07888643713178727,0.02370452095607091,0.055181916175716356,1175.2497771481821,-1175.2497771481821,-2980.557935813693],[10,0.6484985375725404,0.052725219364118926,0.03242492687862702,0.020300292485491908,1607.6000084023174,-1607.6000084023174,-1205.1856440435367],[20,0.7362632708334492,0.03956050937498259,0.03681316354167246,0.0027473458333101275,1825.1650108706258,-1825.1650108706258,-178.4251546694868],[30,0.7481409358675001,0.03777885961987496,0.037407046793375004,0.0003718128264999579,1854.6092321020487,-1854.6092321020487,-24.518306092923012],[60,0.7499953918407349,0.03750069122388975,0.03749976959203675,9.216318530014256e-7,1859.2063487729874,-1859.2063487729874,-0.06092457928752992]],[[0,0.75,0.0375,0.037500000000000006,-6.938893903907228e-18,0,0,0],[0.001,0.75,0.0375,0.037500000000000006,-6.938893903907228e-18,0,0,0],[0.1,0.75,0.0375,0.037500000000000006,-6.938893903907228e-18,0,0,0],[0.5,0.75,0.0375,0.037500000000000006,-6.938893903907228e-18,0,0,0],[1,0.75,0.0375,0.037500000000000006,-6.938893903907228e-18,0,0,0],[2,0.75,0.0375,0.037500000000000006,-6.938893903907228e-18,0,0,0],[5,0.7499999999999999,0.0375,0.0375,0,-2.752195171320957e-13,2.752195171320957e-13,0],[10,0.7499999999999999,0.0375,0.0375,0,-2.752195171320957e-13,2.752195171320957e-13,0],[20,0.7499999999999999,0.0375,0.0375,0,-2.752195171320957e-13,2.752195171320957e-13,0],[30,0.7499999999999999,0.0375,0.0375,0,-2.752195171320957e-13,2.752195171320957e-13,0],[60,0.7499999999999999,0.0375,0.0375,0,-2.752195171320957e-13,2.752195171320957e-13,0]],[[0,1,0,0.05,-0.05,0,0,"positive_infinity"],[0.001,0.9999500049996667,0.0000074992500499975,0.04999750024998334,-0.049990000999933344,-0.12393545752124206,0.12393545752124206,21827.03138315347],[0.1,0.9950496683266888,0.0007425497509966763,0.049752483416334446,-0.04900993366533777,-12.27165950041805,12.27165950041805,10423.3345450419],[0.5,0.9762093545089899,0.0035685968236515157,0.0488104677254495,-0.04524187090179799,-58.97598787871776,58.97598787871776,6484.3871817307445],[1,0.9546826882694954,0.00679759675957568,0.04773413441347477,-0.0409365376538991,-112.33966847701707,112.33966847701707,4831.679657713816],[2,0.9175800115089098,0.012362998273663524,0.04587900057544549,-0.03351600230178197,-204.31560984973603,204.31560984973603,3250.655131261152],[5,0.8419698602928605,0.023704520956070913,0.042098493014643024,-0.01839397205857211,-391.749925716061,391.749925716061,1423.7794435228789],[10,0.7838338208091531,0.032424926878627025,0.03919169104045766,-0.006766764161830634,-535.8666694674394,535.8666694674394,469.8547874218675],[20,0.7545789097221834,0.03681316354167247,0.037728945486109174,-0.0009157819444367069,-608.3883369568756,608.3883369568756,60.91317627139142],[30,0.7506196880441665,0.03740704679337501,0.037530984402208326,-0.00012393760883331467,-618.20307736735,618.20307736735,8.199742690689163],[60,0.7500015360530883,0.03749976959203675,0.037500076802654415,-3.0721061766714186e-7,-619.7354495909959,619.7354495909959,0.020308359464252135]]]}</script>
+<script>
+"use strict";
+const el=id=>document.getElementById(id);
+const show=(id,text)=>el(id).textContent=text;
+const data=JSON.parse(el("data").textContent);
+function fmt(v) {
+  if(v==="negative_infinity") return "−∞";
+  if(v==="positive_infinity") return "+∞";
+  if(v===0) return "0";
+  return Number(v.toPrecision(6)).toString();
+}
+function draw(){
+  const name=el("case").value, prep=Number(el("prep").value);
+  const [t,p,f,r,n,q,b,g]=data[name][prep][Number(el("clock").value)];
+  show("elapsed",t+" s");
+  el("clock").setAttribute("aria-valuetext",t+" seconds");
+  show("element",name==="association"?"Association":"Isomerization");
+  show("product",fmt(p)+" mol/m³");
+  show("q",fmt(q)+" J");
+  show("bath",fmt(b)+" J");
+  show("dg",fmt(g)+" J/mol");
+  show("direction",prep===1?"Rates balance":n>0?"Product forms":"Product dissociates");
+  if(prep!==1 && n<0 && name==="isomer") show("direction","Q converts to P");
+  show("forward",fmt(f));
+  show("reverse",fmt(r));
+  show("net",fmt(n));
+  el("fbar").style.transform="scaleX("+f*4+")";
+  el("rbar").style.transform="scaleX("+r*4+")";
+  show("caption",prep===1?"The exact net rate and heat are zero. Tiny residuals reflect numerical rounding.":name==="association"?"Forward association releases heat to the bath. The reverse reaction absorbs it.":"Conversion from P to Q absorbs heat. The reverse reaction releases it.");
+}
+for(const id of ["case","prep"]) el(id).addEventListener("change",draw);
+el("clock").addEventListener("input",draw);
+draw();
+</script>
+</html>

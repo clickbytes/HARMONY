@@ -1,0 +1,20 @@
+{
+  "diagrams": 7,
+  "diffusion_ms": [
+    2,
+    8,
+    1
+  ],
+  "exhibits": 25,
+  "hydrogen": [
+    65,
+    33
+  ],
+  "pages": 271,
+  "print_pages": 6,
+  "revision": "f8dd7fee44badc864bd256c2fc0d4aa1a7a6b311",
+  "scope": "Recorded cases and structural checks. No empirical validation.",
+  "selection": "all",
+  "sources": 13,
+  "tasks": 84
+}
