@@ -1,0 +1,17 @@
+{
+  "tk": "9.0.4",
+  "sizes": [
+    "975x660",
+    "1130x730"
+  ],
+  "plot_heights": [
+    221,
+    291
+  ],
+  "samples_per_series": 31,
+  "valid_edit": true,
+  "invalid_draft_refused": true,
+  "tampered_replay_withheld": true,
+  "baseline_recovered": true,
+  "callbacks_failed": 0
+}

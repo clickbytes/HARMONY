@@ -95,6 +95,8 @@ For example, [MATTER](research/interop/matter.md) helps distinguish a temperatur
 
 **Working snapshot, 13 December 2026.** The Rust tools cover exchange networks, time integration, thermal and chemical balances, diffusion and steady ion transport in controlled examples. Empirical validation, cross-family generality, multiscale predictions and a universal generator remain open. See [current status](STATUS.md) and [iteration records](research/iterations/).
 
+**[Run the desktop workbench](apps/workbench/README.md)** to change one exchange rate, inspect 31 samples and check whether Rust reproduces every value. After building the release CLI, run `python -I -B apps/workbench/desktop.py` from the repository root.
+
 **[Open the offline research cockpit](apps/cockpit/index.html)** from a checkout. Compare synthetic runs, explore the 84 base tasks and trace a failed check to its evidence. For a current terminal report run `python -I -B apps/cockpit/report.py`. [Reader and verification guide](apps/cockpit/README.md).
 
 ### Run a simulation and verify it

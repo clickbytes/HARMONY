@@ -32,7 +32,7 @@ python tools/preflight.py --summary
 ```
 
 3. Check [current status](../STATUS.md), [task history](../research/LEDGER.md) and relevant reviews. The [original audit](AUDIT.md) and [baseline](../research/baseline.md) describe historical snapshots.
-4. Select one task. Use `python tools/graph_plan.py --state research/task-state.json --packet TASK_ID` for base work. For engine work use `python -B tools/engine_plan.py --next` followed by `--packet G15.04` or another selected ID. For either path run `python tools/preflight.py TASK_ID --path FILE` for each output. Proposed steps need adoption before implementation. Verify prerequisite evidence, authority and existing leases. Record scope, protocol, input hashes, test budget and writer. Stop at independent review or an explicit blocker. Update events and state together only when a disposition is justified.
+4. Select one task. Use `python tools/graph_plan.py --state research/task-state.json --packet TASK_ID` for base work. For engine work use `python -B tools/engine_plan.py --next` followed by `--packet G15.06` or another selected ID. For either path run `python tools/preflight.py TASK_ID --path FILE` for each output. Proposed steps need adoption before implementation. Verify prerequisite evidence, authority and existing leases. Record scope, protocol, input hashes, test budget and writer. Stop at independent review or an explicit blocker. Update events and state together only when a disposition is justified.
 
 ## Local verification
 
@@ -114,7 +114,7 @@ Include the [MCL evidence line](../research/mcl/README.md#finish-an-iteration) i
 
 The canonical plan is `research/graph-plan.json`; the full supplied Markdown snapshot is `docs/MASTER_GRAPH_PLAN.md` (historical proposal wording retained). `research/graph.mmd` is generated from JSON. When changing the plan, record the decision and new revision, regenerate views, migrate state explicitly and preserve original IDs/evidence. `research/task-state.json` is a reviewed-disposition snapshot; not a substitute for evidence, independent reviewer or external authorization. The current helper is read-only.
 
-The [engine-4 migration](../research/coordination/ACTIVE.md) adds G15.05. Its [state](../research/coordination/task-state-v4.json) and [events](../research/coordination/task-events-v4.jsonl) cover only this addition. Keep earlier records intact. Preflight combines all histories in memory. Review the [active packet](../research/coordination/adoption-v4.json), scope and all affected replays before extending the interface.
+The [engine-5 migration](../research/coordination/ACTIVE.md) adds G15.04. Its [state](../research/coordination/task-state-v5.json) and [events](../research/coordination/task-events-v5.jsonl) cover only this addition. Keep earlier records intact. Preflight combines all histories in memory. Review the [active packet](../research/coordination/adoption-v5.json), scope and all affected replays before extending the interface.
 
 Report task ID, graph and commit revision, actual changed files, commands/exit codes, artifact hashes, independent references, numerical/physical status, what failed or is unknown, resources, next ready task and blocker. A negative scientific result can resolve a question without granting a supported capability. Never claim background execution. No automatic upstream changes or merges. GERG is immutable, including issues and PRs. Owner authorization is required for external mutation; when absent, produce local request packets only.
 

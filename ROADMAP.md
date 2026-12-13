@@ -35,7 +35,7 @@ Recompute before dispatch. The [original milestones](docs/ROADMAP.md) and [itera
 | Priority | Assignment | Stop or advance |
 |---|---|---|
 | Core · G13.01 | Compare the [release rehearsal](research/reviews/G13.01-rehearsal.md) with the [software release requirements](docs/RELEASE.md). | Record missing owner licensing, notices and Windows CI evidence. Handbook approval covers documentation only. G13.02 waits for accepted prerequisites. |
-| Engine · G15.04 proposal | Edit and replay a single scenario in the local workbench. | Reject invalid units and tampered results without changing the prior run. |
+| Engine · G15.06 proposal | Inspect the passive compartment evidence before adding a replay. | Wait for the independent G08.01 disposition. |
 | Physics · G08.01 | Check whether two preparations with the same observation retain different histories. Start from [transport](research/ecosystem/EI-0002/README.md) and [observation](research/uncertainty.md). | Dependencies accepted. Missing [local scope](research/authority.json) blocks implementation. Propose the exact packet paths for review. |
 | Other extensions | G09.01 covers isotope references. G11.02 and G11.03 need matched accuracy and measured cost. G12.02 covers exchange compatibility. | Select only for a concrete blocker. G12.03 automation depends on G12.02. Manual coordination works independently. |
 
@@ -53,14 +53,14 @@ Recompute before dispatch. The [original milestones](docs/ROADMAP.md) and [itera
 
 ## Proposed engine path
 
-[Review the graph and handoff experiment](research/coordination/README.md). Run `python -B tools/engine_plan.py --next`, then `python -B tools/engine_plan.py --packet G15.04`. The [active graph](research/coordination/ACTIVE.md) includes 4 of the eight engine steps. [Adoption](docs/DEVELOPMENT_PATH.md#d-how-the-plan-changes) precedes implementation.
+[Review the graph and handoff experiment](research/coordination/README.md). Run `python -B tools/engine_plan.py --next`, then `python -B tools/graph_plan.py --state research/task-state.json --packet G08.01` for the prerequisite of G15.06. The [active graph](research/coordination/ACTIVE.md) includes 5 of the eight engine steps. [Adoption](docs/DEVELOPMENT_PATH.md#d-how-the-plan-changes) precedes implementation.
 
 | Task | Change | Demonstration |
 |---|---|---|
 | [G15.01](research/iterations/2026-12-13-G15.01.md) | [Accepted for engineering](research/reviews/G15.01.md) | [Run the network](docs/NETWORK_CLI.md) and replay the [protocol](research/protocols/network.md). Both fixtures matched the dedicated solver across six resolutions. At 32 steps/s the worst stock or transfer difference was about 1 × 10⁻¹¹ mol. The higher-rate control still exceeds the limit. |
 | [G15.02](research/iterations/2026-12-13-G15.02.md) | [Accepted for engineering](research/reviews/G15.02.md) | [Compare two fluxes](docs/COMPOSITION_CLI.md). All 93 observations agreed with the original composer. A repeated transfer was detected even though the total still balanced. |
 | [G15.03](research/iterations/2026-12-13-G15.03.md) | [Accepted for engineering](research/reviews/G15.03.md) | [Trace every premise](docs/LINEAGE_CLI.md). Fourteen omissions withheld the result. Both retrospective controls disclosed target leakage. |
-| G15.04 | Build the workbench | Edit, run and replay one scenario against the same CLI output. |
+| [G15.04](research/iterations/2026-12-13-G15.04.md) | [Accepted for engineering](research/reviews/G15.04.md) | [Run the desktop editor](apps/workbench/README.md). The closed-pair edit and original reproduce all 31 observations independently. |
 | [G15.05](research/iterations/2026-12-13-G15.05.md) | [Accepted for engineering](research/reviews/G15.05.md) | [Compare balance and accuracy](docs/DIAGNOSTICS_CLI.md). Two controls pass. The high-rate counterexample still fails the stock criterion. |
 | G15.06 | Extend physical chemistry | Reuse [passive transport](research/ecosystem/EI-0002/README.md) in a nonliving compartment. Detect passive carry-over. |
 | G15.07 | Test generalization | Predict a held-out regime without refitting. Report invalid assumptions and failed transfers. |

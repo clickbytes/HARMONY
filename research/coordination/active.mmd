@@ -9,6 +9,8 @@ flowchart TD
   G15_02["G15.02 Run a composed scenario with one transfer ledger"]
   G15_03["G15.03 Show each decoder premise"]
   G15_05["G15.05 Expose a failed accuracy test despite conservation"]
+  G12_01["G12.01 Research cockpit read-only view"]
+  G15_04["G15.04 Edit and replay one workbench scenario"]
   G01_03 --> G15_01
   G03_02 --> G15_01
   G15_01 --> G15_02
@@ -18,3 +20,6 @@ flowchart TD
   G10_02 --> G15_03
   G15_01 --> G15_05
   G04_01 --> G15_05
+  G15_02 --> G15_04
+  G15_03 --> G15_04
+  G12_01 --> G15_04

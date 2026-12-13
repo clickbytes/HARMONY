@@ -21,6 +21,7 @@ OUTPUTS = {
     "G15.03": ["src/runner/lineage.rs", "tests/cli_lineage.rs",
                "src/bin/harmony.rs", "docs/LINEAGE_CLI.md"],
     "G15.05": ["src/runner/diagnostics.rs", "tests/cli_diagnostics.rs", "src/bin/harmony.rs", "docs/DIAGNOSTICS_CLI.md"],
+    "G15.04": ["apps/workbench/session.py", "apps/workbench/desktop.py", "apps/workbench/README.md", "tests/workbench/check.py", "tests/workbench/desktop.py"],
 }
 
 

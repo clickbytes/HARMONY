@@ -1,0 +1,44 @@
+{
+  "baseline": {
+    "rows": 31,
+    "input_sha256": "8ae9ffe9f45e5f7b18144908a5ac34aeaec2144746a57a42735a4cc55fa724e3",
+    "trace_sha256": "ab4155c2c9dcc1116ef7e87dffd3e9ecc1ff1d39f908f807ef336da009969e41",
+    "input_sha256_lf": "05fca20f1ecfd6aa184d367cdb30d451be01d6bd9c3b55e6d62ae7ec70d5727d",
+    "final_mol": [
+      0.25185906413249975,
+      0.7481409358675001
+    ],
+    "max_stock_error_mol": 1.7271777537927876e-16,
+    "max_balance_error_mol": 1.6653345369377348e-16
+  },
+  "edit": {
+    "rows": 31,
+    "input_sha256": "858ee6be102ee139432eb798b7e803c9972005f1eba0147983344505f728c392",
+    "trace_sha256": "e1bea86812b9d387a1030966f37c0bb5c1b5d5895518f5657cb895b6fb025db9",
+    "input_sha256_lf": "6f5250e96b709273827d5d240c649453ecfaa89382dafda695bc9f092254c002",
+    "final_mol": [
+      0.2004424674961183,
+      0.7995575325038818
+    ],
+    "max_stock_error_mol": 1.1481120073421263e-16,
+    "max_balance_error_mol": 1.3877787807814457e-16
+  },
+  "identity": "exact within case, distinct across cases",
+  "refused": [
+    "unit",
+    "wrong_profile",
+    "extra",
+    "malformed",
+    "negative",
+    "underflow",
+    "overflow",
+    "occupied_session",
+    "occupied_result",
+    "input.json",
+    "result/scenario.json",
+    "result/trace.csv",
+    "result/run.json"
+  ],
+  "originals_preserved": true,
+  "python_socket_operations": 0
+}

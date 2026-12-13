@@ -1,6 +1,6 @@
 # Active engine extension
 
-Graph `engine-4` builds on [the 84 base tasks](../graph-plan.json). The active graph has 88 tasks and 175 edges. The following table covers the additions only.
+Graph `engine-5` builds on [the 84 base tasks](../graph-plan.json). The active graph has 89 tasks and 178 edges. The following table covers the additions only.
 
 | Task | Prerequisites | Approved implementation outputs |
 |---|---|---|
@@ -8,6 +8,7 @@ Graph `engine-4` builds on [the 84 base tasks](../graph-plan.json). The active g
 | [G15.02](../iterations/2026-12-13-G15.02.md) Run a composed scenario with one transfer ledger | G15.01, G03.01 | `src/runner/composition.rs`, `tests/cli_composition.rs`, `src/bin/harmony.rs`, `docs/COMPOSITION_CLI.md` |
 | [G15.03](../iterations/2026-12-13-G15.03.md) Show each decoder premise | G15.01, G02.06, G10.02 | `src/runner/lineage.rs`, `tests/cli_lineage.rs`, `src/bin/harmony.rs`, `docs/LINEAGE_CLI.md` |
 | [G15.05](../iterations/2026-12-13-G15.05.md) Expose a failed accuracy test despite conservation | G15.01, G04.01 | `src/runner/diagnostics.rs`, `tests/cli_diagnostics.rs`, `src/bin/harmony.rs`, `docs/DIAGNOSTICS_CLI.md` |
+| [G15.04](../iterations/2026-12-13-G15.04.md) Edit and replay one workbench scenario | G15.02, G15.03, G12.01 | `apps/workbench/session.py`, `apps/workbench/desktop.py`, `apps/workbench/README.md`, `tests/workbench/check.py`, `tests/workbench/desktop.py` |
 
 ## G15.01 acceptance
 
@@ -40,6 +41,14 @@ At 32 steps/s retain the high-rate failure above 5e-10 mol and passing balance w
 Stop on a false pass or an automatic gap closure. A solver change needs a separate protocol.
 
 [Scope decision](../reviews/G15.05-scope.md)
+
+## G15.04 acceptance
+
+Round-trip one valid edit through the CLI with identical scenario identity and sampled values. Reject invalid units and tampered results while preserving the original run.
+
+Stop on hidden parameter changes, evidence mutation or network dependency.
+
+[Scope decision](../reviews/G15.04-scope.md)
 
 [Dependency diagram](active.mmd) · [Engine roadmap](../../ROADMAP.md)
 
