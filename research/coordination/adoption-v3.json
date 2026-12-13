@@ -1,0 +1,55 @@
+{
+  "revision": "engine-3",
+  "baseline_commit": "3ff7c24f6877e57e4aca14b02c7fe1465e60c248",
+  "previous_adoption_sha256_lf": "7cf9f076ba8bb02e9b20f439974dabf3e6007391981dc0b75155e3ace8dde594",
+  "previous_events_sha256_lf": "6b532d7f478655a8c5dd2fff87d6e063e48e6c95556d28a3fef7acc5bd72fd69",
+  "previous_state_sha256_lf": "ea718b078c7f18ff5e31bae4fbc6b9b6c4a944ce4a4a1f30dbb76d83313e4728",
+  "scope_review_sha256_lf": "54f8e250de1e4028c1781e5c51ec65347d357cac09fa70376ff07789adc128a5",
+  "local_output_paths": {
+    "G15.03": [
+      "src/runner/lineage.rs",
+      "tests/cli_lineage.rs",
+      "src/bin/harmony.rs",
+      "docs/LINEAGE_CLI.md"
+    ]
+  },
+  "input_sha256_lf": {
+    "research/interop/seed-g.md": "ed3381cb3017ed84f2ee69e0b5ca137b6f615c65a5686b14007bb604a5c476c2",
+    "research/seed-audit/README.md": "04e7f6ee3e3a4b59c9633dc504ac0ff2a73a26c0b81e45384774c915ee660301",
+    "knowledge/decoders/reference/README.md": "2859cda016cce2f7653a5a93aec086f699bfdbe16b0f8d80e429297c0e34376b",
+    "knowledge/decoders/reference/src/lib.rs": "042a4bed1558b8eadeefbfa8320afd83038e824fe98de87877e53372eb4ab8e7",
+    "registry/generator-candidates.json": "f684651cacdced70012632c68daa50fd37d2a2feece381382f9af024cdab7484",
+    "research/seed-audit/sources.json": "bc27a7b55435c6527de9934f81ba4de0a78b6821510c0fd23156f30ad700ab3e",
+    "research/seed-audit/account.py": "3c7bfbb092f904e2f373baca892124e88e95923129950c4ecac7d60d5697e9c2",
+    "research/seed-audit/audit.py": "78265d560c2168e2290fb25e7540cf26fd235d71dcbac58de58df993b1249609",
+    "research/protocols/seed-g.md": "e684ae864bdb839037e7b18597b4cac19735b3f99a33fb3ffb83921aa3704105",
+    "research/seed-audit/protocol.md": "43e727bc1ff71d8cf2e778e5b0433652a43abf51eb264edf686d575c5803afaa",
+    "knowledge/constants/codata.json": "5e9f2b5dbf913b25db178e361ad26bb18f9f40430618097f3a68b794de846b8d",
+    "knowledge/constants/si.json": "86b45aa14f0362d6dc1b872d59fc8b2dd212b3526b816de5a57c34aab068da19",
+    "adapters/seed_g/upstream/data/graphs/diffusion.json": "8993be987f15f25ff3cb060d1f9bfae283d78551fcb22ec3a7b2d94e4e0f5995",
+    "adapters/seed_g/examples/diffusion.json": "808eb48502bc3d446baffe60ce29e87cfe2ddb528f99e17b35b68b86d6419a80",
+    "adapters/seed_g/bindings.py": "988dad0e27e5adf879d084a9e3762d2dce6742521abaa9d4eade9649b2f9b594",
+    "research/evidence/G02.06/audit.json": "92049047f20b7f22a95194c1b1ab1df25f0dc81c4a03a69e3d6e9cc420afc06e",
+    "research/evidence/G10.02/audit.json": "156f77b25858f9a24d1ad83f74a6739e76a0e1e71809252cb922beca61527220",
+    "research/evidence/G15.02/replay.py": "7887bad2b14adfcdbbf9ecbd1c384a5925dd98fa8fc1007d89628867a6a701db"
+  },
+  "baseline_only_sha256_lf": {
+    "research/graph-plan.json": "49dc714059788bcb3139b3f3f573d26987545405199c6e96dd54ff4efb08f5b8",
+    "research/task-state.json": "6add1d80fcda042123bbbc2e2d61cc742911b5ced41d3e802bcfcee431af9147",
+    "research/task-events.jsonl": "add70a52f0b6f222a1915828b25dd31f4d5b6caf4752fd1a444f45264aa3ab5c",
+    "research/authority.json": "4803054af3ae4aff297dcece39bb483f8c80bf76e0048ac9401d2d1bd13297ad",
+    "research/coordination/graph-plan.json": "d37265678721a68369ff095c82852cd1d73db4d11f3a593e3dfe361577d9d901",
+    "research/coordination/adoption-v2.json": "7cf9f076ba8bb02e9b20f439974dabf3e6007391981dc0b75155e3ace8dde594",
+    "research/coordination/task-state-v2.json": "ea718b078c7f18ff5e31bae4fbc6b9b6c4a944ce4a4a1f30dbb76d83313e4728",
+    "research/coordination/task-events-v2.jsonl": "6b532d7f478655a8c5dd2fff87d6e063e48e6c95556d28a3fef7acc5bd72fd69",
+    "tools/graph_plan.py": "5ff6dc98ee9bc92e676df6b8be82ae470b07e2922f2310e09f1d34ccec133e2a",
+    "tools/engine_plan.py": "8b5ff23b8aa6a6e6fb4a2884ddb5210693128330e07815059c04fa67215b5175",
+    "tools/preflight.py": "79daf16b6ec3dcf7dc021019ca9821feef8ccf6377fba5b071032ebfef5d90a9",
+    "research/reviews/G15.01.md": "1561709254f0e8c711bbec36b775bcd201e8f9826957e9e9e95b653f7c87b55c",
+    "research/reviews/G02.06.md": "f83b25664b20f6c881d75c41a4c319704557b3e1f867b1104832b32801081561",
+    "research/reviews/G10.02.md": "6292aba8cfe96286133327904dbfcbd589e2c48172a7fdde1881129662f182b1",
+    "Cargo.toml": "eeddebdb35931d516f1796dcc8a70703431862c6de7ea8c9f4fe42d818b4f1cb",
+    "Cargo.lock": "0906cd93c78fe598e34522ef068f6d4f53e03033cd94f62dbad6e2b92b1fd740",
+    "src/bin/harmony.rs": "bdfcf3aceaa654d8f900fd49986fa632208ff17038c77c244ead1681b231a85c"
+  }
+}

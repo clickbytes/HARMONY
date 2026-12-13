@@ -13,10 +13,14 @@ ROOT = Path(__file__).resolve().parents[1]
 BASE = ROOT / "research/graph-plan.json"
 DELTA = ROOT / "research/coordination/graph-plan.json"
 FIELDS = {"id", "title", "depends_on", "inputs", "outputs", "action", "acceptance", "stop_rule"}
-NETWORK = {"G15.01": ["src/bin/harmony.rs", "tests/cli_network.rs", "docs/NETWORK_CLI.md"]}
-COMPOSITION = {"G15.02": ["src/runner/composition.rs", "tests/cli_composition.rs",
-                          "src/bin/harmony.rs", "docs/COMPOSITION_CLI.md"]}
-OUTPUTS = {**NETWORK, **COMPOSITION}
+# A reviewer must check each addition. Registration order defines the migration chain.
+OUTPUTS = {
+    "G15.01": ["src/bin/harmony.rs", "tests/cli_network.rs", "docs/NETWORK_CLI.md"],
+    "G15.02": ["src/runner/composition.rs", "tests/cli_composition.rs",
+               "src/bin/harmony.rs", "docs/COMPOSITION_CLI.md"],
+    "G15.03": ["src/runner/lineage.rs", "tests/cli_lineage.rs",
+               "src/bin/harmony.rs", "docs/LINEAGE_CLI.md"],
+}
 
 
 def combine(base, proposal, root=ROOT):
@@ -51,29 +55,54 @@ def combine(base, proposal, root=ROOT):
     return result
 
 
+def revisions(root):
+    """Review order is explicit. Neither a proposal nor a file on disk activates a task."""
+    folder = root / "research/coordination"
+    prior = None
+    for version, (task, outputs) in enumerate(OUTPUTS.items(), 1):
+        suffix = "" if version == 1 else f"-v{version}"
+        path = folder / f"adoption{suffix}.json"
+        data = load_json(path)
+        if (data["revision"] != f"engine-{version}"
+                or data["local_output_paths"] != {task: outputs}
+                or data["scope_review_sha256_lf"] != file_digest(root / f"research/reviews/{task}-scope.md")):
+            raise ValueError(f"unreviewed engine scope: {task}")
+        if prior is None:
+            if data["proposal_sha256_lf"] != file_digest(folder / "graph-plan.json"):
+                raise ValueError("unreviewed proposal drift")
+        else:
+            for field, previous in prior.items():
+                if data[field] != file_digest(previous):
+                    raise ValueError(f"prior engine record changed: {previous.name}")
+        prior = {"previous_adoption_sha256_lf": path,
+                 "previous_events_sha256_lf": folder / f"task-events{suffix}.jsonl",
+                 "previous_state_sha256_lf": folder / f"task-state{suffix}.json"}
+        yield task, suffix, path, data
+
+
 def active_graph(root=ROOT):
-    directory = root / "research/coordination"
-    prior = directory / "adoption.json"
-    adoption = load_json(prior)
-    migration = load_json(directory / "adoption-v2.json")
-    delta = directory / "graph-plan.json"
-    if (adoption["revision"] != "engine-1" or adoption["local_output_paths"] != NETWORK
-            or adoption["proposal_sha256_lf"] != file_digest(delta)
-            or adoption["scope_review_sha256_lf"] != file_digest(root / "research/reviews/G15.01-scope.md")):
-        raise ValueError("unreviewed engine scope or proposal drift")
-    if (migration["revision"] != "engine-2" or migration["local_output_paths"] != COMPOSITION
-            or migration["previous_adoption_sha256_lf"] != file_digest(prior)
-            or migration["previous_events_sha256_lf"] != file_digest(directory / "task-events.jsonl")
-            or migration["previous_state_sha256_lf"] != file_digest(directory / "task-state.json")
-            or migration["scope_review_sha256_lf"] != file_digest(root / "research/reviews/G15.02-scope.md")):
-        raise ValueError("unreviewed composition scope or migration drift")
+    chain = list(revisions(root))
+    migration = chain[-1][-1]
     base = load_json(root / "research/graph-plan.json")
-    proposal = load_json(delta)
+    proposal = load_json(root / "research/coordination/graph-plan.json")
     selected = [dict(t, outputs=OUTPUTS[t["id"]]) for t in proposal["tasks"] if t["id"] in OUTPUTS]
+    by_id = {t["id"]: t for t in selected}
+    for task, _, _, recipe in chain[2:]:
+        item = by_id[task]
+        pins = recipe["input_sha256_lf"]
+        if not isinstance(pins, dict) or not set(item["inputs"]).issubset(pins):
+            raise ValueError(f"incomplete input manifest: {task}")
+        item["inputs"] = list(pins)
+    if len(selected) != len(chain):
+        raise ValueError("missing adopted task")
     graph = combine(base, dict(proposal, tasks=selected), root)
+    for task, _, _, recipe in chain[2:]:
+        for name, expected in recipe["input_sha256_lf"].items():
+            if file_digest(root / name) != expected:
+                raise ValueError(f"changed {task} input: {name}")
     graph.update(revision=migration["revision"], baseline_commit=migration["baseline_commit"],
                  meaning="Reviewed additive engine scope. Read dispositions from the joint replay.")
-    return base, graph
+    return base, graph, chain
 
 
 def journal(directory, allowed, suffix=""):
@@ -93,7 +122,7 @@ def journal(directory, allowed, suffix=""):
 
 def active_queue(root=ROOT):
     """Migrate in memory. Replay once, including cross-scope dependencies and writer leases."""
-    base, graph = active_graph(root)
+    base, graph, chain = active_graph(root)
     original, _ = validate_graph(base)
     tasks, order = validate_graph(graph)
     research = root / "research"
@@ -103,21 +132,21 @@ def active_queue(root=ROOT):
     if old != ledger_header(base, research / "graph-plan.json", original):
         raise ValueError("base ledger mismatch")
     snapshot = dict(state)
-    for suffix, allowed in (("", NETWORK), ("-v2", COMPOSITION)):
+    cumulative = dict(original)
+    for task, suffix, recipe, adoption in chain:
+        cumulative[task] = tasks[task]
         extra = load_json(directory / f"task-state{suffix}.json")
-        if not isinstance(extra["tasks"], dict) or extra["tasks"].keys() - allowed.keys():
+        if not isinstance(extra["tasks"], dict) or extra["tasks"].keys() - {task}:
             raise ValueError("engine snapshot outside approved scope")
-        revision = load_json(directory / f"adoption{suffix}.json")["revision"]
-        current = dict(graph, revision=revision)
-        snapshot = validate_state(dict(extra, tasks={**snapshot, **extra["tasks"]}), current, tasks)
-        header, additions = journal(directory, allowed, suffix)
-        if not suffix and header != ledger_header(current, directory / "adoption.json",
-                                                  {**original, **{i: tasks[i] for i in NETWORK}}):
-            raise ValueError("engine-1 ledger mismatch")
+        current = dict(graph, revision=adoption["revision"])
+        snapshot = validate_state(dict(extra, tasks={**snapshot, **extra["tasks"]}), current, cumulative)
+        header, additions = journal(directory, {task}, suffix)
+        if header != ledger_header(current, recipe, cumulative):
+            raise ValueError(f"engine ledger mismatch: {task}")
         history.extend(additions)
     merged = sorted(history, key=lambda e: e["recorded_utc"])
     events = [header, *(dict(e, sequence=i) for i, e in enumerate(merged, 1))]
-    check_events(events, graph, directory / "adoption-v2.json", tasks, snapshot, root)
+    check_events(events, graph, recipe, tasks, snapshot, root)
     return base, graph, tasks, order, snapshot
 
 
@@ -140,6 +169,11 @@ def view(packet=None, export=False, active=False):
         if packet in tasks:
             common.update(proposal_only=False, revision=graph["revision"],
                           recorded_state=state.get(packet, {}).get("status", "planned"))
+            version = list(OUTPUTS).index(packet) + 1
+            if version >= 3:
+                recipe = load_json(DELTA.parent / f"adoption-v{version}.json")
+                common.update(baseline_commit=recipe["baseline_commit"],
+                              baseline_only_sha256_lf=recipe["baseline_only_sha256_lf"])
         hashes = {name: file_digest(ROOT / name) for name in task["inputs"]}
         return {**common, **task, "missing_acceptance": blockers[packet],
                 "input_sha256_lf": hashes, "owner": "HARMONY",

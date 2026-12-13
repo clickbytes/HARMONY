@@ -1,10 +1,16 @@
 flowchart TD
   G01_03["G01.03 Offline CLI and atomic replay"]
+  G02_06["G02.06 SEED-G graph interchange"]
   G03_01["G03.01 First model composition contract"]
+  G10_02["G10.02 SEED decoder inventory and accounting"]
   G03_02["G03.02 Conservative continuous network"]
   G15_01["G15.01 Dispatch a network through the main CLI"]
   G15_02["G15.02 Run a composed scenario with one transfer ledger"]
+  G15_03["G15.03 Show each decoder premise"]
   G01_03 --> G15_01
   G03_02 --> G15_01
   G15_01 --> G15_02
   G03_01 --> G15_02
+  G15_01 --> G15_03
+  G02_06 --> G15_03
+  G10_02 --> G15_03

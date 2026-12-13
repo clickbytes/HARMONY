@@ -6,6 +6,8 @@ pub mod interactions;
 pub use interactions::*;
 #[path = "../runner/composition.rs"]
 pub mod composition;
+#[path = "../runner/lineage.rs"]
+mod lineage;
 #[path = "../../crates/harmony-solvers/src/lib.rs"]
 mod network;
 
@@ -23,6 +25,7 @@ const STATUS: &str = "harmony.status/1-draft";
 const COMPARISON: &str = "harmony.network-comparison/1";
 const HELP: &str = "\
 HARMONY | synthetic closed pair and three-stock network
+  harmony trace hartree|diffusion|alpha-pair|alpha-copy [--without ID] [--root CHECKOUT] [--json]
   harmony compose exchange|metered|thermal [--root CHECKOUT] [--json]
   harmony validate SCENARIO [--json]
   harmony run SCENARIO --out NEW_DIRECTORY [--json]
@@ -115,6 +118,10 @@ fn execute(argv: &[String]) -> Result<Value, CliError> {
             .map_err(|msg| CliError::invalid("invalid_composition", msg))
     };
     let (receipt, dir, status) = match args.as_slice() {
+        ["trace", case, options @ ..] => {
+            return lineage::trace(case, options)
+                .map_err(|msg| CliError::invalid("invalid_lineage", msg));
+        }
         ["compose", case] => return compose(case, "."),
         ["compose", case, "--root", root] if path(root) => return compose(case, root),
         ["validate", input] if path(input) => return validate(Path::new(input)),
@@ -171,24 +178,27 @@ fn main() -> ExitCode {
         }
     };
     let mut out = io::stdout().lock();
-    let written =
-        if json_mode || value["format"] == COMPARISON || value["format"] == composition::FORMAT {
-            writeln!(out, "{value}")
-        } else if exit == 0 {
-            let target = value["manifest"]
-                .as_str()
-                .or(value["id"].as_str())
-                .unwrap_or_default();
-            writeln!(
-                out,
-                "{} {} · {} samples ({})",
-                value["status"].as_str().unwrap(),
-                target,
-                value["rows"],
-                value["unit"].as_str().unwrap()
-            )
-        } else {
-            Ok(())
-        };
+    let written = if json_mode
+        || value["format"] == COMPARISON
+        || value["format"] == composition::FORMAT
+        || value["format"] == lineage::FORMAT
+    {
+        writeln!(out, "{value}")
+    } else if exit == 0 {
+        let target = value["manifest"]
+            .as_str()
+            .or(value["id"].as_str())
+            .unwrap_or_default();
+        writeln!(
+            out,
+            "{} {} · {} samples ({})",
+            value["status"].as_str().unwrap(),
+            target,
+            value["rows"],
+            value["unit"].as_str().unwrap()
+        )
+    } else {
+        Ok(())
+    };
     ExitCode::from(if written.is_err() { 3 } else { exit })
 }

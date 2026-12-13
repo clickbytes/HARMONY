@@ -1,0 +1,66 @@
+{
+  "cli_sha256": "c1b2a5525094e04b53233a998821ec9f7fdfb621655030a4fc17fa8c817cc783",
+  "cases": {
+    "hartree": {
+      "stdout_sha256": "101b93459c5e0888d5b03a0475c85e1ded15ac1d5fda91a73f23fc35061fb6ee",
+      "status": "derived",
+      "source_refusals": 8,
+      "relative_error": "2.0560313488180159121772716321926323829925538294237121708806179213E-16",
+      "printed_relative_difference": "1.080441753854551297761767896105228154824893860921557574484465885445064E-11",
+      "omissions": [
+        "alpha",
+        "c",
+        "m_e"
+      ],
+      "result": {
+        "precision": "binary64",
+        "unit": "J",
+        "value": 4.3597447221588955e-18
+      }
+    },
+    "diffusion": {
+      "stdout_sha256": "fd5e57c8a5314ee3a4c427b0095b942d1b41636723a66de425b2b0bb99fe1774",
+      "status": "derived",
+      "source_refusals": 8,
+      "error_s": "3.920475055707584033370949327945709228515625E-19",
+      "graph_numbers": 0,
+      "omissions": [
+        "diffusivity_um2_per_s",
+        "rms_nm",
+        "law.continuity",
+        "law.fick",
+        "condition.constant_d",
+        "condition.smooth",
+        "condition.no_sources",
+        "unbounded_coordinate",
+        "no_drift",
+        "displacement_from_initial_position",
+        "mean_square_equals_two_D_t"
+      ],
+      "result": {
+        "precision": "binary64",
+        "unit": "s",
+        "value": 0.0019999999999999996
+      }
+    },
+    "alpha-pair": {
+      "stdout_sha256": "8829bd37ea00f2a7a738a4d256f3d7fe34f1adf53bc06af599e4732e68106cf0",
+      "status": "isolated",
+      "source_refusals": 4,
+      "selection": [
+        "alpha",
+        "tab_p"
+      ],
+      "leakage": true
+    },
+    "alpha-copy": {
+      "stdout_sha256": "a6ca4b03302ca458f6ad2309742fb4bdbd591c4e65cc49f43323b37ce9876710",
+      "status": "isolated",
+      "source_refusals": 4,
+      "selection": [
+        "alpha"
+      ],
+      "leakage": true
+    }
+  }
+}

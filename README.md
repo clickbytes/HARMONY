@@ -117,6 +117,16 @@ python tools/compare_consumers.py --binary target/release/harmony
 
 Both closed-pair fixtures use 31 samples from 0 to 30 s. The Python audit uses 80-digit arithmetic and checks the retained data without running the original binary. Exact replay via the CLI requires the original executable bytes. Rebuilding can change that identity. The earlier `cargo run --locked --offline --example exchange` still prints a nine-place CSV. No general composition, automatic scale selection, live integrations or GPU solver is available.
 
+### Trace a result back to its premises
+
+```sh
+target/release/harmony trace diffusion
+target/release/harmony trace diffusion --without law.fick
+target/release/harmony trace alpha-pair
+```
+
+The first trace explains a 2 ms result. The second withholds the result when one law is missing. The last shows how a formula can depend on its target through the search that selected it. [Read the decoder traces](docs/LINEAGE_CLI.md).
+
 ### Follow two processes on a shared pair
 
 A meter moves 0.3 mol from A to B over 30 seconds. The final amount in B increases by only 0.049876 mol because the changing stocks alter the reversible exchange. Compare the last entries in `samples` and inspect each signed transfer under `postings`.
