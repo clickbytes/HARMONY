@@ -14,7 +14,9 @@ A **physical decoder** is a calculation that turns inputs into a prediction usin
 
 A short formula can hide a measured constant, a fitted coefficient or an entire table of answers. We [trace those inputs](research/seed-audit/README.md) before claiming any reduction in information. The reference models work independently of the search for a universal generator. That search remains open.
 
-**[Read the research handbook](docs/HANDBOOK.md)** for 24 questions across eight volumes. Start with [one hydrogen case](docs/HANDBOOK.md#can-four-correct-energies-hide-a-wrong-mass) or explore the [build guide for the HTML and PDF editions](docs/HANDBOOK_BUILD.md).
+**[Open the interactive handbook](https://clickbytes.github.io/HARMONY/)** · [Print guide](https://clickbytes.github.io/HARMONY/editions/f8dd7fee44badc864bd256c2fc0d4aa1a7a6b311/guide.pdf) · [Download the offline edition](https://clickbytes.github.io/HARMONY/downloads/f8dd7fee44badc864bd256c2fc0d4aa1a7a6b311.zip) · [All editions](https://clickbytes.github.io/HARMONY/archive.html)
+
+Explore [24 questions across eight volumes](docs/HANDBOOK.md). Try [one hydrogen case](https://clickbytes.github.io/HARMONY/#home), [remove a diffusion premise](https://clickbytes.github.io/HARMONY/#diffusion) or [build a handbook from this checkout](docs/HANDBOOK_BUILD.md). The published edition is a [reviewed snapshot](research/iterations/2026-12-13-handbook-build.md#handbook-publication).
 
 > **Try the examples offline.** Open [the research cockpit](apps/cockpit/index.html) or a linked HTML experiment in your browser from a local copy of this repository. The saved views need no server or installation. GitHub displays the HTML source.
 

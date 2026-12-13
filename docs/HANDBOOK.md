@@ -2,6 +2,8 @@
 
 **How much information do we need to predict a physical phenomenon?** Follow one prediction from an equation to a number, then find a second observation that can change the conclusion.
 
+[Interactive edition](https://clickbytes.github.io/HARMONY/) · [PDF and offline downloads](https://clickbytes.github.io/HARMONY/archive.html) · [Publication record](../research/iterations/2026-12-13-handbook-build.md#handbook-publication)
+
 [Home](../README.md) · [Eight volumes](#eight-volumes) · [Worked chapter](#can-four-correct-energies-hide-a-wrong-mass) · [Build plan](HANDBOOK_BUILD.md) · [Current status](../STATUS.md)
 
 ![SEED asks which inputs can be reduced. SEED-G maps dependencies. HARMONY tests a decoder against observations and traces discrepancies back to the inputs.](figures/decoder-map.svg)

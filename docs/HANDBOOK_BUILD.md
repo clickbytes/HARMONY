@@ -145,13 +145,13 @@ The [developer guide generator](../tools/handbook_lib/views.py) extracts the six
 
 Owner authorization covers the independently reviewed handbook only. HARMONY-authored material is marked **All rights reserved**. Keep the included PyBaMM, CC BY and CC0 notices, credit the adapted observation data, and link restricted material at the cited version. Software distribution remains subject to [separate release review](RELEASE.md). The [publication helper](../tools/handbook_site.py) prepares files locally and has no GitHub credentials or push operation.
 
-1. Build on a clean source revision. Verify the full edition in another directory and inspect the ZIP contents, notices and printed output. Obtain independent technical review and owner authorization for the edition.
+1. Build on a clean source revision. Verify the full edition in another directory and inspect the file inventory, notices and printed output. Obtain independent technical review and owner authorization for the edition.
 2. Record the exact source SHA in `revision`, the SHA-256 of the checksum file in `bundle_sha256`, the named `reviewer`, `disposition` of `approved` and `owner_scope` of `handbook-only` in a separately reviewed JSON file. A declaration records a decision. It cannot authenticate the signer.
-3. Prepare the dedicated `gh-pages` checkout. Run the command below from the source checkout. The helper checks the digest and archived editions before writing a new version, ZIP, archive list, history and current link.
+3. Prepare the dedicated `gh-pages` checkout. Run the command below from the source checkout. The [first publication record](../research/iterations/2026-12-13-handbook-build.md#handbook-publication) shows the exact digest, review and public verification. The helper checks the digest and archived editions before writing a new version, ZIP, archive list, history and current link.
 
 ```sh
 python -B tools/handbook_site.py --site ../handbook-pages --bundle target/reading-copy --review REVIEW.json
 ```
 
-4. Inspect the prepared branch before committing. Push only the reviewed site tree to `gh-pages`. GitHub Pages automatically deploys the root of that branch. Verify the served HTML, PDF and ZIP against the reviewed bytes. Keep the deployment run and corrections with the release record.
+4. Extract and verify the ZIP and inspect the prepared branch before committing. Push only the reviewed site tree to `gh-pages`. GitHub Pages automatically deploys the root of that branch. Verify the served HTML, PDF and ZIP against the reviewed bytes. Keep the deployment run and corrections with the release record.
 5. For a failed update, retain the failed report and restore a verified earlier edition with `python -B tools/handbook_site.py --site ../handbook-pages --rollback PREVIOUS_COMMIT`. Review and push the pointer change. The first edition has no earlier pointer to restore. A withdrawn result requires a dated correction and a new edition. Preserve earlier evidence.
