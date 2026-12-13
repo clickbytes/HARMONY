@@ -12,6 +12,8 @@ The long-term question is whether a compact set of physically adequate, general 
 
 ## Cold start and current queue
 
+Use the [engine roadmap](../ROADMAP.md) for task selection, the assignment template and independent review. The live queue below takes precedence over dated examples.
+
 1. Read [AGENTS](../AGENTS.md), [README](../README.md), [STATUS](../STATUS.md), [HYPOTHESIS](../HYPOTHESIS.md) and this handoff. Inspect `git status --short`, `git rev-parse HEAD`, branch and pending local work. No reset or overwrite. The historical inspected baseline is `d787d48d7c0f656a07cf613f056a0eb1e09d1561`; current HEAD will differ after adoption.
 2. Run the exact commands below from the root and record results. If a toolchain is missing, record the blocker, not a passed result.
 
