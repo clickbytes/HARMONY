@@ -87,7 +87,7 @@ The [research source guide](docs/RESEARCH_SOURCES.md) connects every project in 
 
 For example, [MATTER](research/interop/matter.md) helps distinguish a temperature from a temperature difference. [BABE](research/benchmarks/gravity/README.md) supplies a force calculation for checking orbits. [PRISM](research/ecosystem/EI-0001/README.md) helps us ask what a measurement can actually determine. The same discipline applies downstream. The [AMPERES battery case](research/results/battery.md) remains unresolved because the available measurements do not match the proposed operating conditions.
 
-**All 13 Git submodules are optional.** The examples work without downloading them. To inspect a source, [check out just the project you need](docs/RESEARCH_SOURCES.md#inspect-an-optional-submodule). Independent projects can continue developing while a published experiment keeps its original inputs.
+**All 14 Git submodules are optional.** The 13 sources in the figure inform scientific studies. The [Model Context Language pilot](research/interop/mcl.md) tests how agents communicate results, including a failed accuracy check. The simulator runs without any of these checkouts. [Inspect one source at a time](docs/RESEARCH_SOURCES.md#inspect-an-optional-submodule).
 
 ## What runs today
 

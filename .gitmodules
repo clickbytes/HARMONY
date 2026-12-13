@@ -31,6 +31,9 @@
 [submodule "related/dessert"]
 	path = related/dessert
 	url = https://github.com/clickbytes/dessert.git
+[submodule "related/model-context-language"]
+	path = related/model-context-language
+	url = https://github.com/clickbytes/model-context-language.git
 [submodule "related/origins-of-organization"]
 	path = related/origins-of-organization
 	url = https://github.com/clickbytes/origins-of-organization.git

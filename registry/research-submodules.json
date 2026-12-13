@@ -104,6 +104,14 @@
       "file": "simulations/pulse-wash/scenario.json",
       "blob": "0fa6c3a22f5bc2412c892abcacf815e0bde8b3c3",
       "record": "research/ecosystem/EI-0002/protocol.md"
+    },
+    {
+      "project": "model-context-language",
+      "use": "method",
+      "commit": "ae08369681fa5c73a3a38e933371fa1dd8eba28e",
+      "file": "results/h7-first-attempts.jsonl",
+      "blob": "838befef50b9ced4842da17971b098db28df7192",
+      "record": "research/interop/mcl.md"
     }
   ]
 }

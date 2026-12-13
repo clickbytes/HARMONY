@@ -46,7 +46,7 @@ Snapshot at [6026576](https://github.com/clickbytes/HARMONY/commit/60265766dac54
 4. **Reviewer, read-only.** Check the exact diff and evidence independently. Replay a positive and a negative control. Report the first failing case or a scoped disposition. Recheck corrections against the original gate.
 5. **Coordinator.** Recheck HEAD and leases. Record limitations and close the reservation. Update [events and state together](research/LEDGER.md) only for a justified disposition. Recompute readiness. Engineering acceptance leaves scientific claims separate.
 
-**Token budget.** Use a small model for bounded checks. Start each worker with the assignment and named files. Aim for 100 words per return. Ask for more context only when a specific decision depends on it. Send corrections as a diff plus the failed check. Retain the full [iteration report](AGENTS.md#completion-and-handoff) once. Record actual token use when available.
+**Token budget.** Use a small model for bounded checks. Start each worker with the assignment and named files. Aim for 100 words per return. Ask for more context only when a specific decision depends on it. Send corrections as a diff plus the failed check. Retain the full [iteration report](AGENTS.md#completion-and-handoff) once. Record actual token use when available. Use the [offline MCL pilot](research/interop/mcl.md) to compare handoff formats. Keep mandatory reviews and original evidence.
 
 **Example review request** — G13.01, read-only, base `6026576`, graph `0.2-proposed`, five minutes. Compare the packet’s hosted CI gate with `docs/RELEASE.md` and `research/reviews/G13.01-rehearsal.md`. Distinguish the Windows rehearsal from handbook checks. Return one missing proof and its source. Stop without launching CI.
 

@@ -29,6 +29,7 @@ jobs:
       - name: Check existing evidence and rejection paths
         run: |
           python tools/handbook.py check
+          python -m unittest discover -s tools -p 'test_mcl_pilot.py'
           python -m unittest discover -s tools -p 'test_handbook*.py'
       - name: Build twice and compare every byte
         run: |
