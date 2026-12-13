@@ -1,0 +1,423 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>HARMONY · Research cockpit</title>
+<style>
+:root{--ink:#142c39;--dim:#516674;--paper:#f4f6f5;--line:#dbe3e3;--green:#006e62;--rust:#ae4a22;--nav:#102d38;--accent:#69d7be;--br:14px}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.5 system-ui,sans-serif;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+button,select,input{font:inherit;color:inherit;min-width:0}
+button,select,summary,input[type=range]{cursor:pointer}
+a{color:var(--green);text-underline-offset:.2em}
+button{border:none;background:none;padding:0}
+button:focus-visible,summary:focus-visible,a:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid #c4771e;outline-offset:3px}
+svg{display:block}
+h1,h2,h3,p{margin:0}
+h1{font:500 clamp(2.1rem,3.8vw,3.3rem)/1.07 Georgia,serif;letter-spacing:-.04em}
+h2{font-size:1.21rem;line-height:1.28;letter-spacing:-.03em}
+h3{font-size:1rem}
+h1:focus{outline:none}
+small,.mono{font:600 .76rem/1.5 ui-monospace,Consolas,monospace;letter-spacing:.04em}
+small{display:block;text-transform:uppercase;letter-spacing:.085em;color:var(--green)}
+p,.muted,footer{color:var(--dim)}
+p{max-width:84ch}
+aside{position:fixed;inset:0 auto 0 0;width:220px;background:var(--nav);display:flex;flex-direction:column;padding:29px 16px 21px;color:#c0d0d5;overflow:auto}
+.brand,.row,.pill,.tools,.legend,.link,.group,.flags{display:flex;gap:12px;align-items:center}
+.row{justify-content:space-between;flex-wrap:wrap}
+.brand{font-size:1.07rem;font-weight:720;letter-spacing:.13em;color:white;padding:0 6px;gap:10px}
+.brand svg{color:var(--accent)}
+aside small{color:#98b3ba;margin:34px 12px 12px}
+nav{display:grid;gap:5px}
+nav button{display:flex;align-items:center;gap:12px;border-radius:9px;padding:12px 14px;text-align:left;font-size:.92rem;font-weight:550}
+nav button:hover{background:#1b3d48;color:white}
+nav button[aria-current]{background:#24505a;color:#fff}
+nav button[aria-current] svg{color:var(--accent)}
+nav svg{width:18px;height:18px;flex-shrink:0}
+.stamp{margin-top:auto;padding:28px 10px 0;font-size:.82rem;color:#b1c6cd}
+.stamp div{border-top:1px solid #36535c;padding:16px 0 4px;color:#ebfaf8;font-weight:650}
+main{margin-left:220px}
+.wrap{max-width:1310px;padding:32px clamp(22px,3.5vw,56px);margin:auto}
+header{margin-bottom:25px}
+header .row{margin-bottom:8px}
+header p{font-size:.94rem}
+.pill{color:#155f55;background:#dfefe7;border-radius:20px;padding:5px 11px;gap:7px;display:inline-flex;font-size:.78rem;font-weight:650}
+.pill:before{content:"";height:7px;width:7px;background:currentColor;border-radius:50%}
+.pill.warn{background:#fbeada;color:#8f431d}
+.panel,.metric,details,.tile{background:white;border:1px solid var(--line);border-radius:var(--br)}
+.panel,.tile{padding:22px 24px}
+.metrics,.tiles,.pair{display:grid;gap:15px;grid-template-columns:repeat(3,minmax(0,1fr))}
+.pair{grid-template-columns:repeat(2,minmax(0,1fr))}
+.stack{display:grid;gap:18px;grid-template-columns:minmax(0,1fr)}
+.metric{padding:14px 19px 16px;text-align:left}
+.metric:hover,.tile:hover{border-color:#86b6ae}
+.metric span{font-size:.87rem;font-weight:600;color:var(--dim)}
+.metric b{font-size:1.6rem;letter-spacing:-.045em;font-weight:650}
+.metric em{font-size:1rem;color:#647982;font-style:normal;font-weight:500;letter-spacing:0}
+.track{height:5px;border-radius:4px;background:#e8eeee;margin-top:8px;overflow:hidden}
+.track i{display:block;height:100%;background:#128271}
+.tools,.legend,.flags{flex-wrap:wrap}
+.tools{gap:9px;margin:12px 0}
+select,input[type=search]{border:1px solid #b5c6c8;background:white;border-radius:8px;font-size:.91rem;padding:9px 10px;max-width:100%}
+input[type=search]{flex:1 1 11rem}
+.tabs{background:#edf1f0;padding:4px;border-radius:10px;display:inline-flex;gap:2px;max-width:100%}
+.tabs button{font-size:.86rem;font-weight:600;padding:7px 14px;border-radius:7px;color:var(--dim)}
+.tabs button[aria-pressed=true]{background:white;box-shadow:0 1px 5px #102d381a;color:var(--green)}
+.plot{display:grid;grid-template-columns:minmax(0,1.67fr) minmax(265px,1fr);gap:25px;align-items:start;margin-top:20px}
+.legend{gap:16px;font-size:.81rem;color:var(--dim)}
+.legend span{display:inline-flex;gap:7px;align-items:center}
+.legend i{display:inline-block;width:18px;border-top:3px solid var(--green)}
+.legend .dashed{border-top:3px dashed var(--rust)}
+.legend .dot{width:9px;height:9px;border:1.6px solid currentColor;border-radius:50%}
+#chart{width:100%;margin:12px 0 4px;height:223px;overflow:visible}
+#chart text{fill:var(--dim);font:12px system-ui}
+#chart line{vector-effect:non-scaling-stroke}
+.scrub{border-top:1px solid var(--line);padding-top:12px;display:flex;align-items:center;gap:12px;font-size:.87rem}
+.scrub input{accent-color:var(--green);flex:1}
+.scrub output{font-size:1rem;font-weight:700;min-width:4ch;text-align:right}
+.readings{background:#f4f8f7;border-radius:12px;padding:15px 17px}
+.readings .row{gap:6px}
+.readings .row b{font-size:1.2rem}
+table{width:100%;border-collapse:collapse;font-size:.83rem;margin:10px 0 8px;table-layout:fixed}
+td,th{padding:7px 0;text-align:right}
+th:first-child{text-align:left;color:var(--dim);font-weight:500;width:38%}
+td,tbody th{border-top:1px solid #dfe8e6}
+.vol-a{color:var(--green)}.vol-b{color:var(--rust)}
+.readings p,.note,.fine{font-size:.83rem}
+.note{margin-top:12px;color:var(--dim)}
+summary{font-weight:620}
+summary::marker{color:var(--green)}
+details{padding:15px 18px;font-size:.92rem}
+details[open] summary{margin-bottom:12px}
+details.simple{background:none;border:none;padding:16px 0 0}
+details.simple a,.flags a{margin-right:12px}
+details p+p,.tile p,.panel p+p{margin-top:8px}
+.link{display:inline-flex;font-size:.86rem;color:var(--green);font-weight:650;gap:5px}
+.link:hover{text-decoration:underline}
+ul.clean{padding:0;list-style:none;margin:10px 0 0}
+li+li{border-top:1px solid var(--line)}
+li{padding:10px 0}
+li button{width:100%;text-align:left}
+li button:hover h3{color:var(--green)}
+li .mono{font-size:.75rem;color:#92602c}
+.tile{display:flex;flex-direction:column;color:var(--ink);text-decoration:none;padding:19px}
+.tile b{margin-top:9px}
+.tile p{font-size:.9rem}
+.tile .link{margin-top:auto;padding-top:18px}
+.item{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.item b{flex:1 1 11rem;min-width:0}
+#tasks{gap:8px}
+.task{padding:0;overflow:hidden}
+.task summary{display:flex;align-items:center;justify-content:space-between;gap:12px;list-style:none;padding:15px 17px}
+.task summary::after{content:"+";font-size:1.1rem;color:var(--green)}
+.task[open] summary{background:#f8faf9;border-bottom:1px solid var(--line);margin:0}
+.task[open] summary::after{content:"−"}
+.task .item{flex:1;min-width:0}
+.taskbody{padding:16px 18px}
+.taskbody p{margin:3px 0 12px}
+.tag{font-size:.77rem;border-radius:6px;font-weight:600;padding:4px 8px;background:#eef2f4;color:#415b69}
+.tag.good{color:#006753;background:#def1e8}
+.tag.ready{color:#81511a;background:#fff0d6}
+.tag:not(span):hover{background:#cadae1}
+.rule{margin:16px 0;border-top:1px solid var(--line)}
+.alert{padding:15px 18px;border:1px solid #ddaf88;border-radius:10px;background:#fff4e8;color:#84390f;margin-bottom:18px}
+.alert[hidden]{display:none}
+footer{margin-top:24px;padding-top:15px;border-top:1px solid var(--line);font-size:.8rem}
+footer a{margin-left:8px}
+@media(max-width:1150px){
+aside{width:190px;padding:24px 12px}.brand{font-size:.96rem;gap:7px}
+main{margin-left:190px}.wrap{padding:26px 23px}.plot{gap:16px;grid-template-columns:minmax(0,1.35fr) minmax(265px,1fr)}
+.panel{padding:20px}.legend{gap:10px}.tiles{grid-template-columns:repeat(2,minmax(0,1fr))}
+.metric .row{gap:5px}
+}
+@media(max-width:980px){
+aside{position:static;width:auto;gap:16px;padding:16px 21px}
+main{margin:0}.stamp,aside small{display:none}
+nav{display:flex;flex-wrap:wrap;gap:5px}
+nav button{padding:8px 10px;gap:7px;font-size:.84rem}
+.brand svg{height:27px;width:32px}
+}
+@media(max-width:760px){
+.plot,.pair{grid-template-columns:minmax(0,1fr)}
+.wrap{padding:23px 16px}.metric{padding:12px 10px}.metric span{font-size:.8rem}
+.metrics{gap:8px}.metric .row{display:block}.metric .row>span{display:block}
+nav{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+aside{padding:14px}.panel{padding:18px}
+header .pill{font-size:.74rem}
+}
+@media(max-width:545px){
+.tiles{grid-template-columns:minmax(0,1fr)}
+.wrap{padding:20px 12px}aside{padding:12px;gap:10px}
+nav button{font-size:.77rem;gap:5px;padding:10px 6px;justify-content:center}
+nav svg{display:none}
+.metrics{gap:6px}.metric{padding:9px}.metric b{font-size:1.32rem}
+.metric em{font-size:.85rem}.metric span{font-size:.75rem}
+.panel,.tile,.taskbody{padding:15px}.readings{padding:14px 12px}
+h2{font-size:1.1rem}header p{font-size:.88rem}
+header{margin-bottom:18px}.stack{gap:12px}
+.legend{font-size:.72rem;gap:8px}
+.legend span{gap:4px}.legend i{width:14px}
+#chart{height:193px}.scrub{gap:7px}
+.scrub label{font-size:.76rem}
+td,th{font-size:.77rem}
+.task summary{padding:13px 12px}
+.tabs button{padding:8px 10px}
+}
+</style>
+</head>
+<body>
+<aside>
+<div class="brand"><svg aria-hidden="true" viewBox="0 0 42 42" width="38" height="38" fill="none" stroke="currentColor" stroke-width="1.7">
+<ellipse cx="21" cy="21" rx="8" ry="19"/><ellipse cx="21" cy="21" rx="8" ry="19" transform="rotate(60 21 21)"/><ellipse cx="21" cy="21" rx="8" ry="19" transform="rotate(-60 21 21)"/><circle fill="#ffd28c" cx="21" cy="21" r="3" stroke="none"/></svg>HARMONY</div>
+<small>Research cockpit</small>
+<nav aria-label="Research views" id="nav"></nav>
+<div class="stamp"><div>Read-only snapshot</div>Local data · Offline</div>
+</aside>
+<main><div class="wrap">
+<header><div class="row"><h1 id="heading" tabindex="-1">Research overview</h1><span class="pill" id="stamp">Offline snapshot</span></div><p id="subtitle"></p></header>
+<div id="alert" class="alert" role="alert" hidden></div>
+<div id="screen" class="stack"><noscript>Enable local JavaScript for the interactive report or use report.py in the terminal.</noscript></div>
+<footer class="row"><span id="origin"></span><span>Read-only · No empirical validation claimed<a href="README.md">Methods</a></span></footer>
+</div></main>
+<script type="application/json" id="snapshot">{{SNAPSHOT}}</script>
+<script>
+"use strict";
+const $=id=>document.getElementById(id);
+const db=JSON.parse($("snapshot").textContent);
+const info=db.roadmap;
+const modes=[
+  ["home","Overview","Research overview","Explore reviewed engineering work and compare synthetic runs with analytical results.","M3 3h7v7H3z M14 3h7v7h-7z M3 14h7v7H3z M14 14h7v7h-7z"],
+  ["studies","Studies","Archived studies","Open an experiment from this checkout. Each page uses its own recorded evidence and limits.","M9 3h6 M10 3v6L4 19q-1 2 2 2h12q3 0 2-2L14 9V3 M7 14h10"],
+  ["roadmap","Roadmap","Iteration tree","Select a task to inspect its dependencies, acceptance criteria and review. Readiness grants no permission.","M5 8v10h6 M5 10h8 M2 3h6v5H2z M13 7h8v6h-8z M11 16h8v5h-8z"],
+  ["library","Library","Knowledge inventory","Historical capability inventory. Candidate entries require separate evaluation before reuse.","M3 5q5-2 9 1q4-3 9-1v15q-5-2-9 0q-4-2-9 0z M12 6v14"],
+  ["gaps","Questions","Research questions","Triaged HARMONY gaps, their original symptoms and the tests needed to close them.","M12 21a9 9 0 1 0 0-18a9 9 0 1 0 0 18 M9.5 9a2.5 2.5 0 1 1 4 2Q12 12 12 14 M12 17v.1"],
+  ["impact","Impact","Replay impact","Explore recorded hypothetical withdrawals. No source was withdrawn and no task will run.","M3 11a9 9 0 1 1 2 7 M3 4v7h7 M12 8v5l3 2"]
+];
+const labels={core:"Core tasks",extension:"Extensions",partner:"Partner tasks"};
+const esc=x=>String(x).replaceAll("&","&amp;").replaceAll("<","&lt;").replaceAll(">","&gt;").replaceAll('"',"&quot;").replaceAll("'","&#39;");
+const link=(path,label)=>'<a href="../../'+esc(path)+'">'+esc(label)+'</a>';
+const small=t=>'<small>'+esc(t)+'</small>';
+const btn=(page,text)=>'<button class="link" data-page="'+page+'">'+esc(text)+' →</button>';
+const absent=k=>'<div class="panel"><h2>'+esc(k)+' unavailable</h2><p>Check the source diagnostics above before using this section.</p></div>';
+const title=s=>s.replaceAll("_"," ").replace(/^./,x=>x.toUpperCase());
+const exp=x=>Number(x).toExponential(3);
+const precision=x=>Number(x).toFixed(6);
+const selectors=(options)=>options.map(([k,t])=>'<option value="'+esc(k)+'">'+esc(t)+'</option>').join("");
+let run="exchange",cursor=10;
+function metrics(){
+  if(!info)return absent("Roadmap");
+  return '<div class="metrics">'+Object.entries(labels).map(([k,name])=>{
+    const n=info.counts[k],total=info.totals[k];
+    return '<button class="metric" data-scope="'+k+'" aria-label="'+name+' · '+n+' of '+total+' accepted. Open roadmap">'+
+      '<div class="row"><span>'+name+' accepted</span><b>'+n+'<em> / '+total+'</em></b></div>'+
+      '<div class="track"><i style="width:'+100*n/total+'%"></i></div></button>';
+  }).join("")+'</div>';
+}
+function plot(){
+  const svg=$("chart");
+  if(!svg)return;
+  const {frames,unit}=db.runs.cases[run],top=unit==="mol"?1:20;
+  const w=Math.max(210,svg.clientWidth),h=svg.clientHeight,low=h-25;
+  const x=t=>31+(w-45)*t/30, y=v=>low-(low-10)*v/top;
+  const parts=[];
+  svg.setAttribute("viewBox","0 0 "+w+" "+h);
+  const line=(u,v,a,b,style)=>'<line x1="'+u+'" x2="'+a+'" y1="'+v+'" y2="'+b+'" '+style+'/>';
+  const dot=(u,v,r,fill,color)=>'<circle cx="'+u+'" cy="'+v+'" r="'+r+'" fill="'+fill+'" stroke="'+color+'" stroke-width="1.8"/>';
+  for(let i=0;i<=4;i++){
+    const value=top*i/4;
+    parts.push(line(x(0),y(value),x(30),y(value),'stroke="#dce6e5"'));
+    parts.push('<text x="24" y="'+(y(value)+4)+'" text-anchor="end">'+value+'</text>');
+  }
+  for(let t=0;t<=30;t+=5)parts.push('<text x="'+x(t)+'" y="'+(h-5)+'" text-anchor="middle">'+t+'</text>');
+  parts.push(line(x(cursor),3,x(cursor),low,'stroke="#496573" stroke-dasharray="3 4"'));
+  for(const [i,col] of ["#00786a","#b34e22"].entries()){
+    parts.push('<polyline fill="none" stroke="'+col+'" stroke-width="2.6" '+(i?'stroke-dasharray="7 4" ':'')+
+               'points="'+frames.map(s=>x(s.t)+","+y(s.actual[i])).join(" ")+'"/>');
+    for(const s of frames)if(s.t%5===0)parts.push(dot(x(s.t),y(s.expected[i]),3.4,"white",col));
+    parts.push(dot(x(cursor),y(frames[cursor].actual[i]),5.5,col,"white"));
+  }
+  svg.innerHTML=parts.join("");
+}
+function sample(){
+  const record=db.runs.cases[run],f=record.frames[cursor],u=record.unit;
+  $("time").textContent=cursor+" s";
+  $("clock").setAttribute("aria-valuetext",cursor+" seconds");
+  $("readings").innerHTML='<div class="row"><h3>At '+cursor+' s</h3><span class="pill">Within limit</span></div>'+
+    '<table><thead><tr><th>Stock ('+u+')</th><th class="vol-a">A</th><th class="vol-b">B</th></tr></thead><tbody>'+
+    [["Recorded","actual"],["Expected","expected"],["Abs. error","errors"]].map(([label,key])=>
+      '<tr><th>'+label+'</th>'+f[key].map(v=>'<td>'+(key==="errors"?exp(v):precision(v))+'</td>').join("")+'</tr>').join("")+
+    '</tbody></table><p>Absolute limit per stock &nbsp; <b>'+record.threshold+' '+u+'</b></p>'+
+    '<p>Balance error &nbsp; <b>'+exp(f.balance)+' '+u+'</b></p>'+
+    '<p class="note">Errors use the original values before display rounding.</p>';
+  plot();
+}
+function experiment(){
+  if(!db.runs)return absent("Run comparison");
+  const rec=db.runs.cases[run];
+  return '<section class="panel" id="experiment"><div class="row"><div>'+small("G01.04 · Synthetic run")+
+    '<h2>Closed pair exchange</h2></div><div class="tabs">'+
+    [["exchange","Amount · mol"],["thermal","Heat · J"]].map(([k,v])=>'<button data-run="'+k+
+    '" aria-pressed="'+(run===k)+'">'+v+'</button>').join("")+'</div></div>'+
+    '<div class="plot"><div><div class="legend"><span><i></i>Stock A</span><span><i class="dashed"></i>Stock B</span><span><i class="dot"></i>Expected</span></div>'+
+    '<svg id="chart" role="img" aria-label="Recorded stocks A and B in '+rec.unit+' against physical time in seconds. Analytical markers every five seconds. Use the slider for exact samples."></svg>'+
+    '<div class="scrub"><label for="clock">Physical time</label><input id="clock" type="range" min="0" max="30" step="1" value="'+cursor+'"><output id="time" for="clock"></output></div></div>'+
+    '<div id="readings" class="readings" aria-live="polite"></div></div>'+
+    '<details class="simple"><summary>Numerical check and source files</summary>'+
+    '<p>'+esc(title(rec.assumptions.join(", ")))+'. First-order rates of 0.15 and 0.05 per second. '+
+    (run==="thermal"?"Excess energy above 300 K. Heat capacities are 2 and 6 J/K. ":"")+
+    'The analytical curve relaxes to one quarter of the total in A. Lines connect recorded samples. Markers show the analytical solution. No empirical uncertainty or per-run cost was recorded.</p>'+
+    '<p>Solver '+esc(rec.solver)+' · '+esc(rec.platform)+'</p><p class="mono">Trace SHA-256 '+esc(rec.trace_sha256)+'</p><p>'+
+    link(rec.manifest,"Manifest")+link(rec.trace,"Trace")+link("research/reviews/G01.04.md","Review")+'</p></details></section>';
+}
+function costs(){
+  if(!db.cost)return absent("Cost");
+  return '<section class="panel">'+small("G03.05 · Separate CPU benchmark")+
+    '<h2>End-to-end cost</h2><p class="note">Median wall time across three trials at 1 s sampling, including planning, I/O and verification.</p>'+
+    '<ul class="clean">'+db.cost.map(r=>
+       '<li><div class="row"><span>'+title(r.case)+' · '+r.method+'</span><b>'+(r.median_ns/1e6).toFixed(4)+' ms</b></div>'+
+       '<div class="fine muted">Peak error '+exp(r.max_error_mol)+' mol · '+r.max_workspace_bytes+' B workspace</div></li>').join("")+'</ul>'+
+    '<details class="simple"><summary>Trial times and memory scope</summary>'+
+    '<p>Workspace counts persistent solver storage. Process memory is separate.</p>'+
+    db.cost.map(r=>'<p>'+title(r.case)+' · '+r.method+' · '+r.ns.map(n=>(n/1e6).toFixed(4)).join(" / ")+' ms</p>').join("")+
+    '<p>'+link("research/evidence/G03.05/benchmark.json","Trials")+link("research/reviews/G03.05.md","Review")+'</p></details></section>';
+}
+function questions(full){
+  if(!db.gaps)return absent("Questions");
+  if(!full)return '<section class="panel"><div class="row"><h2>Research questions</h2>'+btn("gaps","View both")+'</div>'+
+    '<ul class="clean">'+db.gaps.map(r=>'<li><button data-page="gaps"><span class="mono">'+esc(r.id)+' · '+esc(title(r.status))+'</span><h3>'+esc(r.question)+'</h3><span class="muted fine">'+esc(r.symptom)+'</span></button></li>').join("")+'</ul></section>';
+  return db.gaps.map(r=>'<article class="panel"><div class="row">'+small(r.id+' · '+r.diagnosis)+
+      '<span class="pill warn">'+esc(title(r.status))+'</span></div><h2>'+esc(r.question)+'</h2><p>'+esc(r.scope)+'</p>'+
+      '<div class="rule"></div><h3>Recorded failure</h3><p>'+esc(r.symptom)+'</p><ul>'+
+      r.checks.map(v=>'<li>'+esc(v)+'</li>').join("")+'</ul><h3>Closure test</h3><p>'+esc(r.next)+'</p>'+
+      '<div class="flags note">'+link(r.evidence,"Original evidence")+link(r.protocol,"Protocol")+link(r.events,"Event history")+'</div></article>').join("");
+}
+function overview(){
+  return metrics()+experiment()+'<div class="pair">'+questions(false)+costs()+'</div>';
+}
+function gallery(){
+  return '<div class="tiles">'+db.studies.map(s=>'<a class="tile" href="../../'+esc(s.path)+'">'+
+    small(s.task)+'<b>'+esc(s.title)+'</b><p>'+esc(s.detail)+'</p><span class="link">Open study →</span></a>').join("")+'</div>';
+}
+function library(){
+  const book=db.library;
+  return '<div class="panel"><h2>Source inventory · '+esc(book.date)+'</h2>'+
+    '<p>Local entries refer to a working tree. The base commit and the individual file digests together identify that snapshot. Current outcomes appear in the roadmap.</p>'+
+    '<details class="simple"><summary>Local file fingerprints</summary>'+book.local_artifacts.map(f=>'<p class="mono">'+esc(f.path)+'<br>'+esc(f.sha256_lf)+'</p>').join("")+
+    '<p>'+link(book.source_lock,"Source lock")+link("registry/capabilities.json","Capability inventory")+'</p></details></div>'+
+    '<div class="pair">'+book.entries.map(r=>'<article class="panel"><div class="row">'+small(r.source)+
+      '<span class="tag">'+esc(title(r.status))+'</span></div><h2>'+esc(title(r.id))+'</h2><p>'+esc(r.description)+'</p>'+
+      '<p><b>Limit</b> · '+esc(r.limit)+'</p><p class="mono">'+(r.revision_kind==="worktree_lf_sha256"?
+        'Worktree · base '+esc(r.base_revision):'Commit '+esc(r.revision))+'</p>'+
+      '<p class="fine">'+(r.source==="HARMONY"?link(r.evidence,"Local evidence"):"Source path · "+esc(r.evidence))+'</p></article>').join("")+'</div>';
+}
+function road(){
+  return metrics()+'<section><div class="row"><h2>All tasks</h2><span class="muted fine">'+info.tasks.length+
+    ' tasks · '+info.edges+' dependencies · '+link("research/graph-plan.json","Graph "+info.graph)+'</span></div>'+
+    '<div class="tools"><input type="search" id="query" aria-label="Find a task" placeholder="Search task, topic or owner">'+
+    '<select id="scope" aria-label="Task scope">'+selectors([["","All scopes"],...Object.entries(labels)])+'</select>'+
+    '<select id="status" aria-label="Review state">'+selectors([["","All states"],["ready","Ready locally"],["partner","Needs partner authority"],
+      ...Array.from(new Set(info.tasks.map(t=>t.status))).map(k=>[k,title(k)])])+'</select>'+
+    '<button id="reset" class="link">Clear filters</button></div>'+
+    '<p id="count" class="fine" role="status"></p></section><div class="stack" id="tasks"></div>';
+}
+function dependencies(name,ids){
+  return '<div class="flags note"><b>'+name+'</b>'+(ids.length?ids.map(id=>
+     '<button class="tag" data-task="'+esc(id)+'">'+esc(id)+'</button>').join(""):"None")+'</div>';
+}
+function drawTasks(){
+  const q=$("query").value.trim().toLowerCase(),scope=$("scope").value,status=$("status").value;
+  const rows=info.tasks.filter(t=>(!scope||scope===t.scope)&&(!q||[t.id,t.title,t.owner,t.action,t.acceptance].join(" ").toLowerCase().includes(q))&&
+     (!status||t.status===status||(status==="ready"&&t.ready&&!t.external_authorization_required)||
+     (status==="partner"&&t.ready&&t.external_authorization_required)));
+  $("count").textContent=rows.length+" of "+info.tasks.length+" tasks · Acceptance records are separate from physical validation.";
+  $("tasks").innerHTML=rows.map(t=>{
+    let label=title(t.status),kind="";
+    if(t.ready){kind="ready";label=t.external_authorization_required?"Permission needed":"Ready locally";}
+    if(t.status==="accepted"){kind="good";label=title(t.outcome);}
+    return '<details class="task" id="task-'+t.id+'"><summary><span class="item"><span class="mono">'+t.id+
+      '</span><b>'+esc(t.title)+'</b><span class="tag '+kind+'">'+esc(label)+'</span></span></summary><div class="taskbody">'+
+      small(t.scope+" · "+t.owner+" · "+t.status)+'<p>'+esc(t.action)+'</p><h3>Acceptance criteria</h3><p>'+esc(t.acceptance)+'</p>'+
+      '<h3>Outputs</h3><p class="mono">'+t.outputs.map(esc).join("<br>")+'</p>'+
+      dependencies("Requires",t.depends_on)+dependencies("Unlocks",info.tasks.filter(x=>x.depends_on.includes(t.id)).map(x=>x.id))+
+      (t.review_ref?'<div class="rule"></div>'+link(t.review_ref,"Technical review")+' · '+esc(t.reviewer)+'<p class="mono">'+esc(t.reviewed_revision)+'</p>':"")+
+      '</div></details>';
+  }).join("");
+}
+function impact(){
+  const examples={exchange:"Withdraw shared exchange",thermal_context:"Withdraw thermal context",calibration:"Withdraw calibration",
+    si:"Withdraw SI definitions",slab:"Withdraw slab inputs",numeric:"Lose numerical evidence",proof:"Lose the analytical proof",
+    common_premise:"Lose the common premise",both:"Lose both supports",two_shared:"Withdraw exchange and SI",mixed:"Change two inputs and withdraw evidence"};
+  return '<div class="panel"><div class="row"><label for="scenario"><b>Hypothetical incident</b></label><select id="scenario">'+
+    selectors(Object.keys(db.impact).map(key=>[key,examples[key]]))+'</select></div><div id="incident"></div></div>';
+}
+function incident(){
+  const s=db.impact[$("scenario").value];
+  const pending=s.pending, retained=Object.entries(s.retained);
+  $("incident").innerHTML='<div class="rule"></div>'+small(s.sources_checked+' files · '+s.records_checked+' records')+
+    '<ul class="clean">'+Object.entries(s.changes).map(([k,r])=>'<li class="mono">'+esc(k)+' · '+esc(r.role)+' · '+esc(r.condition)+
+    (r.withdrawal_reason?' · '+esc(r.withdrawal_reason):"")+'</li>').join("")+'</ul>'+
+    (retained.length?'<div class="readings"><h3>Conclusion retained</h3>'+retained.map(([id,r])=>
+      '<p>'+esc(id)+' · '+(r.surviving_groups[0]===1?"Analytical argument":"Numerical counterexample")+' remains available.</p>').join("")+'</div>':"")+
+    '<div class="rule"></div><h2>'+pending.length+' pending '+(pending.length===1?"task":"tasks")+'</h2>'+
+    '<ol>'+pending.map(t=>'<li><b>'+esc(title(t.action))+'</b> · <span class="mono">'+esc(t.target)+'</span>'+
+      '<p class="fine">Affected by '+t.causes.map(esc).join(", ")+'</p>'+
+      (t.after.length?'<p class="fine">After task '+t.after.map(x=>pending.findIndex(other=>other.id===x)+1).join(", ")+'</p>':"")+'</li>').join("")+'</ol>'+
+    '<p class="note">Only the registered consumers are in scope. '+link("registry/consumers.json","Consumer table")+
+    ' · '+link("research/evidence/G04.05/audit.json","Plans and hashes")+'</p>';
+}
+function reset(){
+  $("query").value="";$("scope").value="";$("status").value="";drawTasks();
+}
+function go(name,scope=""){
+  const entry=modes.find(m=>m[0]===name);
+  if(!entry)return;
+  document.querySelectorAll("nav button").forEach(el=>{
+    if(el.dataset.page===name)el.setAttribute("aria-current","page");
+    else el.removeAttribute("aria-current");
+  });
+  $("heading").textContent=entry[2];$("subtitle").textContent=entry[3];
+  $("screen").innerHTML=name!=="home"&&!db[name]?absent(entry[2]):
+     ({home:overview,roadmap:road,library,impact,studies:gallery,gaps:()=>questions(true)})[name]();
+  if($("clock"))sample();
+  if($("tasks")){$("scope").value=scope;drawTasks();}
+  if($("scenario"))incident();
+  $("heading").focus({preventScroll:true});window.scrollTo(0,0);
+}
+$("nav").innerHTML=modes.map(([id,name,,,path])=>'<button data-page="'+id+
+  '"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="'+path+'"/></svg>'+name+'</button>').join("");
+document.addEventListener("click",event=>{
+  const button=event.target.closest("button");if(!button)return;
+  const {page,scope,task,run:choice}=button.dataset;
+  if(page)go(page);
+  if(scope)go("roadmap",scope);
+  if(button.id==="reset")reset();
+  if(task){
+    reset();const record=$("task-"+task);record.open=true;
+    record.querySelector("summary").focus();record.scrollIntoView({block:"start"});
+  }
+  if(choice){
+    run=choice;$("experiment").outerHTML=experiment();sample();
+    document.querySelector('[data-run="'+choice+'"]').focus({preventScroll:true});
+  }
+});
+document.addEventListener("input",event=>{
+  if(event.target.id==="clock"){cursor=Number(event.target.value);sample();}
+  if(["scope","status","query"].includes(event.target.id))drawTasks();
+  if(event.target.id==="scenario")incident();
+});
+window.addEventListener("resize",plot);
+const issues=Object.entries(db.issues);
+if(issues.length){
+  $("alert").hidden=false;
+  $("alert").innerHTML="<b>Incomplete evidence</b>"+issues.map(([k,v])=>'<div>'+esc(title(k))+' · '+esc(v)+'</div>').join("");
+  $("stamp").classList.add("warn");$("stamp").textContent="Check sources";
+}else if(info){
+  $("stamp").textContent="Ledger · "+info.utc.slice(0,10)+" · "+info.utc.slice(11,16)+" UTC";
+}
+$("origin").textContent=info?"Graph "+info.graph+" · "+info.events+" review events · "+info.events_sha256_lf.slice(0,12):"Review state unavailable";
+go("home");
+</script>
+</body>
+</html>

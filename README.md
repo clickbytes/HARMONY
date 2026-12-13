@@ -8,6 +8,8 @@ HARMONY is a long-term application and research ecosystem, not a finished univer
 
 **Working snapshot, 13 December 2026.** The Rust tools cover exchange networks, time integration, thermal and chemical balances, diffusion and steady ion transport in controlled examples. Empirical validation, cross-family generality, multiscale predictions and a universal generator remain open. See [current status](STATUS.md) and [iteration records](research/iterations/).
 
+**[Open the offline research cockpit](apps/cockpit/index.html)** from a checkout. Compare synthetic runs, explore all 84 tasks and trace a failed check to its evidence. For a current terminal report run `python -I -B apps/cockpit/report.py`. [Reader and verification guide](apps/cockpit/README.md).
+
 [Investigate two failed checks](research/gaps/README.md) with the local Rust gap registry. Reproduce an accuracy limit and a corrected schema defect, inspect the evidence and see why both research records still await decisions.
 
 **[Explore the changing inflow](research/evidence/G03.02/network.html)** by opening the file locally. Track three compartments, compare with the closed pair and choose a time step to see the cost and accuracy. [Model and commands](knowledge/models/networks/README.md) · [Independent review](research/reviews/G03.02.md)

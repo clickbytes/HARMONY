@@ -6,7 +6,7 @@ Branch main, graph `0.2-proposed`. The [initial cycle](research/iterations/2026-
 
 | Scope | Accepted | Frozen total | Meaning |
 |---|---:|---:|---|
-| Core | 35 | 38 | G00.01–04, G01.01–04, G02.01–07, G03.01–06, G04.01–05, G05.01–04 and G06.01–05, engineering only |
+| Core | 36 | 38 | G00.01–04, G01.01–04, G02.01–07, G03.01–06, G04.01–05, G05.01–04, G06.01–05 and G12.01, engineering only |
 | Extension | 0 | 28 | No acceptance |
 | Partner | 0 | 18 | No upstream modification or permission |
 
@@ -14,6 +14,7 @@ The [reviewed state](research/task-state.json) replays against [task events](res
 
 ### Working capabilities
 
+- [Open the research cockpit](apps/cockpit/index.html) locally. Use [the reader](apps/cockpit/README.md) to check current inputs and regenerate a view from the reviewed ledger. The HTML export reflects its generation time.
 - Run [the CLI](docs/CLI.md) to validate, simulate and verify a single closed reversible pair. A verified run requires the exact binary and platform. The CPU reference rejects inputs outside its numerical contract. CLI execution and publication were tested on Windows. The non-Windows publication path received source inspection.
 - [Open the offline report](research/runs/report.html) in a browser. Two synthetic scenarios share one law. The [consumer audit](examples/exchange/README.md) checks both traces without the original executable. It cannot authenticate provenance.
 - Check two pinned [knowledge candidates](docs/KNOWLEDGE_CONTRACT.md), look up seven [constants](knowledge/constants/README.md) offline and use [two typed Rust mappings](sdk/decoder/README.md). These are separate local tools. Unknown covariance blocks joint uncertainty propagation.
@@ -49,7 +50,7 @@ The [reviewed state](research/task-state.json) replays against [task events](res
 
 The [integration log](research/evidence/integration-2026-12-12/checks.jsonl) records 24 successful commands. The [clean replay](research/evidence/integration-2026-12-12/clean-replay.jsonl) covered 11 commands in a new directory with cached packages. See [startup](docs/AGENT_HANDOFF.md) and [ledger instructions](research/LEDGER.md).
 
-Recompute readiness with `python tools/graph_plan.py --state research/task-state.json --ready`. G12.01 and G13.01 are eligible core tasks. License choice needs owner approval. G07.01 and G08.01 can test a loaded cell and a nonliving compartment. Review local scope before proceeding. No upstream writes are authorized by readiness. GERG remains immutable.
+Recompute readiness with `python tools/graph_plan.py --state research/task-state.json --ready`. G13.01 is the next eligible core task. The repository license needs owner approval. G07.01 and G08.01 can test a loaded cell and a nonliving compartment independently. Review local scope before proceeding. No upstream writes are authorized by readiness. GERG remains immutable.
 
 General composition, cross-family execution, automatic scale changes, measured biochemical systems, prediction of emergence, an interactive scenario editor and accelerator backends remain open. No repository-wide license was found. Check rights before redistribution.
 

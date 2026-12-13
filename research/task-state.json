@@ -932,6 +932,26 @@
         "tests/invalidation/protocol.md",
         "tests/invalidation/withdraw-exchange.json"
       ]
+    },
+    "G12.01": {
+      "status": "accepted",
+      "outcome": "engineering_only",
+      "review_ref": "research/reviews/G12.01.md",
+      "reviewer": "/root/review_baseline",
+      "reviewed_revision": "sha256:857c65ce845d2579d84a7c19a4851ef10683985bf7ccf760c9d0dab8b9d8d217",
+      "evidence_refs": [
+        "research/authority.json",
+        "apps/cockpit/README.md",
+        "apps/cockpit/report.py",
+        "apps/cockpit/sources.json",
+        "apps/cockpit/view.html",
+        "research/evidence/G12.01/audit.json",
+        "research/evidence/G12.01/checks.jsonl",
+        "tests/cockpit/README.md",
+        "tests/cockpit/audit.py",
+        "tests/cockpit/browser.py",
+        "tests/cockpit/protocol.md"
+      ]
     }
   }
 }

@@ -1,0 +1,76 @@
+{
+  "format": "harmony.cockpit-sources/1",
+  "revision": "8fcab30c1846352aeaac60a2e73d7e25232f0fad",
+  "ledger_prefix": {
+    "lines": 36,
+    "sha256_lf": "ac78e28dcc9dabf3ddf776bed71dc3cfef41824cfd74d0fee8ed655a25a4274b"
+  },
+  "sections": {
+    "roadmap": {
+      "research/graph-plan.json": "49dc714059788bcb3139b3f3f573d26987545405199c6e96dd54ff4efb08f5b8"
+    },
+    "runs": {
+      "research/runs/manifest-index.json": "79c4c46ddc2172fe6973c385f205060139e3838192a2bac31332facd4e76590d",
+      "research/evidence/G00.01/exchange.csv": "80da7583a31fd6a7a50695f0424309c9e067856102e0fee34a77e152b06114fe",
+      "research/reviews/G01.04.md": "5c6998872511740066bb50addffb114bc4f3e13bdd295205c435274d348b2ffa",
+      "docs/spec/exchange.json": "05fca20f1ecfd6aa184d367cdb30d451be01d6bd9c3b55e6d62ae7ec70d5727d",
+      "examples/exchange/context.json": "3d8b747ab81fe2af1d4a745aa5cb6016de93e1c84a0a4ae304a65a49a89f908b",
+      "research/runs/exchange/run.json": "9570dd2f03f3b6f25e17b6389748f943e23735a7f075014a89915972c432cf7f",
+      "research/runs/exchange/scenario.json": "05fca20f1ecfd6aa184d367cdb30d451be01d6bd9c3b55e6d62ae7ec70d5727d",
+      "research/runs/exchange/context.json": "3d8b747ab81fe2af1d4a745aa5cb6016de93e1c84a0a4ae304a65a49a89f908b",
+      "research/runs/exchange/trace.csv": "ab4155c2c9dcc1116ef7e87dffd3e9ecc1ff1d39f908f807ef336da009969e41",
+      "docs/spec/thermal.json": "301b19f7a0b17a4f6b36c3cc2fc49ec6446e47746eab62a919c289960f842e75",
+      "examples/thermal/context.json": "11ad2380889b35b126ab5a20ee38619b93cfb86e3ef4e7d348cba8157c3a47bf",
+      "research/runs/thermal/run.json": "d2693697ef4ba732bc45eaaf7c14f083376fc9e819da3a5c4e910d1e7383a8c2",
+      "research/runs/thermal/scenario.json": "301b19f7a0b17a4f6b36c3cc2fc49ec6446e47746eab62a919c289960f842e75",
+      "research/runs/thermal/context.json": "11ad2380889b35b126ab5a20ee38619b93cfb86e3ef4e7d348cba8157c3a47bf",
+      "research/runs/thermal/trace.csv": "dde7d79ea84194830b8ce3b1546492860e45cbcce0712e1b2e07c9ddd1271c05"
+    },
+    "library": {
+      "registry/capabilities.json": "ad1d2e2a5d3ea1215f4f6b4f0666323f1ddfb78e9f7a98d9c79f1ba8c68eb7ec",
+      "registry/sources.lock.json": "fe4758e594638af29b3c1613f294d3533ef5f7f0dfa6de1d9358087ec7a6964f",
+      "research/reviews/G01.01.md": "22d88ed75ba45f78f3683219c84fefef8db9260f730b7c04e72be967543acc14",
+      "research/reviews/G01.02.md": "7e21eb0155569c7b822c698c94c555f2465c776174994280b1ab94b150f7da9c",
+      "research/evidence/G01.03/checks.jsonl": "fc9d7336a1ff9f1dcc93a72cd7207272531e993c47831db43a3899871339ddb9",
+      "docs/PROJECTS.md": "d14342018bce33283585099d370d9d69381b0d27dd4ab1624ff8f34a1700c98d"
+    },
+    "gaps": {
+      "research/gaps/catalog.json": "9622c27c426a89a4df7226c9731a502042647f82cc91d33ead492dc775d9c35f",
+      "research/gaps/research/HARMONY/GAP-0002/protocol.md": "5a3293bb84ad20702dd66676e4ae557f5a1d66906333db5f2275a7b7a1b991af",
+      "research/gaps/research/HARMONY/GAP-0002/events.jsonl": "31973b4d3b4c8fda0ccff50574fdd772259557c7652fdfe266c2e19a9491850b",
+      "research/gaps/research/HARMONY/GAP-0003/protocol.md": "f5e41d9b1d6f43fe407fabf64c0e79efffaa63aa0fc14477d780078d80273ed9",
+      "research/gaps/research/HARMONY/GAP-0003/events.jsonl": "1c9b81c224ef838b63acb1242274242f7f3db78af5882944a08668c6888cf166",
+      "research/iterations/2026-12-12-G03.02.md": "feffcbf5a7d9c9535337edcccba09e6d485a764a85177ad25e5c01eddfb372dc",
+      "research/reviews/G03.02.md": "fce4fd6fe5f6be8a4316572bae132aa406c904610f1ec08293c0f5610afdd91e",
+      "research/evidence/G03.02/checks.jsonl": "bdbb06dab218e373cab4ba10102aba56650db33a9a7501ce47ff253234f4f264"
+    },
+    "impact": {
+      "registry/consumers.json": "6ef6feed179047989d2c04662058ea77c77749df286aa9a6dd8c786c9c8f07a9",
+      "research/evidence/G04.05/audit.json": "b02e7b3c9ecd9646a28476e19889aaccc0e2e408cab7e7e6476163ace49cd9fb",
+      "research/reviews/G04.05.md": "f28e4a2c5c551dfe48d1384d7c9f33cd3d73f93cc5a264ab37a985c9bfbda49c"
+    },
+    "cost": {
+      "research/benchmarks/protocol.md": "02050b6e9ce47db6cc22c61fad87417077240d2f2912a09cb24c8ad40916f4b2",
+      "research/evidence/G03.05/benchmark.json": "e70a864602ebc6681a409712ae9cc82c746c4fd523ee12f8654ce73dc5c64091",
+      "research/reviews/G03.05.md": "ae0a681330231506acb348896bde153e251b3db539fe1f93ce35b0c508d9a648"
+    },
+    "studies": {
+      "research/benchmarks/diffusion/column.html": "b01763192e31c8e88814153a5a59acd6b909e4181828542eea7a3834bac3c6b3",
+      "research/evidence/G02.06/premises.html": "b1537267b4447d683bb311e9590129ef9188d7419a4a21c634b68297e9639991",
+      "research/evidence/G02.07/context.html": "709c106d58903543e61204411511984993d95f859e9fb62c1698f5fb9a159d13",
+      "research/evidence/G03.02/network.html": "5a209eb1e04c07d796e1d76a2cbc642bb02935a6767f093b0468246fa1efd05d",
+      "research/evidence/G03.03/events.html": "3e0bf38ec4123a665e1cf52e618377330c07db8b2447f05d32de3538f68e11c4",
+      "research/evidence/G03.04/families.html": "37b0fa5551e13e2eb6f95799ee4bfb33724f1dca2674498d0f45a1b8f7d57e0e",
+      "research/evidence/G03.06/pilot.html": "d0f0668e1c80ef831cf9e11dba4a2a1ac937d3bf2c693e725b1548cd3a4b8f83",
+      "research/evidence/G04.03/observation.html": "6b81df27ac204b962274926156e5af73d1b4a4a0dd5fa7d72b985000d707e592",
+      "research/evidence/G04.04/split.html": "ca79c3ba02700fc0d4ac75563bab8a2f8ccb582f15aabf70d7f8744acbc667e5",
+      "research/evidence/G05.02/clocks.html": "fb60844377c0902ab47057fb602c47044182b664e68faaebd71179ae2199007c",
+      "research/evidence/G05.03/choice.html": "2545dc3dc7b159bd9dd439a5c4bd2d4d9fe4807f1f931220d3b94bae74c423c9",
+      "research/evidence/G06.01/equilibrium.html": "f44338b780861e27f48cbf8a1c8fbad8d9750b2695acd591815b019b49e18372",
+      "research/evidence/G06.03/ions.html": "c0d7843b979feffb83d01f51190f31ec64e0283971435e1e10c96d84e7e21017",
+      "research/evidence/G06.04/dimer.html": "6376eff402502f045e3bd8029ec1d7d8eaaba907818e596029517e08b386b59c",
+      "research/evidence/G06.05/ports.html": "77d584b590fe23af8349b196470e62b221545f09b2d03ccf1ea143ebcf262d1e",
+      "research/runs/report.html": "f5fb86fef86ad57ec7ba9d6dcbf5e7e318620c2e31716bdfe47cb7644a4a15d5"
+    }
+  }
+}

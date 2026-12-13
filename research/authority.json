@@ -41,6 +41,7 @@
     "G06.04": ["adapters/md/", "knowledge/closures/", "research/experiments/R-MD/"],
     "G05.03": ["crates/harmony-composer/selection/", "research/experiments/R-H2-H3/"],
     "G06.05": ["research/ecosystem/EI-0002/", "knowledge/packages/transport/"],
-    "G04.05": ["crates/harmony-research/impact/", "tests/invalidation/", "registry/consumers.json"]
+    "G04.05": ["crates/harmony-research/impact/", "tests/invalidation/", "registry/consumers.json"],
+    "G12.01": ["apps/cockpit/", "tests/cockpit/"]
   }
 }
