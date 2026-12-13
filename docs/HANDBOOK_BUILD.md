@@ -2,11 +2,11 @@
 
 [Read the handbook](HANDBOOK.md) · [Research cockpit](../apps/cockpit/README.md) · [Source guide](RESEARCH_SOURCES.md) · [Release boundary](RELEASE.md)
 
-**Proposal for review · 13 December 2026.** A reader should be able to pick a number in a figure, identify its inputs, inspect a failed case and find the decision that followed. The first build should demonstrate that complete path for [one hydrogen chapter](HANDBOOK.md#can-four-correct-energies-hide-a-wrong-mass).
+**Implementation guide · 13 December 2026.** Pick a number in the [hydrogen chapter](HANDBOOK.md#can-four-correct-energies-hide-a-wrong-mass), identify its inputs, inspect a failed case and follow the decision. [Build a local copy](#compile-a-local-edition) or [inspect the compiler](../tools/handbook.py).
 
-The Markdown guide works today. A local prototype at [`10faa9a`](https://github.com/clickbytes/HARMONY/commit/10faa9aae3381eaa8184056e60b69571204f7122) explored 265 Markdown documents, 25 HTML views, six Mermaid diagrams and a six-page print introduction. Those counts describe that snapshot. The prototype lives outside version control and some links depend on the checkout. The compiler, commands, portable editions and deployment below are proposed work. This plan leaves the [task graph](../research/graph-plan.json), acceptance gates and release permissions unchanged.
+The Markdown guide works today. A local prototype at [`10faa9a`](https://github.com/clickbytes/HARMONY/commit/10faa9aae3381eaa8184056e60b69571204f7122) explored 265 Markdown documents, 25 HTML views, six Mermaid diagrams and a six-page print introduction. Those counts describe that snapshot. The permanent compiler embeds the reading material, adds two interactive chapters and packages the exhibits separately. Links marked ↗ open online resources. The publication process leaves the [task graph](../research/graph-plan.json), acceptance gates and release permissions unchanged.
 
-## What readers would receive
+## What readers receive
 
 | Edition | Reader action | Boundary |
 |---|---|---|
@@ -55,11 +55,9 @@ The build reads one revision, checks its records, creates the editions from shar
 
 **Keep four graphs distinct.** The SEED-G derivation explains prerequisites for a conclusion. A physical interaction network describes exchanges and may contain cycles. The task DAG orders work. The research handoff records who can answer a question. Moving between views requires an explicit source link. None of these edges grants write access.
 
-## First implementation ticket
+## Worked verification contract
 
-**Deliver one reproducible chapter from a clean checkout.** Give the HARMONY documentation maintainer one local Python entry point and a small set of tests. Start with standard-library JSON and hashing, a single HTML template and a human-readable table. Reuse the archived scores and the existing [interactive comparison](../research/evidence/G10.03/measure.html). A full Markdown renderer, PDF toolchain and hosted site can follow separately.
-
-**Freeze the inputs before building.** Keep a separately reviewed chapter input list in version control. For this chapter it names the provider, case count, source paths and expected LF SHA-256 values for the protocol, checkpoint, observations, review and decision. The generated manifest records the values found. A mismatch stops the build. Only a separate reviewed change can update the expected digests.
+The [chapter input list](../tools/handbook_lib/chapters.json) holds expected LF SHA-256 values separately from the generated manifest. The [evidence checker](../tools/handbook_lib/evidence.py) validates observed values and refuses drift. Only a separate reviewed change can update these pins. The reader offers keyboard controls and a table alongside the chart.
 
 ### The data behind a single figure
 
@@ -73,7 +71,7 @@ The build reads one revision, checks its records, creates the editions from shar
 
 ## Dependency order
 
-These are proposed documentation milestones. The labels below are local to this plan. No new roadmap identifiers or prerequisite edges have been assigned.
+These are documentation milestones. The labels below are local to this plan. No new roadmap identifiers or prerequisite edges have been assigned.
 
 | Step | Needs | Deliverable | Review before advancing |
 |---|---|---|---|
@@ -86,7 +84,7 @@ These are proposed documentation milestones. The labels below are local to this 
 | G · Edition rehearsal | C, D | A relocatable local bundle, build manifest, checksums and comparison report | Repeat the build in two directories, disconnect the network and move the bundle. Check both editions and all included assets. Declare whether E and F are included. |
 | H · Publication | G plus owner decision | Versioned output, notices, archive index and rollback record | Independently review the exact bundle and rights. Verify the preceding version stays accessible before updating the current link. |
 
-C and D can proceed independently once both worked examples agree. E and F can follow C separately. The first public edition can omit those optional views if the index states its coverage. Experimental generators, external project releases and successful scientific hypotheses are unnecessary for a reference handbook.
+C and D can proceed independently once both worked examples agree. E and F can follow C separately. The full build includes the developer reference and knowledge map. Experimental generators, external project releases and successful scientific hypotheses are unnecessary for a reference handbook.
 
 ## Build and verification
 
@@ -104,26 +102,56 @@ python -B tools/compare_consumers.py
 
 The source checker can confirm all pins with zero populated submodules. It checks the selected blob and working file only for a populated checkout. The consumer comparison concerns the archived exchange and thermal runs. Hydrogen has its [own replay](../research/experiments/R-GENERATOR/README.md#replay).
 
-### Proposed interface
+### Compile a local edition
 
-The following commands illustrate a future interface. They are **unimplemented**.
+Use a complete Git clone and Python 3.14. Run these commands from the repository root in an isolated Python environment. Prepare the [pinned packages](../tools/handbook_lib/requirements.txt) once with network access. The remaining steps use local inputs. An offline machine can install from a prepared wheel directory with `--no-index --find-links WHEEL_DIRECTORY`.
 
-```text
+```sh
+python -m pip install --only-binary=:all: -r tools/handbook_lib/requirements.txt
 python -B tools/handbook.py check
 python -B tools/handbook.py build --chapter hydrogen-identifiability
-python -B tools/handbook.py build --edition all
-python -B tools/handbook.py verify --bundle target/handbook/<commit>
+python -B tools/handbook.py build --chapter diffusion
+python -B tools/handbook.py build --edition all --output target/reading-copy
+python -B tools/handbook.py verify --bundle target/reading-copy
+python -B -m unittest discover -s tools -p "test_handbook*.py"
 ```
 
-- **Check.** Read tracked inputs at one clean commit, freeze source paths and identities and replay existing validators. Reject duplicate or malformed records, unresolved local references and path escapes. External links carry the exact revision where available. A link check alone cannot certify scientific provenance.
-- **Build.** Write into a new temporary directory. Pin the Markdown parser, diagram renderer, fonts and PDF tools as each becomes necessary. Prepare dependencies separately. During compilation, use local assets, escape imported text, sanitize markup and disable network requests. Never execute commands in a record, initialize submodules or embed partner code. Link standalone HTML experiments separately from compiled prose.
-- **Verify.** Compare all views with the same input records. Test search, keyboard navigation, diagrams, tables, phone and desktop layouts, offline loading and the printed edition. Check the bundle in a fresh directory without its checkout. Omit unlicensed content and explicitly mark any links that still need source access.
-- **Record.** Under the commit directory keep `index.html`, `guide.pdf` when included, local assets, `manifest.json`, `checksums.sha256` and a verification report. The manifest identifies source commit, graph revision, ledger digest, chapter IDs, source digests, tool versions, edition coverage, exclusions and licenses. Record output hashes separately to avoid hashing a file into itself. Keep timings outside deterministic content. Compare stable data and rendered results across builds. Report byte differences separately.
+Open `target/reading-copy/index.html` directly. Move the entire folder to keep every exhibit and notice. Search, tables, graphics, API pages and study decisions work without the checkout. Remote source links need internet access. The library indexes the tracked Markdown files and two generated pages. Dates in search results describe the last Git change to each path. Dated research documents preserve their original conclusions.
+
+| Command | Scope and failure behavior |
+|---|---|
+| `check` | Read the staged inventory and current file contents, replay the five repository checks, compile in memory and compare the chapters and print edition. Use this while editing. Stage new files first. |
+| `build --chapter ID` | Open with the selected interactive chapter and retain the full linked HTML context. Omit the PDF. Output defaults to `target/handbook/COMMIT-ID` where ID is the chapter identifier. |
+| `build --edition all` | Use a clean tracked tree. Write to a temporary directory, verify it, then rename it to `target/handbook/COMMIT` or the explicit output path. An existing output is preserved and the command fails. |
+| `verify --bundle PATH` | Check file membership, hashes, review pins, case data and print consistency. Use the same compiler revision with `--expected DIGEST` to compare against the reviewer’s SHA-256 of `checksums.sha256`. A self-consistent bundle alone cannot prove authorship. |
+
+The bundle includes `manifest.json`, `verification.json`, `checksums.sha256`, `NOTICE.txt`, the local exhibits in `views/` and the selected reading formats. The manifest binds the source tree, tool versions, chapter pins and ledger to the result. Elapsed time stays outside deterministic files. The [read-only workflow](../.github/workflows/handbook.yml) builds twice, compares every byte and verifies a relocated copy on Linux. Compare bytes on a matched toolchain. Different Python versions appear in the manifest.
+
+The [optional browser test](../tests/handbook/browser.py) uses Selenium 4.45.0 and an installed ChromeDriver compatible with local Chrome. Supply its path explicitly.
+
+```sh
+python -B tests/handbook/browser.py target/reading-copy PATH_TO_CHROMEDRIVER
+```
+
+It blocks HTTP requests, exercises keyboard and unit controls, checks the 32 premise selections, opens all bundled exhibits and checks every page at 320 pixels. Review the rendered PDF separately for clipping, spacing and font legibility.
+
+### Maintain figures and studies
+
+The [approved assets](../tools/handbook_lib/assets.json) list the LF SHA-256 of every included HARMONY exhibit, illustration and diagram. The reader accepts only these reviewed HTML exhibits. Prose is filtered separately. A Mermaid block uses the SHA-256 of its trimmed UTF-8 source with LF endings as its SVG filename under [diagrams](../tools/handbook_lib/diagrams/). Generate replacements in an isolated, network-disabled renderer with Mermaid 11.12.0, strict mode and HTML labels disabled. Check labels, external references, scripts, contrast and the accompanying text before reviewing a new digest. An unrecognized diagram stops compilation. No JavaScript dependency is downloaded when reading the book.
+
+The [developer guide generator](../tools/handbook_lib/views.py) extracts the six public scalar signatures from the pinned Rust source. It reads the local diffusion fixture as data to display the two laws, three conditions and output. It does not evaluate arbitrary imported code, run partner builds or refresh any pins. The print guide uses standard PDF fonts and omits the full API, library and task history.
 
 ### Publication and correction
 
-Start with read-only checks on proposed changes. Record broken links or evidence conflicts with file and section. Have a separate reviewer inspect the resulting edition. A passing build can still contain an incorrect explanation.
+Owner authorization covers the independently reviewed handbook only. HARMONY-authored material is marked **All rights reserved**. Keep the included PyBaMM, CC BY and CC0 notices, credit the adapted observation data, and link restricted material at the cited version. Software distribution remains subject to [separate release review](RELEASE.md). The [publication helper](../tools/handbook_site.py) prepares files locally and has no GitHub credentials or push operation.
 
-For an approved publication, select the reviewed commit and bundle by digest. Verify license and third-party notices under the [release policy](RELEASE.md). Publish an immutable version, then update the current link. Keep earlier editions and a correction notice if evidence changes. On a failed deployment, restore the previous link and preserve the failed build report. Rebuild only after the source owner records the correction or withdrawal. The compiler cannot change task state, evidence or upstream pins.
+1. Build on a clean source revision. Verify the full edition in another directory and inspect the ZIP contents, notices and printed output. Obtain independent technical review and owner authorization for the edition.
+2. Record the exact source SHA in `revision`, the SHA-256 of the checksum file in `bundle_sha256`, the named `reviewer`, `disposition` of `approved` and `owner_scope` of `handbook-only` in a separately reviewed JSON file. A declaration records a decision. It cannot authenticate the signer.
+3. Prepare the dedicated `gh-pages` checkout. Run the command below from the source checkout. The helper checks the digest and archived editions before writing a new version, ZIP, archive list, history and current link.
 
-The immediate handoff is **A · One chapter**. Its result should answer one practical question. Can a new reader explain why the radius changed the conclusion and verify it directly from the archived cases?
+```sh
+python -B tools/handbook_site.py --site ../handbook-pages --bundle target/reading-copy --review REVIEW.json
+```
+
+4. Inspect the prepared branch before committing. Push only the reviewed site tree to `gh-pages`. GitHub Pages automatically deploys the root of that branch. Verify the served HTML, PDF and ZIP against the reviewed bytes. Keep the deployment run and corrections with the release record.
+5. For a failed update, retain the failed report and restore a verified earlier edition with `python -B tools/handbook_site.py --site ../handbook-pages --rollback PREVIOUS_COMMIT`. Review and push the pointer change. The first edition has no earlier pointer to restore. A withdrawn result requires a dated correction and a new edition. Preserve earlier evidence.

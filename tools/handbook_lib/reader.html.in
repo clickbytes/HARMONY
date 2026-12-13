@@ -65,7 +65,10 @@ $("#nav").innerHTML=navs.map(([id,text,num])=>text?`<a href="#${id}">${text}<spa
 $("#stamp").innerHTML=`Edition · ${D.date}<a href="https://github.com/clickbytes/HARMONY/tree/${D.rev}" target="_blank" rel="noopener">${D.rev.slice(0,12)} ↗</a>`;
 const intro=(k,t,l)=>`<div class="label">${k}</div><h1>${t}</h1><p class="lead">${l}</p>`;
 if(D.selection!=="all")$(".pdf").remove();
-const foot=`<footer><span>HARMONY · ${D.rev.slice(0,10)} · All rights reserved</span>${D.selection==="all"?'<a href="guide.pdf">Print guide ↓</a>':""}<a href="NOTICE.txt">Notices</a><a href="#library">Browse all documents</a></footer>`;
+const published=location.protocol==="https:"&&location.pathname.includes("/editions/"+D.rev+"/");
+const editions=published?`<a href="../../archive.html">All editions</a><a href="../../downloads/${D.rev}.zip" download>Offline ZIP ↓</a>`:"";
+if(published)$("#nav").insertAdjacentHTML("beforeend",'<h3>Publication</h3>'+editions);
+const foot=`<footer><span>HARMONY · ${D.rev.slice(0,10)} · All rights reserved</span>${D.selection==="all"?'<a href="guide.pdf">Print guide ↓</a>':""}${editions}<a href="NOTICE.txt">Notices</a><a href="#library">Browse all documents</a></footer>`;
 function home(){
  main.innerHTML=intro("Research handbook   /   01","From inputs to evidence","How much information does it take to predict a physical phenomenon? Follow a calculation from its assumptions to a test that can expose a hidden error.")+
  `<section class="panel"><div class="label">Hydrogen &nbsp; / &nbsp; Synthetic experiment</div><h2>Can four correct predictions hide a wrong mass?</h2>

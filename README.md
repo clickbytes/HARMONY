@@ -14,7 +14,7 @@ A **physical decoder** is a calculation that turns inputs into a prediction usin
 
 A short formula can hide a measured constant, a fitted coefficient or an entire table of answers. We [trace those inputs](research/seed-audit/README.md) before claiming any reduction in information. The reference models work independently of the search for a universal generator. That search remains open.
 
-**[Read the research handbook](docs/HANDBOOK.md)** for 24 questions across eight volumes. Start with [one hydrogen case](docs/HANDBOOK.md#can-four-correct-energies-hide-a-wrong-mass) or explore the [plan for searchable and print editions](docs/HANDBOOK_BUILD.md).
+**[Read the research handbook](docs/HANDBOOK.md)** for 24 questions across eight volumes. Start with [one hydrogen case](docs/HANDBOOK.md#can-four-correct-energies-hide-a-wrong-mass) or explore the [build guide for the HTML and PDF editions](docs/HANDBOOK_BUILD.md).
 
 > **Try the examples offline.** Open [the research cockpit](apps/cockpit/index.html) or a linked HTML experiment in your browser from a local copy of this repository. The saved views need no server or installation. GitHub displays the HTML source.
 

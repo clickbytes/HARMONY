@@ -17,7 +17,7 @@
 | Reproduce a calculation | [Run the CLI](../README.md#run-a-simulation-and-verify-it) → [check the saved traces](../tools/compare_consumers.py) → [inspect numerical limits](MODEL_CONTRACT.md) |
 | Find a useful research question | [Read the battery result](../research/results/battery.md) → [inspect the missing observation](../research/ecosystem/EI-AMPERES/request.json) → [check how a response would be reviewed](ECOSYSTEM_PROTOCOL.md) |
 
-Use these links directly in the repository. Open linked HTML experiments from a local checkout. The [compilation plan](HANDBOOK_BUILD.md) describes the proposed searchable and print editions. The numbered chapters below organize existing material. They carry no new scientific dispositions.
+Use these links directly in the repository. Open linked HTML experiments from a local checkout. The [build guide](HANDBOOK_BUILD.md) explains how to compile the searchable handbook and short print edition. The numbered chapters below organize existing material. They carry no new scientific dispositions.
 
 ## Can four correct energies hide a wrong mass?
 

@@ -47,6 +47,14 @@ def archive_state(site):
     if (site / "archive.json").exists():
         state = load(site / "archive.json")
         require(state["format"] == "harmony.pages/1", "unknown site")
+        keys = set(state["editions"])
+        require(
+            state["current"] in keys
+            and {p.name for p in (site / "editions").iterdir()} == keys
+            and {p.name for p in (site / "downloads").iterdir()}
+            == {k + ".zip" for k in keys},
+            "archive inventory differs",
+        )
         for rev, record in state["editions"].items():
             require(re.fullmatch("[a-f0-9]{40}", rev), "invalid archived revision")
             path = site / "editions" / rev
@@ -62,10 +70,13 @@ def archive_state(site):
                 == record["zip_sha256"],
                 "damaged download",
             )
+            expected = {"checksums.sha256"}
             for line in (
                 (path / "checksums.sha256").read_text(encoding="utf-8").splitlines()
             ):
                 digest, name = line.split("  ", 1)
+                require(name not in expected, "duplicate archived entry")
+                expected.add(name)
                 file = path / name
                 require(
                     file.resolve() == file.absolute()
@@ -73,6 +84,13 @@ def archive_state(site):
                     and sha(file.read_bytes()) == digest,
                     "changed publication: " + name,
                 )
+            paths = list(path.rglob("*"))
+            require(
+                all(p.resolve() == p.absolute() for p in paths)
+                and {p.relative_to(path).as_posix() for p in paths if p.is_file()}
+                == expected,
+                "archived edition inventory differs",
+            )
         return state
     require(
         all(p.name == ".git" for p in site.iterdir()),

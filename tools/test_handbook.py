@@ -181,6 +181,11 @@ class Reader(unittest.TestCase):
                 (site / "editions" / first / "index.html").read_bytes(),
                 files["index.html"],
             )
+            extra = site / "editions" / first / "extra.html"
+            extra.write_text("unreviewed", encoding="utf-8")
+            with self.assertRaisesRegex(ValueError, "inventory differs"):
+                archive_state(site)
+            extra.unlink()
             (site / "editions" / first / "guide.pdf").write_bytes(b"tamper")
             with self.assertRaisesRegex(ValueError, "changed publication"):
                 archive_state(site)
