@@ -1,0 +1,89 @@
+{
+  "format": "harmony.graph-extension/1-proposal",
+  "revision": "engine-1-proposed",
+  "base_revision": "0.2-proposed",
+  "base_sha256_lf": "49dc714059788bcb3139b3f3f573d26987545405199c6e96dd54ff4efb08f5b8",
+  "phase": {"id": "G15", "title": "Engine integration and independent replay"},
+  "tasks": [
+    {
+      "id": "G15.01",
+      "title": "Dispatch a network through the main CLI",
+      "depends_on": ["G01.03", "G03.02"],
+      "inputs": ["docs/CLI.md", "src/bin/harmony.rs", "knowledge/models/networks/ramp.json", "research/protocols/network.md", "tests/network/independent.py"],
+      "outputs": ["src/bin/harmony.rs", "Cargo.toml", "Cargo.lock", "tests/cli_network.rs", "docs/CLI.md"],
+      "action": "Expose the existing network comparison through harmony. Reuse the solver and keep closed-pair validation and replay unchanged.",
+      "acceptance": "At 32 steps/s compare all 31 observations of pair and ramp against both independent references. Require at most 5e-10 mol absolute error per stock and internal transfer and every original network gate. Preserve exchange and thermal replay. Reject unknown formats.",
+      "stop_rule": "Stop on ambiguous dispatch, changed pair output, missing oracle or changed numerical limits."
+    },
+    {
+      "id": "G15.02",
+      "title": "Run a composed scenario with one transfer ledger",
+      "depends_on": ["G15.01", "G03.01"],
+      "inputs": ["docs/COMPOSITION.md", "research/protocols/composition.md", "crates/harmony-composer/tests/contract.rs"],
+      "outputs": ["src/runner/composition.rs", "tests/cli_composition.rs"],
+      "action": "Expose the existing metered exchange composition in the CLI using the shared ledger.",
+      "acceptance": "Replay all 93 archived sample checks at their original tolerances. The extra 0.3 mol over 30 s must appear exactly once. Detect a duplicated transfer.",
+      "stop_rule": "Stop on a ledger discrepancy, negative stock or changed fixture."
+    },
+    {
+      "id": "G15.03",
+      "title": "Show each decoder premise",
+      "depends_on": ["G15.01", "G02.06", "G10.02"],
+      "inputs": ["research/interop/seed-g.md", "research/seed-audit/README.md", "knowledge/decoders/reference/README.md"],
+      "outputs": ["src/runner/lineage.rs", "tests/cli_lineage.rs"],
+      "action": "Attach measured, supplied and derived inputs to a CLI result. Keep candidate generators isolated.",
+      "acceptance": "Account for every dependency of one reference decoder and one SEED-G example. Remove a required premise and require an explicit unresolved output. Detect target leakage.",
+      "stop_rule": "Stop if provenance is missing, a candidate enters the reference path or an unknown value is substituted."
+    },
+    {
+      "id": "G15.04",
+      "title": "Edit and replay one workbench scenario",
+      "depends_on": ["G15.02", "G15.03", "G12.01"],
+      "inputs": ["docs/APPLICATION.md", "apps/cockpit/README.md", "docs/CLI.md"],
+      "outputs": ["apps/workbench/", "tests/workbench/"],
+      "action": "Add a local scenario editor beside the read-only cockpit. Show inputs, outputs and the replay verdict.",
+      "acceptance": "Round-trip one valid edit through the CLI with identical scenario identity and sampled values. Reject invalid units and tampered results while preserving the original run.",
+      "stop_rule": "Stop on hidden parameter changes, evidence mutation or network dependency."
+    },
+    {
+      "id": "G15.05",
+      "title": "Expose a failed accuracy test despite conservation",
+      "depends_on": ["G15.01", "G04.01"],
+      "inputs": ["research/gaps/research/HARMONY/GAP-0002/protocol.md", "research/evidence/G04.01/audit.json", "research/gaps/audit.py"],
+      "outputs": ["src/runner/diagnostics.rs", "tests/cli_diagnostics.rs"],
+      "action": "Report stock accuracy and balance separately. Keep the high-rate counterexample and both original controls.",
+      "acceptance": "At 32 steps/s retain the high-rate failure above 5e-10 mol and passing balance within 2e-12 mol. Mark an absent reference unknown. Pass both original controls.",
+      "stop_rule": "Stop on a false pass or an automatic gap closure. A solver change needs a separate protocol."
+    },
+    {
+      "id": "G15.06",
+      "title": "Replay a nonliving compartment with hidden history",
+      "depends_on": ["G15.02", "G15.05", "G06.05", "G08.01"],
+      "inputs": ["research/ecosystem/EI-0002/protocol.md", "research/uncertainty.md"],
+      "outputs": ["tests/engine_transport/", "research/results/engine-transport.md"],
+      "action": "Expose the reviewed compartment example through the common interface. Reuse passive transport and the observation model.",
+      "acceptance": "Replay two preparations with a shared observable. Preserve the controls, units and tolerances accepted under G08.01. Detect carry-over or report unidentifiability.",
+      "stop_rule": "Wait for G08.01 evidence. Stop before any inference of biological organization."
+    },
+    {
+      "id": "G15.07",
+      "title": "Challenge transfer without refitting",
+      "depends_on": ["G15.06", "G04.03"],
+      "inputs": ["research/protocols/observation.md", "docs/PROTOCOL.md"],
+      "outputs": ["research/experiments/engine-transfer/", "research/results/engine-transfer.md"],
+      "action": "Freeze one new regime, a baseline prediction, observables, tolerances and held-out inputs before revealing the comparison.",
+      "acceptance": "Score every assigned case against independent evidence. Report transfer, bounded failure or inconclusive evidence. Include a deliberately invalid regime and require refusal.",
+      "stop_rule": "Stop on test leakage, post-hoc refitting or an unreviewed domain change."
+    },
+    {
+      "id": "G15.08",
+      "title": "Compare cost at matched accuracy",
+      "depends_on": ["G15.04", "G15.07", "G11.01"],
+      "inputs": ["docs/PERFORMANCE.md", "research/benchmarks/cpu/protocol.md"],
+      "outputs": ["research/benchmarks/engine/", "research/results/engine-performance.md"],
+      "action": "Profile the supported workflow end to end on CPU. Compare an alternative only for a measured bottleneck.",
+      "acceptance": "Include input preparation, execution, transfer, validation, failures and peak memory. Require matched error and identical refusal decisions. Retain the reference on a tie.",
+      "stop_rule": "Stop if no supported workload remains, accuracy differs or the budget expires."
+    }
+  ]
+}

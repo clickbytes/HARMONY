@@ -61,6 +61,8 @@ The [reviewed state](research/task-state.json) replays against [task events](res
 
 The [scope summary](research/iterations/2026-12-13-coordination.md) groups the live queue in one pass. The [roadmap](ROADMAP.md) gives the assignment template. The [source guide](docs/RESEARCH_SOURCES.md) covers 13 scientific projects and one optional coordination experiment. The [MCL pilot](research/interop/mcl.md) reproduced 20 archived answers. HARMONY's local scoring checks preserve a failed accuracy decision even when balance passes. The effect on live agent cost remains unknown.
 
+The [engine proposal and routing experiment](research/coordination/README.md) add eight review candidates outside the accepted counts. Both fresh readers matched 16/16 route keys. A table used about 27% fewer application tokens in this one batch. Client cost and transfer to new cases remain unknown. The first proposed change connects the existing network solver to the main CLI.
+
 ### Verification and next task
 
 The [integration log](research/evidence/integration-2026-12-12/checks.jsonl) records 24 successful commands. The [clean replay](research/evidence/integration-2026-12-12/clean-replay.jsonl) covered 11 commands in a new directory with cached packages. See [startup](docs/AGENT_HANDOFF.md) and [ledger instructions](research/LEDGER.md).

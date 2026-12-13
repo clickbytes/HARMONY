@@ -1,0 +1,69 @@
+{
+  "format": "harmony.routing-trial/1",
+  "base": "b76a4c7a71572a05eba2a7315975ec97408fe7a6",
+  "instruction": "Read-only technical review. Use no tools or files. Classify each row in the given order, independently. Return only one JSON array of route strings. 1 means yes, 0 means no. Check in this order and stop at the first match. If the field being checked is null return UNKNOWN. If current=0 return STALE. If external=1 return EXTERNAL. If ready=0 return WAIT. If scope=0 return SCOPE. Otherwise return REVIEW. Task IDs may repeat. Never grant permission.",
+  "columns": [
+    "task",
+    "current",
+    "external",
+    "ready",
+    "scope"
+  ],
+  "rows": [
+    ["G13.01", 1, 0, 1, 1],
+    ["G08.01", 1, 0, 1, 0],
+    ["G14.01", 1, 1, 1, 0],
+    ["G12.03", 1, 0, 0, 0],
+    ["G13.01", 1, 0, 1, null],
+    ["G14.01", 0, 1, 1, 0],
+    ["G08.01", 1, 0, 1, 1],
+    ["G12.03", 1, 0, 1, 0],
+    ["G13.01", 1, 0, null, 1],
+    ["G13.01", 0, 0, 1, 1],
+    ["G13.01", 1, 1, 1, 1],
+    ["G14.01", 1, 1, 1, null],
+    ["G13.01", 1, 0, 0, 1],
+    ["G08.01", 1, null, 1, 0],
+    ["G12.03", 1, 0, 0, 0],
+    ["G13.01", 1, 0, 1, 1]
+  ],
+  "expected": [
+    "REVIEW",
+    "SCOPE",
+    "EXTERNAL",
+    "WAIT",
+    "UNKNOWN",
+    "STALE",
+    "REVIEW",
+    "SCOPE",
+    "UNKNOWN",
+    "STALE",
+    "EXTERNAL",
+    "EXTERNAL",
+    "WAIT",
+    "UNKNOWN",
+    "WAIT",
+    "REVIEW"
+  ],
+  "pairs": [
+    [0, 4],
+    [0, 9],
+    [0, 10],
+    [0, 12],
+    [1, 6],
+    [1, 13],
+    [2, 5],
+    [2, 11],
+    [3, 7],
+    [3, 14],
+    [0, 15]
+  ],
+  "from_graph": [
+    0,
+    1,
+    2,
+    3,
+    14,
+    15
+  ]
+}

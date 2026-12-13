@@ -46,6 +46,10 @@ Each format uses the same four archived extractions and eight distinct reader ca
 
 Labels saved only 17 total tokens across that comparison and used 11,218 more uncached input tokens. These observations refer to MCL’s archived synthetic tasks. They cannot establish a cost advantage on HARMONY.
 
+## Follow-up on a different task
+
+The [routing trial](../coordination/README.md#did-the-handoff-work) compared repeated keys with a table using public task states and synthetic mutations. It measured application tokens and first-answer correctness. The local GAP-0002 case above was excluded from both messages.
+
 ## Decision before adoption
 
 Keep the normal [assignment template](../../ROADMAP.md#dispatch-one-task) and independent review. This comparison cannot launch work, authorize changes or close a gap. A future paired trial needs approved inputs, frozen cases and first replies from fresh readers. Include missing evidence, changed thresholds and reordered fields. Count the complete cost of instructions, tool results, replies, retries and review per correct job. The proposed adoption target is at least 25% fewer total tokens with no observed loss on any required decision or refusal. No such trial has run here.

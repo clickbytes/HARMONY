@@ -53,15 +53,15 @@ Snapshot at [3be1df0](https://github.com/clickbytes/HARMONY/commit/3be1df082de97
 
 ## Proposed engine path
 
-These are proposals outside the frozen graph. Use the [revision procedure](docs/DEVELOPMENT_PATH.md#d-how-the-plan-changes) before assigning implementation. Reuse the previous row’s evidence at each step.
+[Review the graph and handoff experiment](research/coordination/README.md). Run `python -B tools/engine_plan.py --next`, then `python -B tools/engine_plan.py --packet G15.01`. [Adoption](docs/DEVELOPMENT_PATH.md#d-how-the-plan-changes) precedes implementation.
 
-| Order | Change | Demonstration |
+| Proposal | Change | Demonstration |
 |---|---|---|
-| 1 | Dispatch by scenario format | Route [ramp.json](knowledge/models/networks/ramp.json) through the main CLI to the existing solver. Replay the [network protocol](research/protocols/network.md), including ≤ 5 × 10⁻¹⁰ mol per stock and transfer at 32 steps/s against both references. Preserve both closed-pair fixtures. Reject unknown formats. |
-| 2 | Compose scenarios | Reproduce [metered exchange](docs/COMPOSITION.md) without counting a transfer twice. |
-| 3 | Trace decoder inputs | Show the [SEED-G premises](research/interop/seed-g.md) and supplied values. Withhold an incomplete derivation. |
-| 4 | Build the workbench | Edit, run and replay one scenario against the same CLI output. |
-| 5 | Diagnose failed checks | Detect [GAP-0002](research/gaps/README.md) even when total balance passes. Preserve the counterexample. |
-| 6 | Extend physical chemistry | Reuse [passive transport](research/ecosystem/EI-0002/README.md) in a nonliving compartment. Detect passive carry-over. |
-| 7 | Test generalization | Predict a held-out regime without refitting. Report invalid assumptions and failed transfers. |
-| 8 | Optimize | Benchmark [full cost at matched error](docs/PERFORMANCE.md) against the CPU reference. Keep the simpler route if savings disappear. |
+| G15.01 | Dispatch by scenario format | Route [ramp.json](knowledge/models/networks/ramp.json) through the main CLI to the existing solver. Replay the [network protocol](research/protocols/network.md), including ≤ 5 × 10⁻¹⁰ mol per stock and transfer at 32 steps/s against both references. Preserve both closed-pair fixtures. Reject unknown formats. |
+| G15.02 | Compose scenarios | Reproduce [metered exchange](docs/COMPOSITION.md) without counting a transfer twice. |
+| G15.03 | Trace decoder inputs | Show the [SEED-G premises](research/interop/seed-g.md) and supplied values. Withhold an incomplete derivation. |
+| G15.04 | Build the workbench | Edit, run and replay one scenario against the same CLI output. |
+| G15.05 | Diagnose failed checks | Detect [GAP-0002](research/gaps/README.md) even when total balance passes. Preserve the counterexample. |
+| G15.06 | Extend physical chemistry | Reuse [passive transport](research/ecosystem/EI-0002/README.md) in a nonliving compartment. Detect passive carry-over. |
+| G15.07 | Test generalization | Predict a held-out regime without refitting. Report invalid assumptions and failed transfers. |
+| G15.08 | Optimize | Benchmark [full cost at matched error](docs/PERFORMANCE.md) against the CPU reference. Keep the simpler route if savings disappear. |

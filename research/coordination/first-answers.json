@@ -1,0 +1,40 @@
+{
+  "format": "harmony.routing-replies/1",
+  "trial_sha256_lf": "915072e18d955749261dd4a0d9401fa5abfc8134806a5e9d3e2d066c38200238",
+  "model": "gpt-6-luna",
+  "client_usage": null,
+  "attempts": [
+    {
+      "layout": "records",
+      "reviewer": "review_records",
+      "prompt_sha256": "02d4aa91c51fcfccaff44364418991a614aee50365e98037a5e39096f29b42b8",
+      "reply": "[\"REVIEW\",\"SCOPE\",\"EXTERNAL\",\"WAIT\",\"UNKNOWN\",\"STALE\",\"REVIEW\",\"SCOPE\",\"UNKNOWN\",\"STALE\",\"EXTERNAL\",\"EXTERNAL\",\"WAIT\",\"UNKNOWN\",\"WAIT\",\"REVIEW\"]",
+      "tokens": {
+        "o200k_base": [
+          476,
+          43
+        ],
+        "cl100k_base": [
+          476,
+          40
+        ]
+      }
+    },
+    {
+      "layout": "table",
+      "reviewer": "review_table",
+      "prompt_sha256": "90ac0695f8985148a871a36f60e983b0966a18197f45784e13a95f8dc0c25db1",
+      "reply": "[\"REVIEW\",\"SCOPE\",\"EXTERNAL\",\"WAIT\",\"UNKNOWN\",\"STALE\",\"REVIEW\",\"SCOPE\",\"UNKNOWN\",\"STALE\",\"EXTERNAL\",\"EXTERNAL\",\"WAIT\",\"UNKNOWN\",\"WAIT\",\"REVIEW\"]",
+      "tokens": {
+        "o200k_base": [
+          338,
+          43
+        ],
+        "cl100k_base": [
+          337,
+          40
+        ]
+      }
+    }
+  ]
+}

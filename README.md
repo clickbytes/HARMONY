@@ -236,6 +236,8 @@ Similar equations may describe different physical mechanisms. Each capability mu
 
 **[Engine roadmap and multi-agent assignments](ROADMAP.md)** · [Dispatch one task](ROADMAP.md#dispatch-one-task) · [Proposed engine path](ROADMAP.md#proposed-engine-path)
 
+[Inspect the proposed engine graph and handoff trial](research/coordination/README.md). Run `python -B tools/engine_plan.py --next` to see which proposed steps have accepted prerequisites. The reviewed graph remains the authority for live assignments.
+
 Use `python tools/preflight.py --summary` to see which dependency-ready tasks have matching local scope. Follow the [handoff](docs/AGENT_HANDOFF.md#choosing-context) for CodeGraph, RTK and MCL. Check the [ledger](research/LEDGER.md), task packet, evidence and individual output paths before assignment. Partner work needs separate authorization. GERG is permanently reference-only.
 
 <details>
