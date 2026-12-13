@@ -6,7 +6,7 @@
 
 HARMONY is a long-term application and research ecosystem, not a finished universal simulator. Its mission is to accumulate the most general, economical and independently adequate descriptions of matter and interactions available, to execute and compose them within declared regimes, and to expose what still prevents reliable predictions. It draws on established external science and the independent clickbytes programmes; their existing names and repository boundaries are not a fixed software module tree.
 
-**Working snapshot, 12 December 2026.** The Rust tools run a closed pair, a two-process composition and a three-compartment network. These are synthetic transport checks. Empirical validation, cross-family generality, multiscale predictions and a universal generator remain open. See [current status](STATUS.md) and [iteration records](research/iterations/).
+**Working snapshot, 13 December 2026.** The Rust tools cover exchange networks, time integration, thermal and chemical balances, diffusion and steady ion transport in controlled examples. Empirical validation, cross-family generality, multiscale predictions and a universal generator remain open. See [current status](STATUS.md) and [iteration records](research/iterations/).
 
 [Investigate two failed checks](research/gaps/README.md) with the local Rust gap registry. Reproduce an accuracy limit and a corrected schema defect, inspect the evidence and see why both research records still await decisions.
 
@@ -43,6 +43,8 @@ HARMONY is a long-term application and research ecosystem, not a finished univer
 **[Replay an external solver result](adapters/external/README.md)** for a sealed column. The [comparison table](tests/external/README.md) shows how a nearly exact global inventory hid local errors.
 
 **[Inspect a diffusion column](research/benchmarks/diffusion/column.html)** by opening the file locally. Choose a cell to compare its two face transfers with its reaction. [Accuracy and cost](research/benchmarks/diffusion/README.md) · [Rust commands](knowledge/models/transport/README.md)
+
+[When does zero current mean equilibrium?](tests/ion_transport/) Compare a single carrier with two mobile ions in the [offline ion experiment](research/evidence/G06.03/ions.html).
 
 [Follow the iteration tree](docs/ITERATIONS.md) for the routes from the first transfer test to shared physical chemistry, the application and the independent research branches. The live queue comes from the [reviewed state](research/task-state.json).
 

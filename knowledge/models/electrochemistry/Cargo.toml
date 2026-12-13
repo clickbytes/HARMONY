@@ -1,0 +1,15 @@
+[package]
+name = "harmony-electrochemistry"
+version = "0.1.0"
+edition = "2024"
+publish = false
+
+[dependencies]
+harmony-thermo = { path = "../../thermo" }
+serde = { version = "1", features = ["derive"] }
+serde_json = { version = "1", features = ["float_roundtrip"] }
+sha2 = "0.10"
+
+[[test]]
+name = "ion_transport"
+path = "../../../tests/ion_transport/contract.rs"
