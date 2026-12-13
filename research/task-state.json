@@ -1050,6 +1050,35 @@
         "research/evidence/G07.03/observations.json",
         "research/results/battery.md"
       ]
+    },
+    "G10.01": {
+      "status": "accepted",
+      "outcome": "engineering_only",
+      "review_ref": "research/reviews/G10.01.md",
+      "reviewer": "/root/review_baseline",
+      "reviewed_revision": "sha256:8ad8a134f64a5f34c9f12460a59347813b4db156bd35b9a42214b1e33b7f0367",
+      "evidence_refs": [
+        "research/authority.json",
+        "knowledge/models/quantum/.gitignore",
+        "knowledge/models/quantum/Cargo.lock",
+        "knowledge/models/quantum/Cargo.toml",
+        "knowledge/models/quantum/README.md",
+        "knowledge/models/quantum/src/lib.rs",
+        "knowledge/models/quantum/src/main.rs",
+        "research/evidence/G10.01-cli/arguments.diff",
+        "research/evidence/G10.01-cli/checks.jsonl",
+        "research/evidence/G10.01-cli/final.json",
+        "research/evidence/G10.01/audit.json",
+        "research/evidence/G10.01/checks.jsonl",
+        "research/evidence/G10.01/initial.diff",
+        "research/evidence/G10.01/phase.html",
+        "research/evidence/G10.01/recheck.json",
+        "research/evidence/G10.01/reentry.diff",
+        "research/protocols/quantum.md",
+        "tests/quantum/README.md",
+        "tests/quantum/audit.py",
+        "tests/quantum/browser.py"
+      ]
     }
   }
 }

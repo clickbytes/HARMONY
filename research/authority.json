@@ -45,6 +45,7 @@
     "G12.01": ["apps/cockpit/", "tests/cockpit/"],
     "G07.01": ["applications/amperes/reference/", "research/experiments/R-CELL/"],
     "G07.02": ["applications/amperes/design/", "research/experiments/R-CELL-SEARCH/"],
-    "G07.03": ["research/ecosystem/EI-AMPERES/", "research/results/battery.md"]
+    "G07.03": ["research/ecosystem/EI-AMPERES/", "research/results/battery.md"],
+    "G10.01": ["knowledge/models/quantum/", "tests/quantum/", "research/protocols/quantum.md"]
   }
 }

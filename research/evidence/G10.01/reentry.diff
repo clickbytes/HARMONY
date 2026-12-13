@@ -1,0 +1,14 @@
+--- a/knowledge/models/quantum/src/lib.rs
++++ b/knowledge/models/quantum/src/lib.rs
+@@ -121,2 +120,0 @@
+-    /// Accept unit squared norm within 3e-12, without rescaling. Only a single
+-    /// reversal of a protocol preparation has been tested for re-entry.
+@@ -128,4 +126 @@
+-        // Allow one computed endpoint as input to its inverse. At |omega| <= 7,
+-        // a 3e-12 squared-norm defect spends <=1.05e-11 of the 2e-11
+-        // energy budget, leaving room for the second propagation.
+-        if !norm.is_finite() || (norm - 1.).abs() > 3e-12 {
++        if !norm.is_finite() || (norm - 1.).abs() > 1e-14 {
+@@ -179,2 +173,0 @@
+-            C::from(1.0 + 2e-12),
+-            C::from(1.0 - 2e-12),

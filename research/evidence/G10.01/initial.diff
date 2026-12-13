@@ -1,0 +1,16 @@
+--- a/tests/quantum/audit.py
++++ b/tests/quantum/audit.py
+@@ -18,7 +18 @@
+-drives = [
+-    [0, 0, (2 * mp.pi)],
+-    [(2 * mp.pi), 0, 0],
+-    [0, (2 * mp.pi), 0],
+-    [2, 3, 6],
+-    [0, 0, 0],
+-]
++drives = [[0, 0, mp.tau], [mp.tau, 0, 0], [0, mp.tau, 0], [2, 3, 6], [0, 0, 0]]
+@@ -31 +25 @@
+-hbar = mp.mpf("6.62607015e-34") / (2 * mp.pi)
++hbar = mp.mpf("6.62607015e-34") / mp.tau
+@@ -70 +63,0 @@
+-    assert all(type(v) in (float, int) for v in np.asarray(a, dtype=object).flat)

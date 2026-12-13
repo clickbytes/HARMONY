@@ -1,0 +1,19 @@
+--- a/knowledge/models/quantum/src/main.rs
++++ b/knowledge/models/quantum/src/main.rs
+@@ -5,4 +4,0 @@
+-    if std::env::args_os().nth(1).is_some() {
+-        eprintln!("harmony-quantum runs the fixed protocol grid and accepts no arguments");
+-        std::process::exit(2);
+-    }
+--- a/tests/quantum/audit.py
++++ b/tests/quantum/audit.py
+@@ -148,9 +147,0 @@
+-    for args in [["--steps", "0"], ["--steps", "4096"], ["unexpected"]]:
+-        invalid = subprocess.run(
+-            [str(Path(binary).resolve()), *args], capture_output=True, timeout=5
+-        )
+-        assert (
+-            invalid.returncode == 2
+-            and not invalid.stdout
+-            and b"no arguments" in invalid.stderr
+-        )
