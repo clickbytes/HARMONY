@@ -1126,6 +1126,33 @@
         "research/experiments/R-GENERATOR/audit.py",
         "research/experiments/R-GENERATOR/browser.py"
       ]
+    },
+    "G10.04": {
+      "status": "accepted",
+      "outcome": "engineering_only",
+      "review_ref": "research/reviews/G10.04.md",
+      "reviewer": "/root/review_baseline",
+      "reviewed_revision": "sha256:7b5c36330a65634bd64c1a24a270c1faf18366feeb90b84f243403f84723ba95",
+      "evidence_refs": [
+        "research/authority.json",
+        "adapters/high_energy/.gitignore",
+        "adapters/high_energy/Cargo.lock",
+        "adapters/high_energy/Cargo.toml",
+        "adapters/high_energy/README.md",
+        "adapters/high_energy/_seed164.py",
+        "adapters/high_energy/src/lib.rs",
+        "adapters/high_energy/src/main.rs",
+        "research/evidence/G10.04/audit.json",
+        "research/evidence/G10.04/checks.jsonl",
+        "research/evidence/G10.04/crundec.json",
+        "research/evidence/G10.04/mass.html",
+        "research/experiments/R-RG/README.md",
+        "research/experiments/R-RG/audit.py",
+        "research/experiments/R-RG/browser.py",
+        "research/experiments/R-RG/crundec.py",
+        "research/experiments/R-RG/protocol.md",
+        "research/experiments/R-RG/source.py"
+      ]
     }
   }
 }

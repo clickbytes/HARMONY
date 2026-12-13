@@ -1,0 +1,16 @@
+# Heavy-quark matching comparator
+
+HARMONY owns harmony-threshold 0.1.0, an isolated CPU comparator for the [G10.04 protocol](../../research/experiments/R-RG/protocol.md). [Results and rerun](../../research/experiments/R-RG/README.md).
+
+The Rust API accepts a pole mass in GeV, αₛ⁽⁵⁾(M_Z) and a required Scheme. Only the sixteen named input pairs are admitted. There is no default scheme. The CLI runs all eight variants at all boundaries only on explicit `--grid`. It returns one JSON array in pole, coupling, scheme order. Each row gives the input pair, scheme, solution m in GeV at μ = m, the two dimensionless couplings a5 and a6 **without** division by π, and the forward pole residual in GeV.
+
+## Numerical paths
+
+* The Rust calculation uses z = 4π/αₛ. Integrate dt/dz by 128-panel composite Simpson quadrature, with t = log(μ²/M_Z²). Invert that integral with a Newton iteration, then bisect the pole residual in [150, 180] GeV. Coefficients use [van Ritbergen, Vermaseren and Larin](https://arxiv.org/pdf/hep-ph/9701390) for five flavors. The matching factor in terms of x = α₅/π at μ = m is 1 − 11x²/72 + (−564731/124416 + 5 × 2633/31104 + 82043 ζ(3)/27648)x³. The log vanishes at this scale. See the [CRunDec reference](https://arxiv.org/pdf/1703.03751) and the [pinned source archive](https://pypi.org/project/rundec/0.7/).
+* Three and Continuity omit threshold changes and use three and four terms in the mass expansion. Matched introduces decoupling with the 2015 fourth coefficient. Updated switches to the 2016 coefficient. OldLow, OldHigh, NewLow and NewHigh vary the matched fourth coefficient by its quoted error. All schemes run at four loops below the matching boundary.
+* The historical replay in [the CC0 subset](./_seed164.py) uses αₛ/π in RK4, then αₛ in the mass series. Those functions operate on the frozen grid through the audit. They are private implementation details with no standalone validity checks. The archived name alpha6 denotes continuity at the threshold. In particular it omits the finite jump.
+* The external comparator independently calls AlphasExact and DecAsUpMS with the five light flavors and order argument four. A separate Brent root uses either the same printed expansion or CRunDec's mMS2mOS with six active flavors and zero lighter masses. Thus the comparison inverts the forward pole relation numerically in all cases. A re-expanded inverse series can differ at higher orders.
+
+## Source and rights
+
+The historical file contains exactly lines 19–27 and 31–57 of [SEED short_distance.py](https://github.com/clickbytes/SEED/blob/d52415943c928275dd2272ad2275470bfbcd32da/experiments/2026-12-07-iter164/short_distance.py), with a local header, imports and blank-line separation. [SEED license](https://github.com/clickbytes/SEED/blob/d52415943c928275dd2272ad2275470bfbcd32da/LICENSE) and [REUSE](https://github.com/clickbytes/SEED/blob/d52415943c928275dd2272ad2275470bfbcd32da/REUSE.toml) designate CC0 1.0. [Local copy of the same CC0 text](../seed_g/upstream/LICENSE). No foreign runtime, build scripts, unrelated experiments or external reference code are imported through the data files. The [pinned numerical comparison](../../research/evidence/G10.04/crundec.json) is sufficient for offline replay. The MIT-licensed Python wrapper by David Straub and its compiled component are not distributed here.
