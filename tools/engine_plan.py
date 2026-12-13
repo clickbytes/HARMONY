@@ -24,6 +24,7 @@ OUTPUTS = {
     "G15.04": ["apps/workbench/session.py", "apps/workbench/desktop.py", "apps/workbench/README.md", "tests/workbench/check.py", "tests/workbench/desktop.py"],
     "G15.06": ["src/bin/harmony.rs", "src/runner/history.rs", "tests/cli_history.rs", "tests/engine_transport/replay.py", "research/results/engine-transport.md"],
     "G15.07": ["research/experiments/engine-transfer/protocol.md", "research/experiments/engine-transfer/cases.json", "research/experiments/engine-transfer/score.py", "research/experiments/engine-transfer/scores.json", "research/results/engine-transfer.md"],
+    "G15.08": ["research/benchmarks/engine/profile.py", "research/benchmarks/engine/trials.jsonl", "research/results/engine-performance.md"],
 }
 
 

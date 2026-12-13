@@ -114,7 +114,7 @@ Include the [MCL evidence line](../research/mcl/README.md#finish-an-iteration) i
 
 The canonical plan is `research/graph-plan.json`; the full supplied Markdown snapshot is `docs/MASTER_GRAPH_PLAN.md` (historical proposal wording retained). `research/graph.mmd` is generated from JSON. When changing the plan, record the decision and new revision, regenerate views, migrate state explicitly and preserve original IDs/evidence. `research/task-state.json` is a reviewed-disposition snapshot; not a substitute for evidence, independent reviewer or external authorization. The current helper is read-only.
 
-The [engine-7 migration](../research/coordination/ACTIVE.md) adds G15.07. Its [state](../research/coordination/task-state-v7.json) and [events](../research/coordination/task-events-v7.jsonl) cover only this addition. Keep earlier records intact. Preflight combines all histories in memory. Review the [active packet](../research/coordination/adoption-v7.json), scope and all affected replays before extending the interface.
+The [engine-8 migration](../research/coordination/ACTIVE.md) adds G15.08. Its [state](../research/coordination/task-state-v8.json) and [events](../research/coordination/task-events-v8.jsonl) cover only this addition. Keep earlier records intact. Preflight combines all histories in memory. Review the [active packet](../research/coordination/adoption-v8.json), scope and all affected replays before extending the interface.
 
 The [base G08.01 review](../research/reviews/G08.01.md) records synthetic transport only. G15.06 must reuse the [two distinct boundaries and controls](../research/experiments/R-COMPARTMENT/protocol.md).
 

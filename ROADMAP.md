@@ -35,7 +35,7 @@ Recompute before dispatch. The [original milestones](docs/ROADMAP.md) and [itera
 | Priority | Assignment | Stop or advance |
 |---|---|---|
 | Core · G13.01 | Compare the [release rehearsal](research/reviews/G13.01-rehearsal.md) with the [software release requirements](docs/RELEASE.md). | Record missing owner licensing, notices and Windows CI evidence. Handbook approval covers documentation only. G13.02 waits for accepted prerequisites. |
-| Engine · G15.08 proposal | Measure supported end-to-end workloads at matched error. | Retain failures in the costs. Exclude unsupported numerical regimes from speed claims. |
+| Engine · Numerical scaling proposal | Test a normalized three-stock representation for the rejected 1 amol assignments. | Freeze the conversion, compare every stock and transfer against the archived mathematical references and isolate the invalid-rate control. |
 | Physics · G08.01 | [Passive transport and history](applications/organization/compartment/README.md) passed [technical review](research/reviews/G08.01.md). | The mixed and spatial controls retain different amounts. Check the original limits before reuse. |
 | Other extensions | G09.01 covers isotope references. G11.02 and G11.03 need matched accuracy and measured cost. G12.02 covers exchange compatibility. | Select only for a concrete blocker. G12.03 automation depends on G12.02. Manual coordination works independently. |
 
@@ -53,7 +53,7 @@ Recompute before dispatch. The [original milestones](docs/ROADMAP.md) and [itera
 
 ## Proposed engine path
 
-[Review the graph and handoff experiment](research/coordination/README.md). Run `python -B tools/engine_plan.py --next`, then `python -B tools/engine_plan.py --packet G15.08`. The [active graph](research/coordination/ACTIVE.md) includes 7 of the eight engine steps. [Adoption](docs/DEVELOPMENT_PATH.md#d-how-the-plan-changes) precedes implementation.
+All eight engine steps are registered in the [active graph](research/coordination/ACTIVE.md). Use `python -B tools/engine_plan.py --next` to inspect current dispositions. A new task requires a reviewed [graph addition](docs/DEVELOPMENT_PATH.md#d-how-the-plan-changes).
 
 | Task | Change | Demonstration |
 |---|---|---|
@@ -64,4 +64,10 @@ Recompute before dispatch. The [original milestones](docs/ROADMAP.md) and [itera
 | [G15.05](research/iterations/2026-12-13-G15.05.md) | [Accepted for engineering](research/reviews/G15.05.md) | [Compare balance and accuracy](docs/DIAGNOSTICS_CLI.md). Two controls pass. The high-rate counterexample still fails the stock criterion. |
 | [G15.06](research/iterations/2026-12-13-G15.06.md) | [Accepted for engineering](research/reviews/G15.06.md) | [Select a measurement](research/results/engine-transport.md) without disclosing hidden histories. |
 | [G15.07](research/iterations/2026-12-13-G15.07.md) | [Bounded negative result](research/reviews/G15.07.md) | [The pooled forecast fails](research/results/engine-transfer.md). The reader rejected every input before simulation. |
-| G15.08 | Optimize | Benchmark [full cost at matched error](docs/PERFORMANCE.md) against the CPU reference. Keep the simpler route if savings disappear. |
+| [G15.08](research/iterations/2026-12-13-G15.08.md) | CPU baseline | [Measure both supported workflows](research/results/engine-performance.md), including verification and a refusal. |
+
+### Proposed next engineering slices
+
+1. **Numerical scaling.** For the zero-feed three-stock control, express amounts as fractions of the known initial total. Keep rates and seconds in their original units. Rescale states and signed transfers to mol at the output boundary. Check all 31 observations at both existing resolutions against the frozen G15.07 mathematics. Use a valid stock magnitude to test the 0.26 s⁻¹ rate refusal separately. Test zero total, underflow and conversion errors before choosing a supported domain.
+2. **Decoder explorer.** Start with the existing diffusion trace. Show the declared inputs, units, origins and dependency edges. Removing the Fick law must withhold the result. Add the alpha target-leakage control as a second reviewable case. Treat observer context, representation and claimed invariants as attributes whose provenance is visible.
+3. **Cross-scale composition.** Review an explicit conversion or observation operator only after both endpoint models and their units are established. Hold out a case to test what information the conversion loses.

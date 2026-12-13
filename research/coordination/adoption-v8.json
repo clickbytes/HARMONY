@@ -1,0 +1,43 @@
+{
+  "revision": "engine-8",
+  "baseline_commit": "ff751294595c31af9f8562bd08cf07fc0e1e780e",
+  "previous_adoption_sha256_lf": "70fb358d6a1da3e2b4e370fae79d1eff6c12a4b64e4c275fe4b4058bb8ea06b7",
+  "previous_events_sha256_lf": "22e4be4439993ead54bcf8c69856d009bd91be2142238b8c845535a32e31f2b5",
+  "previous_state_sha256_lf": "e18be8681032033aca78a109335d841facd9817578cddbe7554a771bd8c7ff61",
+  "scope_review_sha256_lf": "bfecf77663a6e4b65c2526add2eb858a0a74aab66ca673ce8f85d4700067c1e6",
+  "local_output_paths": {
+    "G15.08": [
+      "research/benchmarks/engine/profile.py",
+      "research/benchmarks/engine/trials.jsonl",
+      "research/results/engine-performance.md"
+    ]
+  },
+  "input_sha256_lf": {
+    "docs/PERFORMANCE.md": "251efd4c0bda66d26be534e0a24d63d7c9216a689f90574ee3529962a062187f",
+    "research/benchmarks/cpu/protocol.md": "6c72b53366883736572f71405beb2888f3fc18f4ca3e5152d8bcbc7dc5c96809",
+    "docs/spec/exchange.json": "05fca20f1ecfd6aa184d367cdb30d451be01d6bd9c3b55e6d62ae7ec70d5727d",
+    "apps/workbench/session.py": "d00aa497d9bf1b544db6770c6082828f876745b0d57db904468f0621747f6c44",
+    "research/evidence/G15.06/results.json": "6401c8dc212b86a527efb11ba42aef766ff64016bc791942c7fb7037cdd0125d",
+    "research/experiments/engine-transfer/scores.json": "7656c29e79470bf0d210cfd4001411adf07c5cee295958d4c160ac427c978730",
+    "research/results/engine-transport.md": "484c9bcae3d8ebfa66c147edab8758c9995f6f49331b1a8c70b0f10ca192ca7e"
+  },
+  "baseline_only_sha256_lf": {
+    "research/graph-plan.json": "49dc714059788bcb3139b3f3f573d26987545405199c6e96dd54ff4efb08f5b8",
+    "research/task-state.json": "840471a8aa1c09893a036cf142e0d8c90091e2262dd34fcb6959ab735dfb9b4d",
+    "research/task-events.jsonl": "97f1394597c516d6d389c73c812c6c1deea25dc155948d7217ac01367482d1d9",
+    "research/authority.json": "4a70b6e1c4d8c4dc2dab13541109f6e739c4351f7604f9ec3d9e508bb52f43b8",
+    "research/coordination/graph-plan.json": "d37265678721a68369ff095c82852cd1d73db4d11f3a593e3dfe361577d9d901",
+    "research/coordination/adoption-v7.json": "70fb358d6a1da3e2b4e370fae79d1eff6c12a4b64e4c275fe4b4058bb8ea06b7",
+    "research/coordination/task-state-v7.json": "e18be8681032033aca78a109335d841facd9817578cddbe7554a771bd8c7ff61",
+    "research/coordination/task-events-v7.jsonl": "22e4be4439993ead54bcf8c69856d009bd91be2142238b8c845535a32e31f2b5",
+    "tools/graph_plan.py": "5ff6dc98ee9bc92e676df6b8be82ae470b07e2922f2310e09f1d34ccec133e2a",
+    "tools/engine_plan.py": "caf2a06231e30cad781e19c028d1ac0e46075842714dcb231d6a17091fd0f3bd",
+    "tools/preflight.py": "79daf16b6ec3dcf7dc021019ca9821feef8ccf6377fba5b071032ebfef5d90a9",
+    "research/reviews/G15.04.md": "fb3d364c2eddbdeb28a5d3ce253b7e20605175f7bf7c2742b408a2b46a0f6540",
+    "research/reviews/G15.07.md": "98133c9a2a376a8738da4414317e32d98f1c60fdd60c100b3c16fd1b5b775fac",
+    "research/reviews/G11.01.md": "f2a48c0399958eed465dcc55f8e56546a4984a908d3eeeb429ef1f8daa932bc3",
+    "Cargo.toml": "eeddebdb35931d516f1796dcc8a70703431862c6de7ea8c9f4fe42d818b4f1cb",
+    "Cargo.lock": "0906cd93c78fe598e34522ef068f6d4f53e03033cd94f62dbad6e2b92b1fd740",
+    "src/bin/harmony.rs": "732d9695ebf3a1bb0375c302c61a3a0c4d90447ab523fb40fd5816bf630c183c"
+  }
+}
