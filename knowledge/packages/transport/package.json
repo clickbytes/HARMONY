@@ -1,0 +1,63 @@
+{
+  "id": "knowledge:HARMONY/passive-interface/0.1.0",
+  "kind": "interaction",
+  "version": "0.1.0",
+  "owner": "HARMONY",
+  "graph_task": "G06.05",
+  "experiment": "research:HARMONY/EI-0002",
+  "baseline": "b2957ccb20ed4e464e348d13b30fd9bc8c172a72",
+  "declared_utc": "2026-12-13 00:58:44 UTC",
+  "frame": "stationary lab, elapsed time from initial mixing",
+  "precision": "binary64",
+  "inputs": [
+    "slab.json or compartment.json",
+    "assigned left and right mobile levels in profile units",
+    "absent, left or right marker as allowed"
+  ],
+  "outputs": [
+    "elapsed time [s]",
+    "local amounts [mol]",
+    "concentrations [mol/m3]",
+    "signed rate [mol/s]",
+    "signed transfer and receipts [mol]",
+    "charge [C]",
+    "current [A]",
+    "isothermal free-energy loss [J]"
+  ],
+  "orientation": "positive transfer left to right, positive receipt into a reservoir",
+  "applicability": "Only the listed 48 initial states and six sample times per profile",
+  "assumptions": [
+    "Ideal dilution at 298.15 K",
+    "Instantaneous passive link with no storage or flow",
+    "Fixed well-mixed volumes",
+    "One open-circuit ideal 1:1 salt or two neutral tracers with one retained"
+  ],
+  "excluded": [
+    "voltage clamp",
+    "membrane storage, solvent flow or sorption",
+    "G06.04 dimer closure",
+    "material or biological interpretation"
+  ],
+  "provenance": "G06.03 reference assignments and a manufactured neutral control using the scales documented in EI-0002/protocol.md",
+  "uncertainty": "Assigned data and definitions. Empirical uncertainty unknown. Numerical limits specified in the protocol.",
+  "validation_at_freeze": "unevaluated",
+  "disposition": "research/reviews/G06.05.md",
+  "distribution": "local research artifact, no external release decision",
+  "dependencies_sha256_lf": {
+    "knowledge/packages/transport/src/law.rs": "798d9d0bf6ab299e03cfeab3ba711a8fa34296a79f54d087420cf2670d78da8f",
+    "knowledge/packages/transport/src/lib.rs": "557932951d7fe44978a608adec4af1a3ba4d31bebe9f9ccb6bea65691204bcb3",
+    "knowledge/packages/transport/src/main.rs": "dca779352e89012d7b069af3998c09860164df0d74923f15c5d803882b29fbc7",
+    "knowledge/packages/transport/Cargo.toml": "f02ed4902d1667a48e1491ec0a09cb1b4daa31dbae054172d7b4f0f87dfc1e00",
+    "knowledge/packages/transport/Cargo.lock": "3709fcc1acca29ce00ba929ed6afc187a505578435b90a801135554e81be8b48",
+    "knowledge/packages/transport/slab.json": "0011b8a22d41706dcabe174c913664afc7b8948ea7ffba5f4cbd8f20e8394962",
+    "knowledge/packages/transport/compartment.json": "5ecc089bfe751cadb00a96847b5434d7b13c240eaa2935b9f8145d82e12688c9",
+    "src/exchange.rs": "70228121fa69488de10d50cf9befab5297580ca12d0a423f0df387b027e56ca5",
+    "knowledge/thermo/src/lib.rs": "09e7f36251d790e4a66f0e6d44013642f91466b0315f6d715866f4678dfe393a",
+    "knowledge/constants/si.json": "86b45aa14f0362d6dc1b872d59fc8b2dd212b3526b816de5a57c34aab068da19",
+    "research/ecosystem/EI-0002/protocol.md": "2aa22097b955a4b9a163bf468cf676c8ce4537e54f8350bb763873922a3642f7",
+    "research/ecosystem/EI-0002/transfer.rs": "fd0bdd68f562bf574183c73ae83ce0da11133627f43aba18502154fe447396eb",
+    "research/ecosystem/EI-0002/input-review.md": "5581b4458304d2b8867b8c6d8aefecb77d5a87e05386bbf04cf0f5e707dc470a"
+  },
+  "candidate": 2,
+  "previous_candidate_sha256_lf": "e1dfe7b786dc679e769637ac056ea04126cd909850bf6936d9875e842e9516b3"
+}

@@ -1,0 +1,7 @@
+# EI-0002 · Individual responses and aggregate energy
+
+13 December 2026 at 01:07 UTC. Supplemental controls before disposition. The technical reviewer reproduced two false accepts in the Python checker. In individual replies, Boolean substitutions compared equal to integers despite stronger suite checks. A negative frame loss of −1e−32 J passed the total tolerance in both profiles despite the required nonnegative loss. No Rust output or model failure was observed.
+
+Preserve the checker from [the previous audit](../../evidence/G06.05/final.json) with a reverse patch. The SHA-256 LF of audit.py was `7068ed03398a60f11adc451503f59c673e01f4dae6aae7ec1512b8a1a940b7d9` and that of controls.py was `f20e2075452e307276e8c477de01a88dad0ba8a6accaae44b01629f9d41bd382`. The command ledger through line 98 hashed to `ac9e85e23f87937e8e6d5a59d5b1dd153340ac4816f126ce9f528d9596c48ef5`.
+
+Require typed replay of every individual response, rejecting Boolean and elapsed-time type substitutions. For each frame require nonnegative loss, no decrease beyond the frozen tolerance and exact consistency with the reported sum. Require zero movement, charge and loss at the origin. Test the original controls, individual substitutions, subthreshold total changes of both signs and a coherent false transfer at the origin. Recheck all numerical outputs and raw suite identity. No source, package, case, prediction, tolerance or cap changes. Stop on any new disagreement or withheld review.

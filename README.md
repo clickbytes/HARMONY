@@ -50,6 +50,8 @@ HARMONY is a long-term application and research ecosystem, not a finished univer
 
 [When is a simpler model enough?](research/experiments/R-H2-H3/) Explore the [offline model selector](research/evidence/G05.03/choice.html) and the cost of choosing again on every call.
 
+[Watch salt move at zero net current](research/evidence/G06.05/ports.html) and compare the same law with a neutral barrier. [Methods and limitations](research/ecosystem/EI-0002/).
+
 [Follow the iteration tree](docs/ITERATIONS.md) for the routes from the first transfer test to shared physical chemistry, the application and the independent research branches. The live queue comes from the [reviewed state](research/task-state.json).
 
 ## One framework, three connected products

@@ -1,0 +1,26 @@
+--- a/research/ecosystem/EI-0002/audit.py
++++ b/research/ecosystem/EI-0002/audit.py
+@@ -57,14 +56,0 @@
+-
+-
+-def same_metadata(actual, expected):
+-    # JSON booleans are distinct from numbers even when Python equality says
+-    # otherwise. Preserve numeric values across equivalent decimal spellings.
+-    if type(expected) is dict:
+-        return (type(actual) is dict and set(actual) == set(expected)
+-                and all(same_metadata(actual[k], v) for k, v in expected.items()))
+-    if type(expected) is list:
+-        return (type(actual) is list and len(actual) == len(expected)
+-                and all(same_metadata(x, y) for x, y in zip(actual, expected, strict=True)))
+-    if type(expected) in (float, int):
+-        return type(actual) in (float, int) and actual == expected
+-    return type(actual) is type(expected) and actual == expected
+@@ -83 +69 @@
+-            all(same_metadata(row[k], v) for k, v in wanted.items()), "profile or implementation")
++            all(row[k] == v for k, v in wanted.items()), "profile or implementation")
+@@ -91 +77 @@
+-        require(type(law["charges"][i]) is int and law["charges"][i] == charge and len(law["initial_mol_m3"][i]) == 2,
++        require(law["charges"][i] == charge and len(law["initial_mol_m3"][i]) == 2,
+@@ -111 +97 @@
+-                and type(frame["elapsed_s"]) is int and frame["elapsed_s"] == t and len(frame["channels"]) == 2, "sample fields")
++                and frame["elapsed_s"] == t and len(frame["channels"]) == 2, "sample fields")

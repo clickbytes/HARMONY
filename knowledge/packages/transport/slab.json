@@ -1,0 +1,40 @@
+{
+  "profile": "slab",
+  "condition": "open_circuit",
+  "roles": [
+    "positive",
+    "negative"
+  ],
+  "charges": [
+    1,
+    -1
+  ],
+  "area_m2": 0.0001,
+  "length_m": 0.001,
+  "volumes_m3": [
+    0.00001,
+    0.00003
+  ],
+  "diffusivities_m2_s": [
+    1e-9,
+    2e-9
+  ],
+  "temperature_k": 298.15,
+  "flow_m3_s": 0,
+  "ideal": true,
+  "input_unit": "mmol/m3",
+  "levels": [
+    125,
+    250,
+    500,
+    1000
+  ],
+  "times_s": [
+    0,
+    10,
+    3600,
+    14400,
+    43200,
+    86400
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "profile": "compartment",
+  "condition": "selective",
+  "roles": [
+    "tracer",
+    "retained"
+  ],
+  "charges": [
+    0,
+    0
+  ],
+  "area_m2": 1e-10,
+  "length_m": 0.000001,
+  "volumes_m3": [
+    1e-15,
+    2e-15
+  ],
+  "diffusivities_m2_s": [
+    1e-13,
+    0
+  ],
+  "temperature_k": 298.15,
+  "flow_m3_s": 0,
+  "ideal": true,
+  "input_unit": "nmol/L",
+  "levels": [
+    0,
+    250,
+    500,
+    1000
+  ],
+  "times_s": [
+    0,
+    10,
+    15,
+    20,
+    30,
+    60
+  ]
+}

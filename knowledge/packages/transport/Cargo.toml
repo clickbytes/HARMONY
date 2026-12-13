@@ -1,0 +1,19 @@
+[package]
+name = "harmony-passive-interface"
+version = "0.1.0"
+edition = "2024"
+publish = false
+
+[dependencies]
+harmony-core = { path = "../../.." }
+harmony-thermo = { path = "../../thermo" }
+serde = { version = "1", features = ["derive"] }
+serde_json = { version = "1", features = ["float_roundtrip"] }
+sha2 = "0.10"
+
+[dev-dependencies]
+harmony-dimer-closure = { path = "../../closures" }
+
+[[test]]
+name = "transfer"
+path = "../../../research/ecosystem/EI-0002/transfer.rs"

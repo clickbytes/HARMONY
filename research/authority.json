@@ -39,6 +39,7 @@
     "G06.02": ["knowledge/models/transport/", "tests/reaction_diffusion/", "research/benchmarks/diffusion/"],
     "G06.03": ["knowledge/models/electrochemistry/", "tests/ion_transport/"],
     "G06.04": ["adapters/md/", "knowledge/closures/", "research/experiments/R-MD/"],
-    "G05.03": ["crates/harmony-composer/selection/", "research/experiments/R-H2-H3/"]
+    "G05.03": ["crates/harmony-composer/selection/", "research/experiments/R-H2-H3/"],
+    "G06.05": ["research/ecosystem/EI-0002/", "knowledge/packages/transport/"]
   }
 }

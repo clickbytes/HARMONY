@@ -1,0 +1,46 @@
+{
+  "id": "research:HARMONY/EI-0002",
+  "version": 1,
+  "owner": "HARMONY",
+  "task": "G06.05",
+  "source_revision": "b2957ccb20ed4e464e348d13b30fd9bc8c172a72",
+  "protocol": "research/ecosystem/EI-0002/protocol.md",
+  "protocol_sha256_lf": "2aa22097b955a4b9a163bf468cf676c8ce4537e54f8350bb763873922a3642f7",
+  "disclosure": "local_only",
+  "authorized_upstream_paths": [],
+  "transmitted": false,
+  "partner_response": null,
+  "external_budget_s": 0,
+  "prior_inspection": {
+    "AMPERES": "3c70de41f113b75216e6a784890a46d7c20329a7",
+    "origins-of-organization": "d70736dcb35847bbc6f27a1c825be9a5d55b1ef1",
+    "PRISM": "0e1f9429df6359a77e59238c7598cd3512f067af"
+  },
+  "package": "knowledge/packages/transport/package.json",
+  "package_sha256_lf": "339330d3105a7a67cdb451dfdb8611a00af07ca200cec79eb5befe7f428f20c9",
+  "local_questions": [
+    {
+      "classification": "boundary_condition",
+      "suggested_owner": "AMPERES",
+      "question": "For unequal ionic mobilities, which electrical constraint permits the shared flux in the sixteen slab cases?",
+      "expected": "An electrical boundary specification, ion fluxes and current under open circuit and voltage clamp.",
+      "local_result": "All twelve unequal cases violate the current gate at clamped zero voltage. A loaded device needs a separate solution."
+    },
+    {
+      "classification": "missing_input",
+      "suggested_owner": "origins-of-organization",
+      "question": "Is an independently justified permeability available for the neutral tracer at the frozen geometry and temperature?",
+      "expected": "A separately sourced value, conditions and uncertainty or an explicit absence.",
+      "local_result": "The source specifies bulk diffusion. Effective barrier permeability remains assigned."
+    },
+    {
+      "classification": "identifiability",
+      "suggested_owner": "PRISM",
+      "question": "Can net charge alone distinguish transfer from no transfer in the slab runs?",
+      "expected": "An indistinguishable pair and an additional observable that separates it.",
+      "local_result": "At one day the 1000/125 and 125/125 inputs both give zero charge. The right concentration separates them."
+    }
+  ],
+  "disposition": "Local findings only. No partner research, referral or pin change.",
+  "stop": "Recheck within the frozen protocol and stop at independent disposition. Any follow-up requires a separate scope."
+}

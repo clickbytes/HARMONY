@@ -867,6 +867,46 @@
         "research/experiments/R-H2-H3/selection.rs",
         "research/experiments/R-H2-H3/study.py"
       ]
+    },
+    "G06.05": {
+      "status": "accepted",
+      "outcome": "engineering_only",
+      "review_ref": "research/reviews/G06.05.md",
+      "reviewer": "/root/review_baseline",
+      "reviewed_revision": "sha256:798d9d0bf6ab299e03cfeab3ba711a8fa34296a79f54d087420cf2670d78da8f",
+      "evidence_refs": [
+        "research/authority.json",
+        "knowledge/packages/transport/.gitignore",
+        "knowledge/packages/transport/Cargo.lock",
+        "knowledge/packages/transport/Cargo.toml",
+        "knowledge/packages/transport/README.md",
+        "knowledge/packages/transport/compartment.json",
+        "knowledge/packages/transport/package.json",
+        "knowledge/packages/transport/slab.json",
+        "knowledge/packages/transport/src/law.rs",
+        "knowledge/packages/transport/src/lib.rs",
+        "knowledge/packages/transport/src/main.rs",
+        "research/ecosystem/EI-0002/.gitignore",
+        "research/ecosystem/EI-0002/README.md",
+        "research/ecosystem/EI-0002/audit.py",
+        "research/ecosystem/EI-0002/browser.py",
+        "research/ecosystem/EI-0002/controls.py",
+        "research/ecosystem/EI-0002/input-review.md",
+        "research/ecosystem/EI-0002/protocol.md",
+        "research/ecosystem/EI-0002/reference.py",
+        "research/ecosystem/EI-0002/reply-review.md",
+        "research/ecosystem/EI-0002/routing.json",
+        "research/ecosystem/EI-0002/transfer.rs",
+        "research/evidence/G06.05/audit.json",
+        "research/evidence/G06.05/before-precision.diff",
+        "research/evidence/G06.05/before-reply.diff",
+        "research/evidence/G06.05/checks.jsonl",
+        "research/evidence/G06.05/confirmation.json",
+        "research/evidence/G06.05/final.json",
+        "research/evidence/G06.05/initial.diff",
+        "research/evidence/G06.05/ports.html",
+        "research/evidence/G06.05/verified.json"
+      ]
     }
   }
 }

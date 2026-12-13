@@ -1,0 +1,138 @@
+--- a/knowledge/packages/transport/src/lib.rs
++++ b/knowledge/packages/transport/src/lib.rs
+@@ -37,8 +37,2 @@
+-/// Binary64 configuration for a pinned document. Accept raw data only via
+-/// [Profile::checked_parameters], before decimal conversion.
+-///
+-/// ```compile_fail
+-/// use harmony_passive_interface::Parameters;
+-/// let _ = serde_json::from_str::<Parameters>("{}");
+-/// ```
+-#[derive(Clone, Debug, Serialize, PartialEq)]
++#[derive(Clone, Debug, Serialize, Deserialize, PartialEq)]
++#[serde(deny_unknown_fields)]
+@@ -110,6 +104,2 @@
+-        self.checked_parameters(self.source().0)
+-    }
+-
+-    /// The two complete source records are the entire document allowlist.
+-    pub fn checked_parameters(self, source: &str) -> Result<Parameters, Error> {
+-        if source.len() > 4096 || digest(source) != self.source().1 {
++        let (source, pin) = self.source();
++        if digest(source) != pin {
+@@ -118,29 +108 @@
+-        let mut data: serde_json::Value =
+-            serde_json::from_str(source).map_err(|_| Error::Source)?;
+-        let map = data.as_object_mut().ok_or(Error::Source)?;
+-        fn field<T: serde::de::DeserializeOwned>(
+-            map: &mut serde_json::Map<String, serde_json::Value>,
+-            key: &str,
+-        ) -> Result<T, Error> {
+-            serde_json::from_value(map.remove(key).ok_or(Error::Source)?).map_err(|_| Error::Source)
+-        }
+-        let settings = Parameters {
+-            profile: field(map, "profile")?,
+-            condition: field(map, "condition")?,
+-            roles: field(map, "roles")?,
+-            charges: field(map, "charges")?,
+-            area_m2: field(map, "area_m2")?,
+-            length_m: field(map, "length_m")?,
+-            volumes_m3: field(map, "volumes_m3")?,
+-            diffusivities_m2_s: field(map, "diffusivities_m2_s")?,
+-            temperature_k: field(map, "temperature_k")?,
+-            flow_m3_s: field(map, "flow_m3_s")?,
+-            ideal: field(map, "ideal")?,
+-            input_unit: field(map, "input_unit")?,
+-            levels: field(map, "levels")?,
+-            times_s: field(map, "times_s")?,
+-        };
+-        if !map.is_empty() || settings.profile != self {
+-            return Err(Error::Source);
+-        }
+-        Ok(settings)
++        serde_json::from_str(source).map_err(|_| Error::Source)
+--- a/knowledge/packages/transport/package.json
++++ b/knowledge/packages/transport/package.json
+@@ -9 +9 @@
+-  "declared_utc": "2026-12-13 00:58:44 UTC",
++  "declared_utc": "2026-12-13 00:52:56 UTC",
+@@ -48 +48 @@
+-    "knowledge/packages/transport/src/lib.rs": "557932951d7fe44978a608adec4af1a3ba4d31bebe9f9ccb6bea65691204bcb3",
++    "knowledge/packages/transport/src/lib.rs": "d5f7ceb95e6aa594842edd6346a8e5352520faea61dfe0c3e17a8c56d60e9357",
+@@ -58,5 +58,2 @@
+-    "research/ecosystem/EI-0002/transfer.rs": "fd0bdd68f562bf574183c73ae83ce0da11133627f43aba18502154fe447396eb",
+-    "research/ecosystem/EI-0002/input-review.md": "5581b4458304d2b8867b8c6d8aefecb77d5a87e05386bbf04cf0f5e707dc470a"
+-  },
+-  "candidate": 2,
+-  "previous_candidate_sha256_lf": "e1dfe7b786dc679e769637ac056ea04126cd909850bf6936d9875e842e9516b3"
++    "research/ecosystem/EI-0002/transfer.rs": "b2e2a899a36f07c56f9445025104a9d7918b79f15fdc3c75bb0a59ac3c705f3e"
++  }
+--- a/research/ecosystem/EI-0002/transfer.rs
++++ b/research/ecosystem/EI-0002/transfer.rs
+@@ -2,32 +1,0 @@
+-
+-#[test]
+-fn check_the_complete_token_before_binary64_rounding() {
+-    for (profile, raw) in [
+-        (
+-            Profile::Slab,
+-            include_str!("../../../knowledge/packages/transport/slab.json"),
+-        ),
+-        (
+-            Profile::Compartment,
+-            include_str!("../../../knowledge/packages/transport/compartment.json"),
+-        ),
+-    ] {
+-        let text = raw.replace("\r\n", "\n");
+-        assert_eq!(profile.checked_parameters(&text), profile.parameters());
+-        assert_eq!(
+-            profile.checked_parameters(&text.replace('\n', "\r\n")),
+-            profile.parameters()
+-        );
+-        for mutation in [
+-            text.replace("\"flow_m3_s\": 0,", "\"flow_m3_s\": 1e-360,"),
+-            text.replace("298.15", "298.15000000000000000000000000001"),
+-            text.replace("\"ideal\": true", "\"ideal\": 1"),
+-        ] {
+-            assert_ne!(mutation, text);
+-            assert_eq!(
+-                profile.checked_parameters(&mutation).unwrap_err(),
+-                Error::Source
+-            );
+-        }
+-    }
+-}
+--- a/research/ecosystem/EI-0002/audit.py
++++ b/research/ecosystem/EI-0002/audit.py
+@@ -2 +1,0 @@
+-from decimal import Decimal, InvalidOperation
+@@ -15 +14 @@
+-PIN = "339330d3105a7a67cdb451dfdb8611a00af07ca200cec79eb5befe7f428f20c9"
++PIN = "e1dfe7b786dc679e769637ac056ea04126cd909850bf6936d9875e842e9516b3"
+@@ -48,11 +47 @@
+-    def precise(token):
+-        # A nonzero flow must not become an allowed zero by underflow.
+-        value = float(token)
+-        try:
+-            require(ref.mp.isfinite(value) and Decimal(token) == Decimal(repr(value)),
+-                    "noncanonical decimal precision")
+-        except InvalidOperation as exc:
+-            raise ValueError("invalid exponent") from exc
+-        return value
+-
+-    data = json.loads(raw, object_pairs_hook=unique, parse_float=precise)
++    data = json.loads(raw, object_pairs_hook=unique)
+@@ -152,3 +140,0 @@
+-            total_error = abs(sum(map(number, channel["amounts_mol"])) - sum(n))
+-            require(total_error <= limits["n"], "inventory")
+-            maxima["inventory_mol"] = max(total_error, maxima.get("inventory_mol", Q(0)))
+--- a/research/ecosystem/EI-0002/controls.py
++++ b/research/ecosystem/EI-0002/controls.py
+@@ -66,7 +65,0 @@
+-    for token in ("1e-360", "-1e-360", "298.15000000000000000000000000001", "1e9999"):
+-        try:
+-            audit.strict('{"number":'+token+'}')
+-        except ValueError:
+-            rejected["decimal"] += 1
+-        else:
+-            bypasses["decimal"] += 1
