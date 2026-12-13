@@ -89,6 +89,8 @@ For example, [MATTER](research/interop/matter.md) helps distinguish a temperatur
 
 **All 14 Git submodules are optional.** The 13 sources in the figure inform scientific studies. The [Model Context Language pilot](research/interop/mcl.md) tests how agents communicate results, including a failed accuracy check. The simulator runs without any of these checkouts. [Inspect one source at a time](docs/RESEARCH_SOURCES.md#inspect-an-optional-submodule).
 
+**How should agents share evidence?** HARMONY keeps an [MCL evidence register](research/mcl/README.md) so future language decisions can use successes, failures and measured costs. A table saved tokens for 16 routing decisions but lost its advantage on one row.
+
 ## What runs today
 
 **Working snapshot, 13 December 2026.** The Rust tools cover exchange networks, time integration, thermal and chemical balances, diffusion and steady ion transport in controlled examples. Empirical validation, cross-family generality, multiscale predictions and a universal generator remain open. See [current status](STATUS.md) and [iteration records](research/iterations/).

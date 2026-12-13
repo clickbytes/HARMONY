@@ -1,0 +1,47 @@
+{
+  "format": "harmony.mcl-evidence/1",
+  "id": "MCL-0001",
+  "recorded": "2026-12-13",
+  "kind": "offline",
+  "revision": "3be1df082de978bdb56e75ec003f78c132c13dde",
+  "unit": "GAP-0002 fixture",
+  "model": null,
+  "question": "How much space do JSON and labeled inputs use when both numerical checks are preserved?",
+  "evidence": {
+    "research/iterations/2026-12-13-mcl.md": "de43661549f0a03493c4506a33a53f411d95a46f1c1b3a93a4688a06c49fd36b",
+    "research/evidence/G04.01/audit.json": "073cddd7cfb82c37c3d00053985f9ec8358722f2ac08915c518e7b097e68d7fb",
+    "research/gaps/research/HARMONY/GAP-0002/protocol.md": "5a3293bb84ad20702dd66676e4ae557f5a1d66906333db5f2275a7b7a1b991af"
+  },
+  "arms": [
+    {
+      "layout": "json",
+      "assigned": 3,
+      "completed": 3,
+      "correct": null,
+      "false_review": null,
+      "calls": 0,
+      "retries": 0,
+      "metrics": {
+        "input_bytes": 866
+      },
+      "client": null
+    },
+    {
+      "layout": "labels",
+      "assigned": 3,
+      "completed": 3,
+      "correct": null,
+      "false_review": null,
+      "calls": 0,
+      "retries": 0,
+      "metrics": {
+        "input_bytes": 836
+      },
+      "client": null
+    }
+  ],
+  "finding": "Labels saved ten bytes per fixture. Both layouts retained separate stock and balance fields.",
+  "limit": "Host checks only. The missing and boundary cases are synthetic. No model or client cost was measured.",
+  "next": "Test missing data and units on separate cleared fixtures. Keep the original local-only case private.",
+  "supersedes": null
+}

@@ -17,7 +17,7 @@ Build the local-first HARMONY runtime, SDK, executable knowledge library and res
 ## Efficient coordination
 
 - Follow the [handoff](docs/AGENT_HANDOFF.md#choosing-context) and [assignment template](ROADMAP.md#dispatch-one-task). On indexed checkouts use CodeGraph before broad code searches. Skip it when `.codegraph/` is absent. Creating an index requires the user's decision.
-- Follow the host's RTK rules. Keep unfiltered output for evidence. Treat [MCL](research/interop/mcl.md) as an offline experiment. Preserve mandatory inputs, uncertainties, stop rules and independent review in every format.
+- Follow the host's RTK rules. Keep unfiltered output for evidence. Keep MCL formats experimental until independently supported. Preserve mandatory inputs, uncertainties, stop rules and independent review in every format.
 
 ## Work and evidence
 
@@ -38,6 +38,12 @@ Build the local-first HARMONY runtime, SDK, executable knowledge library and res
 - Use qualified gap IDs (`research:HARMONY/GAP-NNNN`) and versioned EI/task IDs separately. Prepare request with original source/revision, frozen protocol, data hashes, expected response, allowed writes, disclosure, acceptance, cost and stop. No unchecked filesystem paths or arbitrary remote commands.
 - Only with explicit authorized scope: inspect recipient's AGENTS, reserve native IDs, work on allowed files/branch and preserve local claims/release rules. No automatic upstream writes or merges. If denied/unavailable, retain local pending/declined response; never invent completion.
 - Review response independently; replay original and negative controls at original criterion. Accept, narrow, reject or leave unresolved. Publish only scoped artifact versions; change pins after approval; trace affected consumers and queue replays. Preserve old evidence and retractions. LINKZ can carry the same packets after validated interoperability; no second autonomous coordinator.
+
+## MCL evidence is a repository requirement
+
+For every MCL trial or design observation, retain a [versioned record](research/mcl/README.md) with the question, evidence, format, outcome, cost, limitations and next test. Keep failures and counterexamples. Separate live calls, archived replies, offline checks and later analysis. Unknown cost stays unknown. Never collect private sessions or send results upstream automatically.
+
+Every new iteration report needs one line beginning `MCL evidence — ` followed by comma-separated record IDs or `none — ` and a reason. Reuse an ID for an unchanged replay. Never run a model just to fill the register. Validate against the starting commit with `python -B tools/mcl_evidence.py --base BASE_SHA`. Correct a reviewed study by appending a superseding record.
 
 ## Completion and handoff
 

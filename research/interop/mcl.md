@@ -46,6 +46,10 @@ Each format uses the same four archived extractions and eight distinct reader ca
 
 Labels saved only 17 total tokens across that comparison and used 11,218 more uncached input tokens. These observations refer to MCL’s archived synthetic tasks. They cannot establish a cost advantage on HARMONY.
 
+## Retaining results
+
+Use the [MCL evidence register](../mcl/README.md) for all future comparisons. MCL-0001 describes this numerical fixture, MCL-0002 records the H7 archive and MCL-0003 and MCL-0004 cover the routing study. Replaying a known observation keeps its original identity.
+
 ## Follow-up on a different task
 
 The [routing trial](../coordination/README.md#did-the-handoff-work) compared repeated keys with a table using public task states and synthetic mutations. It measured application tokens and first-answer correctness. The local GAP-0002 case above was excluded from both messages.

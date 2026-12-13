@@ -63,6 +63,8 @@ The [scope summary](research/iterations/2026-12-13-coordination.md) groups the l
 
 The [engine proposal and routing experiment](research/coordination/README.md) add eight review candidates outside the accepted counts. Both fresh readers matched 16/16 route keys. A table used about 27% fewer application tokens in this one batch. Client cost and transfer to new cases remain unknown. The first proposed change connects the existing network solver to the main CLI.
 
+[Retaining MCL evidence](research/mcl/README.md) is a repository requirement. The first four records cover local message sizes, archived client costs, live routing decisions and a single-row counterexample. They do not establish one preferred language for all tasks.
+
 ### Verification and next task
 
 The [integration log](research/evidence/integration-2026-12-12/checks.jsonl) records 24 successful commands. The [clean replay](research/evidence/integration-2026-12-12/clean-replay.jsonl) covered 11 commands in a new directory with cached packages. See [startup](docs/AGENT_HANDOFF.md) and [ledger instructions](research/LEDGER.md).

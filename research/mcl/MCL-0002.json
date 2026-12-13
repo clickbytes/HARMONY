@@ -1,0 +1,49 @@
+{
+  "format": "harmony.mcl-evidence/1",
+  "id": "MCL-0002",
+  "recorded": "2026-12-13",
+  "kind": "archive",
+  "revision": "3be1df082de978bdb56e75ec003f78c132c13dde",
+  "unit": "H7 archived call per logical arm",
+  "model": "gpt-6-luna",
+  "question": "Does a shorter reader layout reduce total client use in the pinned MCL H7 archive?",
+  "evidence": {
+    "research/iterations/2026-12-13-mcl.md": "de43661549f0a03493c4506a33a53f411d95a46f1c1b3a93a4688a06c49fd36b"
+  },
+  "arms": [
+    {
+      "layout": "json",
+      "assigned": 12,
+      "completed": 12,
+      "correct": 12,
+      "false_review": null,
+      "calls": 12,
+      "retries": 0,
+      "metrics": {},
+      "client": {
+        "input": 143611,
+        "cached_input": 90880,
+        "output": 964
+      }
+    },
+    {
+      "layout": "labels",
+      "assigned": 12,
+      "completed": 12,
+      "correct": 12,
+      "false_review": null,
+      "calls": 12,
+      "retries": 0,
+      "metrics": {},
+      "client": {
+        "input": 143565,
+        "cached_input": 79616,
+        "output": 993
+      }
+    }
+  ],
+  "finding": "Labels saved 17 input plus output tokens across the logical comparison, but consumed 11,218 more uncached input tokens.",
+  "limit": "The two arms share four extractions. Only 20 distinct first calls exist. This is an external archive replay. Counts cannot be added across arms.",
+  "next": "Measure cache, wrappers and reader costs together on fresh paired tasks. Check the original H7 blob at ae08369681fa5c73a3a38e933371fa1dd8eba28e.",
+  "supersedes": null
+}

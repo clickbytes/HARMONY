@@ -1,0 +1,53 @@
+{
+  "format": "harmony.mcl-evidence/1",
+  "id": "MCL-0003",
+  "recorded": "2026-12-13",
+  "kind": "live",
+  "revision": "794c1ce5f8d647812a47386ef597d829ea3aee46",
+  "unit": "routing decision",
+  "model": "gpt-6-luna",
+  "question": "Does one shared header preserve routing decisions compared with repeated JSON keys?",
+  "evidence": {
+    "research/iterations/2026-12-13-engine-plan.md": "39a4bda1c89459a53619e3dd051b5774ac376fd202b936ed4c1add3c3ad29e35",
+    "research/coordination/trial.json": "915072e18d955749261dd4a0d9401fa5abfc8134806a5e9d3e2d066c38200238",
+    "research/coordination/first-answers.json": "465eaaf373b8efc0db1011c1f445d88167d7eecb984701a49995d2e4841020be"
+  },
+  "arms": [
+    {
+      "layout": "records",
+      "assigned": 16,
+      "completed": 16,
+      "correct": 16,
+      "false_review": 0,
+      "calls": 1,
+      "retries": 0,
+      "metrics": {
+        "o200k_input": 476,
+        "o200k_output": 43,
+        "cl100k_input": 476,
+        "cl100k_output": 40
+      },
+      "client": null
+    },
+    {
+      "layout": "table",
+      "assigned": 16,
+      "completed": 16,
+      "correct": 16,
+      "false_review": 0,
+      "calls": 1,
+      "retries": 0,
+      "metrics": {
+        "o200k_input": 338,
+        "o200k_output": 43,
+        "cl100k_input": 337,
+        "cl100k_output": 40
+      },
+      "client": null
+    }
+  ],
+  "finding": "Both first replies matched all 16 rows and 11 overlapping pairs. A shared header reduced application tokens by 26.59% and 26.94%.",
+  "limit": "One batch per reader, two fresh readers, ten synthetic positions and no client usage. Rows are correlated. No billing or production claim.",
+  "next": "Reserve new cases, rotate renderings, include a second model family and count all attempts, tools and independent review.",
+  "supersedes": null
+}

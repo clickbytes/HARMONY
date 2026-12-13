@@ -15,7 +15,7 @@ The long-term question is whether a compact set of physically adequate, general 
 1. **Coordinator.** Run the queue checks below once per revision. Use the [scope groups](ECOSYSTEM_PROTOCOL.md#local-preflight-and-source-comparison) and [assignment template](../ROADMAP.md#dispatch-one-task). Give each worker a base SHA, one question, named inputs, authority, controls and stop rule. Recheck mutable state, scope and leases before writing.
 2. **CodeGraph.** Check for `.codegraph/` at the repository root. If absent, skip CodeGraph and use scoped searches. Only the user decides to index a new checkout. With an index, use `codegraph_explore` over MCP first for code questions. The CLI equivalent is `codegraph explore "path or symbol"`. Use `status`, `query`, `node`, `callers`, `callees`, `impact` and `affected` for narrower questions. Run `sync` only for an existing stale index. Keep indexes local.
 3. **RTK.** Follow the host's shell instructions. On RTK-configured machines prefix commands with `rtk`, for example `rtk git status -sb` and `rtk cargo test --locked --offline`. Use `rtk proxy python -B tools/preflight.py --summary` for exact JSON. Preserve raw output and exit codes for replay. Tool savings estimates do not measure total model costs.
-4. **MCL.** Use the [offline pilot](../research/interop/mcl.md) to compare handoffs. Only archived H7 replay requires the optional source. Keep model replies separate from verified evidence. A failed gate, unknown input or missing citation must survive summarization. Use [the routing trial](../research/coordination/README.md) for a small paired example. Inspect G15 proposals with `python -B tools/engine_plan.py --next`. Keep proposed IDs out of the live ledger pending migration.
+4. **MCL.** Use the [offline pilot](../research/interop/mcl.md) to compare handoffs. Only archived H7 replay requires the optional source. Keep model replies separate from verified evidence. A failed gate, unknown input or missing citation must survive summarization. Use [the routing trial](../research/coordination/README.md) for a small paired example. Inspect G15 proposals with `python -B tools/engine_plan.py --next`. Keep proposed IDs out of the live ledger pending migration. Record any new result, including a failed attempt, under the [evidence requirement](../research/mcl/README.md).
 
 ## Cold start and current queue
 
@@ -43,6 +43,7 @@ python -m unittest discover -s tools -p 'test_graph_plan.py' -v
 python -m unittest discover -s tools -p 'test_preflight*.py' -v
 python -B tools/check_submodules.py
 python -B tools/mcl_pilot.py
+python -B tools/mcl_evidence.py
 python -m unittest discover -s tools
 python tools/compare_consumers.py
 cargo test --manifest-path crates/harmony-knowledge/Cargo.toml --locked --offline
@@ -108,6 +109,8 @@ For the full local suite use Python 3.10+ and jsonschema (tested with 4.26.0). R
 Read only relevant graph nodes and upstream files; do not load all 84 packets for a small task. Global coordination reference: [clickbytes master research plan](https://github.com/clickbytes/clickbytes/blob/main/physics/MASTER_GRAPH_PLAN.md). Do not replace it or the upstream release conventions. Task DAG, physical graph, knowledge derivation graph and feedback graph are distinct.
 
 ## Outputs and handoff discipline
+
+Include the [MCL evidence line](../research/mcl/README.md#finish-an-iteration) in the iteration report. Run `python -B tools/mcl_evidence.py --base BASE_SHA` with the full starting commit. A replay links the original record. An unrelated task needs only a short reason.
 
 The canonical plan is `research/graph-plan.json`; the full supplied Markdown snapshot is `docs/MASTER_GRAPH_PLAN.md` (historical proposal wording retained). `research/graph.mmd` is generated from JSON. When changing the plan, record the decision and new revision, regenerate views, migrate state explicitly and preserve original IDs/evidence. `research/task-state.json` is a reviewed-disposition snapshot; not a substitute for evidence, independent reviewer or external authorization. The current helper is read-only.
 
