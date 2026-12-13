@@ -40,14 +40,15 @@ class EngineProjection(unittest.TestCase):
         self.assertFalse(second["proposal_only"])
         self.assertFalse(plan.view("G15.03")["proposal_only"])
         self.assertEqual(first["recorded_state"], result["adopted"]["G15.01"])
-        self.assertEqual(result["prerequisites_accepted"], [])
+        ready = plan.active_queue()[-1].get("G08.01", {}).get("status") == "accepted"
+        self.assertEqual(result["prerequisites_accepted"], ["G15.06"] if ready else [])
         for view, cap in ((result, 512), (first, 2048), (second, 2048)):
             self.assertIs(view["permission_granted"], False)
             self.assertLessEqual(len(json.dumps(view, separators=(",", ":")).encode()) + 1, cap)
         self.assertEqual(first["missing_acceptance"], [])
         self.assertEqual(set(first["inputs"]), set(first["input_sha256_lf"]))
         self.assertEqual(second["missing_acceptance"], [])
-        self.assertIn("G08.01", plan.view("G15.06")["missing_acceptance"])
+        self.assertEqual(plan.view("G15.06")["missing_acceptance"], [] if ready else ["G08.01"])
         with self.assertRaises(ValueError):
             plan.view("G13.01")
 

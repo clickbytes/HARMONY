@@ -1,0 +1,604 @@
+{
+  "source_sha256_lf": "12c8243390436e55c6937bb137602bdc63d73ae78e67d5c2513976f7b9a3bd99",
+  "stdout_sha256": "f13d0717e7f5e7f336f2c955f7af3bb9c5af845132fd6d545abf61c146c09c96",
+  "rejected": [
+    "clock",
+    "source",
+    "outlet",
+    "pooled",
+    "cell",
+    "calibration",
+    "alignment"
+  ],
+  "open_chamber": [
+    {
+      "cells": 1,
+      "steps_per_s": 50,
+      "max_cell_error_umol_l": 3.7017569284451406e-16,
+      "max_receipt_error_amol": 1.5035225942608558e-15,
+      "max_step_balance_amol": 2.55351295663786e-15,
+      "entering_label_at_15_s_amol": 0.38343179588403403,
+      "history": [
+        {
+          "seconds": 0,
+          "total_amol": 1.0,
+          "initial_label": {
+            "inlet_amol": 0.0,
+            "outlet_amol": 0.0,
+            "stock_amol": 1.0
+          },
+          "entering_label": {
+            "inlet_amol": 0.0,
+            "outlet_amol": 0.0,
+            "stock_amol": 0.0
+          }
+        },
+        {
+          "seconds": 10,
+          "total_amol": 1.0000000000000002,
+          "initial_label": {
+            "inlet_amol": 0.0,
+            "outlet_amol": 0.6324887451428411,
+            "stock_amol": 0.36751125485715924
+          },
+          "entering_label": {
+            "inlet_amol": 1.0000000000000007,
+            "outlet_amol": 0.367511254857159,
+            "stock_amol": 0.632488745142841
+          }
+        },
+        {
+          "seconds": 15,
+          "total_amol": 0.6062270654277647,
+          "initial_label": {
+            "inlet_amol": 0.0,
+            "outlet_amol": 0.7772047304562693,
+            "stock_amol": 0.22279526954373072
+          },
+          "entering_label": {
+            "inlet_amol": 1.0000000000000007,
+            "outlet_amol": 0.616568204115966,
+            "stock_amol": 0.38343179588403403
+          }
+        },
+        {
+          "seconds": 20,
+          "total_amol": 0.3675112548571593,
+          "initial_label": {
+            "inlet_amol": 0.0,
+            "outlet_amol": 0.8649354775533159,
+            "stock_amol": 0.13506452244668363
+          },
+          "entering_label": {
+            "inlet_amol": 1.0000000000000007,
+            "outlet_amol": 0.7675532675895246,
+            "stock_amol": 0.23244673241047567
+          }
+        },
+        {
+          "seconds": 30,
+          "total_amol": 0.1350645224466837,
+          "initial_label": {
+            "inlet_amol": 0.0,
+            "outlet_amol": 0.950362267868936,
+            "stock_amol": 0.049637732131063636
+          },
+          "entering_label": {
+            "inlet_amol": 1.0000000000000007,
+            "outlet_amol": 0.9145732096843785,
+            "stock_amol": 0.08542679031562007
+          }
+        },
+        {
+          "seconds": 60,
+          "total_amol": 0.006704296585618518,
+          "initial_label": {
+            "inlet_amol": 0.0,
+            "outlet_amol": 0.9975360955488838,
+            "stock_amol": 0.0024639044511152288
+          },
+          "entering_label": {
+            "inlet_amol": 1.0000000000000007,
+            "outlet_amol": 0.9957596078654982,
+            "stock_amol": 0.0042403921345032895
+          }
+        }
+      ]
+    },
+    {
+      "cells": 8,
+      "steps_per_s": 20,
+      "max_cell_error_umol_l": 3.043549294775655e-16,
+      "max_receipt_error_amol": 2.0528046667719276e-15,
+      "max_step_balance_amol": 2.886579864025407e-15,
+      "entering_label_at_15_s_amol": 0.4790498229317176,
+      "history": [
+        {
+          "seconds": 0,
+          "total_amol": 1.0,
+          "initial_label": {
+            "inlet_amol": 0.0,
+            "outlet_amol": 0.0,
+            "stock_amol": 1.0
+          },
+          "entering_label": {
+            "inlet_amol": 0.0,
+            "outlet_amol": 0.0,
+            "stock_amol": 0.0
+          }
+        },
+        {
+          "seconds": 10,
+          "total_amol": 0.9999999999999998,
+          "initial_label": {
+            "inlet_amol": 0.0,
+            "outlet_amol": 0.8547642290306854,
+            "stock_amol": 0.14523577096931553
+          },
+          "entering_label": {
+            "inlet_amol": 1.0000000000000007,
+            "outlet_amol": 0.1452357709693155,
+            "stock_amol": 0.8547642290306843
+          }
+        },
+        {
+          "seconds": 15,
+          "total_amol": 0.5045119438904957,
+          "initial_label": {
+            "inlet_amol": 0.0,
+            "outlet_amol": 0.9745378790412231,
+            "stock_amol": 0.02546212095877804
+          },
+          "entering_label": {
+            "inlet_amol": 1.0000000000000007,
+            "outlet_amol": 0.5209501770682826,
+            "stock_amol": 0.4790498229317176
+          }
+        },
+        {
+          "seconds": 20,
+          "total_amol": 0.1452357709693155,
+          "initial_label": {
+            "inlet_amol": 0.0,
+            "outlet_amol": 0.9966600015054531,
+            "stock_amol": 0.0033399984945477936
+          },
+          "entering_label": {
+            "inlet_amol": 1.0000000000000007,
+            "outlet_amol": 0.8581042275252325,
+            "stock_amol": 0.1418957724747677
+          }
+        },
+        {
+          "seconds": 30,
+          "total_amol": 0.003339998494547792,
+          "initial_label": {
+            "inlet_amol": 0.0,
+            "outlet_amol": 0.999962061743759,
+            "stock_amol": 3.793825624304084e-05
+          },
+          "entering_label": {
+            "inlet_amol": 1.0000000000000007,
+            "outlet_amol": 0.996697939761696,
+            "stock_amol": 0.003302060238304751
+          }
+        },
+        {
+          "seconds": 60,
+          "total_amol": 2.7758054199834465e-09,
+          "initial_label": {
+            "inlet_amol": 0.0,
+            "outlet_amol": 0.9999999999781973,
+            "stock_amol": 2.180406844868181e-11
+          },
+          "entering_label": {
+            "inlet_amol": 1.0000000000000007,
+            "outlet_amol": 0.9999999972459989,
+            "stock_amol": 2.7540013515347648e-09
+          }
+        }
+      ]
+    },
+    {
+      "cells": 16,
+      "steps_per_s": 20,
+      "max_cell_error_umol_l": 1.7419349550151565e-16,
+      "max_receipt_error_amol": 8.182843175762261e-16,
+      "max_step_balance_amol": 1.3322676295501878e-15,
+      "entering_label_at_15_s_amol": 0.4918775757534057,
+      "history": [
+        {
+          "seconds": 0,
+          "total_amol": 1.0,
+          "initial_label": {
+            "inlet_amol": 0.0,
+            "outlet_amol": 0.0,
+            "stock_amol": 1.0
+          },
+          "entering_label": {
+            "inlet_amol": 0.0,
+            "outlet_amol": 0.0,
+            "stock_amol": 0.0
+          }
+        },
+        {
+          "seconds": 10,
+          "total_amol": 1.0,
+          "initial_label": {
+            "inlet_amol": 0.0,
+            "outlet_amol": 0.8914042063843226,
+            "stock_amol": 0.10859579361567682
+          },
+          "entering_label": {
+            "inlet_amol": 1.0000000000000007,
+            "outlet_amol": 0.1085957936156769,
+            "stock_amol": 0.8914042063843233
+          }
+        },
+        {
+          "seconds": 15,
+          "total_amol": 0.5005346262892324,
+          "initial_label": {
+            "inlet_amol": 0.0,
+            "outlet_amol": 0.9913429494641735,
+            "stock_amol": 0.008657050535826683
+          },
+          "entering_label": {
+            "inlet_amol": 1.0000000000000007,
+            "outlet_amol": 0.5081224242465948,
+            "stock_amol": 0.4918775757534057
+          }
+        },
+        {
+          "seconds": 20,
+          "total_amol": 0.10859579361567684,
+          "initial_label": {
+            "inlet_amol": 0.0,
+            "outlet_amol": 0.999614088251689,
+            "stock_amol": 0.0003859117483112043
+          },
+          "entering_label": {
+            "inlet_amol": 1.0000000000000007,
+            "outlet_amol": 0.8917901181326349,
+            "stock_amol": 0.10820988186736563
+          }
+        },
+        {
+          "seconds": 30,
+          "total_amol": 0.0003859117483112042,
+          "initial_label": {
+            "inlet_amol": 0.0,
+            "outlet_amol": 0.9999996428718444,
+            "stock_amol": 3.5712815629111284e-07
+          },
+          "entering_label": {
+            "inlet_amol": 1.0000000000000007,
+            "outlet_amol": 0.9996144453798455,
+            "stock_amol": 0.0003855546201549131
+          }
+        },
+        {
+          "seconds": 60,
+          "total_amol": 1.1500560653781343e-13,
+          "initial_label": {
+            "inlet_amol": 0.0,
+            "outlet_amol": 0.9999999999999998,
+            "stock_amol": 5.63952887711044e-17
+          },
+          "entering_label": {
+            "inlet_amol": 1.0000000000000007,
+            "outlet_amol": 0.9999999999998859,
+            "stock_amol": 1.1494921124904233e-13
+          }
+        }
+      ]
+    },
+    {
+      "cells": 32,
+      "steps_per_s": 20,
+      "max_cell_error_umol_l": 3.3668261330647657e-16,
+      "max_receipt_error_amol": 2.1094237435441355e-15,
+      "max_step_balance_amol": 2.1094237467877974e-15,
+      "entering_label_at_15_s_amol": 0.4975245990570507,
+      "history": [
+        {
+          "seconds": 0,
+          "total_amol": 1.0,
+          "initial_label": {
+            "inlet_amol": 0.0,
+            "outlet_amol": 0.0,
+            "stock_amol": 1.0
+          },
+          "entering_label": {
+            "inlet_amol": 0.0,
+            "outlet_amol": 0.0,
+            "stock_amol": 0.0
+          }
+        },
+        {
+          "seconds": 10,
+          "total_amol": 1.0000000000000002,
+          "initial_label": {
+            "inlet_amol": 0.0,
+            "outlet_amol": 0.9158390118446004,
+            "stock_amol": 0.08416098815539962
+          },
+          "entering_label": {
+            "inlet_amol": 1.0000000000000007,
+            "outlet_amol": 0.08416098815539964,
+            "stock_amol": 0.9158390118446007
+          }
+        },
+        {
+          "seconds": 15,
+          "total_amol": 0.5000210907332907,
+          "initial_label": {
+            "inlet_amol": 0.0,
+            "outlet_amol": 0.9975035083237599,
+            "stock_amol": 0.002496491676240019
+          },
+          "entering_label": {
+            "inlet_amol": 1.0000000000000007,
+            "outlet_amol": 0.5024754009429495,
+            "stock_amol": 0.4975245990570507
+          }
+        },
+        {
+          "seconds": 20,
+          "total_amol": 0.08416098815539964,
+          "initial_label": {
+            "inlet_amol": 0.0,
+            "outlet_amol": 0.9999728588335075,
+            "stock_amol": 2.7141166492472867e-05
+          },
+          "entering_label": {
+            "inlet_amol": 1.0000000000000007,
+            "outlet_amol": 0.9158661530110933,
+            "stock_amol": 0.08413384698890718
+          }
+        },
+        {
+          "seconds": 30,
+          "total_amol": 2.7141166492472864e-05,
+          "initial_label": {
+            "inlet_amol": 0.0,
+            "outlet_amol": 0.9999999990593811,
+            "stock_amol": 9.406180578228375e-10
+          },
+          "entering_label": {
+            "inlet_amol": 1.0000000000000007,
+            "outlet_amol": 0.9999728597741256,
+            "stock_amol": 2.7140225874415042e-05
+          }
+        },
+        {
+          "seconds": 60,
+          "total_amol": 2.4989193832366405e-19,
+          "initial_label": {
+            "inlet_amol": 0.0,
+            "outlet_amol": 0.9999999999999979,
+            "stock_amol": 3.243662013186682e-24
+          },
+          "entering_label": {
+            "inlet_amol": 1.0000000000000007,
+            "outlet_amol": 0.9999999999999988,
+            "stock_amol": 2.4988869466165086e-19
+          }
+        }
+      ]
+    },
+    {
+      "cells": 32,
+      "steps_per_s": 40,
+      "max_cell_error_umol_l": 3.0641023329250203e-16,
+      "max_receipt_error_amol": 1.0325074129013956e-14,
+      "max_step_balance_amol": 1.2545520178264269e-14,
+      "entering_label_at_15_s_amol": 0.4972273763967791,
+      "history": [
+        {
+          "seconds": 0,
+          "total_amol": 1.0,
+          "initial_label": {
+            "inlet_amol": 0.0,
+            "outlet_amol": 0.0,
+            "stock_amol": 1.0
+          },
+          "entering_label": {
+            "inlet_amol": 0.0,
+            "outlet_amol": 0.0,
+            "stock_amol": 0.0
+          }
+        },
+        {
+          "seconds": 10,
+          "total_amol": 1.0,
+          "initial_label": {
+            "inlet_amol": 0.0,
+            "outlet_amol": 0.9135254450250855,
+            "stock_amol": 0.08647455497491412
+          },
+          "entering_label": {
+            "inlet_amol": 0.9999999999999897,
+            "outlet_amol": 0.08647455497491414,
+            "stock_amol": 0.9135254450250859
+          }
+        },
+        {
+          "seconds": 15,
+          "total_amol": 0.5000402815172995,
+          "initial_label": {
+            "inlet_amol": 0.0,
+            "outlet_amol": 0.9971870948794792,
+            "stock_amol": 0.0028129051205203668
+          },
+          "entering_label": {
+            "inlet_amol": 0.9999999999999897,
+            "outlet_amol": 0.5027726236032206,
+            "stock_amol": 0.4972273763967791
+          }
+        },
+        {
+          "seconds": 20,
+          "total_amol": 0.08647455497491412,
+          "initial_label": {
+            "inlet_amol": 0.0,
+            "outlet_amol": 0.9999660065518572,
+            "stock_amol": 3.399344814307936e-05
+          },
+          "entering_label": {
+            "inlet_amol": 0.9999999999999897,
+            "outlet_amol": 0.913559438473229,
+            "stock_amol": 0.08644056152677104
+          }
+        },
+        {
+          "seconds": 30,
+          "total_amol": 3.3993448143079305e-05,
+          "initial_label": {
+            "inlet_amol": 0.0,
+            "outlet_amol": 0.9999999985616027,
+            "stock_amol": 1.4383974534131196e-09
+          },
+          "entering_label": {
+            "inlet_amol": 0.9999999999999897,
+            "outlet_amol": 0.9999660079902538,
+            "stock_amol": 3.399200974562589e-05
+          }
+        },
+        {
+          "seconds": 60,
+          "total_amol": 5.471608192083314e-19,
+          "initial_label": {
+            "inlet_amol": 0.0,
+            "outlet_amol": 0.9999999999999997,
+            "stock_amol": 8.418691313121134e-24
+          },
+          "entering_label": {
+            "inlet_amol": 0.9999999999999897,
+            "outlet_amol": 1.0,
+            "stock_amol": 5.471524005170183e-19
+          }
+        }
+      ]
+    }
+  ],
+  "resolution": {
+    "stirred_vs_analytical": {
+      "max_delta_umol_l": 0.00036818631428335726,
+      "reference_umol_l": 0.0003682,
+      "matches_rounding": true
+    },
+    "grid_32_to_16": {
+      "max_delta_umol_l": 0.06421910797550723,
+      "reference_umol_l": 0.06422,
+      "matches_rounding": true
+    },
+    "half_step_32": {
+      "max_delta_umol_l": 0.007075363464089823,
+      "reference_umol_l": 0.00708,
+      "matches_rounding": true
+    }
+  },
+  "closed_barrier": {
+    "max_stock_error_mol": 1.3672486895357113e-34,
+    "max_concentration_error_mol_m3": 9.853371601963434e-20,
+    "max_rate_error_mol_s": 3.0921947628494035e-36,
+    "left_gap_at_60_s_mol": 4.0656965974059915e-19,
+    "history": [
+      {
+        "seconds": 0,
+        "pooled_mol": [
+          1e-18,
+          1e-18
+        ],
+        "left_mol": [
+          1e-18,
+          0.0
+        ],
+        "transfer_mol": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "seconds": 10,
+        "pooled_mol": [
+          1e-18,
+          1e-18
+        ],
+        "left_mol": [
+          9.071386509500386e-19,
+          4.643067452498073e-20
+        ],
+        "transfer_mol": [
+          9.286134904996146e-20,
+          -4.643067452498083e-20
+        ]
+      },
+      {
+        "seconds": 15,
+        "pooled_mol": [
+          1e-18,
+          1e-18
+        ],
+        "left_mol": [
+          8.656774791729181e-19,
+          6.716126041354099e-20
+        ],
+        "transfer_mol": [
+          1.3432252082708199e-19,
+          -6.716126041354092e-20
+        ]
+      },
+      {
+        "seconds": 20,
+        "pooled_mol": [
+          1e-18,
+          1e-18
+        ],
+        "left_mol": [
+          8.272121471211453e-19,
+          8.63939264394274e-20
+        ],
+        "transfer_mol": [
+          1.727878528788548e-19,
+          -8.639392643942742e-20
+        ]
+      },
+      {
+        "seconds": 30,
+        "pooled_mol": [
+          9.999999999999999e-19,
+          9.999999999999999e-19
+        ],
+        "left_mol": [
+          7.584187677478488e-19,
+          1.2079061612607555e-19
+        ],
+        "transfer_mol": [
+          2.415812322521511e-19,
+          -1.2079061612607567e-19
+        ]
+      },
+      {
+        "seconds": 60,
+        "pooled_mol": [
+          1e-18,
+          1e-18
+        ],
+        "left_mol": [
+          6.043797731603995e-19,
+          1.9781011341980034e-19
+        ],
+        "transfer_mol": [
+          3.956202268396007e-19,
+          -1.9781011341980039e-19
+        ]
+      }
+    ]
+  },
+  "depth_mean_products": [
+    1.405,
+    0.595
+  ]
+}

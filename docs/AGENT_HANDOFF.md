@@ -116,6 +116,8 @@ The canonical plan is `research/graph-plan.json`; the full supplied Markdown sna
 
 The [engine-5 migration](../research/coordination/ACTIVE.md) adds G15.04. Its [state](../research/coordination/task-state-v5.json) and [events](../research/coordination/task-events-v5.jsonl) cover only this addition. Keep earlier records intact. Preflight combines all histories in memory. Review the [active packet](../research/coordination/adoption-v5.json), scope and all affected replays before extending the interface.
 
+The [base G08.01 review](../research/reviews/G08.01.md) records synthetic transport only. G15.06 must reuse the [two distinct boundaries and controls](../research/experiments/R-COMPARTMENT/protocol.md).
+
 Report task ID, graph and commit revision, actual changed files, commands/exit codes, artifact hashes, independent references, numerical/physical status, what failed or is unknown, resources, next ready task and blocker. A negative scientific result can resolve a question without granting a supported capability. Never claim background execution. No automatic upstream changes or merges. GERG is immutable, including issues and PRs. Owner authorization is required for external mutation; when absent, produce local request packets only.
 
 ## Strategic source selection

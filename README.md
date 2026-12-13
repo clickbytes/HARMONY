@@ -204,6 +204,7 @@ Open the collections below for interactive replays, source code and independent 
 - [Remove a diffusion premise](research/evidence/G02.06/premises.html) and inspect the resulting decision. The [SEED-G adapter](adapters/seed_g/README.md) preserves the graph and shows which values the Rust programs still need.
 - [See how evidence changes what is known](research/evidence/G02.07/context.html) in a finite particle model. Try conflicting observations and trace shared sources with [the pinned MATTER adapter](adapters/matter/README.md).
 - [Change the hidden split](research/evidence/G04.04/split.html) and inspect why a conserved total cannot always predict the amount left. [See the proof and replay](research/ecosystem/EI-0001/README.md).
+- [Compare mixed and spatial transport](applications/organization/compartment/README.md) after a source stops. Two additional preparations have the same total at every observation and transfer material in opposite directions. [Inspect the reference](research/experiments/R-COMPARTMENT/protocol.md).
 - [Run the scale bridge](sdk/scale_bridge/README.md) to compare a chemical forecast with the temperature of two insulated bodies. The same sum can represent many different preparations.
 - [Compare two transport clocks](research/evidence/G05.02/clocks.html) and inspect how exchange frequency changes accuracy and work. [Replay the controls](tests/coupling/README.md).
 - [Explore orbit accuracy](research/benchmarks/gravity/orbits.html) · [See the gravity benchmark](research/benchmarks/gravity/README.md)

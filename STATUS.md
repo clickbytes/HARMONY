@@ -7,12 +7,12 @@ Branch main, graph `0.2-proposed`. The [initial cycle](research/iterations/2026-
 | Scope | Accepted | Frozen total | Meaning |
 |---|---:|---:|---|
 | Core | 36 | 38 | G00.01–04, G01.01–04, G02.01–07, G03.01–06, G04.01–05, G05.01–04, G06.01–05 and G12.01, engineering only |
-| Extension | 11 | 28 | G07.01–03, G09.03, G10.01–06 and G11.01, engineering only |
+| Extension | 12 | 28 | G07.01–03, G08.01, G09.03, G10.01–06 and G11.01, engineering only |
 | Partner | 0 | 18 | No upstream modification or permission |
 
 The [reviewed state](research/task-state.json) replays against [task events](research/task-events.jsonl) and the original graph of 84 tasks and 166 edges. Records reflect independent technical agent reviews. No H1–H4 claim is accepted. No publication or empirical validation is implied.
 
-**Active engineering extension** — The [joint replay](research/coordination/ACTIVE.md) now records 16 of 33 extension tasks, 36 of 38 core tasks and 0 of 18 partner tasks accepted. The table above and cockpit retain the original graph. The [offline workbench](apps/workbench/README.md) runs and verifies an edited closed pair. G15.06 waits for G08.01.
+**Active engineering extension** — The [joint replay](research/coordination/ACTIVE.md) now records 17 of 33 extension tasks, 36 of 38 core tasks and 0 of 18 partner tasks accepted. The table above and cockpit retain the original graph. The [offline workbench](apps/workbench/README.md) runs and verifies an edited closed pair. The [passive history model](applications/organization/compartment/README.md) has passed technical review. G15.06 is eligible for scope review.
 
 ### Working capabilities
 

@@ -1255,6 +1255,30 @@
         "research/evidence/G11.01/checks.jsonl",
         "research/evidence/G11.01/replica.json"
       ]
+    },
+    "G08.01": {
+      "status": "accepted",
+      "outcome": "engineering_only",
+      "review_ref": "research/reviews/G08.01.md",
+      "reviewer": "/root/score_audit",
+      "reviewed_revision": "sha256:6e05acfe190285072c5ce322fe5ff240d82cd01c99d09b6ad8e15b33f863527e",
+      "evidence_refs": [
+        "applications/organization/compartment/src/lib.rs",
+        "applications/organization/compartment/Cargo.toml",
+        "applications/organization/compartment/Cargo.lock",
+        "applications/organization/compartment/src/main.rs",
+        "applications/organization/compartment/README.md",
+        "research/experiments/R-COMPARTMENT/audit.py",
+        "research/experiments/R-COMPARTMENT/protocol.md",
+        "research/experiments/R-COMPARTMENT/comparison.json",
+        "research/experiments/R-COMPARTMENT/source.json",
+        "applications/organization/compartment/.gitignore",
+        "research/authority.json",
+        "tools/test_engine_plan.py",
+        "research/reviews/G08.01-scope.md",
+        "research/iterations/2026-12-13-G08.01.md",
+        "research/evidence/G08.01/checks.jsonl"
+      ]
     }
   }
 }

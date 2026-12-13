@@ -36,7 +36,7 @@ flowchart TD
 
 This diagram omits already accepted prerequisites. The [machine-readable proposal](graph-plan.json) includes them. At the study revision the accepted **G01.03** CLI and **G03.02** network are separate. On the same ramp input the dedicated solver reaches 1.75 mol at 30 s. The CLI rejects the frame field. G15.01 asks for one compatible entry point and the original numerical controls. No solver rewrite is proposed.
 
-After dispatch, the writer can take composition, provenance and diagnostics separately. A reviewer can examine the next reference while the writer works, provided they have independent inputs. The workbench needs composition and provenance. The compartment path also needs diagnostic controls and the pending G08.01 history model. Rejoin the branches only for an equal-accuracy cost comparison.
+This diagram preserves the proposal at planning time. The [live graph](ACTIVE.md) and [G08.01 history review](../reviews/G08.01.md) now support a scope decision on G15.06. Keep its nonliving chamber distinct from the separate closed barrier control.
 
 For a full inspection, redirect `python -B tools/engine_plan.py --export` to a new UTF-8 file and pass it to `python -B tools/graph_plan.py --graph FILE --validate` or `--mermaid`. The exported graph has planned baseline statuses. Never use its stateless ready list to assign work. [Adoption](../../docs/DEVELOPMENT_PATH.md#d-how-the-plan-changes) requires separate review, a ledger migration preserving historical checksums, regenerated views and reviewed local output mappings. The release gates and G12.02 → G12.03 → G12.04 remain separate.
 

@@ -35,8 +35,8 @@ Recompute before dispatch. The [original milestones](docs/ROADMAP.md) and [itera
 | Priority | Assignment | Stop or advance |
 |---|---|---|
 | Core · G13.01 | Compare the [release rehearsal](research/reviews/G13.01-rehearsal.md) with the [software release requirements](docs/RELEASE.md). | Record missing owner licensing, notices and Windows CI evidence. Handbook approval covers documentation only. G13.02 waits for accepted prerequisites. |
-| Engine · G15.06 proposal | Inspect the passive compartment evidence before adding a replay. | Wait for the independent G08.01 disposition. |
-| Physics · G08.01 | Check whether two preparations with the same observation retain different histories. Start from [transport](research/ecosystem/EI-0002/README.md) and [observation](research/uncertainty.md). | Dependencies accepted. Missing [local scope](research/authority.json) blocks implementation. Propose the exact packet paths for review. |
+| Engine · G15.06 proposal | Replay the nonliving chamber and distinguish an unresolved history from measured carry-over. | Preserve the G08.01 observation clock, both controls and numerical gates. |
+| Physics · G08.01 | [Passive transport and history](applications/organization/compartment/README.md) passed [technical review](research/reviews/G08.01.md). | The mixed and spatial controls retain different amounts. Check the original limits before reuse. |
 | Other extensions | G09.01 covers isotope references. G11.02 and G11.03 need matched accuracy and measured cost. G12.02 covers exchange compatibility. | Select only for a concrete blocker. G12.03 automation depends on G12.02. Manual coordination works independently. |
 
 ## Coordination rules
@@ -53,7 +53,7 @@ Recompute before dispatch. The [original milestones](docs/ROADMAP.md) and [itera
 
 ## Proposed engine path
 
-[Review the graph and handoff experiment](research/coordination/README.md). Run `python -B tools/engine_plan.py --next`, then `python -B tools/graph_plan.py --state research/task-state.json --packet G08.01` for the prerequisite of G15.06. The [active graph](research/coordination/ACTIVE.md) includes 5 of the eight engine steps. [Adoption](docs/DEVELOPMENT_PATH.md#d-how-the-plan-changes) precedes implementation.
+[Review the graph and handoff experiment](research/coordination/README.md). Run `python -B tools/engine_plan.py --next`, then `python -B tools/engine_plan.py --packet G15.06`. The [active graph](research/coordination/ACTIVE.md) includes 5 of the eight engine steps. [Adoption](docs/DEVELOPMENT_PATH.md#d-how-the-plan-changes) precedes implementation.
 
 | Task | Change | Demonstration |
 |---|---|---|
