@@ -1,0 +1,1947 @@
+{
+  "binary_sha256": "353651dd796d5c9ce8b603cca4bafd1641c86338625c5bef639ad0febab7cc92",
+  "cost": {
+    "child_and_decode_ns": 34138800,
+    "stdout_bytes": 1511255,
+    "stdout_sha256": "a343a88295c54e9060058ad2e9abd524f35c94dcff2581c9440d29db8524f43b"
+  },
+  "counts": {
+    "Enclosure": 2565,
+    "Grouped": 1872,
+    "Invariant": 2496,
+    "NoSupportedPoint": 300,
+    "OverBudget": 3103,
+    "Resolved": 2144,
+    "Selected": 9077,
+    "exclusion_proofs": 300,
+    "ineligible_candidates": 14540,
+    "kernel_Eligible": 1769,
+    "kernel_NeedsExactSplit": 88,
+    "kernel_PointExcluded": 15,
+    "kernel_UnequalRates": 312,
+    "kernel_WrongObservable": 312,
+    "overpriced_candidates": 14703,
+    "tied_choices": 2408
+  },
+  "examples": [
+    {
+      "answers": [
+        {
+          "amount_mol": 1.0,
+          "max_balance_mol": 0.0
+        },
+        {
+          "amount_mol": 1.0,
+          "max_balance_mol": 0.0
+        },
+        {
+          "amount_mol": 1.0,
+          "max_balance_mol": 0.0
+        },
+        null
+      ],
+      "eligibility": {
+        "error_fmol": null,
+        "gates": [
+          "Eligible",
+          "Eligible",
+          "Eligible",
+          "NeedsExactSplit"
+        ]
+      },
+      "query": {
+        "rates": "1_and_1_per_s",
+        "reading_ppm": null,
+        "target": "Total",
+        "tolerance": "Tight"
+      }
+    },
+    {
+      "answers": [
+        {
+          "amount_mol": 1.0,
+          "max_balance_mol": 0.0
+        },
+        {
+          "amount_mol": 1.0,
+          "max_balance_mol": 0.0
+        },
+        {
+          "amount_mol": 1.0,
+          "max_balance_mol": 0.0
+        },
+        null
+      ],
+      "eligibility": {
+        "error_fmol": null,
+        "gates": [
+          "Eligible",
+          "Eligible",
+          "Eligible",
+          "NeedsExactSplit"
+        ]
+      },
+      "query": {
+        "rates": "1_and_1_per_s",
+        "reading_ppm": null,
+        "target": "Total",
+        "tolerance": "Loose"
+      }
+    },
+    {
+      "answers": [
+        null,
+        {
+          "amount_mol": 0.36787944117144233,
+          "max_balance_mol": 0.0
+        },
+        {
+          "amount_mol": 0.367879441171442,
+          "max_balance_mol": 0.0
+        },
+        null
+      ],
+      "eligibility": {
+        "error_fmol": [
+          0,
+          1
+        ],
+        "gates": [
+          "WrongObservable",
+          "Eligible",
+          "Eligible",
+          "NeedsExactSplit"
+        ]
+      },
+      "query": {
+        "rates": "1_and_1_per_s",
+        "reading_ppm": null,
+        "target": "RemainingA",
+        "tolerance": "Tight"
+      }
+    },
+    {
+      "answers": [
+        null,
+        {
+          "amount_mol": 0.36787944117144233,
+          "max_balance_mol": 0.0
+        },
+        {
+          "amount_mol": 0.367879441171442,
+          "max_balance_mol": 0.0
+        },
+        null
+      ],
+      "eligibility": {
+        "error_fmol": [
+          0,
+          1
+        ],
+        "gates": [
+          "WrongObservable",
+          "Eligible",
+          "Eligible",
+          "NeedsExactSplit"
+        ]
+      },
+      "query": {
+        "rates": "1_and_1_per_s",
+        "reading_ppm": null,
+        "target": "RemainingA",
+        "tolerance": "Loose"
+      }
+    },
+    {
+      "answers": [
+        {
+          "amount_mol": 1.0,
+          "max_balance_mol": 0.0
+        },
+        null,
+        {
+          "amount_mol": 1.0,
+          "max_balance_mol": 0.0
+        },
+        null
+      ],
+      "eligibility": {
+        "error_fmol": null,
+        "gates": [
+          "Eligible",
+          "UnequalRates",
+          "Eligible",
+          "NeedsExactSplit"
+        ]
+      },
+      "query": {
+        "rates": "1_and_3_per_s",
+        "reading_ppm": null,
+        "target": "Total",
+        "tolerance": "Tight"
+      }
+    },
+    {
+      "answers": [
+        {
+          "amount_mol": 1.0,
+          "max_balance_mol": 0.0
+        },
+        null,
+        {
+          "amount_mol": 1.0,
+          "max_balance_mol": 0.0
+        },
+        null
+      ],
+      "eligibility": {
+        "error_fmol": null,
+        "gates": [
+          "Eligible",
+          "UnequalRates",
+          "Eligible",
+          "NeedsExactSplit"
+        ]
+      },
+      "query": {
+        "rates": "1_and_3_per_s",
+        "reading_ppm": null,
+        "target": "Total",
+        "tolerance": "Loose"
+      }
+    },
+    {
+      "answers": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "eligibility": {
+        "error_fmol": [
+          159046186401789,
+          159046186401790
+        ],
+        "gates": [
+          "WrongObservable",
+          "UnequalRates",
+          "PointExcluded",
+          "NeedsExactSplit"
+        ]
+      },
+      "query": {
+        "rates": "1_and_3_per_s",
+        "reading_ppm": null,
+        "target": "RemainingA",
+        "tolerance": "Tight"
+      }
+    },
+    {
+      "answers": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "eligibility": {
+        "error_fmol": [
+          159046186401789,
+          159046186401790
+        ],
+        "gates": [
+          "WrongObservable",
+          "UnequalRates",
+          "PointExcluded",
+          "NeedsExactSplit"
+        ]
+      },
+      "query": {
+        "rates": "1_and_3_per_s",
+        "reading_ppm": null,
+        "target": "RemainingA",
+        "tolerance": "Loose"
+      }
+    },
+    {
+      "answers": [
+        {
+          "amount_mol": 1.0,
+          "max_balance_mol": 0.0
+        },
+        {
+          "amount_mol": 1.0,
+          "max_balance_mol": 0.0
+        },
+        {
+          "amount_mol": 1.0,
+          "max_balance_mol": 0.0
+        },
+        {
+          "amount_mol": 1.0,
+          "max_balance_mol": 0.0
+        }
+      ],
+      "eligibility": {
+        "error_fmol": null,
+        "gates": [
+          "Eligible",
+          "Eligible",
+          "Eligible",
+          "Eligible"
+        ]
+      },
+      "query": {
+        "rates": "1_and_1_per_s",
+        "reading_ppm": [
+          0,
+          0
+        ],
+        "target": "Total",
+        "tolerance": "Tight"
+      }
+    },
+    {
+      "answers": [
+        {
+          "amount_mol": 1.0,
+          "max_balance_mol": 0.0
+        },
+        {
+          "amount_mol": 1.0,
+          "max_balance_mol": 0.0
+        },
+        {
+          "amount_mol": 1.0,
+          "max_balance_mol": 0.0
+        },
+        {
+          "amount_mol": 1.0,
+          "max_balance_mol": 0.0
+        }
+      ],
+      "eligibility": {
+        "error_fmol": null,
+        "gates": [
+          "Eligible",
+          "Eligible",
+          "Eligible",
+          "Eligible"
+        ]
+      },
+      "query": {
+        "rates": "1_and_1_per_s",
+        "reading_ppm": [
+          0,
+          0
+        ],
+        "target": "Total",
+        "tolerance": "Loose"
+      }
+    },
+    {
+      "answers": [
+        null,
+        {
+          "amount_mol": 0.36787944117144233,
+          "max_balance_mol": 0.0
+        },
+        {
+          "amount_mol": 0.367879441171442,
+          "max_balance_mol": 0.0
+        },
+        {
+          "amount_mol": 0.36787944117144233,
+          "max_balance_mol": 0.0
+        }
+      ],
+      "eligibility": {
+        "error_fmol": [
+          0,
+          1
+        ],
+        "gates": [
+          "WrongObservable",
+          "Eligible",
+          "Eligible",
+          "Eligible"
+        ]
+      },
+      "query": {
+        "rates": "1_and_1_per_s",
+        "reading_ppm": [
+          0,
+          0
+        ],
+        "target": "RemainingA",
+        "tolerance": "Tight"
+      }
+    },
+    {
+      "answers": [
+        null,
+        {
+          "amount_mol": 0.36787944117144233,
+          "max_balance_mol": 0.0
+        },
+        {
+          "amount_mol": 0.367879441171442,
+          "max_balance_mol": 0.0
+        },
+        {
+          "amount_mol": 0.36787944117144233,
+          "max_balance_mol": 0.0
+        }
+      ],
+      "eligibility": {
+        "error_fmol": [
+          0,
+          1
+        ],
+        "gates": [
+          "WrongObservable",
+          "Eligible",
+          "Eligible",
+          "Eligible"
+        ]
+      },
+      "query": {
+        "rates": "1_and_1_per_s",
+        "reading_ppm": [
+          0,
+          0
+        ],
+        "target": "RemainingA",
+        "tolerance": "Loose"
+      }
+    },
+    {
+      "answers": [
+        {
+          "amount_mol": 1.0,
+          "max_balance_mol": 0.0
+        },
+        null,
+        {
+          "amount_mol": 1.0,
+          "max_balance_mol": 0.0
+        },
+        {
+          "amount_mol": 1.0,
+          "max_balance_mol": 0.0
+        }
+      ],
+      "eligibility": {
+        "error_fmol": null,
+        "gates": [
+          "Eligible",
+          "UnequalRates",
+          "Eligible",
+          "Eligible"
+        ]
+      },
+      "query": {
+        "rates": "1_and_3_per_s",
+        "reading_ppm": [
+          0,
+          0
+        ],
+        "target": "Total",
+        "tolerance": "Tight"
+      }
+    },
+    {
+      "answers": [
+        {
+          "amount_mol": 1.0,
+          "max_balance_mol": 0.0
+        },
+        null,
+        {
+          "amount_mol": 1.0,
+          "max_balance_mol": 0.0
+        },
+        {
+          "amount_mol": 1.0,
+          "max_balance_mol": 0.0
+        }
+      ],
+      "eligibility": {
+        "error_fmol": null,
+        "gates": [
+          "Eligible",
+          "UnequalRates",
+          "Eligible",
+          "Eligible"
+        ]
+      },
+      "query": {
+        "rates": "1_and_3_per_s",
+        "reading_ppm": [
+          0,
+          0
+        ],
+        "target": "Total",
+        "tolerance": "Loose"
+      }
+    },
+    {
+      "answers": [
+        null,
+        null,
+        {
+          "amount_mol": 0.049787068367863,
+          "max_balance_mol": 0.0
+        },
+        {
+          "amount_mol": 0.049787068367863944,
+          "max_balance_mol": 0.0
+        }
+      ],
+      "eligibility": {
+        "error_fmol": [
+          0,
+          1
+        ],
+        "gates": [
+          "WrongObservable",
+          "UnequalRates",
+          "Eligible",
+          "Eligible"
+        ]
+      },
+      "query": {
+        "rates": "1_and_3_per_s",
+        "reading_ppm": [
+          0,
+          0
+        ],
+        "target": "RemainingA",
+        "tolerance": "Tight"
+      }
+    },
+    {
+      "answers": [
+        null,
+        null,
+        {
+          "amount_mol": 0.049787068367863,
+          "max_balance_mol": 0.0
+        },
+        {
+          "amount_mol": 0.049787068367863944,
+          "max_balance_mol": 0.0
+        }
+      ],
+      "eligibility": {
+        "error_fmol": [
+          0,
+          1
+        ],
+        "gates": [
+          "WrongObservable",
+          "UnequalRates",
+          "Eligible",
+          "Eligible"
+        ]
+      },
+      "query": {
+        "rates": "1_and_3_per_s",
+        "reading_ppm": [
+          0,
+          0
+        ],
+        "target": "RemainingA",
+        "tolerance": "Loose"
+      }
+    },
+    {
+      "answers": [
+        {
+          "amount_mol": 1.0,
+          "max_balance_mol": 0.0
+        },
+        {
+          "amount_mol": 1.0,
+          "max_balance_mol": 0.0
+        },
+        {
+          "amount_mol": 1.0,
+          "max_balance_mol": 0.0
+        },
+        {
+          "amount_mol": 1.0,
+          "max_balance_mol": 0.0
+        }
+      ],
+      "eligibility": {
+        "error_fmol": null,
+        "gates": [
+          "Eligible",
+          "Eligible",
+          "Eligible",
+          "Eligible"
+        ]
+      },
+      "query": {
+        "rates": "1_and_1_per_s",
+        "reading_ppm": [
+          500000,
+          0
+        ],
+        "target": "Total",
+        "tolerance": "Tight"
+      }
+    },
+    {
+      "answers": [
+        {
+          "amount_mol": 1.0,
+          "max_balance_mol": 0.0
+        },
+        {
+          "amount_mol": 1.0,
+          "max_balance_mol": 0.0
+        },
+        {
+          "amount_mol": 1.0,
+          "max_balance_mol": 0.0
+        },
+        {
+          "amount_mol": 1.0,
+          "max_balance_mol": 0.0
+        }
+      ],
+      "eligibility": {
+        "error_fmol": null,
+        "gates": [
+          "Eligible",
+          "Eligible",
+          "Eligible",
+          "Eligible"
+        ]
+      },
+      "query": {
+        "rates": "1_and_1_per_s",
+        "reading_ppm": [
+          500000,
+          0
+        ],
+        "target": "Total",
+        "tolerance": "Loose"
+      }
+    },
+    {
+      "answers": [
+        null,
+        {
+          "amount_mol": 0.36787944117144233,
+          "max_balance_mol": 0.0
+        },
+        {
+          "amount_mol": 0.367879441171442,
+          "max_balance_mol": 0.0
+        },
+        {
+          "amount_mol": 0.36787944117144233,
+          "max_balance_mol": 0.0
+        }
+      ],
+      "eligibility": {
+        "error_fmol": [
+          0,
+          1
+        ],
+        "gates": [
+          "WrongObservable",
+          "Eligible",
+          "Eligible",
+          "Eligible"
+        ]
+      },
+      "query": {
+        "rates": "1_and_1_per_s",
+        "reading_ppm": [
+          500000,
+          0
+        ],
+        "target": "RemainingA",
+        "tolerance": "Tight"
+      }
+    },
+    {
+      "answers": [
+        null,
+        {
+          "amount_mol": 0.36787944117144233,
+          "max_balance_mol": 0.0
+        },
+        {
+          "amount_mol": 0.367879441171442,
+          "max_balance_mol": 0.0
+        },
+        {
+          "amount_mol": 0.36787944117144233,
+          "max_balance_mol": 0.0
+        }
+      ],
+      "eligibility": {
+        "error_fmol": [
+          0,
+          1
+        ],
+        "gates": [
+          "WrongObservable",
+          "Eligible",
+          "Eligible",
+          "Eligible"
+        ]
+      },
+      "query": {
+        "rates": "1_and_1_per_s",
+        "reading_ppm": [
+          500000,
+          0
+        ],
+        "target": "RemainingA",
+        "tolerance": "Loose"
+      }
+    },
+    {
+      "answers": [
+        {
+          "amount_mol": 1.0,
+          "max_balance_mol": 0.0
+        },
+        null,
+        {
+          "amount_mol": 1.0,
+          "max_balance_mol": 0.0
+        },
+        {
+          "amount_mol": 1.0,
+          "max_balance_mol": 0.0
+        }
+      ],
+      "eligibility": {
+        "error_fmol": null,
+        "gates": [
+          "Eligible",
+          "UnequalRates",
+          "Eligible",
+          "Eligible"
+        ]
+      },
+      "query": {
+        "rates": "1_and_3_per_s",
+        "reading_ppm": [
+          500000,
+          0
+        ],
+        "target": "Total",
+        "tolerance": "Tight"
+      }
+    },
+    {
+      "answers": [
+        {
+          "amount_mol": 1.0,
+          "max_balance_mol": 0.0
+        },
+        null,
+        {
+          "amount_mol": 1.0,
+          "max_balance_mol": 0.0
+        },
+        {
+          "amount_mol": 1.0,
+          "max_balance_mol": 0.0
+        }
+      ],
+      "eligibility": {
+        "error_fmol": null,
+        "gates": [
+          "Eligible",
+          "UnequalRates",
+          "Eligible",
+          "Eligible"
+        ]
+      },
+      "query": {
+        "rates": "1_and_3_per_s",
+        "reading_ppm": [
+          500000,
+          0
+        ],
+        "target": "Total",
+        "tolerance": "Loose"
+      }
+    },
+    {
+      "answers": [
+        null,
+        null,
+        {
+          "amount_mol": 0.208833254769653,
+          "max_balance_mol": 0.0
+        },
+        {
+          "amount_mol": 0.20883325476965314,
+          "max_balance_mol": 0.0
+        }
+      ],
+      "eligibility": {
+        "error_fmol": [
+          0,
+          1
+        ],
+        "gates": [
+          "WrongObservable",
+          "UnequalRates",
+          "Eligible",
+          "Eligible"
+        ]
+      },
+      "query": {
+        "rates": "1_and_3_per_s",
+        "reading_ppm": [
+          500000,
+          0
+        ],
+        "target": "RemainingA",
+        "tolerance": "Tight"
+      }
+    },
+    {
+      "answers": [
+        null,
+        null,
+        {
+          "amount_mol": 0.208833254769653,
+          "max_balance_mol": 0.0
+        },
+        {
+          "amount_mol": 0.20883325476965314,
+          "max_balance_mol": 0.0
+        }
+      ],
+      "eligibility": {
+        "error_fmol": [
+          0,
+          1
+        ],
+        "gates": [
+          "WrongObservable",
+          "UnequalRates",
+          "Eligible",
+          "Eligible"
+        ]
+      },
+      "query": {
+        "rates": "1_and_3_per_s",
+        "reading_ppm": [
+          500000,
+          0
+        ],
+        "target": "RemainingA",
+        "tolerance": "Loose"
+      }
+    },
+    {
+      "answers": [
+        {
+          "amount_mol": 1.0,
+          "max_balance_mol": 0.0
+        },
+        {
+          "amount_mol": 1.0,
+          "max_balance_mol": 0.0
+        },
+        {
+          "amount_mol": 1.0,
+          "max_balance_mol": 0.0
+        },
+        {
+          "amount_mol": 1.0,
+          "max_balance_mol": 0.0
+        }
+      ],
+      "eligibility": {
+        "error_fmol": null,
+        "gates": [
+          "Eligible",
+          "Eligible",
+          "Eligible",
+          "Eligible"
+        ]
+      },
+      "query": {
+        "rates": "1_and_1_per_s",
+        "reading_ppm": [
+          1000000,
+          0
+        ],
+        "target": "Total",
+        "tolerance": "Tight"
+      }
+    },
+    {
+      "answers": [
+        {
+          "amount_mol": 1.0,
+          "max_balance_mol": 0.0
+        },
+        {
+          "amount_mol": 1.0,
+          "max_balance_mol": 0.0
+        },
+        {
+          "amount_mol": 1.0,
+          "max_balance_mol": 0.0
+        },
+        {
+          "amount_mol": 1.0,
+          "max_balance_mol": 0.0
+        }
+      ],
+      "eligibility": {
+        "error_fmol": null,
+        "gates": [
+          "Eligible",
+          "Eligible",
+          "Eligible",
+          "Eligible"
+        ]
+      },
+      "query": {
+        "rates": "1_and_1_per_s",
+        "reading_ppm": [
+          1000000,
+          0
+        ],
+        "target": "Total",
+        "tolerance": "Loose"
+      }
+    },
+    {
+      "answers": [
+        null,
+        {
+          "amount_mol": 0.36787944117144233,
+          "max_balance_mol": 0.0
+        },
+        {
+          "amount_mol": 0.367879441171442,
+          "max_balance_mol": 0.0
+        },
+        {
+          "amount_mol": 0.36787944117144233,
+          "max_balance_mol": 0.0
+        }
+      ],
+      "eligibility": {
+        "error_fmol": [
+          0,
+          1
+        ],
+        "gates": [
+          "WrongObservable",
+          "Eligible",
+          "Eligible",
+          "Eligible"
+        ]
+      },
+      "query": {
+        "rates": "1_and_1_per_s",
+        "reading_ppm": [
+          1000000,
+          0
+        ],
+        "target": "RemainingA",
+        "tolerance": "Tight"
+      }
+    },
+    {
+      "answers": [
+        null,
+        {
+          "amount_mol": 0.36787944117144233,
+          "max_balance_mol": 0.0
+        },
+        {
+          "amount_mol": 0.367879441171442,
+          "max_balance_mol": 0.0
+        },
+        {
+          "amount_mol": 0.36787944117144233,
+          "max_balance_mol": 0.0
+        }
+      ],
+      "eligibility": {
+        "error_fmol": [
+          0,
+          1
+        ],
+        "gates": [
+          "WrongObservable",
+          "Eligible",
+          "Eligible",
+          "Eligible"
+        ]
+      },
+      "query": {
+        "rates": "1_and_1_per_s",
+        "reading_ppm": [
+          1000000,
+          0
+        ],
+        "target": "RemainingA",
+        "tolerance": "Loose"
+      }
+    },
+    {
+      "answers": [
+        {
+          "amount_mol": 1.0,
+          "max_balance_mol": 0.0
+        },
+        null,
+        {
+          "amount_mol": 1.0,
+          "max_balance_mol": 0.0
+        },
+        {
+          "amount_mol": 1.0,
+          "max_balance_mol": 0.0
+        }
+      ],
+      "eligibility": {
+        "error_fmol": null,
+        "gates": [
+          "Eligible",
+          "UnequalRates",
+          "Eligible",
+          "Eligible"
+        ]
+      },
+      "query": {
+        "rates": "1_and_3_per_s",
+        "reading_ppm": [
+          1000000,
+          0
+        ],
+        "target": "Total",
+        "tolerance": "Tight"
+      }
+    },
+    {
+      "answers": [
+        {
+          "amount_mol": 1.0,
+          "max_balance_mol": 0.0
+        },
+        null,
+        {
+          "amount_mol": 1.0,
+          "max_balance_mol": 0.0
+        },
+        {
+          "amount_mol": 1.0,
+          "max_balance_mol": 0.0
+        }
+      ],
+      "eligibility": {
+        "error_fmol": null,
+        "gates": [
+          "Eligible",
+          "UnequalRates",
+          "Eligible",
+          "Eligible"
+        ]
+      },
+      "query": {
+        "rates": "1_and_3_per_s",
+        "reading_ppm": [
+          1000000,
+          0
+        ],
+        "target": "Total",
+        "tolerance": "Loose"
+      }
+    },
+    {
+      "answers": [
+        null,
+        null,
+        {
+          "amount_mol": 0.367879441171442,
+          "max_balance_mol": 0.0
+        },
+        {
+          "amount_mol": 0.36787944117144233,
+          "max_balance_mol": 0.0
+        }
+      ],
+      "eligibility": {
+        "error_fmol": [
+          0,
+          1
+        ],
+        "gates": [
+          "WrongObservable",
+          "UnequalRates",
+          "Eligible",
+          "Eligible"
+        ]
+      },
+      "query": {
+        "rates": "1_and_3_per_s",
+        "reading_ppm": [
+          1000000,
+          0
+        ],
+        "target": "RemainingA",
+        "tolerance": "Tight"
+      }
+    },
+    {
+      "answers": [
+        null,
+        null,
+        {
+          "amount_mol": 0.367879441171442,
+          "max_balance_mol": 0.0
+        },
+        {
+          "amount_mol": 0.36787944117144233,
+          "max_balance_mol": 0.0
+        }
+      ],
+      "eligibility": {
+        "error_fmol": [
+          0,
+          1
+        ],
+        "gates": [
+          "WrongObservable",
+          "UnequalRates",
+          "Eligible",
+          "Eligible"
+        ]
+      },
+      "query": {
+        "rates": "1_and_3_per_s",
+        "reading_ppm": [
+          1000000,
+          0
+        ],
+        "target": "RemainingA",
+        "tolerance": "Loose"
+      }
+    },
+    {
+      "answers": [
+        {
+          "amount_mol": 1.0,
+          "max_balance_mol": 0.0
+        },
+        {
+          "amount_mol": 1.0,
+          "max_balance_mol": 0.0
+        },
+        {
+          "amount_mol": 1.0,
+          "max_balance_mol": 0.0
+        },
+        null
+      ],
+      "eligibility": {
+        "error_fmol": null,
+        "gates": [
+          "Eligible",
+          "Eligible",
+          "Eligible",
+          "NeedsExactSplit"
+        ]
+      },
+      "query": {
+        "rates": "1_and_1_per_s",
+        "reading_ppm": [
+          500000,
+          30000
+        ],
+        "target": "Total",
+        "tolerance": "Tight"
+      }
+    },
+    {
+      "answers": [
+        {
+          "amount_mol": 1.0,
+          "max_balance_mol": 0.0
+        },
+        {
+          "amount_mol": 1.0,
+          "max_balance_mol": 0.0
+        },
+        {
+          "amount_mol": 1.0,
+          "max_balance_mol": 0.0
+        },
+        null
+      ],
+      "eligibility": {
+        "error_fmol": null,
+        "gates": [
+          "Eligible",
+          "Eligible",
+          "Eligible",
+          "NeedsExactSplit"
+        ]
+      },
+      "query": {
+        "rates": "1_and_1_per_s",
+        "reading_ppm": [
+          500000,
+          30000
+        ],
+        "target": "Total",
+        "tolerance": "Loose"
+      }
+    },
+    {
+      "answers": [
+        null,
+        {
+          "amount_mol": 0.36787944117144233,
+          "max_balance_mol": 0.0
+        },
+        {
+          "amount_mol": 0.367879441171442,
+          "max_balance_mol": 0.0
+        },
+        null
+      ],
+      "eligibility": {
+        "error_fmol": [
+          0,
+          1
+        ],
+        "gates": [
+          "WrongObservable",
+          "Eligible",
+          "Eligible",
+          "NeedsExactSplit"
+        ]
+      },
+      "query": {
+        "rates": "1_and_1_per_s",
+        "reading_ppm": [
+          500000,
+          30000
+        ],
+        "target": "RemainingA",
+        "tolerance": "Tight"
+      }
+    },
+    {
+      "answers": [
+        null,
+        {
+          "amount_mol": 0.36787944117144233,
+          "max_balance_mol": 0.0
+        },
+        {
+          "amount_mol": 0.367879441171442,
+          "max_balance_mol": 0.0
+        },
+        null
+      ],
+      "eligibility": {
+        "error_fmol": [
+          0,
+          1
+        ],
+        "gates": [
+          "WrongObservable",
+          "Eligible",
+          "Eligible",
+          "NeedsExactSplit"
+        ]
+      },
+      "query": {
+        "rates": "1_and_1_per_s",
+        "reading_ppm": [
+          500000,
+          30000
+        ],
+        "target": "RemainingA",
+        "tolerance": "Loose"
+      }
+    },
+    {
+      "answers": [
+        {
+          "amount_mol": 1.0,
+          "max_balance_mol": 0.0
+        },
+        null,
+        {
+          "amount_mol": 1.0,
+          "max_balance_mol": 0.0
+        },
+        null
+      ],
+      "eligibility": {
+        "error_fmol": null,
+        "gates": [
+          "Eligible",
+          "UnequalRates",
+          "Eligible",
+          "NeedsExactSplit"
+        ]
+      },
+      "query": {
+        "rates": "1_and_3_per_s",
+        "reading_ppm": [
+          500000,
+          30000
+        ],
+        "target": "Total",
+        "tolerance": "Tight"
+      }
+    },
+    {
+      "answers": [
+        {
+          "amount_mol": 1.0,
+          "max_balance_mol": 0.0
+        },
+        null,
+        {
+          "amount_mol": 1.0,
+          "max_balance_mol": 0.0
+        },
+        null
+      ],
+      "eligibility": {
+        "error_fmol": null,
+        "gates": [
+          "Eligible",
+          "UnequalRates",
+          "Eligible",
+          "NeedsExactSplit"
+        ]
+      },
+      "query": {
+        "rates": "1_and_3_per_s",
+        "reading_ppm": [
+          500000,
+          30000
+        ],
+        "target": "Total",
+        "tolerance": "Loose"
+      }
+    },
+    {
+      "answers": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "eligibility": {
+        "error_fmol": [
+          9542771184106,
+          9542771184108
+        ],
+        "gates": [
+          "WrongObservable",
+          "UnequalRates",
+          "PointExcluded",
+          "NeedsExactSplit"
+        ]
+      },
+      "query": {
+        "rates": "1_and_3_per_s",
+        "reading_ppm": [
+          500000,
+          30000
+        ],
+        "target": "RemainingA",
+        "tolerance": "Tight"
+      }
+    },
+    {
+      "answers": [
+        null,
+        null,
+        {
+          "amount_mol": 0.208833254769653,
+          "max_balance_mol": 0.0
+        },
+        null
+      ],
+      "eligibility": {
+        "error_fmol": [
+          9542771184106,
+          9542771184108
+        ],
+        "gates": [
+          "WrongObservable",
+          "UnequalRates",
+          "Eligible",
+          "NeedsExactSplit"
+        ]
+      },
+      "query": {
+        "rates": "1_and_3_per_s",
+        "reading_ppm": [
+          500000,
+          30000
+        ],
+        "target": "RemainingA",
+        "tolerance": "Loose"
+      }
+    },
+    {
+      "answers": [
+        {
+          "amount_mol": 1.0,
+          "max_balance_mol": 0.0
+        },
+        {
+          "amount_mol": 1.0,
+          "max_balance_mol": 0.0
+        },
+        {
+          "amount_mol": 1.0,
+          "max_balance_mol": 0.0
+        },
+        null
+      ],
+      "eligibility": {
+        "error_fmol": null,
+        "gates": [
+          "Eligible",
+          "Eligible",
+          "Eligible",
+          "NeedsExactSplit"
+        ]
+      },
+      "query": {
+        "rates": "1_and_1_per_s",
+        "reading_ppm": [
+          500000,
+          31437
+        ],
+        "target": "Total",
+        "tolerance": "Tight"
+      }
+    },
+    {
+      "answers": [
+        {
+          "amount_mol": 1.0,
+          "max_balance_mol": 0.0
+        },
+        {
+          "amount_mol": 1.0,
+          "max_balance_mol": 0.0
+        },
+        {
+          "amount_mol": 1.0,
+          "max_balance_mol": 0.0
+        },
+        null
+      ],
+      "eligibility": {
+        "error_fmol": null,
+        "gates": [
+          "Eligible",
+          "Eligible",
+          "Eligible",
+          "NeedsExactSplit"
+        ]
+      },
+      "query": {
+        "rates": "1_and_1_per_s",
+        "reading_ppm": [
+          500000,
+          31437
+        ],
+        "target": "Total",
+        "tolerance": "Loose"
+      }
+    },
+    {
+      "answers": [
+        null,
+        {
+          "amount_mol": 0.36787944117144233,
+          "max_balance_mol": 0.0
+        },
+        {
+          "amount_mol": 0.367879441171442,
+          "max_balance_mol": 0.0
+        },
+        null
+      ],
+      "eligibility": {
+        "error_fmol": [
+          0,
+          1
+        ],
+        "gates": [
+          "WrongObservable",
+          "Eligible",
+          "Eligible",
+          "NeedsExactSplit"
+        ]
+      },
+      "query": {
+        "rates": "1_and_1_per_s",
+        "reading_ppm": [
+          500000,
+          31437
+        ],
+        "target": "RemainingA",
+        "tolerance": "Tight"
+      }
+    },
+    {
+      "answers": [
+        null,
+        {
+          "amount_mol": 0.36787944117144233,
+          "max_balance_mol": 0.0
+        },
+        {
+          "amount_mol": 0.367879441171442,
+          "max_balance_mol": 0.0
+        },
+        null
+      ],
+      "eligibility": {
+        "error_fmol": [
+          0,
+          1
+        ],
+        "gates": [
+          "WrongObservable",
+          "Eligible",
+          "Eligible",
+          "NeedsExactSplit"
+        ]
+      },
+      "query": {
+        "rates": "1_and_1_per_s",
+        "reading_ppm": [
+          500000,
+          31437
+        ],
+        "target": "RemainingA",
+        "tolerance": "Loose"
+      }
+    },
+    {
+      "answers": [
+        {
+          "amount_mol": 1.0,
+          "max_balance_mol": 0.0
+        },
+        null,
+        {
+          "amount_mol": 1.0,
+          "max_balance_mol": 0.0
+        },
+        null
+      ],
+      "eligibility": {
+        "error_fmol": null,
+        "gates": [
+          "Eligible",
+          "UnequalRates",
+          "Eligible",
+          "NeedsExactSplit"
+        ]
+      },
+      "query": {
+        "rates": "1_and_3_per_s",
+        "reading_ppm": [
+          500000,
+          31437
+        ],
+        "target": "Total",
+        "tolerance": "Tight"
+      }
+    },
+    {
+      "answers": [
+        {
+          "amount_mol": 1.0,
+          "max_balance_mol": 0.0
+        },
+        null,
+        {
+          "amount_mol": 1.0,
+          "max_balance_mol": 0.0
+        },
+        null
+      ],
+      "eligibility": {
+        "error_fmol": null,
+        "gates": [
+          "Eligible",
+          "UnequalRates",
+          "Eligible",
+          "NeedsExactSplit"
+        ]
+      },
+      "query": {
+        "rates": "1_and_3_per_s",
+        "reading_ppm": [
+          500000,
+          31437
+        ],
+        "target": "Total",
+        "tolerance": "Loose"
+      }
+    },
+    {
+      "answers": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "eligibility": {
+        "error_fmol": [
+          9999869923825,
+          9999869923827
+        ],
+        "gates": [
+          "WrongObservable",
+          "UnequalRates",
+          "PointExcluded",
+          "NeedsExactSplit"
+        ]
+      },
+      "query": {
+        "rates": "1_and_3_per_s",
+        "reading_ppm": [
+          500000,
+          31437
+        ],
+        "target": "RemainingA",
+        "tolerance": "Tight"
+      }
+    },
+    {
+      "answers": [
+        null,
+        null,
+        {
+          "amount_mol": 0.208833254769653,
+          "max_balance_mol": 0.0
+        },
+        null
+      ],
+      "eligibility": {
+        "error_fmol": [
+          9999869923825,
+          9999869923827
+        ],
+        "gates": [
+          "WrongObservable",
+          "UnequalRates",
+          "Eligible",
+          "NeedsExactSplit"
+        ]
+      },
+      "query": {
+        "rates": "1_and_3_per_s",
+        "reading_ppm": [
+          500000,
+          31437
+        ],
+        "target": "RemainingA",
+        "tolerance": "Loose"
+      }
+    },
+    {
+      "answers": [
+        {
+          "amount_mol": 1.0,
+          "max_balance_mol": 0.0
+        },
+        {
+          "amount_mol": 1.0,
+          "max_balance_mol": 0.0
+        },
+        {
+          "amount_mol": 1.0,
+          "max_balance_mol": 0.0
+        },
+        null
+      ],
+      "eligibility": {
+        "error_fmol": null,
+        "gates": [
+          "Eligible",
+          "Eligible",
+          "Eligible",
+          "NeedsExactSplit"
+        ]
+      },
+      "query": {
+        "rates": "1_and_1_per_s",
+        "reading_ppm": [
+          500000,
+          31438
+        ],
+        "target": "Total",
+        "tolerance": "Tight"
+      }
+    },
+    {
+      "answers": [
+        {
+          "amount_mol": 1.0,
+          "max_balance_mol": 0.0
+        },
+        {
+          "amount_mol": 1.0,
+          "max_balance_mol": 0.0
+        },
+        {
+          "amount_mol": 1.0,
+          "max_balance_mol": 0.0
+        },
+        null
+      ],
+      "eligibility": {
+        "error_fmol": null,
+        "gates": [
+          "Eligible",
+          "Eligible",
+          "Eligible",
+          "NeedsExactSplit"
+        ]
+      },
+      "query": {
+        "rates": "1_and_1_per_s",
+        "reading_ppm": [
+          500000,
+          31438
+        ],
+        "target": "Total",
+        "tolerance": "Loose"
+      }
+    },
+    {
+      "answers": [
+        null,
+        {
+          "amount_mol": 0.36787944117144233,
+          "max_balance_mol": 0.0
+        },
+        {
+          "amount_mol": 0.367879441171442,
+          "max_balance_mol": 0.0
+        },
+        null
+      ],
+      "eligibility": {
+        "error_fmol": [
+          0,
+          1
+        ],
+        "gates": [
+          "WrongObservable",
+          "Eligible",
+          "Eligible",
+          "NeedsExactSplit"
+        ]
+      },
+      "query": {
+        "rates": "1_and_1_per_s",
+        "reading_ppm": [
+          500000,
+          31438
+        ],
+        "target": "RemainingA",
+        "tolerance": "Tight"
+      }
+    },
+    {
+      "answers": [
+        null,
+        {
+          "amount_mol": 0.36787944117144233,
+          "max_balance_mol": 0.0
+        },
+        {
+          "amount_mol": 0.367879441171442,
+          "max_balance_mol": 0.0
+        },
+        null
+      ],
+      "eligibility": {
+        "error_fmol": [
+          0,
+          1
+        ],
+        "gates": [
+          "WrongObservable",
+          "Eligible",
+          "Eligible",
+          "NeedsExactSplit"
+        ]
+      },
+      "query": {
+        "rates": "1_and_1_per_s",
+        "reading_ppm": [
+          500000,
+          31438
+        ],
+        "target": "RemainingA",
+        "tolerance": "Loose"
+      }
+    },
+    {
+      "answers": [
+        {
+          "amount_mol": 1.0,
+          "max_balance_mol": 0.0
+        },
+        null,
+        {
+          "amount_mol": 1.0,
+          "max_balance_mol": 0.0
+        },
+        null
+      ],
+      "eligibility": {
+        "error_fmol": null,
+        "gates": [
+          "Eligible",
+          "UnequalRates",
+          "Eligible",
+          "NeedsExactSplit"
+        ]
+      },
+      "query": {
+        "rates": "1_and_3_per_s",
+        "reading_ppm": [
+          500000,
+          31438
+        ],
+        "target": "Total",
+        "tolerance": "Tight"
+      }
+    },
+    {
+      "answers": [
+        {
+          "amount_mol": 1.0,
+          "max_balance_mol": 0.0
+        },
+        null,
+        {
+          "amount_mol": 1.0,
+          "max_balance_mol": 0.0
+        },
+        null
+      ],
+      "eligibility": {
+        "error_fmol": null,
+        "gates": [
+          "Eligible",
+          "UnequalRates",
+          "Eligible",
+          "NeedsExactSplit"
+        ]
+      },
+      "query": {
+        "rates": "1_and_3_per_s",
+        "reading_ppm": [
+          500000,
+          31438
+        ],
+        "target": "Total",
+        "tolerance": "Loose"
+      }
+    },
+    {
+      "answers": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "eligibility": {
+        "error_fmol": [
+          10000188016198,
+          10000188016200
+        ],
+        "gates": [
+          "WrongObservable",
+          "UnequalRates",
+          "PointExcluded",
+          "NeedsExactSplit"
+        ]
+      },
+      "query": {
+        "rates": "1_and_3_per_s",
+        "reading_ppm": [
+          500000,
+          31438
+        ],
+        "target": "RemainingA",
+        "tolerance": "Tight"
+      }
+    },
+    {
+      "answers": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "eligibility": {
+        "error_fmol": [
+          10000188016198,
+          10000188016200
+        ],
+        "gates": [
+          "WrongObservable",
+          "UnequalRates",
+          "PointExcluded",
+          "NeedsExactSplit"
+        ]
+      },
+      "query": {
+        "rates": "1_and_3_per_s",
+        "reading_ppm": [
+          500000,
+          31438
+        ],
+        "target": "RemainingA",
+        "tolerance": "Loose"
+      }
+    }
+  ],
+  "h2_cases": 624,
+  "lock_sha256_lf": "7d7c2c69aaaf58add71ddcf14f85fbfc82eec16396c2387c558a2cb86406bba1",
+  "maxima": {
+    "balance_mol": "1.1102230246251565404236316680908203125E-16",
+    "bounded_mol": "0.00999986992382622184104169846882831857175541405964343732335561731397244956784780861554639487882212752510057162",
+    "exact_mol": "9.42206431962243622730256246120050972043692627727606060667730199550154054244236633344526401328651E-16"
+  },
+  "prices": [
+    3344,
+    21807,
+    16051,
+    45928
+  ]
+}

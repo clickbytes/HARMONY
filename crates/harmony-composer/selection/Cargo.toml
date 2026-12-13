@@ -1,0 +1,15 @@
+[package]
+name = "harmony-selection"
+version = "0.1.0"
+edition = "2024"
+publish = false
+
+[dependencies]
+harmony-core = { path = "../../.." }
+harmony-reduction-pair = { path = "../../../knowledge/scale/reduction-pair" }
+serde = { version = "1", features = ["derive"] }
+serde_json = { version = "1", features = ["float_roundtrip"] }
+
+[[test]]
+name = "selection"
+path = "../../../research/experiments/R-H2-H3/selection.rs"

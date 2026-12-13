@@ -1,0 +1,16 @@
+{
+  "as_of": "2026-12-13 00:38:02 UTC",
+  "base": "d086fec1969807dc764dc47e04e1dcafb878b550",
+  "sha256_lf": {
+    "crates/harmony-composer/selection/.gitignore": "306fd52e74fca6746e12acc750f232de15e71da917756a1270d74c91f5eb7368",
+    "crates/harmony-composer/selection/Cargo.lock": "30cf98cf96807b6d66b6b78f6db2b7085dd3d9430c036027f3b80350bd48723b",
+    "crates/harmony-composer/selection/Cargo.toml": "d33f8ef9992f1fa026a5857d94e72b23be61785a02859fdc18503126638f51e9",
+    "crates/harmony-composer/selection/src/lib.rs": "0805fcc80ce63762ed2079c5cc9e26c94e850ce309e5c73a22b875a8747f6e45",
+    "crates/harmony-composer/selection/src/main.rs": "b39cb5bcaa02272b6aaf69aceac90ea5ad12a5db396352ae7a6f5a78456aa9ae",
+    "research/evidence/G05.03/calibration.json": "dd5e12495d93e4db6dfc5e0163e590e3e7b4858b7c9c75ed28fb57354117d065",
+    "research/experiments/R-H2-H3/.gitignore": "32dae3052f331ee34d628ef535709b301259a45df7c7522c4d35dcf49873f00b",
+    "research/experiments/R-H2-H3/protocol.md": "a80bef204f7b0001aa54ebca24d00f0e13faba843f5437b2276539227208d950",
+    "research/experiments/R-H2-H3/selection.rs": "28f05d1479cc93dcc4a15133129e271533da47ed621ab372fbbb917fea211323",
+    "research/experiments/R-H2-H3/study.py": "160ba1a511b762eb3e755068d47b3ebf7d802381d394faffe60b00fe0ce31db2"
+  }
+}

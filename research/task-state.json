@@ -834,6 +834,39 @@
         "research/experiments/R-MD/forecast.py",
         "research/experiments/R-MD/protocol.md"
       ]
+    },
+    "G05.03": {
+      "status": "accepted",
+      "outcome": "engineering_only",
+      "review_ref": "research/reviews/G05.03.md",
+      "reviewer": "/root/review_baseline",
+      "reviewed_revision": "sha256:0805fcc80ce63762ed2079c5cc9e26c94e850ce309e5c73a22b875a8747f6e45",
+      "evidence_refs": [
+        "research/authority.json",
+        "crates/harmony-composer/selection/.gitignore",
+        "crates/harmony-composer/selection/Cargo.lock",
+        "crates/harmony-composer/selection/Cargo.toml",
+        "crates/harmony-composer/selection/README.md",
+        "crates/harmony-composer/selection/src/lib.rs",
+        "crates/harmony-composer/selection/src/main.rs",
+        "research/evidence/G05.03/calibration.json",
+        "research/evidence/G05.03/checks.jsonl",
+        "research/evidence/G05.03/choice.html",
+        "research/evidence/G05.03/h2.json",
+        "research/evidence/G05.03/h3.json",
+        "research/evidence/G05.03/replay.json",
+        "research/experiments/R-H2-H3/.gitignore",
+        "research/experiments/R-H2-H3/README.md",
+        "research/experiments/R-H2-H3/benchmark.py",
+        "research/experiments/R-H2-H3/browser.py",
+        "research/experiments/R-H2-H3/calibration-lock.json",
+        "research/experiments/R-H2-H3/controls.py",
+        "research/experiments/R-H2-H3/oracle.py",
+        "research/experiments/R-H2-H3/protocol.md",
+        "research/experiments/R-H2-H3/replay.py",
+        "research/experiments/R-H2-H3/selection.rs",
+        "research/experiments/R-H2-H3/study.py"
+      ]
     }
   }
 }

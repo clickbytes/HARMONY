@@ -48,6 +48,8 @@ HARMONY is a long-term application and research ecosystem, not a finished univer
 
 [Where does diffusion work?](research/experiments/R-MD/) The [offline replay](research/evidence/G06.04/dimer.html) compares molecular displacement, the Rust diffusion forecast and a reference with inertia.
 
+[When is a simpler model enough?](research/experiments/R-H2-H3/) Explore the [offline model selector](research/evidence/G05.03/choice.html) and the cost of choosing again on every call.
+
 [Follow the iteration tree](docs/ITERATIONS.md) for the routes from the first transfer test to shared physical chemistry, the application and the independent research branches. The live queue comes from the [reviewed state](research/task-state.json).
 
 ## One framework, three connected products
