@@ -985,6 +985,40 @@
         "research/experiments/R-CELL/pybamm-files.json",
         "research/experiments/R-CELL/work-check.md"
       ]
+    },
+    "G07.02": {
+      "status": "accepted",
+      "outcome": "engineering_only",
+      "review_ref": "research/reviews/G07.02.md",
+      "reviewer": "/root/review_baseline",
+      "reviewed_revision": "sha256:2be2b3520a8647625f177b9cf2506d574e92d2e8c5f3b73a9fb06ff58dd105c2",
+      "evidence_refs": [
+        "research/authority.json",
+        "applications/amperes/design/.gitignore",
+        "applications/amperes/design/Cargo.lock",
+        "applications/amperes/design/Cargo.toml",
+        "applications/amperes/design/envelope.json",
+        "applications/amperes/design/src/bin/forecast.rs",
+        "applications/amperes/design/src/lib.rs",
+        "research/evidence/G07.02/checks.jsonl",
+        "research/evidence/G07.02/development.json",
+        "research/evidence/G07.02/forecast.json",
+        "research/experiments/R-CELL-SEARCH/check.py",
+        "research/experiments/R-CELL-SEARCH/forecast-lock.json",
+        "research/experiments/R-CELL-SEARCH/live.py",
+        "research/experiments/R-CELL-SEARCH/prediction.md",
+        "research/experiments/R-CELL-SEARCH/protocol.md",
+        "research/experiments/R-CELL-SEARCH/spme-files.json",
+        "applications/amperes/design/README.md",
+        "applications/amperes/design/src/bin/direct.rs",
+        "research/evidence/G07.02/design.html",
+        "research/evidence/G07.02/evaluation/checks.jsonl",
+        "research/evidence/G07.02/evaluation/holdout.json",
+        "research/evidence/G07.02/evaluation/score.json",
+        "research/experiments/R-CELL-SEARCH/README.md",
+        "research/experiments/R-CELL-SEARCH/browser.py",
+        "research/experiments/R-CELL-SEARCH/score.py"
+      ]
     }
   }
 }
