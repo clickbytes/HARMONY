@@ -9,11 +9,12 @@ The coordinator follows [AGENTS.md](AGENTS.md) and the [handoff](docs/AGENT_HAND
 ```sh
 python tools/graph_plan.py --validate
 python tools/graph_plan.py --state research/task-state.json --ready
+python tools/preflight.py --summary
 python tools/graph_plan.py --state research/task-state.json --packet G13.01
 python tools/preflight.py G13.01 --path docs/RELEASE.md
 ```
 
-The [graph](research/graph-plan.json) defines the gate. The [state](research/task-state.json) replays the [events](research/task-events.jsonl). Check prerequisite evidence, authority and existing leases. Repeat `--path` for every proposed output. Readiness and a successful preflight grant no permission.
+The [graph](research/graph-plan.json) defines the gate. The [state](research/task-state.json) replays the [events](research/task-events.jsonl). [Summary groups](docs/ECOSYSTEM_PROTOCOL.md#local-preflight-and-source-comparison) show scope only. Verify evidence, authority and leases. Repeat `--path` for every output. No command grants permission.
 
 Send the packet ID and a short assignment. Workers read only the rules, packet and named inputs needed for their role.
 
@@ -29,7 +30,7 @@ Use [current priorities](#current-priorities) to choose work, [coordination rule
 
 ## Current priorities
 
-Snapshot at [6026576](https://github.com/clickbytes/HARMONY/commit/60265766dac54afa30b1dcc1c29a77d9bffad5db). Recompute before dispatch. The [original milestones](docs/ROADMAP.md) and [iteration tree](docs/ITERATIONS.md) preserve earlier decisions.
+Snapshot at [3be1df0](https://github.com/clickbytes/HARMONY/commit/3be1df082de978bdb56e75ec003f78c132c13dde). Recompute before dispatch. The [original milestones](docs/ROADMAP.md) and [iteration tree](docs/ITERATIONS.md) preserve earlier decisions.
 
 | Priority | Assignment | Stop or advance |
 |---|---|---|
@@ -46,9 +47,9 @@ Snapshot at [6026576](https://github.com/clickbytes/HARMONY/commit/60265766dac54
 4. **Reviewer, read-only.** Check the exact diff and evidence independently. Replay a positive and a negative control. Report the first failing case or a scoped disposition. Recheck corrections against the original gate.
 5. **Coordinator.** Recheck HEAD and leases. Record limitations and close the reservation. Update [events and state together](research/LEDGER.md) only for a justified disposition. Recompute readiness. Engineering acceptance leaves scientific claims separate.
 
-**Token budget.** Use a small model for bounded checks. Start each worker with the assignment and named files. Aim for 100 words per return. Ask for more context only when a specific decision depends on it. Send corrections as a diff plus the failed check. Retain the full [iteration report](AGENTS.md#completion-and-handoff) once. Record actual token use when available. Use the [offline MCL pilot](research/interop/mcl.md) to compare handoff formats. Keep mandatory reviews and original evidence.
+**Token budget.** Use a small model for bounded checks. Send the assignment and named inputs. Aim for 100 words per return. Expand only for a specific decision. Send corrections as a diff plus the failed check. Retain one [iteration report](AGENTS.md#completion-and-handoff) with usage where available. Follow the [CodeGraph and RTK guidance](docs/AGENT_HANDOFF.md#choosing-context) and compare formats in the [offline MCL pilot](research/interop/mcl.md).
 
-**Example review request** — G13.01, read-only, base `6026576`, graph `0.2-proposed`, five minutes. Compare the packet’s hosted CI gate with `docs/RELEASE.md` and `research/reviews/G13.01-rehearsal.md`. Distinguish the Windows rehearsal from handbook checks. Return one missing proof and its source. Stop without launching CI.
+**Example review request** — G13.01, read-only, base `3be1df0`, graph `0.2-proposed`, five minutes. Compare the packet’s hosted CI gate with `docs/RELEASE.md` and `research/reviews/G13.01-rehearsal.md`. Distinguish the Windows rehearsal from handbook checks. Return one missing proof and its source. Stop without launching CI.
 
 ## Proposed engine path
 

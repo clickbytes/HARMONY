@@ -236,7 +236,7 @@ Similar equations may describe different physical mechanisms. Each capability mu
 
 **[Engine roadmap and multi-agent assignments](ROADMAP.md)** · [Dispatch one task](ROADMAP.md#dispatch-one-task) · [Proposed engine path](ROADMAP.md#proposed-engine-path)
 
-Select an ID from the current queue and use `python tools/graph_plan.py --state research/task-state.json --packet TASK_ID`. Check [the ledger](research/LEDGER.md), evidence and local scope. Partner work needs separate authorization. GERG is permanently reference-only.
+Use `python tools/preflight.py --summary` to see which dependency-ready tasks have matching local scope. Follow the [handoff](docs/AGENT_HANDOFF.md#choosing-context) for CodeGraph, RTK and MCL. Check the [ledger](research/LEDGER.md), task packet, evidence and individual output paths before assignment. Partner work needs separate authorization. GERG is permanently reference-only.
 
 <details>
 <summary>Operating documents and task selection</summary>

@@ -57,11 +57,15 @@ The [reviewed state](research/task-state.json) replays against [task events](res
 - [Check the impact of an input change](crates/harmony-research/impact/). The offline planner covers 82 files and 26 records. An analytical argument can survive loss of a numerical check. [Tests and limits](tests/invalidation/).
 - [Three-compartment transport](knowledge/models/networks/README.md) includes two internal edges and a changing source. The [offline report](research/evidence/G03.02/network.html) shows six resolutions. Both fixtures meet the stock error target at 16 and 32 steps per second. A larger control fails even at 32. See the [iteration log](research/iterations/2026-12-12-G03.02.md).
 
+### Agent coordination and replay
+
+The [scope summary](research/iterations/2026-12-13-coordination.md) groups the live queue in one pass. The [roadmap](ROADMAP.md) gives the assignment template. The [source guide](docs/RESEARCH_SOURCES.md) covers 13 scientific projects and one optional coordination experiment. The [MCL pilot](research/interop/mcl.md) reproduced 20 archived answers. HARMONY's local scoring checks preserve a failed accuracy decision even when balance passes. The effect on live agent cost remains unknown.
+
 ### Verification and next task
 
 The [integration log](research/evidence/integration-2026-12-12/checks.jsonl) records 24 successful commands. The [clean replay](research/evidence/integration-2026-12-12/clean-replay.jsonl) covered 11 commands in a new directory with cached packages. See [startup](docs/AGENT_HANDOFF.md) and [ledger instructions](research/LEDGER.md).
 
-Recompute readiness with `python tools/graph_plan.py --state research/task-state.json --ready`. G13.01 is the next core task, with owner license approval pending. G08.01, G09.01, G11.02, G11.03 and G12.02 are also eligible locally. Review local scope before proceeding. No upstream writes are authorized by readiness. GERG remains immutable.
+Recompute readiness with `python tools/graph_plan.py --state research/task-state.json --ready` and compare it with `python tools/preflight.py --summary`. At [3be1df0](https://github.com/clickbytes/HARMONY/commit/3be1df082de978bdb56e75ec003f78c132c13dde), only G13.01 matched local scope. [Software release](docs/RELEASE.md) still needs owner licensing, notices and hosted Windows evidence. G08.01, G09.01, G11.02, G11.03 and G12.02 have accepted prerequisites but need scope review. Seven partner tasks require external authorization. GERG remains immutable.
 
 General composition, cross-family execution, automatic scale changes, measured biochemical systems, prediction of emergence, an interactive scenario editor and accelerator backends remain open. No repository-wide license was found. Check rights before redistribution.
 

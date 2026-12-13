@@ -10,18 +10,39 @@ The lab's research programs were created around different questions and often ov
 
 The long-term question is whether a compact set of physically adequate, general interaction rules can describe or predict more phenomena across regimes. Do not assume one true generator, one scalar SEED, exact microstate recovery, or automatic emergence. Known physics runs regardless of alternative generator results. Biology, AMPERES materials design, nuclear/astro and observations are independent tests. Use effective domain models and existing solvers when necessary; track which information was imported.
 
+## Choosing context
+
+1. **Coordinator.** Run the queue checks below once per revision. Use the [scope groups](ECOSYSTEM_PROTOCOL.md#local-preflight-and-source-comparison) and [assignment template](../ROADMAP.md#dispatch-one-task). Give each worker a base SHA, one question, named inputs, authority, controls and stop rule. Recheck mutable state, scope and leases before writing.
+2. **CodeGraph.** Check for `.codegraph/` at the repository root. If absent, skip CodeGraph and use scoped searches. Only the user decides to index a new checkout. With an index, use `codegraph_explore` over MCP first for code questions. The CLI equivalent is `codegraph explore "path or symbol"`. Use `status`, `query`, `node`, `callers`, `callees`, `impact` and `affected` for narrower questions. Run `sync` only for an existing stale index. Keep indexes local.
+3. **RTK.** Follow the host's shell instructions. On RTK-configured machines prefix commands with `rtk`, for example `rtk git status -sb` and `rtk cargo test --locked --offline`. Use `rtk proxy python -B tools/preflight.py --summary` for exact JSON. Preserve raw output and exit codes for replay. Tool savings estimates do not measure total model costs.
+4. **MCL.** Use the [offline pilot](../research/interop/mcl.md) to compare handoffs. Only archived H7 replay requires the optional source. Keep model replies separate from verified evidence. A failed gate, unknown input or missing citation must survive summarization.
+
 ## Cold start and current queue
 
 Use the [engine roadmap](../ROADMAP.md) for task selection, the assignment template and independent review. The live queue below takes precedence over dated examples.
 
-1. Read [AGENTS](../AGENTS.md), [README](../README.md), [STATUS](../STATUS.md), [HYPOTHESIS](../HYPOTHESIS.md) and this handoff. Inspect `git status --short`, `git rev-parse HEAD`, branch and pending local work. No reset or overwrite. The historical inspected baseline is `d787d48d7c0f656a07cf613f056a0eb1e09d1561`; current HEAD will differ after adoption.
-2. Run the exact commands below from the root and record results. If a toolchain is missing, record the blocker, not a passed result.
+1. Read [AGENTS](../AGENTS.md), [README](../README.md), [STATUS](../STATUS.md), [HYPOTHESIS](../HYPOTHESIS.md) and this handoff. Inspect `git status --short`, `git rev-parse HEAD`, branch and pending local work. No reset or overwrite. Record the actual HEAD with the assignment.
+2. Run these queue checks from the root. Record commands, failures and missing tools. Use the repository's [test commands](#local-verification) for the corresponding work.
 
 ```sh
 python tools/graph_plan.py --validate
-python -m unittest discover -s tools -p 'test_graph_plan.py' -v
 python tools/graph_plan.py --state research/task-state.json --ready
 python tools/graph_plan.py --state research/task-state.json --events research/task-events.jsonl --validate
+python tools/preflight.py --summary
+```
+
+3. Check [current status](../STATUS.md), [task history](../research/LEDGER.md) and relevant reviews. The [original audit](AUDIT.md) and [baseline](../research/baseline.md) describe historical snapshots.
+4. Select one task. Run `python tools/graph_plan.py --state research/task-state.json --packet TASK_ID` and `python tools/preflight.py TASK_ID --path FILE` for the proposed outputs. Verify prerequisite evidence, authority and existing leases. Record scope, protocol, input hashes, test budget and writer. Stop at independent review or an explicit blocker. Update events and state together only when a disposition is justified.
+
+## Local verification
+
+The coordinator owns the full integration replay. Record it once and share its evidence path. Each worker runs the checks for their scope. The independent reviewer replays controls. Use the locked dependencies and [handbook build environment](HANDBOOK_BUILD.md) for the full suite.
+
+```sh
+python -m unittest discover -s tools -p 'test_graph_plan.py' -v
+python -m unittest discover -s tools -p 'test_preflight*.py' -v
+python -B tools/check_submodules.py
+python -B tools/mcl_pilot.py
 python -m unittest discover -s tools
 python tools/compare_consumers.py
 cargo test --manifest-path crates/harmony-knowledge/Cargo.toml --locked --offline
@@ -69,8 +90,6 @@ cargo test --locked --offline
 cargo run --locked --offline --example exchange
 ```
 
-3. Use [the current state](../STATUS.md), [12 December iteration](../research/iterations/2026-12-12.md), [decision history](../research/LEDGER.md) and actual review files. The adoption snapshot, [baseline](../research/baseline.md), [migration map](MIGRATION.md), [original audit](AUDIT.md) and first inventory preserve earlier observations. In particular, mentions of an absent CLI or an empty state there describe those earlier snapshots. The local code now includes a CLI, thermal SDK and reference checks. The archived runs retain the original Windows binary hash. Rebuilds can differ. Use the independent arithmetic audit on another build.
-4. Choose one task from the current queue. Use `python tools/graph_plan.py --state research/task-state.json --packet TASK_ID`. Verify dependencies, actual pins and local authority. The preflight map covers initial local outputs only. A later packet needs the same scoped review. Record any new map, protocol, input hashes, test budget and accountable writer. Keep the previous versions. Stop at independent review or an explicit blocker. Append the new decision and update the snapshot together only when the evidence warrants it. No upstream writes are authorized by readiness.
 
 Reproduce [the two gap diagnoses](../research/gaps/README.md) using the release builds and the separate Python checks. The task ledger governs the roadmap. The local gap histories record scientific and engineering limits. Acceptance in one does not confer closure in the other.
 

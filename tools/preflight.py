@@ -25,7 +25,7 @@ def path_in_scope(path, outputs, root):
                for item in outputs)
 
 
-def inspect(task_id, repo="HARMONY", paths=(), root=ROOT):
+def load_queue(root, repo):
     graph = load_json(root / "research/graph-plan.json")
     tasks, order = validate_graph(graph)
     state = reviewed_state(root / "research/graph-plan.json", root / "research/task-state.json",
@@ -38,18 +38,43 @@ def inspect(task_id, repo="HARMONY", paths=(), root=ROOT):
             or scope["writer_limit"] != 1
             or scope["independent_review_required"] is not True
             or scope["external_writes"] != []
+            or not isinstance(scope["local_output_paths"], dict)
             or "GERG" not in scope["historical_only"]):
         raise ValueError("unrecognized or incompatible local scope")
     if repo.strip().casefold() in {r.casefold() for r in scope["historical_only"]}:
         raise ValueError("historical reference only")
+    return tasks, eligible, scope
+
+
+def scope_group(task, scope):
+    if task["owner"] != "HARMONY" or task["external_authorization_required"]:
+        return "external"
+    outputs = scope["local_output_paths"].get(task["id"])
+    if not outputs or outputs != task["outputs"]:
+        return "scope_review"
+    return "scope_matches"
+
+
+def summary(root=ROOT):
+    """Classify the dependency-ready queue from one reviewed ledger replay."""
+    tasks, eligible, scope = load_queue(root, "HARMONY")
+    groups = {"scope_matches": [], "scope_review": [], "external": []}
+    for task_id in eligible:
+        groups[scope_group(tasks[task_id], scope)].append(task_id)
+    return {"graph_revision": scope["graph_revision"], **groups, "permission_granted": False}
+
+
+def inspect(task_id, repo="HARMONY", paths=(), root=ROOT):
+    tasks, eligible, scope = load_queue(root, repo)
     task = tasks[task_id]
-    if repo != "HARMONY" or task["owner"] != repo or task["external_authorization_required"]:
+    group = scope_group(task, scope)
+    if repo != "HARMONY" or group == "external":
         raise ValueError("external write outside local scope")
     if task_id not in eligible:
         raise ValueError(f"{task_id} is not ready. Dependency-ready tasks: {eligible}")
-    outputs = scope["local_output_paths"].get(task_id)
-    if not outputs or outputs != task["outputs"]:
+    if group != "scope_matches":
         raise ValueError("missing or inconsistent output scope")
+    outputs = scope["local_output_paths"][task_id]
     for path in paths:
         if not path_in_scope(path, outputs, root):
             raise ValueError("path outside declared outputs")
@@ -63,12 +88,22 @@ def inspect(task_id, repo="HARMONY", paths=(), root=ROOT):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("task")
-    parser.add_argument("--repo", default="HARMONY")
+    parser.add_argument("task", nargs="?")
+    parser.add_argument("--summary", action="store_true",
+                        help="group ready IDs by local scope without checking individual paths")
+    parser.add_argument("--repo")
     parser.add_argument("--path", action="append", default=[])
     args = parser.parse_args()
+    if args.summary and (args.task is not None or args.repo is not None or args.path):
+        parser.error("--summary cannot check a task, repository or path")
+    if not args.summary and args.task is None:
+        parser.error("provide a task ID or --summary")
     try:
-        print(json.dumps(inspect(args.task, args.repo, args.path), indent=2))
+        if args.summary:
+            print(json.dumps(summary(), separators=(",", ":")))
+        else:
+            repo = args.repo if args.repo is not None else "HARMONY"
+            print(json.dumps(inspect(args.task, repo, args.path), indent=2))
     except (OSError, ValueError, TypeError, KeyError) as exc:
         print(f"DECLINED: {exc}", file=sys.stderr)
         return 2

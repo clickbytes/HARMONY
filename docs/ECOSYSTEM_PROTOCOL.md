@@ -26,7 +26,15 @@ A cross-repository task proposal includes affected capability and task ID, exact
 
 ## Local preflight and source comparison
 
-Inspect a packet from the repository root with `python tools/preflight.py G00.01 --path research/baseline.md`. This read-only diagnostic compares the [local scope](../research/authority.json), [graph](../research/graph-plan.json) and [reviewed state](../research/task-state.json). It lists the initial packets' declared outputs and the reason to stop. Exit 0 means the path and packet match a local planning scope. Exit 2 means the check declined the request. The tool has no execution, delegation or permission-granting action. Broader documentation, tests or evidence work must have an explicit local scope in the current request and lease.
+From the repository root, `python tools/preflight.py --summary` groups dependency-ready IDs after checking the [graph](../research/graph-plan.json), [reviewed state](../research/task-state.json), events and [local scope](../research/authority.json). A malformed ledger stops the query.
+
+| Group | Coordinator decision |
+|---|---|
+| `scope_matches` | The declared output list matches. Read the packet and check each proposed path. |
+| `scope_review` | Local outputs are missing or inconsistent. Record a proposal for review before assigning edits. |
+| `external` | The task has a different owner or requires external authorization. Keep requests local without permission. |
+
+For a single task run `python tools/preflight.py G13.01 --path docs/RELEASE.md`. Replace the example ID and file together and repeat `--path` for every output. Exit 0 means the supplied paths and packet match local planning scope. Exit 2 means the check declined the request. Summary mode rejects task, repository and path arguments. Neither mode grants permission, delegates work or executes a task. Broader documentation, tests or evidence work must have an explicit local scope in the current request and lease.
 
 Before work, verify the current HEAD, pending changes, actual upstream evidence, user intent and named writer. An empty external-write list means no authorization was recorded. No permission follows from a public repository, dependency, advisor or accessible credential. Never route work to GERG. For each experiment retain the frozen protocol, attempts, commands, errors, limitations and review references in `research/`. Link material findings from [STATUS](../STATUS.md). Keep full records local unless separately authorized.
 

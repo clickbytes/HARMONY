@@ -1,6 +1,6 @@
 # HARMONY — agent operating contract
 
-**Status:** local operating instructions installed by the maintainer-requested roadmap adoption on 2026-12-12. The graph is the working planning baseline; all scientific and implementation gates remain unaccepted. This file does not grant GitHub write permissions, change the lab's release rules or supersede any upstream AGENTS.md.
+The [reviewed state](research/task-state.json) records accepted work against the [graph](research/graph-plan.json). Recompute readiness for every session. Engineering acceptance applies only to the reviewed scope. This file grants no GitHub write permissions, changes no release rules and leaves each upstream repository's own instructions in force.
 
 ## Mission
 
@@ -11,8 +11,13 @@ Build the local-first HARMONY runtime, SDK, executable knowledge library and res
 1. Read the user/maintainer request, this file, README, STATUS, `docs/AGENT_HANDOFF.md` and `docs/VISION.md`; read HYPOTHESIS and the relevant native repository rules for scientific work. Inspect HEAD, branch, git status and pending work; do not overwrite or reset others' work. Record exact baseline. If source unavailable, report it.
 2. Read the existing mathematical, model, research and validation specifications relevant to the task. Reconcile conflicts via a recorded decision; do not silently supersede source truth.
 3. Use `docs/DEVELOPMENT_PATH.md` for the capability path. Consult `docs/MASTER_GRAPH_PLAN.md` only for relevant sections and use `research/graph-plan.json` and `research/task-state.json` via the graph tool. Inspect `python tools/graph_plan.py --state research/task-state.json --ready` from the repository root. Do not invent a successful command if files/tools are absent.
-4. Select one task from the graph; get its packet with `--packet ID`. Check accepted dependencies and actual required artifacts, not just status. Verify permission separately. At the current empty reviewed-state baseline, G00.01 is the only ready task; start there. Recompute readiness on each later session, never hardcode a stale task.
+4. Compare the ready IDs with `python tools/preflight.py --summary`. Select one task, retrieve its stateful packet and verify the prerequisite evidence. Run the [individual preflight](docs/ECOSYSTEM_PROTOCOL.md#local-preflight-and-source-comparison) for every proposed output. Check authority separately. A scope match alone grants no permission.
 5. Freeze question, observable, units, scope, input hashes, reference, error criterion, controls, resource cap, expected artifacts and stop rule before evaluation. Record a local task lease and owner per adopted protocol. Use the smallest relevant context for executors; no full-repo dump.
+
+## Efficient coordination
+
+- Follow the [handoff](docs/AGENT_HANDOFF.md#choosing-context) and [assignment template](ROADMAP.md#dispatch-one-task). On indexed checkouts use CodeGraph before broad code searches. Skip it when `.codegraph/` is absent. Creating an index requires the user's decision.
+- Follow the host's RTK rules. Keep unfiltered output for evidence. Treat [MCL](research/interop/mcl.md) as an offline experiment. Preserve mandatory inputs, uncertainties, stop rules and independent review in every format.
 
 ## Work and evidence
 
