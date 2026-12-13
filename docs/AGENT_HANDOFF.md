@@ -58,6 +58,7 @@ cargo test --manifest-path knowledge/models/quantum/Cargo.toml --offline --locke
 python -I -B research/seed-audit/audit.py
 cargo test --manifest-path sdk/generator/Cargo.toml --offline --locked
 cargo test --manifest-path adapters/high_energy/Cargo.toml --offline --locked
+cargo test --manifest-path research/experiments/R-TIME/Cargo.toml --offline --locked
 cargo test --manifest-path knowledge/decoders/reference/Cargo.toml --locked --offline
 cargo test --locked --offline
 cargo run --locked --offline --example exchange

@@ -1153,6 +1153,31 @@
         "research/experiments/R-RG/protocol.md",
         "research/experiments/R-RG/source.py"
       ]
+    },
+    "G10.05": {
+      "status": "accepted",
+      "outcome": "engineering_only",
+      "review_ref": "research/reviews/G10.05.md",
+      "reviewer": "/root/review_baseline",
+      "reviewed_revision": "sha256:85c422bf87399dcb4d9b69b028ef903fe6b563fa36d6eca64ef289bcb73585dd",
+      "evidence_refs": [
+        "research/authority.json",
+        "registry/experimental-models.json",
+        "research/evidence/G10.05/archive.json",
+        "research/evidence/G10.05/audit.json",
+        "research/evidence/G10.05/checks.jsonl",
+        "research/evidence/G10.05/clocks.html",
+        "research/evidence/G10.05/initial.diff",
+        "research/experiments/R-TIME/.gitignore",
+        "research/experiments/R-TIME/Cargo.lock",
+        "research/experiments/R-TIME/Cargo.toml",
+        "research/experiments/R-TIME/README.md",
+        "research/experiments/R-TIME/audit.py",
+        "research/experiments/R-TIME/browser.py",
+        "research/experiments/R-TIME/protocol.md",
+        "research/experiments/R-TIME/src/lib.rs",
+        "research/experiments/R-TIME/src/main.rs"
+      ]
     }
   }
 }

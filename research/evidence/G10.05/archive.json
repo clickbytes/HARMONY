@@ -1,0 +1,23 @@
+{
+  "max_errors": {
+    "paired": 0.0,
+    "frequency": 8.881784197001252e-16,
+    "coherence": 6.4796043696850615e-16,
+    "norm": 4.440892098500626e-16,
+    "projection": 6.661338147750939e-16,
+    "fit": 6.661338147750939e-16,
+    "source": 1.7763568394002505e-15
+  },
+  "separated": [
+    1620,
+    1480,
+    697,
+    8,
+    0
+  ],
+  "rejected": 2781,
+  "cli_refusals": 4,
+  "grid_sha256": "3adcb3cb72f60f537623aebd1d8f11783a090824fe8816f43960d316b04b6b76",
+  "csv_sha256": "df831ee9079c5645dfe4dce7f75434bccbf7a89a24cdd276c3adc0504c8a9b79",
+  "archived_rows": 180
+}

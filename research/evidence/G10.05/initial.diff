@@ -1,0 +1,45 @@
+--- a/research/experiments/R-TIME/audit.py
++++ b/research/experiments/R-TIME/audit.py
+@@ -22,40 +21,0 @@
+-
+-
+-# Validate the versioned inputs independently of the records under review.
+-# The historical scope map evolves with subsequent tasks.
+-PINS = {
+-    "research/graph-plan.json": "49dc714059788bcb3139b3f3f573d26987545405199c6e96dd54ff4efb08f5b8",
+-    "research/reviews/G10.01.md": "1e169814af1ffd62ed6c1d5cc067bac9871cfb08ac491feeed9caac5588cd311",
+-    "research/reviews/G10.03.md": "a104080cf4d5db2f5c48abb8119e4e075f27fe03d5b7d35705a1d91bf7aacb72",
+-    "knowledge/models/quantum/Cargo.toml": "0b9ad9b59cca47d9f3fb170f9bb746bd5a1805911e85e8dd59de201e8cea8b1e",
+-    "knowledge/models/quantum/src/lib.rs": "8ad8a134f64a5f34c9f12460a59347813b4db156bd35b9a42214b1e33b7f0367",
+-    "knowledge/constants/si.json": "86b45aa14f0362d6dc1b872d59fc8b2dd212b3526b816de5a57c34aab068da19",
+-    "research/protocols/quantum.md": "0785c0ff4ba8cadabd01362e236f7de366bfa5dbff3300f32b5f9fc5fcd8d706",
+-    "registry/experimental-models.json": "b9f239a96b7602f491334a3e5ebd56259645acfaf877ec97947d5847e2db2842",
+-    "research/experiments/R-TIME/protocol.md": "8dce8912c1b3b671c8d0040ed16bcabb5a6cc31856f72329edad07e971bdb909",
+-    "research/experiments/R-TIME/Cargo.toml": "08fd6fda9b71151fc03bef5679bc6a859eecce265db7f704e9340de39ad60390",
+-    "research/experiments/R-TIME/Cargo.lock": "4072d598db4fd45b5e6d15cecbcf948ef32aebca72569a05a7e36f7b3b91db52",
+-    "research/experiments/R-TIME/src/lib.rs": "85c422bf87399dcb4d9b69b028ef903fe6b563fa36d6eca64ef289bcb73585dd",
+-    "research/experiments/R-TIME/src/main.rs": "cfe3605db08f65050695fcdb5b166af86f4d179b266badaccb764128ba69a6f8",
+-}
+-
+-
+-def check_pins(read):
+-    for name, expected in PINS.items():
+-        data = read(name).replace(b"\r\n", b"\n")
+-        if hashlib.sha256(data).hexdigest() != expected:
+-            raise ValueError(f"pin mismatch for {name}")
+-
+-
+-def pin_controls():
+-    root = Path(__file__).resolve().parents[3]
+-    inputs = {name: (root / name).read_bytes() for name in PINS}
+-    check_pins(inputs.__getitem__)
+-    for name, content in inputs.items():
+-        altered = {**inputs, name: content + b"\n"}
+-        try:
+-            check_pins(altered.__getitem__)
+-        except ValueError as exc:
+-            assert name in str(exc)
+-        else:
+-            raise ValueError(f"accepted altered source {name}")
+@@ -337 +296,0 @@
+-    pin_controls()

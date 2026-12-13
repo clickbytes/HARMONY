@@ -1,0 +1,84 @@
+{
+  "id": "HARMONY/R-TIME/probe-0",
+  "version": "0.1.0",
+  "kind": "experimental-comparison",
+  "owner": "HARMONY",
+  "task": "G10.05",
+  "enabled_by_default": false,
+  "validation": "synthetic finite grid only",
+  "status": "quarantined",
+  "entry": "research/experiments/R-TIME/Cargo.toml",
+  "protocol": "research/experiments/R-TIME/protocol.md",
+  "protocol_sha256": "8dce8912c1b3b671c8d0040ed16bcabb5a6cc31856f72329edad07e971bdb909",
+  "source": {
+    "owner": "time-matters",
+    "revision": "d5a13735bbb0a6959e480645c4eba931214e0908",
+    "claim": "D5-013",
+    "license": "CC0-1.0",
+    "crosscheck": "research/evidence/G10.05/archive.json"
+  },
+  "uses": [
+    "knowledge/models/quantum/src/lib.rs#preparations"
+  ],
+  "frame": "Ordered binary occupation basis 0,1,2,S with reference XOR transport",
+  "units": "Dimensionless model time, radians, hbar = 1, probabilities and rate ratios dimensionless",
+  "inputs": {
+    "gaps": [
+      1,
+      1.31,
+      1.73,
+      0.7
+    ],
+    "probe_pairs_01_02_12": [
+      0.057,
+      0.083,
+      0.12
+    ],
+    "source_strengths": [
+      0,
+      0.015625,
+      0.0625
+    ],
+    "reference": "JiS = lambda ai aS",
+    "alternative": "Double only J0S",
+    "source": 1,
+    "probe": "+X with other probes in ground states, separate copies per axis",
+    "common_rate_range": [
+      0.9,
+      1
+    ],
+    "decision_ticks": "j/100 for integers j=0..90",
+    "axes": [
+      "X",
+      "Y",
+      "Z",
+      "XY"
+    ],
+    "probes": "All nonempty subsets of 0,1,2"
+  },
+  "outputs": [
+    "signed transition frequencies",
+    "complex coherence",
+    "Born plus probabilities",
+    "best common rate witness",
+    "minimax distance",
+    "separation by error bound"
+  ],
+  "uncertainty": {
+    "per_model_absolute": [
+      0,
+      0.0001,
+      0.001,
+      0.005,
+      0.01
+    ],
+    "numerical_guard": 2e-12,
+    "meaning": "Independent bounded errors in probabilities. No sampling calibration."
+  },
+  "evidence": "research/evidence/G10.05/audit.json",
+  "limitations": [
+    "Assigned Hamiltonians",
+    "No empirical clock data",
+    "No duration law, gravity inference or population outside the tested grid"
+  ]
+}
