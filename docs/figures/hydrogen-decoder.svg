@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="303" viewBox="0 0 960 303" role="img" aria-labelledby="title desc">
+  <title id="title">Two parameter changes that cancel in the energy</title>
+  <desc id="desc">In the ideal hydrogen model, replace electron mass m by m divided by k squared and the fine-structure constant alpha by k times alpha. For positive k the product m alpha squared is unchanged. The reciprocal of the product m times alpha is multiplied by k. Each energy stays the same and the Bohr radius scales by k.</desc>
+  <rect x="1" y="1" width="958" height="301" rx="17" fill="#102b3c"/>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="bold" fill="#c6dce7">
+    <text x="34" y="44">Change both inputs</text>
+    <text x="376" y="44">Dependence on m and α</text>
+    <text x="748" y="44">Prediction</text>
+  </g>
+  <g fill="none" stroke="#92bfcb" stroke-width="2.5">
+    <path d="M253 171H301V115H374M301 171V229H374M622 115H726M622 229H726"/>
+    <path d="M365 107l9 8-9 8M365 221l9 8-9 8M717 107l9 8-9 8M717 221l9 8-9 8"/>
+  </g>
+  <circle cx="301" cy="171" r="5" fill="#c6dce7"/>
+  <rect x="34" y="78" width="219" height="186" rx="14" fill="#1c4051" stroke="#507887" stroke-width="1.5"/>
+  <g font-family="Georgia, 'Times New Roman', serif" font-style="italic" fill="#fff" text-anchor="middle" font-size="34">
+    <text x="143" y="133">m → m / k²</text>
+    <text x="143" y="181">α → kα</text>
+    <text x="143" y="233" font-size="26" fill="#c6dce7">k &gt; 0</text>
+  </g>
+  <g text-anchor="middle" font-family="Arial, Helvetica, sans-serif">
+    <g font-size="24" fill="#fff">
+      <text x="500" y="103">Energy at each level</text>
+      <text x="500" y="217">Bohr radius</text>
+    </g>
+    <g font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="32">
+      <text x="500" y="146" fill="#77ebd6">∝ mα²</text>
+      <text x="500" y="260" fill="#ffda92">∝ 1 / (mα)</text>
+    </g>
+    <g font-size="26" font-weight="bold">
+      <text x="830" y="124" fill="#77ebd6">Unchanged</text>
+      <text x="830" y="238" fill="#ffda92">Scaled by k</text>
+    </g>
+  </g>
+</svg>

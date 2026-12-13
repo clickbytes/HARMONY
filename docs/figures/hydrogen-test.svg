@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="337" viewBox="0 0 960 337" role="img" aria-labelledby="title desc">
+  <title id="title">One input route, two tests on the same 65 synthetic evaluations</title>
+  <desc id="desc">The compensated route matches the four energies in all 65 cases. Adding the Bohr radius leaves 33 matches. The 32 slashes show which evaluations miss the joint tolerance. Each position represents the same case in both rows.</desc>
+  <!-- G10.03 observations.json, modes.compensated.scores in recorded order. -->
+  <rect x="1" y="1" width="958" height="335" rx="17" fill="#f3f8f6" stroke="#cfddda" stroke-width="2"/>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#112d3d">
+    <text x="32" y="45" font-weight="700" font-size="29">What a second observable reveals</text>
+    <path d="M32 65H928M32 265H928" stroke="#baced0"/>
+    <g font-size="25">
+      <text x="32" y="106">Four energy levels</text>
+      <text x="32" y="200">Same levels plus the Bohr radius</text>
+    </g>
+    <g font-weight="700" font-size="29" text-anchor="end">
+      <text x="928" y="106">65 of 65</text>
+      <text x="928" y="200">33 of 65</text>
+    </g>
+    <g font-size="21" fill="#324f5b">
+      <text x="57" y="308">Within tolerance</text>
+      <text x="270" y="308">Outside tolerance</text>
+      <text x="928" y="308" text-anchor="end">One mark per synthetic case</text>
+    </g>
+  </g>
+  <path stroke="#06796d" stroke-width="10" d="M37.0 124v30M50.8 124v30M64.6 124v30M78.4 124v30M92.2 124v30M106.0 124v30M119.8 124v30M133.6 124v30M147.4 124v30M161.2 124v30M175.0 124v30M188.8 124v30M202.6 124v30M216.4 124v30M230.2 124v30M244.0 124v30M257.8 124v30M271.6 124v30M285.4 124v30M299.2 124v30M313.0 124v30M326.8 124v30M340.6 124v30M354.4 124v30M368.2 124v30M382.0 124v30M395.8 124v30M409.6 124v30M423.4 124v30M437.2 124v30M451.0 124v30M464.8 124v30M478.6 124v30M492.4 124v30M506.2 124v30M520.0 124v30M533.8 124v30M547.6 124v30M561.4 124v30M575.2 124v30M589.0 124v30M602.8 124v30M616.6 124v30M630.4 124v30M644.2 124v30M658.0 124v30M671.8 124v30M685.6 124v30M699.4 124v30M713.2 124v30M727.0 124v30M740.8 124v30M754.6 124v30M768.4 124v30M782.2 124v30M796.0 124v30M809.8 124v30M823.6 124v30M837.4 124v30M851.2 124v30M865.0 124v30M878.8 124v30M892.6 124v30M906.4 124v30M920.2 124v30"/>
+  <path stroke="#06796d" stroke-width="10" d="M37.0 218v30M64.6 218v30M78.4 218v30M119.8 218v30M133.6 218v30M175.0 218v30M188.8 218v30M230.2 218v30M244.0 218v30M285.4 218v30M299.2 218v30M340.6 218v30M354.4 218v30M395.8 218v30M409.6 218v30M451.0 218v30M464.8 218v30M506.2 218v30M520.0 218v30M561.4 218v30M575.2 218v30M616.6 218v30M630.4 218v30M671.8 218v30M685.6 218v30M727.0 218v30M740.8 218v30M782.2 218v30M796.0 218v30M837.4 218v30M851.2 218v30M892.6 218v30M906.4 218v30"/>
+  <path stroke="#a84422" stroke-width="4.5" d="M47.0 247l7.6 -28M88.4 247l7.6 -28M102.2 247l7.6 -28M143.6 247l7.6 -28M157.4 247l7.6 -28M198.8 247l7.6 -28M212.6 247l7.6 -28M254.0 247l7.6 -28M267.8 247l7.6 -28M309.2 247l7.6 -28M323.0 247l7.6 -28M364.4 247l7.6 -28M378.2 247l7.6 -28M419.6 247l7.6 -28M433.4 247l7.6 -28M474.8 247l7.6 -28M488.6 247l7.6 -28M530.0 247l7.6 -28M543.8 247l7.6 -28M585.2 247l7.6 -28M599.0 247l7.6 -28M640.4 247l7.6 -28M654.2 247l7.6 -28M695.6 247l7.6 -28M709.4 247l7.6 -28M750.8 247l7.6 -28M764.6 247l7.6 -28M806.0 247l7.6 -28M819.8 247l7.6 -28M861.2 247l7.6 -28M875.0 247l7.6 -28M916.4 247l7.6 -28"/>
+  <path stroke="#06796d" stroke-width="10" d="M37 286v26"/>
+  <path stroke="#a84422" stroke-width="4.5" d="M244 311l7.6 -25"/>
+</svg>

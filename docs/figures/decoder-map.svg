@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="336" viewBox="0 0 960 336" role="img" aria-labelledby="title desc">
+  <title id="title">From candidate inputs to a testable prediction</title>
+  <desc id="desc">SEED asks which inputs are needed. SEED-G maps their dependencies. HARMONY executes a model and compares its predictions with observations. In reverse, observations constrain the possible inputs. The drawings are schematic.</desc>
+  <defs>
+    <linearGradient id="night" x2="1" y2="0.5">
+      <stop stop-color="#0a1c30"/>
+      <stop offset="1" stop-color="#11313d"/>
+    </linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="12" cy="12" r="1" fill="#9adbd2" opacity=".17"/>
+    </pattern>
+  </defs>
+  <rect width="960" height="336" rx="18" fill="url(#night)"/>
+  <rect width="960" height="256" rx="18" fill="url(#grid)"/>
+  <g fill="none" stroke="#68879b" stroke-width="2">
+    <circle cx="159" cy="92" r="63" stroke-dasharray="2 6"/>
+    <ellipse cx="159" cy="92" rx="80" ry="31" transform="rotate(-32 159 92)"/>
+    <ellipse cx="159" cy="92" rx="80" ry="31" transform="rotate(32 159 92)"/>
+    <circle cx="159" cy="92" r="29" stroke="#62e2d2" opacity=".5"/>
+  </g>
+  <g fill="#72ecdc">
+    <circle cx="159" cy="92" r="12"/>
+    <circle cx="102" cy="48" r="7"/>
+    <circle cx="220" cy="51" r="7"/>
+    <circle cx="121" cy="143" r="7"/>
+  </g>
+  <g stroke="#71e2ce" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M253 92H341m-12-10 12 10-12 10 M610 92H692m-12-10 12 10-12 10"/>
+    <path d="M390 42C439 42 423 63 480 63S516 92 565 92 M390 92C439 92 423 63 480 63 M390 92C439 92 423 121 480 121S516 92 565 92 M390 142C439 142 423 121 480 121"/>
+  </g>
+  <g fill="#72ecdc" stroke="#103447" stroke-width="3">
+    <circle cx="390" cy="42" r="10"/><circle cx="390" cy="92" r="10"/><circle cx="390" cy="142" r="10"/>
+  </g>
+  <g fill="#123545" stroke="#caf9f1" stroke-width="3">
+    <rect x="468" y="51" width="24" height="24" rx="5"/><rect x="468" y="109" width="24" height="24" rx="5"/>
+  </g>
+  <circle cx="565" cy="92" r="12" fill="#ffcc75"/>
+  <path d="M721 35V149H898M721 92H898M780 35V149M839 35V149M898 35V149" fill="none" stroke="#608291" stroke-width="1.5" opacity=".64"/>
+  <path d="M721 139C767 139 765 51 808 51S849 110 898 110" fill="none" stroke="#6de5d3" stroke-width="4" stroke-linecap="round"/>
+  <g stroke="#132d3b" stroke-width="2.5" fill="#ffcc75">
+    <circle cx="738" cy="131" r="7"/><circle cx="765" cy="101" r="7"/><circle cx="793" cy="52" r="7"/>
+    <circle cx="825" cy="62" r="7"/><circle cx="854" cy="95" r="7"/><circle cx="886" cy="100" r="7"/>
+  </g>
+  <g text-anchor="middle" font-family="Arial, Helvetica, sans-serif">
+    <g fill="#ffffff" font-size="31" font-weight="700" letter-spacing="1">
+      <text x="159" y="200">SEED</text>
+      <text x="480" y="200">SEED-G</text>
+      <text x="805" y="200">HARMONY</text>
+    </g>
+    <g fill="#c6dce7" font-size="23">
+      <text x="159" y="235">Find candidate inputs</text>
+      <text x="480" y="235">Map dependencies</text>
+      <text x="805" y="235">Test predictions</text>
+    </g>
+    <path d="M44 261H916" stroke="#375865"/>
+    <path d="M904 280V298H800M160 298H56V280m-8 9 8-9 8 9" stroke="#ffcc75" stroke-width="2.5" stroke-linejoin="round" fill="none"/>
+    <text x="480" y="305" fill="#ffda92" font-size="24">Which inputs could explain the observations?</text>
+  </g>
+</svg>
