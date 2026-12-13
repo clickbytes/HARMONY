@@ -6,6 +6,8 @@ pub mod interactions;
 pub use interactions::*;
 #[path = "../runner/composition.rs"]
 pub mod composition;
+#[path = "../runner/diagnostics.rs"]
+mod diagnostics;
 #[path = "../runner/lineage.rs"]
 mod lineage;
 #[path = "../../crates/harmony-solvers/src/lib.rs"]
@@ -25,6 +27,7 @@ const STATUS: &str = "harmony.status/1-draft";
 const COMPARISON: &str = "harmony.network-comparison/1";
 const HELP: &str = "\
 HARMONY | synthetic closed pair and three-stock network
+  harmony diagnose NETWORK [--reference FILE] [--json]
   harmony trace hartree|diffusion|alpha-pair|alpha-copy [--without ID] [--root CHECKOUT] [--json]
   harmony compose exchange|metered|thermal [--root CHECKOUT] [--json]
   harmony validate SCENARIO [--json]
@@ -80,6 +83,15 @@ fn validate(input: &Path) -> Result<Value, CliError> {
     }))
 }
 
+fn simulate(model: &network::Network, steps: u32) -> Result<network::Trajectory, CliError> {
+    model.simulate(steps).map_err(|message| CliError {
+        code: "network_simulation",
+        message: message.into(),
+        field: None,
+        exit: 4,
+    })
+}
+
 fn run_network(input: &Path, resolution: &str) -> Result<Value, CliError> {
     let steps = resolution
         .parse::<u32>()
@@ -87,14 +99,7 @@ fn run_network(input: &Path, resolution: &str) -> Result<Value, CliError> {
         .filter(|n| network::RESOLUTIONS.contains(n) && n.to_string() == resolution)
         .ok_or_else(|| CliError::invalid("resolution", "expected 1, 2, 4, 8, 16 or 32 steps/s"))?;
     let bytes = scenario_bytes(input)?;
-    let trajectory = parse_network(&bytes)?
-        .simulate(steps)
-        .map_err(|message| CliError {
-            code: "network_simulation",
-            message: message.into(),
-            field: None,
-            exit: 4,
-        })?;
+    let trajectory = simulate(&parse_network(&bytes)?, steps)?;
     Ok(json!({
         "format":COMPARISON,"provenance":"synthetic","unit":"mol","frame":"laboratory",
         "method":"classical-rk4/1","input_sha256":format!("{:x}", Sha256::digest(&bytes)),
@@ -118,6 +123,10 @@ fn execute(argv: &[String]) -> Result<Value, CliError> {
             .map_err(|msg| CliError::invalid("invalid_composition", msg))
     };
     let (receipt, dir, status) = match args.as_slice() {
+        ["diagnose", input] if path(input) => return diagnostics::run(Path::new(input), None),
+        ["diagnose", input, "--reference", reference] if path(input) && path(reference) => {
+            return diagnostics::run(Path::new(input), Some(Path::new(reference)));
+        }
         ["trace", case, options @ ..] => {
             return lineage::trace(case, options)
                 .map_err(|msg| CliError::invalid("invalid_lineage", msg));
@@ -182,6 +191,7 @@ fn main() -> ExitCode {
         || value["format"] == COMPARISON
         || value["format"] == composition::FORMAT
         || value["format"] == lineage::FORMAT
+        || value["format"] == diagnostics::FORMAT
     {
         writeln!(out, "{value}")
     } else if exit == 0 {

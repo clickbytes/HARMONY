@@ -1,0 +1,53 @@
+{
+  "revision": "engine-4",
+  "baseline_commit": "a84e513e29caf6a45beab8721cb8a46978f0e8c0",
+  "previous_adoption_sha256_lf": "34e22d80c92c45fc266fc952c0232b2fc8ced5bf21e5888889c6499920506a7f",
+  "previous_events_sha256_lf": "6a5b360d9ab7b764f82dc60dd71bbc5cbd37ce789478841e40f71144c141f5ba",
+  "previous_state_sha256_lf": "ebf2780e77dd1346eb7b54581d07a54606b1182575ea737e22c27a7a63ba85f9",
+  "scope_review_sha256_lf": "7d64eee8cb7ceac3d5177fe91dda78e3077e03867a16421a541e4d08ccee403c",
+  "local_output_paths": {
+    "G15.05": [
+      "src/runner/diagnostics.rs",
+      "tests/cli_diagnostics.rs",
+      "src/bin/harmony.rs",
+      "docs/DIAGNOSTICS_CLI.md"
+    ]
+  },
+  "input_sha256_lf": {
+    "research/gaps/research/HARMONY/GAP-0002/protocol.md": "5a3293bb84ad20702dd66676e4ae557f5a1d66906333db5f2275a7b7a1b991af",
+    "research/evidence/G04.01/audit.json": "073cddd7cfb82c37c3d00053985f9ec8358722f2ac08915c518e7b097e68d7fb",
+    "research/gaps/audit.py": "4b838aae676543b52ff840553082e9f21123bc5c43aac90cade61bf4c47378c7",
+    "research/gaps/research/HARMONY/GAP-0002/events.jsonl": "31973b4d3b4c8fda0ccff50574fdd772259557c7652fdfe266c2e19a9491850b",
+    "tests/network/independent.py": "e1346ae371bce88ac32917225a22c1d217c0216b178361acc45ff0d9085ede01",
+    "tests/network/audit.py": "72f66b551bd5d34e16a63c3eb49043558bbb5acd320e91795bdde12a5de5a56c",
+    "tests/network/reference.py": "dc85721491f227542b6bbe9d96f706491498c4333b3e391fc31b41365fe76a1f",
+    "knowledge/models/networks/pair.json": "9a8132236f50a55137f8048c3e1ead71329cc4c2f775b07355f28da04d3e4e11",
+    "knowledge/models/networks/ramp.json": "fa5fd8176d73e7c1bbafaaea9aa4311a64233548c2f8ae4ecf82a2cf06fff634",
+    "crates/harmony-solvers/src/lib.rs": "c537b3c6d6511e2d644d1f2f304bf6bb064b83f48ef85c38397bd46b1c114fae",
+    "crates/harmony-solvers/src/input.rs": "d6159de85b5622f2994ec380f00498291296e9dfd10504040ee602ca8e0ee218",
+    "research/evidence/G03.02/comparison.json": "f444eb6f9ef723c7d2130834b03ed143ec57570bbf38d8c25a3fa07e50afc61f",
+    "research/protocols/network.md": "1cd3ba3b0dc4ca3bc8048cf51912feda5939bb153a3222bab2c0be073d94e473",
+    "research/evidence/G15.01/replay.py": "5007852bdb6d15ee5f81d636c961cb81fabaf41b36f4d2e8ce3d65bc5a99844f",
+    "research/evidence/G15.05/upper.json": "f9c6e32da739119de8961ce79a091a7e2c3caabe91024327770e541618fc9f01",
+    "research/evidence/G15.05/reference.json": "2ec297cdea3c105da29d971b80b01bcee9b45b028e1b7478f9a9fd7a72356be6",
+    "research/evidence/G15.05/oracle.py": "959780c0021b92320898e8828b026f69672d8f7aa17fbd61b28254e58c4b0b83"
+  },
+  "baseline_only_sha256_lf": {
+    "research/graph-plan.json": "49dc714059788bcb3139b3f3f573d26987545405199c6e96dd54ff4efb08f5b8",
+    "research/task-state.json": "6add1d80fcda042123bbbc2e2d61cc742911b5ced41d3e802bcfcee431af9147",
+    "research/task-events.jsonl": "add70a52f0b6f222a1915828b25dd31f4d5b6caf4752fd1a444f45264aa3ab5c",
+    "research/authority.json": "4803054af3ae4aff297dcece39bb483f8c80bf76e0048ac9401d2d1bd13297ad",
+    "research/coordination/graph-plan.json": "d37265678721a68369ff095c82852cd1d73db4d11f3a593e3dfe361577d9d901",
+    "research/coordination/adoption-v3.json": "34e22d80c92c45fc266fc952c0232b2fc8ced5bf21e5888889c6499920506a7f",
+    "research/coordination/task-state-v3.json": "ebf2780e77dd1346eb7b54581d07a54606b1182575ea737e22c27a7a63ba85f9",
+    "research/coordination/task-events-v3.jsonl": "6a5b360d9ab7b764f82dc60dd71bbc5cbd37ce789478841e40f71144c141f5ba",
+    "tools/graph_plan.py": "5ff6dc98ee9bc92e676df6b8be82ae470b07e2922f2310e09f1d34ccec133e2a",
+    "tools/engine_plan.py": "df73526b7068620680b7f363a8458f8f67949919fd6cd92d0e57a29439479609",
+    "tools/preflight.py": "79daf16b6ec3dcf7dc021019ca9821feef8ccf6377fba5b071032ebfef5d90a9",
+    "research/reviews/G15.01.md": "1561709254f0e8c711bbec36b775bcd201e8f9826957e9e9e95b653f7c87b55c",
+    "research/reviews/G04.01.md": "194ef6336d4d25fe122c946c071ab34c92d61c4d47504d89b80031d89dde1b2c",
+    "Cargo.toml": "eeddebdb35931d516f1796dcc8a70703431862c6de7ea8c9f4fe42d818b4f1cb",
+    "Cargo.lock": "0906cd93c78fe598e34522ef068f6d4f53e03033cd94f62dbad6e2b92b1fd740",
+    "src/bin/harmony.rs": "5a4928180ff48b5428f4be4af5277a745851e21e216602a0b29289f517dac81e"
+  }
+}

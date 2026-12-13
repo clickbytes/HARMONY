@@ -1,0 +1,80 @@
+{
+  "gap_events_sha256_lf": "31973b4d3b4c8fda0ccff50574fdd772259557c7652fdfe266c2e19a9491850b",
+  "cases": {
+    "pair": {
+      "stdout_sha256": "997913fb6c6336df3b66e6f697f227f2be8976abcf94154e77fa20bee447da7e",
+      "max_reference_delta_mol": 0.0,
+      "stock_accuracy": {
+        "limit_mol": 5e-10,
+        "max_error_mol": 3.526900993477966e-12,
+        "observed_mol": 0.47409041911789135,
+        "reference_mol": 0.47409041912141825,
+        "seconds": 5,
+        "status": "pass",
+        "stock": "B"
+      },
+      "balance": {
+        "component_mol": 8.881784197001252e-16,
+        "inflow_mol": 0.0,
+        "limit_mol": 2e-12,
+        "max_error_mol": 8.881784197001252e-16,
+        "status": "pass",
+        "total_mol": 8.881784197001252e-16
+      }
+    },
+    "ramp": {
+      "stdout_sha256": "b798c78802a92d52b4280d89eec6a744ec24977986dc6deb25e8d7584de90b60",
+      "max_reference_delta_mol": 0.0,
+      "stock_accuracy": {
+        "limit_mol": 5e-10,
+        "max_error_mol": 9.999667760496322e-12,
+        "observed_mol": 0.33554019959704806,
+        "reference_mol": 0.33554019960704773,
+        "seconds": 4,
+        "status": "pass",
+        "stock": "B"
+      },
+      "balance": {
+        "component_mol": 1.7208456881689926e-15,
+        "inflow_mol": 2.220446049250313e-16,
+        "limit_mol": 2e-12,
+        "max_error_mol": 1.7208456881689926e-15,
+        "status": "pass",
+        "total_mol": 1.4432899320127035e-15
+      }
+    },
+    "upper": {
+      "stdout_sha256": "8a806d852fc7cf9a9baa84978705f7eaddc4d4197dba1ee28d78922b8b44333a",
+      "max_reference_delta_mol": 7.105427357601002e-15,
+      "stock_accuracy": {
+        "limit_mol": 5e-10,
+        "max_error_mol": 1.9339355006309233e-08,
+        "observed_mol": 11.266063146751932,
+        "reference_mol": 11.266063166091287,
+        "seconds": 1,
+        "status": "fail",
+        "stock": "B"
+      },
+      "balance": {
+        "component_mol": 5.684341886080802e-14,
+        "inflow_mol": 3.68594044175552e-14,
+        "limit_mol": 2e-12,
+        "max_error_mol": 9.370282327836321e-14,
+        "status": "pass",
+        "total_mol": 9.370282327836321e-14
+      }
+    }
+  },
+  "unknown": [
+    "omitted",
+    "missing",
+    "same_id_changed_coefficient"
+  ],
+  "rejected": [
+    "empty",
+    "altered",
+    "duplicate",
+    "oversize"
+  ],
+  "crlf_equivalent": true
+}

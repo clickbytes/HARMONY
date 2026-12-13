@@ -1,0 +1,1 @@
+{"format": "harmony.network/1", "frame": "laboratory", "id": "upper", "inflow_a": {"slope_mol_per_s2": 0, "start_mol_per_s": 0.1}, "initial": [32, 0, 32], "model": "linear_transport_3/1", "provenance": "synthetic", "rates_per_s": {"a_to_b": 0.25, "b_to_a": 0.25, "b_to_c": 0.25, "c_to_b": 0.25}, "sampling": {"intervals": 30, "period_s": 1}, "unit": "mol"}

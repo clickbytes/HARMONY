@@ -1,12 +1,13 @@
 # Active engine extension
 
-Graph `engine-3` builds on [the 84 base tasks](../graph-plan.json). The active graph has 87 tasks and 173 edges. The following table covers the additions only.
+Graph `engine-4` builds on [the 84 base tasks](../graph-plan.json). The active graph has 88 tasks and 175 edges. The following table covers the additions only.
 
 | Task | Prerequisites | Approved implementation outputs |
 |---|---|---|
 | [G15.01](../iterations/2026-12-13-G15.01.md) Dispatch a network through the main CLI | G01.03, G03.02 | `src/bin/harmony.rs`, `tests/cli_network.rs`, `docs/NETWORK_CLI.md` |
 | [G15.02](../iterations/2026-12-13-G15.02.md) Run a composed scenario with one transfer ledger | G15.01, G03.01 | `src/runner/composition.rs`, `tests/cli_composition.rs`, `src/bin/harmony.rs`, `docs/COMPOSITION_CLI.md` |
 | [G15.03](../iterations/2026-12-13-G15.03.md) Show each decoder premise | G15.01, G02.06, G10.02 | `src/runner/lineage.rs`, `tests/cli_lineage.rs`, `src/bin/harmony.rs`, `docs/LINEAGE_CLI.md` |
+| [G15.05](../iterations/2026-12-13-G15.05.md) Expose a failed accuracy test despite conservation | G15.01, G04.01 | `src/runner/diagnostics.rs`, `tests/cli_diagnostics.rs`, `src/bin/harmony.rs`, `docs/DIAGNOSTICS_CLI.md` |
 
 ## G15.01 acceptance
 
@@ -31,6 +32,14 @@ Account for every dependency of one reference decoder and one SEED-G example. Re
 Stop if provenance is missing, a candidate enters the reference path or an unknown value is substituted.
 
 [Scope decision](../reviews/G15.03-scope.md)
+
+## G15.05 acceptance
+
+At 32 steps/s retain the high-rate failure above 5e-10 mol and passing balance within 2e-12 mol. Mark an absent reference unknown. Pass both original controls.
+
+Stop on a false pass or an automatic gap closure. A solver change needs a separate protocol.
+
+[Scope decision](../reviews/G15.05-scope.md)
 
 [Dependency diagram](active.mmd) · [Engine roadmap](../../ROADMAP.md)
 

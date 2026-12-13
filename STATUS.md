@@ -12,7 +12,7 @@ Branch main, graph `0.2-proposed`. The [initial cycle](research/iterations/2026-
 
 The [reviewed state](research/task-state.json) replays against [task events](research/task-events.jsonl) and the original graph of 84 tasks and 166 edges. Records reflect independent technical agent reviews. No H1–H4 claim is accepted. No publication or empirical validation is implied.
 
-**Active engineering extension** — The [joint replay](research/coordination/ACTIVE.md) now records 14 of 31 extension tasks, 36 of 38 core tasks and 0 of 18 partner tasks accepted. The table above and cockpit retain the original graph. [Decoder traces](docs/LINEAGE_CLI.md) expose the supplied inputs, assumptions and two isolated selection controls. G15.04 and G15.05 await scope review.
+**Active engineering extension** — The [joint replay](research/coordination/ACTIVE.md) now records 15 of 32 extension tasks, 36 of 38 core tasks and 0 of 18 partner tasks accepted. The table above and cockpit retain the original graph. [Network diagnostics](docs/DIAGNOSTICS_CLI.md) retain the high-rate stock failure alongside a passing balance. G15.04 awaits scope review.
 
 ### Working capabilities
 
@@ -63,7 +63,7 @@ The [reviewed state](research/task-state.json) replays against [task events](res
 
 The [scope summary](research/iterations/2026-12-13-coordination.md) groups the live queue in one pass. The [roadmap](ROADMAP.md) gives the assignment template. The [source guide](docs/RESEARCH_SOURCES.md) covers 13 scientific projects and one optional coordination experiment. The [MCL pilot](research/interop/mcl.md) reproduced 20 archived answers. HARMONY's local scoring checks preserve a failed accuracy decision even when balance passes. The effect on live agent cost remains unknown.
 
-The [engine graph](research/coordination/ACTIVE.md) includes 3 of eight proposed additions. Both readers in the [routing experiment](research/coordination/README.md) matched 16/16 route keys. A table used about 27% fewer application tokens in this one batch. Client cost and transfer to new cases remain unknown.
+The [engine graph](research/coordination/ACTIVE.md) includes 4 of eight proposed additions. Both readers in the [routing experiment](research/coordination/README.md) matched 16/16 route keys. A table used about 27% fewer application tokens in this one batch. Client cost and transfer to new cases remain unknown.
 
 [Retaining MCL evidence](research/mcl/README.md) is a repository requirement. The first four records cover local message sizes, archived client costs, live routing decisions and a single-row counterexample. They do not establish one preferred language for all tasks.
 

@@ -32,7 +32,7 @@ class EngineProjection(unittest.TestCase):
 
     def test_adopted_tasks_without_write_rights(self):
         result = plan.view()
-        self.assertEqual(list(result["adopted"]), list(plan.OUTPUTS))
+        self.assertEqual(list(result["adopted"]), ["G15.01", "G15.02", "G15.03", "G15.05"])
         self.assertEqual(result["proposed"], 8 - len(plan.OUTPUTS))
         first = plan.view("G15.01")
         second = plan.view("G15.02")
@@ -41,14 +41,14 @@ class EngineProjection(unittest.TestCase):
         self.assertFalse(plan.view("G15.03")["proposal_only"])
         self.assertEqual(first["recorded_state"], result["adopted"]["G15.01"])
         self.assertEqual(result["prerequisites_accepted"],
-                         (["G15.04"] if result["adopted"]["G15.03"] == "accepted" else []) + ["G15.05"])
+                         ["G15.04"])
         for view, cap in ((result, 512), (first, 2048), (second, 2048)):
             self.assertIs(view["permission_granted"], False)
             self.assertLessEqual(len(json.dumps(view, separators=(",", ":")).encode()) + 1, cap)
         self.assertEqual(first["missing_acceptance"], [])
         self.assertEqual(set(first["inputs"]), set(first["input_sha256_lf"]))
         self.assertEqual(second["missing_acceptance"], [])
-        self.assertIn("G15.05", plan.view("G15.06")["missing_acceptance"])
+        self.assertIn("G08.01", plan.view("G15.06")["missing_acceptance"])
         with self.assertRaises(ValueError):
             plan.view("G13.01")
 
@@ -56,8 +56,8 @@ class EngineProjection(unittest.TestCase):
         graph = plan.view(active=True)
         tasks, _ = validate_graph(graph)
         self.assertEqual(graph["tasks"][:84], self.base["tasks"])
-        self.assertEqual(len(tasks), 87)
-        self.assertEqual(sum(len(t["depends_on"]) for t in tasks.values()), 173)
+        self.assertEqual(len(tasks), 88)
+        self.assertEqual(sum(len(t["depends_on"]) for t in tasks.values()), 175)
         paths = ["src/bin/harmony.rs", "tests/cli_network.rs", "docs/NETWORK_CLI.md"]
         self.assertEqual(tasks["G15.01"]["outputs"], paths)
         with patch.object(preflight, "ready", return_value=["G15.01"]):
@@ -87,7 +87,7 @@ class EngineProjection(unittest.TestCase):
                 preflight.summary()
 
     def test_graph_exports_on_legacy_console(self):
-        for flag, size in (("--active", 87), ("--export", 92)):
+        for flag, size in (("--active", 88), ("--export", 92)):
             data = subprocess.check_output(
                 [sys.executable, "-B", plan.__file__, flag],
                 env={**os.environ, "PYTHONIOENCODING": "cp1252"})

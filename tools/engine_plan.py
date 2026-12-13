@@ -20,6 +20,7 @@ OUTPUTS = {
                "src/bin/harmony.rs", "docs/COMPOSITION_CLI.md"],
     "G15.03": ["src/runner/lineage.rs", "tests/cli_lineage.rs",
                "src/bin/harmony.rs", "docs/LINEAGE_CLI.md"],
+    "G15.05": ["src/runner/diagnostics.rs", "tests/cli_diagnostics.rs", "src/bin/harmony.rs", "docs/DIAGNOSTICS_CLI.md"],
 }
 
 

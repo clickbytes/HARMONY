@@ -1,0 +1,32 @@
+{
+  "format": "harmony.task-state/1-proposal",
+  "graph_revision": "engine-4",
+  "tasks": {
+    "G15.05": {
+      "status": "accepted",
+      "outcome": "engineering_only",
+      "reviewer": "/root/score_audit",
+      "review_ref": "research/reviews/G15.05.md",
+      "reviewed_revision": "sha256:d6cb7b960614bbbad39d7d1bbbd27c44ed2452ec32c8107bac00473717fbf160",
+      "evidence_refs": [
+        "src/runner/diagnostics.rs",
+        "src/bin/harmony.rs",
+        "tests/cli_diagnostics.rs",
+        "docs/DIAGNOSTICS_CLI.md",
+        "tools/engine_plan.py",
+        "tools/test_engine_plan.py",
+        "research/coordination/adoption-v4.json",
+        "research/coordination/ACTIVE.md",
+        "research/coordination/active.mmd",
+        "research/evidence/G15.05/upper.json",
+        "research/evidence/G15.05/reference.json",
+        "research/evidence/G15.05/oracle.py",
+        "research/evidence/G15.05/replay.py",
+        "research/evidence/G15.05/results.json",
+        "research/reviews/G15.05-scope.md",
+        "research/iterations/2026-12-13-G15.05.md",
+        "research/evidence/G15.05/checks.jsonl"
+      ]
+    }
+  }
+}

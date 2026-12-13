@@ -117,6 +117,14 @@ python tools/compare_consumers.py --binary target/release/harmony
 
 Both closed-pair fixtures use 31 samples from 0 to 30 s. The Python audit uses 80-digit arithmetic and checks the retained data without running the original binary. Exact replay via the CLI requires the original executable bytes. Rebuilding can change that identity. The earlier `cargo run --locked --offline --example exchange` still prints a nine-place CSV. No general composition, automatic scale selection, live integrations or GPU solver is available.
 
+### Can a balanced simulation be wrong?
+
+```sh
+target/release/harmony diagnose research/evidence/G15.05/upper.json --reference research/evidence/G15.05/reference.json
+```
+
+The total balances, but the error in compartment B at one second exceeds the stock limit by a factor of about 39. [Compare the two verdicts](docs/DIAGNOSTICS_CLI.md) and see what happens without a reference.
+
 ### Trace a result back to its premises
 
 ```sh
