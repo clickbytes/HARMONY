@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="__POLICY__">
+<title>HARMONY | Research handbook</title>
+<style>
+*{box-sizing:border-box} :root{--ink:#132d3a;--faint:#526875;--line:#d6e0df;--sea:#006c61;--sand:#f6f7f3;--orange:#9a4325}
+body{margin:0;color:var(--ink);font:16px/1.6 "Segoe UI",Arial,sans-serif;background:#fff}
+a{color:var(--sea);text-underline-offset:3px;text-decoration-thickness:1px}a:hover{color:#984324}button,input,select{font:inherit;color:inherit}button{cursor:pointer;background:white;border:1px solid var(--line);border-radius:6px;padding:.4em .8em}button:hover{border-color:var(--sea)}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #e6a14a;outline-offset:3px}
+header{height:74px;display:flex;align-items:center;gap:20px;position:sticky;top:0;background:#102c3b;color:white;z-index:5;padding:0 3vw}
+header a{color:white;text-decoration:none}header a:hover{color:#83ebd9}.brand{display:flex;gap:12px;align-items:center;font-size:19px;font-weight:700;letter-spacing:3px}.edition{border-left:1px solid #51707c;color:#b9d1da;font-size:15px;padding-left:20px}
+header input{font-size:15px;background:#1f4252;border:1px solid #486473;border-radius:6px;color:white;width:min(34vw,420px);height:40px;padding:0 14px;min-width:0;margin-left:auto}
+input::placeholder{color:#c6d6dc}.pdf{font-size:14px;white-space:nowrap}.menu{display:none;background:transparent;color:white}
+.shell{max-width:1512px;margin:0 auto;display:grid;grid-template-columns:264px minmax(0,1fr)}
+aside{background:var(--sand);padding:30px 19px;position:sticky;top:74px;align-self:start;height:calc(100vh - 74px);overflow-y:auto;border-right:1px solid var(--line)}
+nav a{display:flex;align-items:center;justify-content:space-between;font-size:15px;text-decoration:none;color:#284654;padding:7px 12px;border-radius:5px;margin-bottom:2px;gap:6px}
+nav a:hover,nav a.active{background:#dcece7;color:var(--sea)}nav a.active{font-weight:650}nav span{font:13px Consolas,monospace;color:#4d6c77}
+.small,.label,nav h3{font:600 12px/1.4 Consolas,monospace;color:var(--sea);letter-spacing:1.55px;text-transform:uppercase}
+nav h3{margin:24px 12px 9px;color:#516c77}nav h3:first-child{margin-top:0}
+.stamp{border-top:1px solid var(--line);margin:28px 10px 0;padding-top:18px;font-size:13px;color:var(--faint)}.stamp a{display:block;font:14px Consolas,monospace;margin-top:3px}
+main{width:100%;max-width:1130px;margin:0 auto;padding:42px clamp(25px,4.2vw,72px) 85px;overflow-wrap:anywhere;min-width:0}
+h1,h2,h3{line-height:1.14;letter-spacing:-.03em;margin:0 0 .45em}
+h1{font:normal clamp(38px,4.2vw,62px)/1.07 Georgia,serif;letter-spacing:-.04em;margin:13px 0 16px}
+h2{font:normal 32px/1.16 Georgia,serif;letter-spacing:-.025em;margin:1.25em 0 .45em}h3{font-size:20px;margin-top:1.3em}
+.lead{font:normal 19px/1.52 "Segoe UI",Arial,sans-serif;max-width:760px;margin:0 0 26px;color:#3b5762}
+.panel{background:#102e3e;color:white;border-radius:14px;padding:29px 34px 26px;position:relative;overflow:hidden}
+.panel .label{color:#86e7d5}.panel h2{color:#fff;margin:12px 0 18px;font-size:clamp(25px,2.4vw,36px)}.panel p{font-size:16px;margin:15px 0 19px;color:#d4e5e9;max-width:760px}
+.panel a{color:#9df2dd}.panel .links{display:flex;gap:22px;flex-wrap:wrap;font-size:15px;color:#9df2dd}
+.pair{display:flex;gap:18px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.tabs{display:inline-flex;background:#08212e;padding:4px;gap:3px;border-radius:8px}.tabs button{border:0;font:600 14px "Segoe UI",sans-serif;padding:9px 14px;background:none;color:#d9e7ea}
+.tabs button[aria-pressed=true]{color:#102e3e;background:#a0ecde}.count{font-size:16px;color:#bbd4dc}.count b{font:normal 36px Georgia,serif;color:#fff}
+.chart{margin:22px 0 13px;display:grid;grid-template-columns:repeat(65,minmax(0,1fr));gap:3px;height:53px}.chart i{background:#77e6ce;border-radius:2px}.chart i.miss{background:repeating-linear-gradient(150deg,#ffbf81 0 5px,transparent 5px 8px);border:1px solid #ffbf81}
+.key{color:#dce8ee;font-size:13px;display:flex;gap:22px;flex-wrap:wrap}.key span:before{content:'■';color:#77e6ce;margin-right:8px}.key span+span:before{content:'▨';color:#ffbf81}
+.list{border-top:1px solid var(--line);margin-top:20px}.row{display:flex;gap:18px;align-items:center;padding:17px 5px;border-bottom:1px solid var(--line);text-decoration:none}.row:hover{background:#f4f9f8}.num{flex-shrink:0;font:14px Consolas,monospace;color:var(--sea);min-width:30px}.row b{font-size:17px;line-height:1.4;display:block;color:var(--ink);font-weight:600}.row i{font-style:normal;font-size:14px;color:var(--faint);display:block}.row:after{content:"→";font-size:21px;margin-left:auto;color:var(--sea)}
+.muted{color:var(--faint);font-size:14px}
+article{max-width:880px}article h1{font-size:clamp(34px,3.8vw,52px)}article h2,article h3,article h1,article h4,article [id]{scroll-margin-top:106px}
+img.flow{display:block;margin:20px auto;cursor:zoom-in}img{max-width:100%;height:auto}p{margin:0 0 1em}blockquote,.notice{border-left:3px solid #158273;background:#eff7f3;padding:13px 18px;margin:22px 0;font-size:15px}
+blockquote p:last-child{margin:0}
+pre{white-space:pre;overflow:auto;background:#112e3e;color:#e5f6f2;border-radius:8px;padding:20px}code{font: .91em/1.55 Consolas,monospace;background:#edf2f2;padding:1px 4px;border-radius:4px}pre code{padding:0;background:transparent}
+.tablewrap{overflow:auto;margin:20px 0}
+table{border-collapse:collapse;font-size:15px;line-height:1.52;width:100%}td,th{border-bottom:1px solid var(--line);padding:12px;text-align:left;vertical-align:top;min-width:115px}th{background:#eff4f1}tr:nth-child(even){background:#f9fbfa}
+details{margin:12px 0;border:1px solid var(--line);border-radius:7px;padding:12px 18px}summary{cursor:pointer;color:var(--sea);font-weight:600}summary+*{margin-top:16px}
+.toc a{display:block;text-decoration:none;padding:4px 0}.tools{display:flex;gap:15px;align-items:center;justify-content:space-between;flex-wrap:wrap;font-size:14px;margin-bottom:20px}
+select{max-width:100%;padding:7px 12px;border:1px solid #aebfc2;border-radius:6px;background:white}
+.unresolved,.warn{color:var(--orange)}.unresolved:after{content:' (source)'}
+footer{margin-top:45px;padding-top:18px;border-top:1px solid var(--line);color:var(--faint);font-size:14px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+@media(max-width:1020px){.shell{grid-template-columns:222px minmax(0,1fr)}aside{padding:22px 8px}.edition{display:none}.chart{gap:2px}}
+@media(max-width:790px){header{height:64px;padding:0 14px;gap:10px}.pdf{display:none}.brand{font-size:15px;letter-spacing:1.4px;gap:6px}.brand svg{display:none}.menu{display:block;border-color:#587581;padding:3px 7px}.shell{display:block}aside{display:none;position:fixed;top:64px;left:0;bottom:0;width:min(310px,95vw);padding:20px;height:calc(100vh - 64px);z-index:4;box-shadow:28px 0 65px #102e3e40}aside.open{display:block}main{padding:28px 17px 60px}header input{width:100%;font-size:14px;padding:5px 9px}.panel{padding:21px 17px}.panel p{font-size:15px}.lead{font-size:17px}.tabs button{padding:9px 7px;font-size:13px}.chart{grid-template-columns:repeat(13,1fr);height:115px;gap:4px}.pair,.key,.panel .links{gap:10px}.row{gap:8px}.row b{font-size:16px}details{padding:10px}.count b{font-size:30px}}
+@media print{header,aside,.tools,.toc,footer{display:none}.shell,main{display:block;max-width:100%;padding:0}table{font-size:10pt}body{font-size:11pt}pre{white-space:pre-wrap}}
+fieldset{display:grid;gap:8px;margin:18px 0;border:1px solid #6f9caa;border-radius:8px;min-width:0}fieldset label{display:block;cursor:pointer}fieldset small{color:#acdbd6;font-size:.81em}fieldset input{accent-color:#42b5aa}.panel select{background:#fff;color:#092b35;max-width:100%}.panel summary{color:#c3fff4}.panel table{background:white;color:var(--ink)}.chart i{cursor:pointer}.chart i.selected{outline:2px solid white;outline-offset:2px}.external::after{content:" ↗";font-size:.78em}nav h3{margin-top:22px}#detail{font-variant-numeric:tabular-nums}a:focus-visible,button:focus-visible,select:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid #ce8228;outline-offset:4px}article pre{max-width:100%}
+</style></head>
+<body><header><button class="menu" aria-label="Toggle chapters" aria-expanded="false">☰</button><a class="brand" href="#home"><svg width="40" height="32" viewBox="0 0 40 32" fill="none" stroke-width="2.25"><path d="M1 16Q10 -10 20 16T39 16" stroke="#88efda"/><path d="M1 16Q10 42 20 16T39 16" stroke="#ffcd92"/></svg>HARMONY</a><span class="edition">Research handbook</span><input type="search" id="search" placeholder="Search the handbook" aria-label="Search all documents"><a class="pdf" href="guide.pdf">Print guide ↓</a></header>
+<div class="shell"><aside><nav id="nav" aria-label="Chapters"></nav><div class="stamp" id="stamp"></div></aside><main id="main" tabindex="-1"></main></div>
+<script id="data" type="application/json">__DATA__</script>
+<script>
+const D=JSON.parse(document.getElementById("data").textContent), $=s=>document.querySelector(s), main=$("#main"), search=$("#search"), pages=Object.entries(D.pages);
+const escapeText=s=>String(s).replaceAll("&","&amp;").replaceAll("<","&lt;").replaceAll(">","&gt;").replaceAll('"',"&quot;");
+const link=(url,desc)=>`<a href="#${url}">${desc}</a>`;
+const row=(url,title,subtitle,n="")=>`<a class="row" href="${url}" ${url.startsWith("#")?"":'target="_blank" rel="noopener"'}>${n?`<span class="num">${n}</span>`:""}<div><b>${escapeText(title)}</b><i>${escapeText(subtitle)}</i></div></a>`;
+let navs=[
+["The handbook"],["home","Hydrogen experiment"],["diffusion","Diffusion lab"],["docs/HANDBOOK.md","Eight volumes"],["docs/HANDBOOK_BUILD.md","Compilation plan"],["README.md","Project overview"],["docs/VISION.md","Research goals"],["HYPOTHESIS.md","Open hypotheses"],
+["Worked examples"],["research/interop/seed-g.md","Diffusion"],["research/experiments/R-GENERATOR/README.md","Hydrogen study"],["research/experiments/R-TIME/README.md","Clocks"],["research/results/battery.md","Battery evidence"],
+["Reference"],["docs/developer.md","Decoder API"],["docs/lineage.md","Knowledge map"],["Browse"],["library","All documents",pages.length],["views","Interactive views",Object.keys(D.demos).length],["sources","Research sources",D.sources.length],["tasks","Task graph",D.tasks.length],["STATUS.md","Reviewed status"],["docs/CLI.md","Run locally"]];
+$("#nav").innerHTML=navs.map(([id,text,num])=>text?`<a href="#${id}">${text}<span>${num||""}</span></a>`:`<h3>${id}</h3>`).join("");
+$("#stamp").innerHTML=`Edition · ${D.date}<a href="https://github.com/clickbytes/HARMONY/tree/${D.rev}" target="_blank" rel="noopener">${D.rev.slice(0,12)} ↗</a>`;
+const intro=(k,t,l)=>`<div class="label">${k}</div><h1>${t}</h1><p class="lead">${l}</p>`;
+if(D.selection!=="all")$(".pdf").remove();
+const foot=`<footer><span>HARMONY · ${D.rev.slice(0,10)} · All rights reserved</span>${D.selection==="all"?'<a href="guide.pdf">Print guide ↓</a>':""}<a href="NOTICE.txt">Notices</a><a href="#library">Browse all documents</a></footer>`;
+function home(){
+ main.innerHTML=intro("Research handbook   /   01","From inputs to evidence","How much information does it take to predict a physical phenomenon? Follow a calculation from its assumptions to a test that can expose a hidden error.")+
+ `<section class="panel"><div class="label">Hydrogen &nbsp; / &nbsp; Synthetic experiment</div><h2>Can four correct predictions hide a wrong mass?</h2>
+ <div class="pair"><div class="tabs"><button id="energy" aria-pressed="true">Energy levels</button><button id="radius" aria-pressed="false">Energy + radius</button></div><div class="count" aria-live="polite"></div></div>
+ <div class="chart" role="img"></div><div class="key"><span>Within tolerance</span><span>Outside tolerance</span></div>
+ <p id="interp"></p>
+ <label for="case">Inspect a case &nbsp;</label><select id="case">${D.scores.map((s,i)=>`<option value="${i}">${i} · ${escapeText(s.kind)} · ${escapeText(s.ppm)} ppm</option>`).join("")}</select>
+ <p id="detail" aria-live="polite"></p>
+ <details><summary>All 65 cases · 64 distinct inputs</summary><div class="tablewrap"><table><thead><tr><th>Case</th><th>Change (ppm)</th><th>Energy error</th><th>Radius error</th><th>Joint test</th></tr></thead>
+ <tbody>${D.scores.map((s,i)=>`<tr><td>${i}</td><td>${escapeText(s.kind)} ${escapeText(s.ppm)}</td><td>${Number(s.energy).toExponential(5)}</td><td>${Number(s.radius).toExponential(5)}</td><td>${D.flags[i][1]?"Pass":"Fail"}</td></tr>`).join("")}</tbody></table></div></details>
+ <p>The compensated route receives the Rydberg scale. Energy agreement therefore cannot demonstrate independent prediction of that scale. One input repeats. Predictive compression remains open.</p><div class="links">${link("research/experiments/R-GENERATOR/README.md","Read the study")} ${link("research/experiments/R-GENERATOR/protocol.md","Check the protocol")} ${link("research/reviews/G10.03.md","Independent review")} ${link("research/results/generator.md","Read the decision")}</div></section>
+ <h2>Three ways to begin</h2><div class="list">${row("#research/interop/seed-g.md","Follow a decoder","Find which assumptions connect a law of diffusion to a time in milliseconds.","01")}
+ ${row("#sources","Trace a scientific contribution","Find the exact revision, original file and HARMONY study for each source.","02")}
+ ${row("#research/results/battery.md","See what the model cannot decide","Explore why a predicted 9 W operating point remains unresolved.","03")}</div>
+ <p class="notice">This edition preserves the original study records. Historical plans can describe capabilities that have since changed. For the engineering decisions at this revision see ${link("STATUS.md","reviewed status")}.</p>`+foot;
+ function plot(i){
+ const matches=D.flags.filter(f=>f[i]).length;
+ $("#energy").setAttribute("aria-pressed",i===0);$("#radius").setAttribute("aria-pressed",i===1);
+ $(".count").innerHTML=`<b>${matches} / ${D.flags.length}</b> matched`;
+ $(".chart").setAttribute("aria-label",`${matches} of ${D.flags.length} evaluations within tolerance`);
+ $(".chart").innerHTML=D.flags.map((f,n)=>`<i class="${f[i]?"":"miss"}" data-case="${n}" title="Case ${n} · ${f[i]?"match":"miss"}"></i>`).join("");
+ $("#interp").textContent=i?"The Bohr radius depends on a different combination of mass and the fine-structure constant. Adding it exposes 32 failures at the same relative tolerance of 10⁻⁸.":"All four energies depend on the same product of mass and the squared fine-structure constant. The compensated model can match them all. Add the radius to test a different prediction.";
+ }
+ const choice=$("#case");
+ function inspect(){
+   const i=Number(choice.value),s=D.scores[i];
+   document.querySelectorAll(".chart i").forEach((el,j)=>el.classList.toggle("selected",i===j));
+   $("#detail").textContent=`Case ${i} · Maximum relative energy error ${Number(s.energy).toExponential(3)}. Radius error ${Number(s.radius).toExponential(3)}. ${D.flags[i][1]?"Both pass":"Joint check fails"} at 10⁻⁸.`;
+ }
+ $(".chart").onclick=e=>{if(e.target.dataset.case){choice.value=e.target.dataset.case;inspect()}};
+ choice.value="1";choice.onchange=inspect;
+ $("#energy").onclick=()=>{plot(0);inspect()};$("#radius").onclick=()=>{plot(1);inspect()};plot(0);inspect();
+}
+function diffusion(){
+ const names=["Conservation of particles","Fick’s flux law","Constant positive diffusivity","Smooth fields","No sources"];
+ main.innerHTML=intro("SEED-G / G02.06","What does the graph supply?","Try removing one premise. Then change units without changing the physical inputs.")+
+ `<section class="panel"><div class="label">Conditional derivation · 32 recorded selections</div>
+ <fieldset><legend>Required premises</legend>${D.premises.map((p,i)=>`<label><input type="checkbox" checked value="${1<<i}"> ${names[i]} <small>${escapeText(p)}</small></label>`).join("")}</fieldset>
+ <p id="decision" aria-live="polite"></p></section>
+ <h2>From a law to an elapsed time</h2>
+ <p>For free diffusion on an unbounded line with no drift, an additional second-moment law gives <b>t = L² / (2D)</b>. The target root-mean-square displacement L and the numerical diffusivity D are supplied independently. These synthetic controls describe a population.</p>
+ <label for="units">Length units </label><select id="units"><option value="1">Micrometres</option><option value="1000">Nanometres</option></select>
+ <div class="tablewrap"><table><thead><tr><th>Control</th><th>L</th><th>D</th><th>Reference time</th></tr></thead><tbody id="controls"></tbody></table></div>
+ <p>Only one of the 32 archived premise sets supports this derivation. The independent scalar reference times remain visible even if a premise is missing. They give no first-arrival time.</p>
+ <div class="links">${link("research/interop/seed-g.md","Study")} ${link("docs/lineage.md","Trace dependencies")} ${link("research/reviews/G02.06.md","Read the review")}</div>`+foot;
+ function update(){
+   const mask=[...main.querySelectorAll("input:checked")].reduce((n,c)=>n+Number(c.value),0);
+   $("#decision").textContent="Selection "+mask+" · "+(D.controls[mask].exit?"Derivation withheld. Restore every missing premise.":"Complete. The diffusion equation follows under these conditions.");
+   const k=Number($("#units").value),u=k===1?"µm":"nm";
+   $("#controls").innerHTML=D.times.map((ms,i)=>`<tr><td>${["Reference","Double the spread","Double diffusivity"][i]}</td><td>${(i===1?4:2)*k} ${u}</td><td>${(i===2?2000:1000)*k*k} ${u}²/s</td><td>${ms} ms</td></tr>`).join("");
+ }
+ main.querySelectorAll("input,select").forEach(el=>el.onchange=update);update();
+}
+function catalog(q=""){
+ const terms=q.toLowerCase().trim().split(/\s+/).filter(Boolean);
+ const sections=[...new Set(pages.map(([p,d])=>d.section))].sort();
+ main.innerHTML=intro("Library",terms.length?"Search results":"All documents","Browse the original chapters, model notes, reviews and experiment records by subject or search their full text.")+
+ `<div class="pair"><select id="category" aria-label="Filter by collection"><option value="">All collections</option>${sections.map(s=>`<option>${s}</option>`).join("")}</select><span class="muted" id="matches" aria-live="polite"></span></div><div id="rows" class="list"></div>`+foot;
+ function filter(){
+ let items=[];
+ for(const [p,d] of pages){
+   if($("#category").value && d.section!==$("#category").value)continue;
+   const title=(p+" "+d.title).toLowerCase(),body=d.text.toLowerCase();
+   if(!terms.every(t=>title.includes(t)||body.includes(t)))continue;
+   const score=terms.filter(t=>title.includes(t)).length,pos=terms.length?body.indexOf(terms[0]):-1;
+   let sub=d.date+" · "+d.section+" · "+p;
+   if(pos>=0)sub+=" · "+(pos>40?"…":"")+d.text.slice(Math.max(0,pos-40),pos+98)+"…";
+   items.push([score,row("#"+p,d.title,sub)]);
+ }
+ $("#matches").textContent=items.length+" documents";$("#rows").innerHTML=items.sort((a,b)=>b[0]-a[0]).map(x=>x[1]).join("")||"<p>No match. Try a shorter term or select all collections.</p>";
+ }
+ $("#category").onchange=filter;filter()
+}
+function doc(path,anchor){
+ const page=D.pages[path];
+ main.innerHTML=`<div class="tools">${link("library","← Library")}<a href="${D.remote+(['docs/developer.md','docs/lineage.md'].includes(path)?'tools/handbook_lib/views.py':path)}" target="_blank" rel="noopener">Source at ${D.rev.slice(0,8)} ↗</a></div>
+ <div class="label">${page.section}</div><p class="muted">${page.date} · ${escapeText(path)}</p><article>${page.body}</article>`+foot;
+ let article=$("article"),h=article.querySelector("h1"),heads=Array.from(article.querySelectorAll("h2"));
+ if(heads.length>=3)h.insertAdjacentHTML("afterend",`<details class="toc"><summary>On this page · ${heads.length} sections</summary>`+heads.map(x=>link(path+"|"+x.id,escapeText(x.textContent))).join("")+"</details>");
+ if(["docs/ITERATIONS.md","docs/ECOSYSTEM_MAP.md","REFERENCES.md","docs/ARCHITECTURE.md","docs/AUDIT.md","docs/MATHEMATICAL_FOUNDATION.md","docs/AGENT_HANDOFF.md","docs/MASTER_GRAPH_PLAN.md","docs/DEVELOPMENT_PATH.md","research/inventory.md","HYPOTHESIS.md"].includes(path))h.insertAdjacentHTML("afterend",`<p class="notice">Historical or design record. See ${link("STATUS.md","reviewed status")} and ${link("sources","current source pins")} for this edition.</p>`);
+ if(anchor){
+   let target=[...article.querySelectorAll("[id],a[name]")].find(x=>x.id===anchor||x.name===anchor);
+   if(target){for(let e=target;e;e=e.parentElement)if(e.tagName==="DETAILS")e.open=true;target.scrollIntoView();}
+ }
+}
+function sources(){
+ main.innerHTML=intro("Provenance","Research sources","Each project develops independently. Open the HARMONY study to see the extent of reuse, or follow the pinned file to its exact revision on GitHub.")+
+ `<p>${link("docs/RESEARCH_SOURCES.md","Source guide and limits")} · ${link("research/iterations/2026-12-13-research-sources.md","Verification record")}</p>`+
+ D.sources.map(s=>`<details><summary>${s.project} &nbsp; <span class="muted">${s.use}</span></summary><p><a href="https://github.com/clickbytes/${s.project}/blob/${s.commit}/${s.file}" target="_blank" rel="noopener">${s.file} ↗</a></p><p><code>${s.commit}</code></p>${link(s.record,"Read the HARMONY study")}</details>`).join("")+foot
+}
+function tasks(which){
+ main.innerHTML=intro("Research plan","Task graph","Select a task to inspect its prerequisites, acceptance criteria and review. An engineering decision does not establish a physical law.")+
+ `<div class="pair"><select id="scope" aria-label="Task scope"><option value="">All scopes</option><option>core</option><option>extension</option><option>partner</option></select><span id="counts" class="muted"></span></div><div id="taskrows"></div>`+foot;
+ function apply(){
+   let rows=D.tasks.filter(t=>!$("#scope").value||t.scope===$("#scope").value);
+   $("#counts").textContent=rows.length+" tasks · "+rows.filter(t=>t.status==="accepted").length+" accepted for engineering";
+   $("#taskrows").innerHTML=rows.map(t=>`<details id="${t.id}"><summary>${t.id} · ${escapeText(t.title)} <span class="muted"> / ${t.status}</span></summary><p class="small">${t.scope} / ${escapeText(t.owner)}</p><p>${escapeText(t.question)}</p><p><b>Prerequisites</b> &nbsp; ${t.needs.map(x=>link("tasks|"+x,x)).join(", ")||"None"}</p><p><b>Acceptance</b> &nbsp; ${escapeText(t.gate)}</p>${t.review?link(t.review,"Read the review"):"No acceptance record."}</details>`).join("");
+   let target=document.getElementById(which);if(which && target){target.open=true;target.scrollIntoView({block:"center"})}
+ }$("#scope").onchange=apply;apply()
+}
+function views(){main.innerHTML=intro("Offline studies","Interactive views","Open a bundled HARMONY exhibit offline. Raw source and data links marked ↗ require internet access. Each exhibit preserves its original study date.")+
+ '<div class="list">'+Object.entries(D.demos).map(([p,t],i)=>row(t.path,t.title,p,String(i+1).padStart(2,"0"))).join("")+'</div>'+foot}
+function menu(state){$("aside").classList.toggle("open",state);$(".menu").setAttribute("aria-expanded",state)}
+function render(){
+ let [path,anchor]=location.hash.slice(1).split("|");path=path||({"hydrogen-identifiability":"home","diffusion":"diffusion"}[D.selection]||"docs/HANDBOOK.md");
+ menu(false);scrollTo(0,0);search.value="";
+ document.querySelectorAll("nav a").forEach(a=>a.classList.toggle("active",a.hash==="#"+path));
+ if(Object.hasOwn(D.pages,path))doc(path,anchor);
+ else if(path==="diffusion")diffusion();else if(path==="library")catalog();else if(path==="sources")sources();else if(path==="tasks")tasks(anchor);else if(path==="views")views();else home();
+ document.title=main.querySelector("h1").textContent+" | HARMONY";
+}
+search.addEventListener("input",()=>{menu(false);scrollTo(0,0);if(search.value)catalog(search.value);else render()});
+document.addEventListener("keydown",ev=>{if(ev.key==="/"&&ev.target!==search){ev.preventDefault();search.focus()}else if(ev.key==="Escape"){menu(false);search.blur();render()}});
+$(".menu").onclick=()=>menu(!$("aside").classList.contains("open"));
+window.onhashchange=render;
+document.addEventListener("click",ev=>{if(ev.target.matches("img.flow")){let a=document.createElement("dialog");a.style.cssText="max-width:95vw;max-height:92vh;overflow:auto;padding:16px;border:1px solid #1234;border-radius:12px";let x=ev.target.cloneNode();x.style.cssText="max-width:none;cursor:zoom-out;max-height:none";let b=document.createElement("button");b.textContent="Close diagram";a.append(b,x);a.onclick=()=>a.close();a.onclose=()=>a.remove();document.body.appendChild(a);a.showModal();return}let a=ev.target.closest("a");if(a&&a.getAttribute("href")===location.hash){ev.preventDefault();render()}});
+render();
+</script></body></html>

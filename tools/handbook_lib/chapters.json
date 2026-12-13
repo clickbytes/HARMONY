@@ -1,0 +1,29 @@
+{
+  "hydrogen-identifiability": {
+    "provider": "compensated",
+    "cases": 65,
+    "sha256_lf": {
+      "research/experiments/R-GENERATOR/protocol.md": "e37347206fb4efe9e7abc6c8ff934801ce60dc78e4c1b92f2d9737a6616d0370",
+      "research/experiments/R-GENERATOR/checkpoint.md": "da6b4c056791bf327f1c154c50117018c743ac2c9902a133a04569d83cf65e7c",
+      "research/experiments/R-GENERATOR/README.md": "2cb21fc106db083bf381a0a090c5edfc29af43f6535f337356ecd21d5fce63e7",
+      "research/experiments/R-GENERATOR/audit.py": "dcacdd5e79bdbda87d90cae496e4da8f3f53058b751a46aeb5e70278fbe258d5",
+      "research/evidence/G10.03/evaluation/observations.json": "3601c5b0e6388795b3fd5fe9d2c710f5af85f2f98b1122bdee75b010094101ed",
+      "research/reviews/G10.03.md": "a104080cf4d5db2f5c48abb8119e4e075f27fe03d5b7d35705a1d91bf7aacb72",
+      "research/results/generator.md": "f18d93ed42a5cfc4e2d78ebf95978c32194c0de199f42d38e12166b278a4aff4",
+      "sdk/generator/src/lib.rs": "177432bdd9c020075465bf6617a1cdfdabe932a934f46ffb0d6a37bab3671bd3",
+      "knowledge/decoders/reference/src/lib.rs": "042a4bed1558b8eadeefbfa8320afd83038e824fe98de87877e53372eb4ab8e7"
+    }
+  },
+  "diffusion": {
+    "provider": "free_diffusion_rms/1",
+    "cases": 32,
+    "sha256_lf": {
+      "research/interop/seed-g.md": "ed3381cb3017ed84f2ee69e0b5ca137b6f615c65a5686b14007bb604a5c476c2",
+      "research/protocols/seed-g.md": "e684ae864bdb839037e7b18597b4cac19735b3f99a33fb3ffb83921aa3704105",
+      "research/evidence/G02.06/audit.json": "92049047f20b7f22a95194c1b1ab1df25f0dc81c4a03a69e3d6e9cc420afc06e",
+      "research/reviews/G02.06.md": "f83b25664b20f6c881d75c41a4c319704557b3e1f867b1104832b32801081561",
+      "adapters/seed_g/upstream/data/graphs/diffusion.json": "8993be987f15f25ff3cb060d1f9bfae283d78551fcb22ec3a7b2d94e4e0f5995",
+      "knowledge/decoders/reference/src/lib.rs": "042a4bed1558b8eadeefbfa8320afd83038e824fe98de87877e53372eb4ab8e7"
+    }
+  }
+}
