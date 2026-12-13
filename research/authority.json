@@ -53,6 +53,7 @@
     "G10.05": ["research/experiments/R-TIME/", "registry/experimental-models.json"],
     "G10.06": ["research/ecosystem/EI-FUNDAMENTAL/", "research/results/generator.md"],
     "G09.03": ["knowledge/models/gravity/", "tests/orbits/", "research/benchmarks/gravity/"],
-    "G11.01": ["research/benchmarks/cpu/", "backends/cpu/", "docs/PERFORMANCE.md"]
+    "G11.01": ["research/benchmarks/cpu/", "backends/cpu/", "docs/PERFORMANCE.md"],
+    "G13.01": ["LICENSE", "Cargo.toml", ".github/workflows/", "docs/RELEASE.md"]
   }
 }
