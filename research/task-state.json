@@ -1178,6 +1178,30 @@
         "research/experiments/R-TIME/src/lib.rs",
         "research/experiments/R-TIME/src/main.rs"
       ]
+    },
+    "G10.06": {
+      "status": "accepted",
+      "outcome": "engineering_only",
+      "review_ref": "research/reviews/G10.06.md",
+      "reviewer": "/root/review_baseline",
+      "reviewed_revision": "sha256:b8d9b43e372b0c3b045c7bba5718e8f4b3bf013bda0d81a515ee7f7d07c810a9",
+      "evidence_refs": [
+        "research/authority.json",
+        "research/ecosystem/EI-FUNDAMENTAL/README.md",
+        "research/ecosystem/EI-FUNDAMENTAL/controls.py",
+        "research/ecosystem/EI-FUNDAMENTAL/decision.py",
+        "research/ecosystem/EI-FUNDAMENTAL/decisions.json",
+        "research/ecosystem/EI-FUNDAMENTAL/preview.json",
+        "research/ecosystem/EI-FUNDAMENTAL/protocol.md",
+        "research/ecosystem/EI-FUNDAMENTAL/sensitivity.py",
+        "research/evidence/G10.06/checks.jsonl",
+        "research/evidence/G10.06/controls-rechecked.json",
+        "research/evidence/G10.06/controls.json",
+        "research/evidence/G10.06/initial.diff",
+        "research/evidence/G10.06/sensitivity-rechecked.json",
+        "research/evidence/G10.06/sensitivity.json",
+        "research/results/generator.md"
+      ]
     }
   }
 }

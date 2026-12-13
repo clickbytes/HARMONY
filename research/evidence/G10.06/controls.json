@@ -1,0 +1,85 @@
+{
+  "routing": {
+    "checks": {
+      "size_1": 37,
+      "size_2": 666,
+      "file_changes": 58,
+      "cli_refusals": 21
+    },
+    "paired_example": {
+      "admissions": [],
+      "local": {},
+      "manifest": "dd3eca52df05ec55d2793336ce3cb29f71550a002984a69fde73eab08389ce84",
+      "reopen": {
+        "clock": [
+          "time-matters/directions/d5-subsystems/clock-agreement/quantum.csv"
+        ],
+        "compensated": [
+          "SEED/experiments/2026-12-07-iter107/results-k6.json"
+        ],
+        "moment": [
+          "SEED/experiments/2026-12-07-iter107/results-k6.json"
+        ],
+        "pair": [
+          "SEED/experiments/2026-12-07-iter107/results-k6.json"
+        ]
+      },
+      "retained": {
+        "direct": "preserve-reference",
+        "isolation": "retain-engineering-test",
+        "lookup": "copy-control",
+        "spectral": "coordinate-control",
+        "threshold": "retain-comparison-only"
+      },
+      "withdrawn": [
+        "SEED/experiments/2026-12-07-iter107/results-k6.json",
+        "time-matters/directions/d5-subsystems/clock-agreement/quantum.csv"
+      ]
+    }
+  },
+  "impact": {
+    "knowledge/decoders/reference/src/lib.rs": {
+      "stale": [
+        "hydrogen/knowledge:HARMONY/hydrogen-ionization@0.1.0",
+        "hydrogen/knowledge:HARMONY/hydrogen-level@0.1.0",
+        "hydrogen/knowledge:HARMONY/joules-to-ev@0.1.0",
+        "hydrogen/knowledge:HARMONY/reduced-mass@0.1.0",
+        "run:hydrogen@0.1.0"
+      ],
+      "pending": [
+        {
+          "id": "pending:51e393f3c11011d6075720cdb52202c570f9c9d12804e18091d466b4445c9791/run:hydrogen@0.1.0",
+          "action": "replay",
+          "target": "run:hydrogen@0.1.0",
+          "causes": [
+            "knowledge/decoders/reference/src/lib.rs"
+          ],
+          "after": []
+        }
+      ]
+    },
+    "knowledge/constants/codata.json": {
+      "stale": [
+        "hydrogen/knowledge:HARMONY/codata-2022@0.1.0",
+        "hydrogen/knowledge:HARMONY/hydrogen-ionization@0.1.0",
+        "hydrogen/knowledge:HARMONY/hydrogen-level@0.1.0",
+        "hydrogen/knowledge:HARMONY/reduced-mass@0.1.0",
+        "run:hydrogen@0.1.0"
+      ],
+      "pending": [
+        {
+          "id": "pending:ba69dbc738d18e02d296bfa7da39dda729d499e3b6f9998382f44b5a95c1dbfa/run:hydrogen@0.1.0",
+          "action": "replay",
+          "target": "run:hydrogen@0.1.0",
+          "causes": [
+            "knowledge/constants/codata.json"
+          ],
+          "after": []
+        }
+      ]
+    }
+  },
+  "direct_sha256": "70a66fb3e72be271da8e400dbc2790d5f1e2764516a91bc912a3600fb2909719",
+  "opt_ins": 5,
+  "default_refusals": 5
+}

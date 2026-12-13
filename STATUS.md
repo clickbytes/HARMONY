@@ -7,7 +7,7 @@ Branch main, graph `0.2-proposed`. The [initial cycle](research/iterations/2026-
 | Scope | Accepted | Frozen total | Meaning |
 |---|---:|---:|---|
 | Core | 36 | 38 | G00.01–04, G01.01–04, G02.01–07, G03.01–06, G04.01–05, G05.01–04, G06.01–05 and G12.01, engineering only |
-| Extension | 8 | 28 | G07.01–03 and G10.01–05, engineering only |
+| Extension | 9 | 28 | G07.01–03 and G10.01–06, engineering only |
 | Partner | 0 | 18 | No upstream modification or permission |
 
 The [reviewed state](research/task-state.json) replays against [task events](research/task-events.jsonl) and the original graph of 84 tasks and 166 edges. Records reflect independent technical agent reviews. No H1–H4 claim is accepted. No publication or empirical validation is implied.
@@ -23,6 +23,7 @@ The [reviewed state](research/task-state.json) replays against [task events](res
 - [Switch the hydrogen inputs](research/evidence/G10.03/measure.html) and add a radius measurement. A route using the Rydberg scale passes all 65 energy tests but only 33 joint checks. [Replay the forecast](research/experiments/R-GENERATOR/README.md).
 - [Compare the two shifts in heavy-quark matching](research/evidence/G10.04/mass.html) or [replay the comparison with CRunDec](research/experiments/R-RG/README.md).
 - [Test the clocks](research/evidence/G10.05/clocks.html) or [replay the finite-precision comparison](research/experiments/R-TIME/README.md).
+- [Check the fundamental research decision](research/results/generator.md) or [preview retractions](research/ecosystem/EI-FUNDAMENTAL/README.md).
 - Run [the CLI](docs/CLI.md) to validate, simulate and verify a single closed reversible pair. A verified run requires the exact binary and platform. The CPU reference rejects inputs outside its numerical contract. CLI execution and publication were tested on Windows. The non-Windows publication path received source inspection.
 - [Open the offline report](research/runs/report.html) in a browser. Two synthetic scenarios share one law. The [consumer audit](examples/exchange/README.md) checks both traces without the original executable. It cannot authenticate provenance.
 - Check two pinned [knowledge candidates](docs/KNOWLEDGE_CONTRACT.md), look up seven [constants](knowledge/constants/README.md) offline and use [two typed Rust mappings](sdk/decoder/README.md). These are separate local tools. Unknown covariance blocks joint uncertainty propagation.
@@ -58,7 +59,7 @@ The [reviewed state](research/task-state.json) replays against [task events](res
 
 The [integration log](research/evidence/integration-2026-12-12/checks.jsonl) records 24 successful commands. The [clean replay](research/evidence/integration-2026-12-12/clean-replay.jsonl) covered 11 commands in a new directory with cached packages. See [startup](docs/AGENT_HANDOFF.md) and [ledger instructions](research/LEDGER.md).
 
-Recompute readiness with `python tools/graph_plan.py --state research/task-state.json --ready`. G13.01 remains the ready core task pending a license decision. G10.06 is the next recommended extension. G08.01, G09.01, G09.03, G11.01 and G12.02 are also eligible locally. Review local scope before proceeding. No upstream writes are authorized by readiness. GERG remains immutable.
+Recompute readiness with `python tools/graph_plan.py --state research/task-state.json --ready`. G13.01 remains the ready core task pending a license decision. G09.03 is the next recommended extension. G08.01, G09.01, G11.01 and G12.02 are also eligible locally. Review local scope before proceeding. No upstream writes are authorized by readiness. GERG remains immutable.
 
 General composition, cross-family execution, automatic scale changes, measured biochemical systems, prediction of emergence, an interactive scenario editor and accelerator backends remain open. No repository-wide license was found. Check rights before redistribution.
 

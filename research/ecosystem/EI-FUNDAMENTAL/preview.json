@@ -1,0 +1,13 @@
+{
+  "manifest": "b8d9b43e372b0c3b045c7bba5718e8f4b3bf013bda0d81a515ee7f7d07c810a9",
+  "withdraw": [
+    {
+      "source": "SEED/experiments/2026-12-07-iter107/results-k6.json",
+      "lf": "7a39c37862e32b1a50ae5d58f5a57f5f582a8710ea88c9e47c66fa9df92ad0bf"
+    },
+    {
+      "source": "time-matters/directions/d5-subsystems/clock-agreement/quantum.csv",
+      "lf": "df831ee9079c5645dfe4dce7f75434bccbf7a89a24cdd276c3adc0504c8a9b79"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+--- a/research/ecosystem/EI-FUNDAMENTAL/decisions.json
++++ b/research/ecosystem/EI-FUNDAMENTAL/decisions.json
+@@ -120,2 +120 @@
+-        "compensated",
+-        "isolation"
++        "compensated"
+@@ -132,2 +131 @@
+-        "compensated",
+-        "isolation"
++        "compensated"
+@@ -144,2 +142 @@
+-        "compensated",
+-        "isolation"
++        "compensated"
+@@ -174,2 +171 @@
+-        "compensated",
+-        "isolation"
++        "compensated"
+@@ -186,2 +182 @@
+-        "compensated",
+-        "isolation"
++        "compensated"
+--- a/research/ecosystem/EI-FUNDAMENTAL/decision.py
++++ b/research/ecosystem/EI-FUNDAMENTAL/decision.py
+@@ -10 +10 @@
+-PIN = "b8d9b43e372b0c3b045c7bba5718e8f4b3bf013bda0d81a515ee7f7d07c810a9"
++PIN = "dd3eca52df05ec55d2793336ce3cb29f71550a002984a69fde73eab08389ce84"
+--- a/research/ecosystem/EI-FUNDAMENTAL/controls.py
++++ b/research/ecosystem/EI-FUNDAMENTAL/controls.py
+@@ -51,4 +50,0 @@
+-    if key in (CODATA, DECODER, "knowledge/constants/si.json") or key.startswith(
+-        "sdk/generator/"
+-    ):
+-        return ATOMIC | {"isolation"}
+--- a/research/ecosystem/EI-FUNDAMENTAL/preview.json
++++ b/research/ecosystem/EI-FUNDAMENTAL/preview.json
+@@ -2 +2 @@
+-  "manifest": "b8d9b43e372b0c3b045c7bba5718e8f4b3bf013bda0d81a515ee7f7d07c810a9",
++  "manifest": "dd3eca52df05ec55d2793336ce3cb29f71550a002984a69fde73eab08389ce84",

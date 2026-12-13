@@ -72,6 +72,8 @@ HARMONY is a long-term application and research ecosystem, not a finished univer
 
 [Can one shared rate explain three clocks?](research/evidence/G10.05/clocks.html) · [Check the assumptions](research/experiments/R-TIME/README.md)
 
+[Which predictions qualify for adoption?](research/results/generator.md) · [Test a source withdrawal](research/ecosystem/EI-FUNDAMENTAL/README.md)
+
 [Follow the iteration tree](docs/ITERATIONS.md) for the routes from the first transfer test to shared physical chemistry, the application and the independent research branches. The live queue comes from the [reviewed state](research/task-state.json).
 
 ## One framework, three connected products
