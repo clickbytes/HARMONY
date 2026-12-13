@@ -1232,6 +1232,29 @@
         "tests/orbits/reduced.py",
         "tests/orbits/report.py"
       ]
+    },
+    "G11.01": {
+      "status": "accepted",
+      "outcome": "engineering_only",
+      "review_ref": "research/reviews/G11.01.md",
+      "reviewer": "/root/review_baseline",
+      "reviewed_revision": "sha256:485760851dd3fd2f14654a73f02e514d3c747f39992898a55c105f1f5963820a",
+      "evidence_refs": [
+        "research/authority.json",
+        "backends/cpu/.gitignore",
+        "backends/cpu/Cargo.lock",
+        "backends/cpu/Cargo.toml",
+        "backends/cpu/README.md",
+        "backends/cpu/src/main.rs",
+        "docs/PERFORMANCE.md",
+        "research/benchmarks/cpu/README.md",
+        "research/benchmarks/cpu/archive.py",
+        "research/benchmarks/cpu/profile.py",
+        "research/benchmarks/cpu/protocol.md",
+        "research/evidence/G11.01/campaign.json",
+        "research/evidence/G11.01/checks.jsonl",
+        "research/evidence/G11.01/replica.json"
+      ]
     }
   }
 }

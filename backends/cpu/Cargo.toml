@@ -1,0 +1,10 @@
+[package]
+name = "harmony-cpu"
+edition = "2024"
+version = "0.1.0"
+publish = false
+
+[dependencies]
+harmony-gravity = { path = "../../knowledge/models/gravity" }
+harmony-quantum = { path = "../../knowledge/models/quantum" }
+serde_json = "1"

@@ -61,6 +61,7 @@ cargo test --manifest-path adapters/high_energy/Cargo.toml --offline --locked
 cargo test --manifest-path research/experiments/R-TIME/Cargo.toml --offline --locked
 python -I -B research/ecosystem/EI-FUNDAMENTAL/decision.py
 cargo test --manifest-path knowledge/models/gravity/Cargo.toml --offline --locked
+cargo test --manifest-path backends/cpu/Cargo.toml --offline --locked
 cargo test --manifest-path knowledge/decoders/reference/Cargo.toml --locked --offline
 cargo test --locked --offline
 cargo run --locked --offline --example exchange

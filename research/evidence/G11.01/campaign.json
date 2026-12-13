@@ -1,0 +1,810 @@
+{
+  "meta": {
+    "cpu": "12th Gen Intel(R) Core(TM) i5-12600K",
+    "physical": 10,
+    "logical": 16,
+    "affinity": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "ram": 137186381824,
+    "system": "Windows",
+    "machine": "AMD64",
+    "os_version": "10.0.19044",
+    "python": "3.14.7",
+    "psutil": "7.2.2",
+    "rustc": "rustc 1.99.0 (b940084d7 2026-09-28)\nbinary: rustc\ncommit-hash: b940084d7eb6a299eb4bfeb8e34901bc051e7ac4\ncommit-date: 2026-09-28\nhost: x86_64-pc-windows-msvc\nrelease: 1.99.0\nLLVM version: 23.1.1\n",
+    "exe_sha256": [
+      "612256f66f8bce449f5f9e6b7a73694a431cb6900e3bf2eb3a6fb11b3ec28ff5",
+      "b25e79896fb08ac9e1a5d85b2f0238bb57e847183134dc1dce48f4406aa0e574",
+      "97d1a055ee713e5c8448d7cc1bc6ebf14a6f67912c81d4c1d820315db3d7ac12"
+    ]
+  },
+  "reference": {
+    "gravity": {
+      "bytes": 865990,
+      "sha256": "756ee7902e44f2343eb23820fc11248b4e434d0b3e6a062e075ad52d162d1ad2",
+      "records": 8
+    },
+    "spin": {
+      "bytes": 406005,
+      "sha256": "e5fd2f569ebe4eb335e73895805173a8cd9fd59ae47e6ade07f32e038392b423",
+      "records": 35
+    }
+  },
+  "setup": {
+    "ns": 245685400,
+    "source_bytes": [
+      4315983,
+      2029280
+    ]
+  },
+  "controls": {
+    "cli": 9,
+    "changed": 8
+  },
+  "results": {
+    "gravity": {
+      "warm": [
+        {
+          "workers": 1,
+          "ns": 103763700,
+          "rss": 4866048,
+          "peak": 4870144,
+          "bytes": 865990,
+          "sha256": "756ee7902e44f2343eb23820fc11248b4e434d0b3e6a062e075ad52d162d1ad2"
+        },
+        {
+          "workers": 2,
+          "ns": 53017800,
+          "rss": 4931584,
+          "peak": 4935680,
+          "bytes": 865990,
+          "sha256": "756ee7902e44f2343eb23820fc11248b4e434d0b3e6a062e075ad52d162d1ad2"
+        },
+        {
+          "workers": 4,
+          "ns": 31673900,
+          "rss": 5214208,
+          "peak": 5705728,
+          "bytes": 865990,
+          "sha256": "756ee7902e44f2343eb23820fc11248b4e434d0b3e6a062e075ad52d162d1ad2"
+        }
+      ],
+      "blocks": [
+        [
+          {
+            "workers": 1,
+            "ns": 98193000,
+            "rss": 4853760,
+            "peak": 4857856,
+            "bytes": 865990,
+            "sha256": "756ee7902e44f2343eb23820fc11248b4e434d0b3e6a062e075ad52d162d1ad2"
+          },
+          {
+            "workers": 2,
+            "ns": 52335200,
+            "rss": 4747264,
+            "peak": 5033984,
+            "bytes": 865990,
+            "sha256": "756ee7902e44f2343eb23820fc11248b4e434d0b3e6a062e075ad52d162d1ad2"
+          },
+          {
+            "workers": 4,
+            "ns": 31684500,
+            "rss": 4751360,
+            "peak": 5070848,
+            "bytes": 865990,
+            "sha256": "756ee7902e44f2343eb23820fc11248b4e434d0b3e6a062e075ad52d162d1ad2"
+          }
+        ],
+        [
+          {
+            "workers": 1,
+            "ns": 100715000,
+            "rss": 4853760,
+            "peak": 4857856,
+            "bytes": 865990,
+            "sha256": "756ee7902e44f2343eb23820fc11248b4e434d0b3e6a062e075ad52d162d1ad2"
+          },
+          {
+            "workers": 4,
+            "ns": 31367100,
+            "rss": 4751360,
+            "peak": 5246976,
+            "bytes": 865990,
+            "sha256": "756ee7902e44f2343eb23820fc11248b4e434d0b3e6a062e075ad52d162d1ad2"
+          },
+          {
+            "workers": 2,
+            "ns": 52824900,
+            "rss": 4689920,
+            "peak": 5005312,
+            "bytes": 865990,
+            "sha256": "756ee7902e44f2343eb23820fc11248b4e434d0b3e6a062e075ad52d162d1ad2"
+          }
+        ],
+        [
+          {
+            "workers": 2,
+            "ns": 52428200,
+            "rss": 4685824,
+            "peak": 4960256,
+            "bytes": 865990,
+            "sha256": "756ee7902e44f2343eb23820fc11248b4e434d0b3e6a062e075ad52d162d1ad2"
+          },
+          {
+            "workers": 1,
+            "ns": 98411000,
+            "rss": 4845568,
+            "peak": 4849664,
+            "bytes": 865990,
+            "sha256": "756ee7902e44f2343eb23820fc11248b4e434d0b3e6a062e075ad52d162d1ad2"
+          },
+          {
+            "workers": 4,
+            "ns": 31405300,
+            "rss": 4988928,
+            "peak": 5443584,
+            "bytes": 865990,
+            "sha256": "756ee7902e44f2343eb23820fc11248b4e434d0b3e6a062e075ad52d162d1ad2"
+          }
+        ],
+        [
+          {
+            "workers": 2,
+            "ns": 54087500,
+            "rss": 5021696,
+            "peak": 5025792,
+            "bytes": 865990,
+            "sha256": "756ee7902e44f2343eb23820fc11248b4e434d0b3e6a062e075ad52d162d1ad2"
+          },
+          {
+            "workers": 4,
+            "ns": 31382700,
+            "rss": 5148672,
+            "peak": 5627904,
+            "bytes": 865990,
+            "sha256": "756ee7902e44f2343eb23820fc11248b4e434d0b3e6a062e075ad52d162d1ad2"
+          },
+          {
+            "workers": 1,
+            "ns": 100270100,
+            "rss": 4853760,
+            "peak": 4857856,
+            "bytes": 865990,
+            "sha256": "756ee7902e44f2343eb23820fc11248b4e434d0b3e6a062e075ad52d162d1ad2"
+          }
+        ],
+        [
+          {
+            "workers": 4,
+            "ns": 31857000,
+            "rss": 4943872,
+            "peak": 5349376,
+            "bytes": 865990,
+            "sha256": "756ee7902e44f2343eb23820fc11248b4e434d0b3e6a062e075ad52d162d1ad2"
+          },
+          {
+            "workers": 1,
+            "ns": 100390900,
+            "rss": 4849664,
+            "peak": 4853760,
+            "bytes": 865990,
+            "sha256": "756ee7902e44f2343eb23820fc11248b4e434d0b3e6a062e075ad52d162d1ad2"
+          },
+          {
+            "workers": 2,
+            "ns": 51674200,
+            "rss": 4714496,
+            "peak": 4960256,
+            "bytes": 865990,
+            "sha256": "756ee7902e44f2343eb23820fc11248b4e434d0b3e6a062e075ad52d162d1ad2"
+          }
+        ],
+        [
+          {
+            "workers": 4,
+            "ns": 32782500,
+            "rss": 4722688,
+            "peak": 5124096,
+            "bytes": 865990,
+            "sha256": "756ee7902e44f2343eb23820fc11248b4e434d0b3e6a062e075ad52d162d1ad2"
+          },
+          {
+            "workers": 2,
+            "ns": 52261900,
+            "rss": 4710400,
+            "peak": 5021696,
+            "bytes": 865990,
+            "sha256": "756ee7902e44f2343eb23820fc11248b4e434d0b3e6a062e075ad52d162d1ad2"
+          },
+          {
+            "workers": 1,
+            "ns": 98062300,
+            "rss": 4853760,
+            "peak": 4857856,
+            "bytes": 865990,
+            "sha256": "756ee7902e44f2343eb23820fc11248b4e434d0b3e6a062e075ad52d162d1ad2"
+          }
+        ],
+        [
+          {
+            "workers": 1,
+            "ns": 99197800,
+            "rss": 4845568,
+            "peak": 4849664,
+            "bytes": 865990,
+            "sha256": "756ee7902e44f2343eb23820fc11248b4e434d0b3e6a062e075ad52d162d1ad2"
+          },
+          {
+            "workers": 2,
+            "ns": 52449800,
+            "rss": 4706304,
+            "peak": 4968448,
+            "bytes": 865990,
+            "sha256": "756ee7902e44f2343eb23820fc11248b4e434d0b3e6a062e075ad52d162d1ad2"
+          },
+          {
+            "workers": 4,
+            "ns": 31359800,
+            "rss": 4796416,
+            "peak": 5316608,
+            "bytes": 865990,
+            "sha256": "756ee7902e44f2343eb23820fc11248b4e434d0b3e6a062e075ad52d162d1ad2"
+          }
+        ],
+        [
+          {
+            "workers": 1,
+            "ns": 97977600,
+            "rss": 4845568,
+            "peak": 4849664,
+            "bytes": 865990,
+            "sha256": "756ee7902e44f2343eb23820fc11248b4e434d0b3e6a062e075ad52d162d1ad2"
+          },
+          {
+            "workers": 4,
+            "ns": 37610400,
+            "rss": 5066752,
+            "peak": 5070848,
+            "bytes": 865990,
+            "sha256": "756ee7902e44f2343eb23820fc11248b4e434d0b3e6a062e075ad52d162d1ad2"
+          },
+          {
+            "workers": 2,
+            "ns": 52713600,
+            "rss": 4960256,
+            "peak": 4964352,
+            "bytes": 865990,
+            "sha256": "756ee7902e44f2343eb23820fc11248b4e434d0b3e6a062e075ad52d162d1ad2"
+          }
+        ],
+        [
+          {
+            "workers": 2,
+            "ns": 52341200,
+            "rss": 4755456,
+            "peak": 5009408,
+            "bytes": 865990,
+            "sha256": "756ee7902e44f2343eb23820fc11248b4e434d0b3e6a062e075ad52d162d1ad2"
+          },
+          {
+            "workers": 1,
+            "ns": 98378700,
+            "rss": 4853760,
+            "peak": 4857856,
+            "bytes": 865990,
+            "sha256": "756ee7902e44f2343eb23820fc11248b4e434d0b3e6a062e075ad52d162d1ad2"
+          },
+          {
+            "workers": 4,
+            "ns": 31788700,
+            "rss": 5611520,
+            "peak": 5615616,
+            "bytes": 865990,
+            "sha256": "756ee7902e44f2343eb23820fc11248b4e434d0b3e6a062e075ad52d162d1ad2"
+          }
+        ],
+        [
+          {
+            "workers": 2,
+            "ns": 59707600,
+            "rss": 4923392,
+            "peak": 4927488,
+            "bytes": 865990,
+            "sha256": "756ee7902e44f2343eb23820fc11248b4e434d0b3e6a062e075ad52d162d1ad2"
+          },
+          {
+            "workers": 4,
+            "ns": 32678500,
+            "rss": 4943872,
+            "peak": 5337088,
+            "bytes": 865990,
+            "sha256": "756ee7902e44f2343eb23820fc11248b4e434d0b3e6a062e075ad52d162d1ad2"
+          },
+          {
+            "workers": 1,
+            "ns": 98410900,
+            "rss": 4853760,
+            "peak": 4857856,
+            "bytes": 865990,
+            "sha256": "756ee7902e44f2343eb23820fc11248b4e434d0b3e6a062e075ad52d162d1ad2"
+          }
+        ],
+        [
+          {
+            "workers": 4,
+            "ns": 37327900,
+            "rss": 4763648,
+            "peak": 5124096,
+            "bytes": 865990,
+            "sha256": "756ee7902e44f2343eb23820fc11248b4e434d0b3e6a062e075ad52d162d1ad2"
+          },
+          {
+            "workers": 1,
+            "ns": 98149600,
+            "rss": 4845568,
+            "peak": 4849664,
+            "bytes": 865990,
+            "sha256": "756ee7902e44f2343eb23820fc11248b4e434d0b3e6a062e075ad52d162d1ad2"
+          },
+          {
+            "workers": 2,
+            "ns": 65974600,
+            "rss": 4943872,
+            "peak": 4947968,
+            "bytes": 865990,
+            "sha256": "756ee7902e44f2343eb23820fc11248b4e434d0b3e6a062e075ad52d162d1ad2"
+          }
+        ],
+        [
+          {
+            "workers": 4,
+            "ns": 32224600,
+            "rss": 4739072,
+            "peak": 5070848,
+            "bytes": 865990,
+            "sha256": "756ee7902e44f2343eb23820fc11248b4e434d0b3e6a062e075ad52d162d1ad2"
+          },
+          {
+            "workers": 2,
+            "ns": 51458000,
+            "rss": 4722688,
+            "peak": 5206016,
+            "bytes": 865990,
+            "sha256": "756ee7902e44f2343eb23820fc11248b4e434d0b3e6a062e075ad52d162d1ad2"
+          },
+          {
+            "workers": 1,
+            "ns": 98504700,
+            "rss": 4853760,
+            "peak": 4857856,
+            "bytes": 865990,
+            "sha256": "756ee7902e44f2343eb23820fc11248b4e434d0b3e6a062e075ad52d162d1ad2"
+          }
+        ]
+      ],
+      "summary": {
+        "1": {
+          "median_ns": 98410950.0,
+          "min_ns": 97977600,
+          "max_ns": 100715000,
+          "mad_ns": 305000.0,
+          "wins": 0,
+          "paired": 1.0,
+          "benefit": false,
+          "max_peak": 4857856
+        },
+        "2": {
+          "median_ns": 52439000.0,
+          "min_ns": 51458000,
+          "max_ns": 65974600,
+          "mad_ns": 330250.0,
+          "wins": 12,
+          "paired": 1.876712715497725,
+          "benefit": true,
+          "max_peak": 5206016
+        },
+        "4": {
+          "median_ns": 31822850.0,
+          "min_ns": 31359800,
+          "max_ns": 37610400,
+          "mad_ns": 447950.0,
+          "wins": 12,
+          "paired": 3.0969279145243407,
+          "benefit": true,
+          "max_peak": 5627904
+        }
+      }
+    },
+    "spin": {
+      "warm": [
+        {
+          "workers": 1,
+          "ns": 5958400,
+          "rss": 4329472,
+          "peak": 4333568,
+          "bytes": 406005,
+          "sha256": "e5fd2f569ebe4eb335e73895805173a8cd9fd59ae47e6ade07f32e038392b423"
+        },
+        {
+          "workers": 2,
+          "ns": 4998600,
+          "rss": 4714496,
+          "peak": 4718592,
+          "bytes": 406005,
+          "sha256": "e5fd2f569ebe4eb335e73895805173a8cd9fd59ae47e6ade07f32e038392b423"
+        },
+        {
+          "workers": 4,
+          "ns": 4710800,
+          "rss": 4894720,
+          "peak": 4902912,
+          "bytes": 406005,
+          "sha256": "e5fd2f569ebe4eb335e73895805173a8cd9fd59ae47e6ade07f32e038392b423"
+        }
+      ],
+      "blocks": [
+        [
+          {
+            "workers": 1,
+            "ns": 5663800,
+            "rss": 4325376,
+            "peak": 4329472,
+            "bytes": 406005,
+            "sha256": "e5fd2f569ebe4eb335e73895805173a8cd9fd59ae47e6ade07f32e038392b423"
+          },
+          {
+            "workers": 2,
+            "ns": 4924100,
+            "rss": 4538368,
+            "peak": 4542464,
+            "bytes": 406005,
+            "sha256": "e5fd2f569ebe4eb335e73895805173a8cd9fd59ae47e6ade07f32e038392b423"
+          },
+          {
+            "workers": 4,
+            "ns": 5289600,
+            "rss": 4775936,
+            "peak": 4792320,
+            "bytes": 406005,
+            "sha256": "e5fd2f569ebe4eb335e73895805173a8cd9fd59ae47e6ade07f32e038392b423"
+          }
+        ],
+        [
+          {
+            "workers": 1,
+            "ns": 5815500,
+            "rss": 4317184,
+            "peak": 4321280,
+            "bytes": 406005,
+            "sha256": "e5fd2f569ebe4eb335e73895805173a8cd9fd59ae47e6ade07f32e038392b423"
+          },
+          {
+            "workers": 4,
+            "ns": 4340600,
+            "rss": 4640768,
+            "peak": 4677632,
+            "bytes": 406005,
+            "sha256": "e5fd2f569ebe4eb335e73895805173a8cd9fd59ae47e6ade07f32e038392b423"
+          },
+          {
+            "workers": 2,
+            "ns": 5144100,
+            "rss": 4755456,
+            "peak": 4763648,
+            "bytes": 406005,
+            "sha256": "e5fd2f569ebe4eb335e73895805173a8cd9fd59ae47e6ade07f32e038392b423"
+          }
+        ],
+        [
+          {
+            "workers": 2,
+            "ns": 4850100,
+            "rss": 4755456,
+            "peak": 4759552,
+            "bytes": 406005,
+            "sha256": "e5fd2f569ebe4eb335e73895805173a8cd9fd59ae47e6ade07f32e038392b423"
+          },
+          {
+            "workers": 1,
+            "ns": 5437100,
+            "rss": 4329472,
+            "peak": 4333568,
+            "bytes": 406005,
+            "sha256": "e5fd2f569ebe4eb335e73895805173a8cd9fd59ae47e6ade07f32e038392b423"
+          },
+          {
+            "workers": 4,
+            "ns": 5183100,
+            "rss": 4689920,
+            "peak": 4706304,
+            "bytes": 406005,
+            "sha256": "e5fd2f569ebe4eb335e73895805173a8cd9fd59ae47e6ade07f32e038392b423"
+          }
+        ],
+        [
+          {
+            "workers": 2,
+            "ns": 4991200,
+            "rss": 4698112,
+            "peak": 4702208,
+            "bytes": 406005,
+            "sha256": "e5fd2f569ebe4eb335e73895805173a8cd9fd59ae47e6ade07f32e038392b423"
+          },
+          {
+            "workers": 4,
+            "ns": 4158000,
+            "rss": 4640768,
+            "peak": 4669440,
+            "bytes": 406005,
+            "sha256": "e5fd2f569ebe4eb335e73895805173a8cd9fd59ae47e6ade07f32e038392b423"
+          },
+          {
+            "workers": 1,
+            "ns": 5684100,
+            "rss": 4329472,
+            "peak": 4333568,
+            "bytes": 406005,
+            "sha256": "e5fd2f569ebe4eb335e73895805173a8cd9fd59ae47e6ade07f32e038392b423"
+          }
+        ],
+        [
+          {
+            "workers": 4,
+            "ns": 4682300,
+            "rss": 4661248,
+            "peak": 4677632,
+            "bytes": 406005,
+            "sha256": "e5fd2f569ebe4eb335e73895805173a8cd9fd59ae47e6ade07f32e038392b423"
+          },
+          {
+            "workers": 1,
+            "ns": 5526700,
+            "rss": 4317184,
+            "peak": 4321280,
+            "bytes": 406005,
+            "sha256": "e5fd2f569ebe4eb335e73895805173a8cd9fd59ae47e6ade07f32e038392b423"
+          },
+          {
+            "workers": 2,
+            "ns": 4976400,
+            "rss": 4632576,
+            "peak": 4636672,
+            "bytes": 406005,
+            "sha256": "e5fd2f569ebe4eb335e73895805173a8cd9fd59ae47e6ade07f32e038392b423"
+          }
+        ],
+        [
+          {
+            "workers": 4,
+            "ns": 4746300,
+            "rss": 4952064,
+            "peak": 4972544,
+            "bytes": 406005,
+            "sha256": "e5fd2f569ebe4eb335e73895805173a8cd9fd59ae47e6ade07f32e038392b423"
+          },
+          {
+            "workers": 2,
+            "ns": 4576700,
+            "rss": 4587520,
+            "peak": 4591616,
+            "bytes": 406005,
+            "sha256": "e5fd2f569ebe4eb335e73895805173a8cd9fd59ae47e6ade07f32e038392b423"
+          },
+          {
+            "workers": 1,
+            "ns": 5372300,
+            "rss": 4317184,
+            "peak": 4321280,
+            "bytes": 406005,
+            "sha256": "e5fd2f569ebe4eb335e73895805173a8cd9fd59ae47e6ade07f32e038392b423"
+          }
+        ],
+        [
+          {
+            "workers": 1,
+            "ns": 5780300,
+            "rss": 4329472,
+            "peak": 4333568,
+            "bytes": 406005,
+            "sha256": "e5fd2f569ebe4eb335e73895805173a8cd9fd59ae47e6ade07f32e038392b423"
+          },
+          {
+            "workers": 2,
+            "ns": 4798600,
+            "rss": 4718592,
+            "peak": 4722688,
+            "bytes": 406005,
+            "sha256": "e5fd2f569ebe4eb335e73895805173a8cd9fd59ae47e6ade07f32e038392b423"
+          },
+          {
+            "workers": 4,
+            "ns": 4210400,
+            "rss": 4624384,
+            "peak": 4644864,
+            "bytes": 406005,
+            "sha256": "e5fd2f569ebe4eb335e73895805173a8cd9fd59ae47e6ade07f32e038392b423"
+          }
+        ],
+        [
+          {
+            "workers": 1,
+            "ns": 6499000,
+            "rss": 4329472,
+            "peak": 4333568,
+            "bytes": 406005,
+            "sha256": "e5fd2f569ebe4eb335e73895805173a8cd9fd59ae47e6ade07f32e038392b423"
+          },
+          {
+            "workers": 4,
+            "ns": 4403100,
+            "rss": 4665344,
+            "peak": 4681728,
+            "bytes": 406005,
+            "sha256": "e5fd2f569ebe4eb335e73895805173a8cd9fd59ae47e6ade07f32e038392b423"
+          },
+          {
+            "workers": 2,
+            "ns": 4600900,
+            "rss": 4681728,
+            "peak": 4685824,
+            "bytes": 406005,
+            "sha256": "e5fd2f569ebe4eb335e73895805173a8cd9fd59ae47e6ade07f32e038392b423"
+          }
+        ],
+        [
+          {
+            "workers": 2,
+            "ns": 5281500,
+            "rss": 4624384,
+            "peak": 4628480,
+            "bytes": 406005,
+            "sha256": "e5fd2f569ebe4eb335e73895805173a8cd9fd59ae47e6ade07f32e038392b423"
+          },
+          {
+            "workers": 1,
+            "ns": 5884000,
+            "rss": 4329472,
+            "peak": 4333568,
+            "bytes": 406005,
+            "sha256": "e5fd2f569ebe4eb335e73895805173a8cd9fd59ae47e6ade07f32e038392b423"
+          },
+          {
+            "workers": 4,
+            "ns": 4292000,
+            "rss": 4677632,
+            "peak": 4702208,
+            "bytes": 406005,
+            "sha256": "e5fd2f569ebe4eb335e73895805173a8cd9fd59ae47e6ade07f32e038392b423"
+          }
+        ],
+        [
+          {
+            "workers": 2,
+            "ns": 5293100,
+            "rss": 4501504,
+            "peak": 4509696,
+            "bytes": 406005,
+            "sha256": "e5fd2f569ebe4eb335e73895805173a8cd9fd59ae47e6ade07f32e038392b423"
+          },
+          {
+            "workers": 4,
+            "ns": 4486800,
+            "rss": 4792320,
+            "peak": 4800512,
+            "bytes": 406005,
+            "sha256": "e5fd2f569ebe4eb335e73895805173a8cd9fd59ae47e6ade07f32e038392b423"
+          },
+          {
+            "workers": 1,
+            "ns": 5360000,
+            "rss": 4317184,
+            "peak": 4321280,
+            "bytes": 406005,
+            "sha256": "e5fd2f569ebe4eb335e73895805173a8cd9fd59ae47e6ade07f32e038392b423"
+          }
+        ],
+        [
+          {
+            "workers": 4,
+            "ns": 4952300,
+            "rss": 4640768,
+            "peak": 4661248,
+            "bytes": 406005,
+            "sha256": "e5fd2f569ebe4eb335e73895805173a8cd9fd59ae47e6ade07f32e038392b423"
+          },
+          {
+            "workers": 1,
+            "ns": 5964600,
+            "rss": 4317184,
+            "peak": 4321280,
+            "bytes": 406005,
+            "sha256": "e5fd2f569ebe4eb335e73895805173a8cd9fd59ae47e6ade07f32e038392b423"
+          },
+          {
+            "workers": 2,
+            "ns": 5208300,
+            "rss": 4599808,
+            "peak": 4603904,
+            "bytes": 406005,
+            "sha256": "e5fd2f569ebe4eb335e73895805173a8cd9fd59ae47e6ade07f32e038392b423"
+          }
+        ],
+        [
+          {
+            "workers": 4,
+            "ns": 5295800,
+            "rss": 4681728,
+            "peak": 4706304,
+            "bytes": 406005,
+            "sha256": "e5fd2f569ebe4eb335e73895805173a8cd9fd59ae47e6ade07f32e038392b423"
+          },
+          {
+            "workers": 2,
+            "ns": 5044800,
+            "rss": 4423680,
+            "peak": 4427776,
+            "bytes": 406005,
+            "sha256": "e5fd2f569ebe4eb335e73895805173a8cd9fd59ae47e6ade07f32e038392b423"
+          },
+          {
+            "workers": 1,
+            "ns": 5543900,
+            "rss": 4333568,
+            "peak": 4337664,
+            "bytes": 406005,
+            "sha256": "e5fd2f569ebe4eb335e73895805173a8cd9fd59ae47e6ade07f32e038392b423"
+          }
+        ]
+      ],
+      "summary": {
+        "1": {
+          "median_ns": 5673950.0,
+          "min_ns": 5360000,
+          "max_ns": 6499000,
+          "mad_ns": 178650.0,
+          "wins": 0,
+          "paired": 1.0,
+          "benefit": false,
+          "max_peak": 4337664
+        },
+        "2": {
+          "median_ns": 4983800.0,
+          "min_ns": 4576700,
+          "max_ns": 5293100,
+          "mad_ns": 172750.0,
+          "wins": 12,
+          "paired": 1.1346713944307771,
+          "benefit": true,
+          "max_peak": 4763648
+        },
+        "4": {
+          "median_ns": 4584550.0,
+          "min_ns": 4158000,
+          "max_ns": 5295800,
+          "mad_ns": 330150.0,
+          "wins": 12,
+          "paired": 1.1995126940629366,
+          "benefit": true,
+          "max_peak": 4972544
+        }
+      }
+    }
+  }
+}
