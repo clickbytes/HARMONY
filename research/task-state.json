@@ -1019,6 +1019,37 @@
         "research/experiments/R-CELL-SEARCH/browser.py",
         "research/experiments/R-CELL-SEARCH/score.py"
       ]
+    },
+    "G07.03": {
+      "status": "accepted",
+      "outcome": "engineering_only",
+      "review_ref": "research/reviews/G07.03.md",
+      "reviewer": "/root/review_baseline",
+      "reviewed_revision": "sha256:8c056ca0a2b48611d0543238f1809c8e24fca499f25dd8871355c55cdb0e22fa",
+      "evidence_refs": [
+        "research/authority.json",
+        "research/ecosystem/EI-AMPERES/.gitignore",
+        "research/ecosystem/EI-AMPERES/Cargo.lock",
+        "research/ecosystem/EI-AMPERES/Cargo.toml",
+        "research/ecosystem/EI-AMPERES/README.md",
+        "research/ecosystem/EI-AMPERES/SOURCES.md",
+        "research/ecosystem/EI-AMPERES/audit.py",
+        "research/ecosystem/EI-AMPERES/browser.py",
+        "research/ecosystem/EI-AMPERES/events.jsonl",
+        "research/ecosystem/EI-AMPERES/extract.py",
+        "research/ecosystem/EI-AMPERES/grants.json",
+        "research/ecosystem/EI-AMPERES/protocol.md",
+        "research/ecosystem/EI-AMPERES/request.json",
+        "research/ecosystem/EI-AMPERES/src/lib.rs",
+        "research/ecosystem/EI-AMPERES/src/main.rs",
+        "research/evidence/G07.03/assessment.json",
+        "research/evidence/G07.03/checks.jsonl",
+        "research/evidence/G07.03/evidence.html",
+        "research/evidence/G07.03/hardening/checks.jsonl",
+        "research/evidence/G07.03/hardening/initial.diff",
+        "research/evidence/G07.03/observations.json",
+        "research/results/battery.md"
+      ]
     }
   }
 }

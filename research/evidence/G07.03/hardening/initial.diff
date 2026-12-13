@@ -1,0 +1,21 @@
+--- a/research/ecosystem/EI-AMPERES/audit.py
++++ b/research/ecosystem/EI-AMPERES/audit.py
+@@ -69,4 +68,0 @@
+-    assert set(result) == {"candidate", "empirical_temperature", "gap", "request", "sensitivity", "transmitted"}
+-    assert set(gap) == {"status", "events", "last_sha256", "gap_id", "protocol_sha256_lf",
+-                        "diagnosis", "severity", "disposition", "decisions"}
+-    assert gap["severity"] == json.loads(lines[0])["action"]["severity"] == "blocking"
+@@ -147,4 +142,0 @@
+-    assert set(replay) == {"cases", "changes", "margin_mk", "objective_mk", "upper_mk"}
+-    selected, = (r for r in policies if [r["mw"], r["mv"]] == observed["combined"]["choice"])
+-    assert replay["upper_mk"] == selected["bounds"]["hot_mk"]
+-    assert replay["margin_mk"] == replay["objective_mk"] - replay["upper_mk"]
+@@ -220,8 +211,0 @@
+-    for test, section, field, value in ((authorization, "gap", "severity", "low"),
+-                                         (thermal, "sensitivity", "upper_mk", 0)):
+-        altered = {**report, section: {**report[section], field: value}}
+-        try:
+-            test(altered)
+-        except AssertionError:
+-            continue
+-        raise AssertionError(f"altered {field} accepted")

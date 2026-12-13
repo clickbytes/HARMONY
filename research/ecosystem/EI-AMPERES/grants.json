@@ -1,0 +1,20 @@
+[
+  {
+    "actor": "codex",
+    "gap_id": "research:HARMONY/GAP-0004",
+    "protocol_sha256_lf": "a0d3f7639b3c5b8c654c5795e9876f11c286865da61c7ebc0b552ef410e2d645",
+    "evidence_id": "held-out-score",
+    "evidence_sha256_lf": "1ff9e3f2d5a97cb21042fba1598e2542e5d00a9ada0f1cca082e0c3d0e751fea",
+    "stage": "open",
+    "event_sha256": "1a2bfa2dcc0a3455ab7fd290d7b2964348614583f0fc71ad7309f2fd51f46fd7"
+  },
+  {
+    "actor": "codex",
+    "gap_id": "research:HARMONY/GAP-0004",
+    "protocol_sha256_lf": "a0d3f7639b3c5b8c654c5795e9876f11c286865da61c7ebc0b552ef410e2d645",
+    "evidence_id": "chen-discharge-groups",
+    "evidence_sha256_lf": "1605145323a42099e855f29dc1d4dd9eb5ef99b8cfa21262e4d6af357628b5cb",
+    "stage": "triage",
+    "event_sha256": "8ef1923bf9b01050207d7bf0551df66a585bb05e572a83a5fcba0a2724ded52a"
+  }
+]

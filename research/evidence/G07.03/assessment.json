@@ -1,0 +1,239 @@
+{
+  "replay": {
+    "candidate": {
+      "cutoff_mv": 3000,
+      "device_qualified": false,
+      "id": "study:HARMONY/cell-policy/0.1.0",
+      "missing": [
+        "matched_measurements",
+        "cycle_life",
+        "material_cost",
+        "availability",
+        "independent_safety",
+        "manufacturability"
+      ],
+      "power_mw": 9000,
+      "status": "quarantined"
+    },
+    "empirical_temperature": "unknown",
+    "gap": {
+      "decisions": [],
+      "diagnosis": "missing_data",
+      "disposition": null,
+      "events": 2,
+      "gap_id": "research:HARMONY/GAP-0004",
+      "last_sha256": "8ef1923bf9b01050207d7bf0551df66a585bb05e572a83a5fcba0a2724ded52a",
+      "protocol_sha256_lf": "a0d3f7639b3c5b8c654c5795e9876f11c286865da61c7ebc0b552ef410e2d645",
+      "severity": "blocking",
+      "status": "triaged"
+    },
+    "request": "pending_local",
+    "sensitivity": {
+      "cases": 2001,
+      "changes": [
+        {
+          "choice": [
+            9000,
+            3000
+          ],
+          "from_mk": 0
+        },
+        {
+          "choice": [
+            7000,
+            3000
+          ],
+          "from_mk": 27
+        },
+        {
+          "choice": [
+            5000,
+            3000
+          ],
+          "from_mk": 1647
+        }
+      ],
+      "margin_mk": 26,
+      "objective_mk": 303150,
+      "upper_mk": 303124
+    },
+    "transmitted": false
+  },
+  "observation_witness": {
+    "illustrative_only": true,
+    "outer_mk": 303100,
+    "inner_mk": [
+      303150,
+      303250
+    ],
+    "means_mk": [
+      303125,
+      303175
+    ]
+  },
+  "electrical": {
+    "records": 18935,
+    "discharge_readings": 5647,
+    "excluded_groups": 15,
+    "minimum_peak_deviation_w": 2.74915,
+    "observations": [
+      {
+        "source": "LGM50_cell02.csv",
+        "nominal_a": 0.5,
+        "signed_voltage_v": [
+          0.0038419335045034586,
+          6.56041942228569e-05,
+          -0.002901875058572756,
+          -0.004715804203800467
+        ],
+        "cut_s": 34499.29002,
+        "model_cut_s": 35271.65725196166,
+        "signed_time_s": -772.3672319616599
+      },
+      {
+        "source": "LGM50_cell02.csv",
+        "nominal_a": 5,
+        "signed_voltage_v": [
+          -0.09132420552607812,
+          -0.07064857180296613,
+          -0.10343571378492022,
+          -0.09692608484052823
+        ],
+        "cut_s": 3272.444124705882,
+        "model_cut_s": 3377.4687809468637,
+        "signed_time_s": -105.02465624098159
+      },
+      {
+        "source": "LGM50_cell03.csv",
+        "nominal_a": 0.5,
+        "signed_voltage_v": [
+          0.003942733904503726,
+          6.56041942228569e-05,
+          -0.0027021418585730927,
+          -0.004915537403801018
+        ],
+        "cut_s": 34516.54002,
+        "model_cut_s": 35271.65725196166,
+        "signed_time_s": -755.1172319616599
+      },
+      {
+        "source": "LGM50_cell03.csv",
+        "nominal_a": 5,
+        "signed_voltage_v": [
+          -0.083333011926078,
+          -0.06303331640296594,
+          -0.09603292538492036,
+          -0.09001309624052833
+        ],
+        "cut_s": 3279.962155882353,
+        "model_cut_s": 3377.4687809468637,
+        "signed_time_s": -97.5066250645109
+      },
+      {
+        "source": "LGM50_cell04.csv",
+        "nominal_a": 0.5,
+        "signed_voltage_v": [
+          0.003642867304503028,
+          6.573759422323633e-05,
+          -0.0027021418585730927,
+          -0.004715537403800596
+        ],
+        "cut_s": 34470.77172731707,
+        "model_cut_s": 35271.65725196166,
+        "signed_time_s": -800.8855246445892
+      },
+      {
+        "source": "LGM50_cell04.csv",
+        "nominal_a": 5,
+        "signed_voltage_v": [
+          -0.08360247212607819,
+          -0.0630245052029661,
+          -0.09560951378492044,
+          -0.08889328504052818
+        ],
+        "cut_s": 3280.3290144,
+        "model_cut_s": 3377.4687809468637,
+        "signed_time_s": -97.13976654686394
+      }
+    ],
+    "all": {
+      "n": 24,
+      "mae_v": 0.04417309252278243,
+      "max_abs_v": 0.10343571378492022
+    },
+    "slow": {
+      "n": 12,
+      "mae_v": 0.002856459873608349,
+      "max_abs_v": 0.004915537403801018
+    },
+    "fast": {
+      "n": 12,
+      "mae_v": 0.08548972517195652,
+      "max_abs_v": 0.10343571378492022
+    }
+  },
+  "hypothetical_withdrawals": {
+    "applications/amperes/design/envelope.json": [
+      "repeat_selection",
+      "review_quarantine"
+    ],
+    "applications/amperes/design/src/lib.rs": [
+      "repeat_selection",
+      "review_quarantine"
+    ],
+    "docs/spec/feedback/capabilities.json": [
+      "reconsider_route",
+      "review_quarantine"
+    ],
+    "research/ecosystem/EI-AMPERES/SOURCES.md": [
+      "recheck_observation",
+      "review_quarantine"
+    ],
+    "research/ecosystem/EI-AMPERES/events.jsonl": [
+      "recheck_local_ledger",
+      "review_quarantine"
+    ],
+    "research/ecosystem/EI-AMPERES/extract.py": [
+      "recheck_observation",
+      "review_quarantine"
+    ],
+    "research/ecosystem/EI-AMPERES/grants.json": [
+      "recheck_local_ledger",
+      "review_quarantine"
+    ],
+    "research/ecosystem/EI-AMPERES/protocol.md": [
+      "recheck_local_ledger",
+      "review_quarantine"
+    ],
+    "research/ecosystem/EI-AMPERES/request.json": [
+      "reconsider_route",
+      "review_quarantine"
+    ],
+    "research/evidence/G07.01/pybamm.json": [
+      "recheck_observation",
+      "review_quarantine"
+    ],
+    "research/evidence/G07.02/development.json": [
+      "repeat_selection",
+      "review_quarantine"
+    ],
+    "research/evidence/G07.02/evaluation/holdout.json": [
+      "repeat_selection",
+      "review_quarantine"
+    ],
+    "research/evidence/G07.02/evaluation/score.json": [
+      "repeat_selection",
+      "recheck_local_ledger",
+      "review_quarantine"
+    ],
+    "research/evidence/G07.02/forecast.json": [
+      "repeat_selection",
+      "review_quarantine"
+    ],
+    "research/evidence/G07.03/observations.json": [
+      "recheck_observation",
+      "recheck_local_ledger",
+      "review_quarantine"
+    ]
+  }
+}

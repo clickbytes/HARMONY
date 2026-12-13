@@ -60,6 +60,8 @@ HARMONY is a long-term application and research ecosystem, not a finished univer
 
 [Inspect the held-out policy search](research/evidence/G07.02/design.html) for a fixed cell. Compare two predictors with direct simulations and see which limits exclude a candidate. [Results and replay](research/experiments/R-CELL-SEARCH/README.md)
 
+[Check model voltage against three measured cells](research/evidence/G07.03/evidence.html) and vary the hypothetical thermal offset that changes the 9 W decision. [Evidence, limits and request](research/results/battery.md)
+
 [Follow the iteration tree](docs/ITERATIONS.md) for the routes from the first transfer test to shared physical chemistry, the application and the independent research branches. The live queue comes from the [reviewed state](research/task-state.json).
 
 ## One framework, three connected products

@@ -1,0 +1,76 @@
+{
+  "id": "research:HARMONY/EI-AMPERES",
+  "version": 1,
+  "task": "G07.03",
+  "gap": "research:HARMONY/GAP-0004",
+  "origin": "HARMONY",
+  "source_revision": "8a31634aa84133e46442574e52a7cdbdd8f70f3d",
+  "protocol_sha256_lf": "a0d3f7639b3c5b8c654c5795e9876f11c286865da61c7ebc0b552ef410e2d645",
+  "source_score_sha256_lf": "1ff9e3f2d5a97cb21042fba1598e2542e5d00a9ada0f1cca082e0c3d0e751fea",
+  "observations_sha256_lf": "1605145323a42099e855f29dc1d4dd9eb5ef99b8cfa21262e4d6af357628b5cb",
+  "diagnosis": "missing_data",
+  "category": "validation",
+  "disposition": "pending_local",
+  "candidate": {
+    "id": "study:HARMONY/cell-policy/0.1.0",
+    "power_mw": 9000,
+    "cutoff_mv": 3000,
+    "status": "quarantined",
+    "device_qualified": false,
+    "missing": [
+      "matched_measurements",
+      "cycle_life",
+      "material_cost",
+      "availability",
+      "independent_safety",
+      "manufacturability"
+    ]
+  },
+  "proposed_route": {
+    "primary": "AMPERES",
+    "advisers": [
+      {
+        "id": "PRISM",
+        "reason": "Review whether the available sensor geometry and shared uncertainty identify a volume-mean thermal observation."
+      }
+    ],
+    "related_partner_task": "G14.09",
+    "reviewed_context": {
+      "AMPERES": "3c70de41f113b75216e6a784890a46d7c20329a7",
+      "PRISM": "0e1f9429df6359a77e59238c7598cd3512f067af"
+    }
+  },
+  "disclosure": "local_only",
+  "authorized_upstream_paths": [],
+  "external_budget_s": 0,
+  "transmitted": false,
+  "response": null,
+  "question": "Does an existing, independently acquired M50 terminal and thermal record identify the maximum sampled volume-mean temperature relative to 303.150 K under the G07.02 boundary?",
+  "requested_scope": "Locate one existing matched archive or identify the exact missing observation. Return a provenance and applicability report for independent local verification. No hardware activity, new experiment or transmission is requested by this record.",
+  "required_response": [
+    "Versioned record, rights, raw hashes, independent origin and calibration lineage distinct from the parameter fit.",
+    "Exact cell revision, initial charge state, aging and preparation, uncertainty on their correspondence with the specified initial state.",
+    "Ambient temperature, enclosure, exposure and evidence for the effective thermal boundary, including deviations and uncertainty.",
+    "Timebase, synchronized calibrated terminal V and A to first cutoff, demand tracking, missed samples, clock error, first crossing bracket and cumulative Wh with quadrature bounds.",
+    "Sensor position and response, temperature and chamber records, independently checked mapping to volume mean, its assumptions, correlated uncertainty and residual error on withheld observations.",
+    "A closed interval in mK enclosing the maximum over t=0, each intervening 300 s reading and the first terminal point. Include every admissible observation, timing and mapping error.",
+    "Explicit limits or an itemized missing-data response retaining unresolved fields."
+  ],
+  "acceptance": {
+    "mode": "independent_review_required",
+    "upper_at_most_mk": 303150,
+    "lower_above_mk": 303150,
+    "overlap": "unresolved",
+    "missing_map": "unknown",
+    "nonmatching_duty": "exclude",
+    "new_pin": "separate_review_and_replay",
+    "cost_limit_s": 120,
+    "stop": "Stop at the first missing mandatory field, incompatible boundary, failed original control or budget. Keep the candidate quarantined."
+  },
+  "replay_queue": [
+    "Recheck the source identities, provenance, fields and observation mapping separately from numerical agreement.",
+    "Replay G07.02 forecast and direct rankings, both model families and meshes, original error limits and every negative control.",
+    "Replay GAP-0004, interval boundaries, separated current-control comparisons and the decision sensitivity on all twelve policies.",
+    "Review the temperature conclusion separately from the other five missing qualification requirements. Rebuild any affected display and dependent result only after explicit acceptance."
+  ]
+}
