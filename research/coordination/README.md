@@ -13,7 +13,7 @@
 | What evidence does one step need? | `python -B tools/engine_plan.py --packet G15.01` | Check the named sources, hashes, gates and stop rule. |
 | Did the two readers agree with the key? | `python -B tools/handoff_trial.py` | Replay first answers locally, with no inference. |
 
-The [canonical graph](../graph-plan.json) and its [review log](../task-events.jsonl) cover 84 tasks and 166 edges. The full proposal adds eight tasks and 21 edges. The [active extension](ACTIVE.md) includes 6 additions. Use `--active` for the 90-task baseline with 182 edges and `--export` for the 92-task proposal.
+The [canonical graph](../graph-plan.json) and its [review log](../task-events.jsonl) cover 84 tasks and 166 edges. The full proposal adds eight tasks and 21 edges. The [active extension](ACTIVE.md) includes 7 additions. Use `--active` for the 91-task baseline with 184 edges and `--export` for the 92-task proposal.
 
 The [reader](../../tools/engine_plan.py) checks headers, sequence numbers, timestamps and task ownership before combining the histories in memory by UTC time. Ties follow graph revision order. One replay checks the combined snapshot using the original dependency, lease and review rules. The [first header](task-events.jsonl) pins the [original adoption](adoption.json). The [second header](task-events-v2.jsonl) pins the [migration](adoption-v2.json), including hashes of the prior adoption, events and state. Each revision has a separate scope decision. [Preflight](../../tools/preflight.py) uses the combined replay and grants no permission.
 

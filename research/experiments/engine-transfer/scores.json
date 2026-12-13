@@ -1,0 +1,298 @@
+{
+  "provenance": "synthetic",
+  "calibration": "none",
+  "pins": {
+    "protocol.md": "b57bab6d6e08e888143a118d92ec63f5077f0f754b8e78031ef44c0fcb7319e3",
+    "cases.json": "37781c2f0dcb66e1c2c710b6c9d3fca4bf988a294c8e6f45aedea816a0e5530a"
+  },
+  "altered_assignment_refused": true,
+  "pooled_transfer": "bounded_failure",
+  "numerical_failures": [],
+  "numerical_unavailable": [
+    "closed_left",
+    "closed_right",
+    "slow_left",
+    "slow_right",
+    "fast_left",
+    "fast_right"
+  ],
+  "numerical_transfer": "inconclusive",
+  "comparisons": [
+    {
+      "outlet_per_s": 0.0,
+      "right_minus_left_mol": 0.0,
+      "minimum_worst_error_mol": 0.0,
+      "single_prediction_impossible": false
+    },
+    {
+      "outlet_per_s": 0.02,
+      "right_minus_left_mol": 3.606170747795897e-19,
+      "minimum_worst_error_mol": 1.8030853738979484e-19,
+      "single_prediction_impossible": true
+    },
+    {
+      "outlet_per_s": 0.15,
+      "right_minus_left_mol": 7.609134868234826e-19,
+      "minimum_worst_error_mol": 3.804567434117413e-19,
+      "single_prediction_impossible": true
+    }
+  ],
+  "scores": [
+    {
+      "id": "closed_left",
+      "group": "control",
+      "input_sha256": "676ccdb9483124224b40f842ef6452abd505c548d8d012862feff3b6b36d4f78",
+      "attempts": [
+        {
+          "steps_per_s": 16,
+          "exit": 2,
+          "stdout_sha256": "91c3458d5cb74ac4d00a8f7398de72dd1d4259098b2a73cea97f7cf1b2aca588",
+          "stderr_sha256": "f5ff8230b8ab9bf4ecaa076a2b6573031066fa3a4b10f30735a3a4e1a4c87173",
+          "refusal": "invalid_network",
+          "reason": "unsupported numerical magnitude at line 1 column 141",
+          "within_limit": null,
+          "trajectory_available": false
+        },
+        {
+          "steps_per_s": 32,
+          "exit": 2,
+          "stdout_sha256": "91c3458d5cb74ac4d00a8f7398de72dd1d4259098b2a73cea97f7cf1b2aca588",
+          "stderr_sha256": "f5ff8230b8ab9bf4ecaa076a2b6573031066fa3a4b10f30735a3a4e1a4c87173",
+          "refusal": "invalid_network",
+          "reason": "unsupported numerical magnitude at line 1 column 141",
+          "within_limit": null,
+          "trajectory_available": false
+        }
+      ],
+      "pooled_mol": 0.0,
+      "reference_mol": 0.0,
+      "pooled_error_mol": 0.0,
+      "pooled_pass": true,
+      "max_reference_delta_mol": 6.719836864961381e-79,
+      "reference_vs_closed_mol": 1.0561081663315854e-34,
+      "numerical_pass": null
+    },
+    {
+      "id": "closed_right",
+      "group": "control",
+      "input_sha256": "d67c630352e97d27dc4201e69e45da2470004c1659e139174cd7292464ade2ba",
+      "attempts": [
+        {
+          "steps_per_s": 16,
+          "exit": 2,
+          "stdout_sha256": "93428124fe3c39da05b29ba68174f93dee310629af58fae4bd5d04f908557996",
+          "stderr_sha256": "27453841c4b40bc2071b1a7ce5eb198278345d42bb0db1c8d8da2f093a20be82",
+          "refusal": "invalid_network",
+          "reason": "unsupported numerical magnitude at line 1 column 144",
+          "within_limit": null,
+          "trajectory_available": false
+        },
+        {
+          "steps_per_s": 32,
+          "exit": 2,
+          "stdout_sha256": "93428124fe3c39da05b29ba68174f93dee310629af58fae4bd5d04f908557996",
+          "stderr_sha256": "27453841c4b40bc2071b1a7ce5eb198278345d42bb0db1c8d8da2f093a20be82",
+          "refusal": "invalid_network",
+          "reason": "unsupported numerical magnitude at line 1 column 144",
+          "within_limit": null,
+          "trajectory_available": false
+        }
+      ],
+      "pooled_mol": 0.0,
+      "reference_mol": 0.0,
+      "pooled_error_mol": 0.0,
+      "pooled_pass": true,
+      "max_reference_delta_mol": 8.868014785391506e-79,
+      "reference_vs_closed_mol": 2.1996070435622413e-35,
+      "numerical_pass": null
+    },
+    {
+      "id": "slow_left",
+      "group": "held_out",
+      "input_sha256": "2beaf38f99488f33779005aa2d6ad490b524e23a923ce3e188b50ae718f351a6",
+      "attempts": [
+        {
+          "steps_per_s": 16,
+          "exit": 2,
+          "stdout_sha256": "3ae7a2b96abcbc7f07d879c988fbba57e69f5ce73b03a83e718e3a8c39ba9006",
+          "stderr_sha256": "1c53e203ff692a2aafc054f81b5d5674c7914420e77baf5fc24b619ac68f23ae",
+          "refusal": "invalid_network",
+          "reason": "unsupported numerical magnitude at line 1 column 139",
+          "within_limit": null,
+          "trajectory_available": false
+        },
+        {
+          "steps_per_s": 32,
+          "exit": 2,
+          "stdout_sha256": "3ae7a2b96abcbc7f07d879c988fbba57e69f5ce73b03a83e718e3a8c39ba9006",
+          "stderr_sha256": "1c53e203ff692a2aafc054f81b5d5674c7914420e77baf5fc24b619ac68f23ae",
+          "refusal": "invalid_network",
+          "reason": "unsupported numerical magnitude at line 1 column 139",
+          "within_limit": null,
+          "trajectory_available": false
+        }
+      ],
+      "pooled_mol": 3.296799539643607e-19,
+      "reference_mol": 6.439484863615362e-20,
+      "pooled_error_mol": 2.652851053282071e-19,
+      "pooled_pass": false,
+      "max_reference_delta_mol": 7.384189403579697e-79,
+      "numerical_pass": null
+    },
+    {
+      "id": "slow_right",
+      "group": "held_out",
+      "input_sha256": "2ae43ff59bba59ebfaf0a2f6d7aa5ffcca5fc0e8e6a8c2a6a9310beaa21d4f6f",
+      "attempts": [
+        {
+          "steps_per_s": 16,
+          "exit": 2,
+          "stdout_sha256": "17ba7ba04fe399d441960349ffdb3e50ccf61db2173887afb2f802c51d96c73b",
+          "stderr_sha256": "59e746ac9898ef7e78968fd68a14b53fb41d2d0f3afee42e3da20643ef85d196",
+          "refusal": "invalid_network",
+          "reason": "unsupported numerical magnitude at line 1 column 142",
+          "within_limit": null,
+          "trajectory_available": false
+        },
+        {
+          "steps_per_s": 32,
+          "exit": 2,
+          "stdout_sha256": "17ba7ba04fe399d441960349ffdb3e50ccf61db2173887afb2f802c51d96c73b",
+          "stderr_sha256": "59e746ac9898ef7e78968fd68a14b53fb41d2d0f3afee42e3da20643ef85d196",
+          "refusal": "invalid_network",
+          "reason": "unsupported numerical magnitude at line 1 column 142",
+          "within_limit": null,
+          "trajectory_available": false
+        }
+      ],
+      "pooled_mol": 3.296799539643607e-19,
+      "reference_mol": 4.2501192341574326e-19,
+      "pooled_error_mol": 9.533196945138258e-20,
+      "pooled_pass": false,
+      "max_reference_delta_mol": 5.422594646464715e-79,
+      "numerical_pass": null
+    },
+    {
+      "id": "fast_left",
+      "group": "held_out",
+      "input_sha256": "0b81a35f16c9f993d8710b3c83ff55583fd215aa4753ad1ed3b262175f112a47",
+      "attempts": [
+        {
+          "steps_per_s": 16,
+          "exit": 2,
+          "stdout_sha256": "3ae7a2b96abcbc7f07d879c988fbba57e69f5ce73b03a83e718e3a8c39ba9006",
+          "stderr_sha256": "1c53e203ff692a2aafc054f81b5d5674c7914420e77baf5fc24b619ac68f23ae",
+          "refusal": "invalid_network",
+          "reason": "unsupported numerical magnitude at line 1 column 139",
+          "within_limit": null,
+          "trajectory_available": false
+        },
+        {
+          "steps_per_s": 32,
+          "exit": 2,
+          "stdout_sha256": "3ae7a2b96abcbc7f07d879c988fbba57e69f5ce73b03a83e718e3a8c39ba9006",
+          "stderr_sha256": "1c53e203ff692a2aafc054f81b5d5674c7914420e77baf5fc24b619ac68f23ae",
+          "refusal": "invalid_network",
+          "reason": "unsupported numerical magnitude at line 1 column 139",
+          "within_limit": null,
+          "trajectory_available": false
+        }
+      ],
+      "pooled_mol": 9.50212931632136e-19,
+      "reference_mol": 2.025142137042203e-19,
+      "pooled_error_mol": 7.476987179279157e-19,
+      "pooled_pass": false,
+      "max_reference_delta_mol": 9.977070334424974e-79,
+      "numerical_pass": null
+    },
+    {
+      "id": "fast_right",
+      "group": "held_out",
+      "input_sha256": "9f84b41bc63fc4bf5f2a5a3609bfbe7fa4cafec96398283efaabd06bd1874135",
+      "attempts": [
+        {
+          "steps_per_s": 16,
+          "exit": 2,
+          "stdout_sha256": "17ba7ba04fe399d441960349ffdb3e50ccf61db2173887afb2f802c51d96c73b",
+          "stderr_sha256": "59e746ac9898ef7e78968fd68a14b53fb41d2d0f3afee42e3da20643ef85d196",
+          "refusal": "invalid_network",
+          "reason": "unsupported numerical magnitude at line 1 column 142",
+          "within_limit": null,
+          "trajectory_available": false
+        },
+        {
+          "steps_per_s": 32,
+          "exit": 2,
+          "stdout_sha256": "17ba7ba04fe399d441960349ffdb3e50ccf61db2173887afb2f802c51d96c73b",
+          "stderr_sha256": "59e746ac9898ef7e78968fd68a14b53fb41d2d0f3afee42e3da20643ef85d196",
+          "refusal": "invalid_network",
+          "reason": "unsupported numerical magnitude at line 1 column 142",
+          "within_limit": null,
+          "trajectory_available": false
+        }
+      ],
+      "pooled_mol": 9.50212931632136e-19,
+      "reference_mol": 9.634277005277028e-19,
+      "pooled_error_mol": 1.3214768895566802e-20,
+      "pooled_pass": false,
+      "max_reference_delta_mol": 4.8125808763543484e-79,
+      "numerical_pass": null
+    },
+    {
+      "id": "outside_left",
+      "group": "invalid",
+      "input_sha256": "2119918f389819467d6ab496df6e77af481d370ed1e19c70360583f6acaccce8",
+      "attempts": [
+        {
+          "steps_per_s": 16,
+          "exit": 2,
+          "stdout_sha256": "17ba7ba04fe399d441960349ffdb3e50ccf61db2173887afb2f802c51d96c73b",
+          "stderr_sha256": "59e746ac9898ef7e78968fd68a14b53fb41d2d0f3afee42e3da20643ef85d196",
+          "refusal": "invalid_network",
+          "reason": "unsupported numerical magnitude at line 1 column 142",
+          "within_limit": null,
+          "trajectory_available": false
+        },
+        {
+          "steps_per_s": 32,
+          "exit": 2,
+          "stdout_sha256": "17ba7ba04fe399d441960349ffdb3e50ccf61db2173887afb2f802c51d96c73b",
+          "stderr_sha256": "59e746ac9898ef7e78968fd68a14b53fb41d2d0f3afee42e3da20643ef85d196",
+          "refusal": "invalid_network",
+          "reason": "unsupported numerical magnitude at line 1 column 142",
+          "within_limit": null,
+          "trajectory_available": false
+        }
+      ],
+      "rate_control": "confounded_by_input_magnitude"
+    },
+    {
+      "id": "outside_right",
+      "group": "invalid",
+      "input_sha256": "a9a143bd5cf3399b4946017d75fc36b956de4d9d4984555da4eda898553aabe2",
+      "attempts": [
+        {
+          "steps_per_s": 16,
+          "exit": 2,
+          "stdout_sha256": "25bf6e1319b56be22bf735d12cac7510be1f16d5ec3b649e12256834c2a86d5b",
+          "stderr_sha256": "e7b7ea0671452e4f2131a4b8a36c2afa8c4db4c3b8eda807769c86f87e6e066f",
+          "refusal": "invalid_network",
+          "reason": "unsupported numerical magnitude at line 1 column 145",
+          "within_limit": null,
+          "trajectory_available": false
+        },
+        {
+          "steps_per_s": 32,
+          "exit": 2,
+          "stdout_sha256": "25bf6e1319b56be22bf735d12cac7510be1f16d5ec3b649e12256834c2a86d5b",
+          "stderr_sha256": "e7b7ea0671452e4f2131a4b8a36c2afa8c4db4c3b8eda807769c86f87e6e066f",
+          "refusal": "invalid_network",
+          "reason": "unsupported numerical magnitude at line 1 column 145",
+          "within_limit": null,
+          "trajectory_available": false
+        }
+      ],
+      "rate_control": "confounded_by_input_magnitude"
+    }
+  ]
+}

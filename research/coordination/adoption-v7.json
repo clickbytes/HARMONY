@@ -1,0 +1,50 @@
+{
+  "revision": "engine-7",
+  "baseline_commit": "9640464509cfe17fab659be6fe6620161ec2ca5c",
+  "previous_adoption_sha256_lf": "f7e6f53130c416acdce525ff344a5de83f7eeeded1c93f9100b95108db7d278c",
+  "previous_events_sha256_lf": "7b764f08208637856a2a0984f31a71609463dfe250d608e508d9b14e3d8f205b",
+  "previous_state_sha256_lf": "b6e1919ee5dce83a4e7951e0e663d373f5dfbfe027e15822dccd227e2c9381b4",
+  "scope_review_sha256_lf": "ec421d98ff84de8b1478921c95dfb409bc4a102728eb7a573ff60962cbcccc9c",
+  "local_output_paths": {
+    "G15.07": [
+      "research/experiments/engine-transfer/protocol.md",
+      "research/experiments/engine-transfer/cases.json",
+      "research/experiments/engine-transfer/score.py",
+      "research/experiments/engine-transfer/scores.json",
+      "research/results/engine-transfer.md"
+    ]
+  },
+  "input_sha256_lf": {
+    "research/protocols/observation.md": "75a5ee2c078f504e468c12c9d3b4dbb090faa37fced9c1ffceba0aa3459d4e65",
+    "docs/PROTOCOL.md": "3132c57b27e9d540d6157467ce1d87db76365836806ae6a6a6ecb7dcc9a61a7f",
+    "research/protocols/network.md": "1cd3ba3b0dc4ca3bc8048cf51912feda5939bb153a3222bab2c0be073d94e473",
+    "research/experiments/R-COMPARTMENT/protocol.md": "167f38c1be9e6e87325f396562443b3dcafd9fdc32b1eeab29c7d65f6b4c1fb4",
+    "research/experiments/R-COMPARTMENT/comparison.json": "8b1eabe7301eec829437e7a5ca38adc86422f094fcdad5a0b5b28d9546cf0108",
+    "research/results/engine-transport.md": "484c9bcae3d8ebfa66c147edab8758c9995f6f49331b1a8c70b0f10ca192ca7e",
+    "tests/engine_transport/replay.py": "95d8cb711e63b17361fdd5f281c3e5cae991d8a8402d9251fde4657733550efb",
+    "knowledge/models/networks/pair.json": "9a8132236f50a55137f8048c3e1ead71329cc4c2f775b07355f28da04d3e4e11",
+    "crates/harmony-solvers/src/lib.rs": "c537b3c6d6511e2d644d1f2f304bf6bb064b83f48ef85c38397bd46b1c114fae",
+    "crates/harmony-solvers/src/input.rs": "d6159de85b5622f2994ec380f00498291296e9dfd10504040ee602ca8e0ee218",
+    "knowledge/packages/transport/compartment.json": "5ecc089bfe751cadb00a96847b5434d7b13c240eaa2935b9f8145d82e12688c9",
+    "research/evidence/G15.06/results.json": "6401c8dc212b86a527efb11ba42aef766ff64016bc791942c7fb7037cdd0125d",
+    "src/runner/history.rs": "d331318b1f094ca8d2e07b685586a84e7dabb3d29a4a1e17275fac4568b1b494"
+  },
+  "baseline_only_sha256_lf": {
+    "research/graph-plan.json": "49dc714059788bcb3139b3f3f573d26987545405199c6e96dd54ff4efb08f5b8",
+    "research/task-state.json": "840471a8aa1c09893a036cf142e0d8c90091e2262dd34fcb6959ab735dfb9b4d",
+    "research/task-events.jsonl": "97f1394597c516d6d389c73c812c6c1deea25dc155948d7217ac01367482d1d9",
+    "research/authority.json": "4a70b6e1c4d8c4dc2dab13541109f6e739c4351f7604f9ec3d9e508bb52f43b8",
+    "research/coordination/graph-plan.json": "d37265678721a68369ff095c82852cd1d73db4d11f3a593e3dfe361577d9d901",
+    "research/coordination/adoption-v6.json": "f7e6f53130c416acdce525ff344a5de83f7eeeded1c93f9100b95108db7d278c",
+    "research/coordination/task-state-v6.json": "b6e1919ee5dce83a4e7951e0e663d373f5dfbfe027e15822dccd227e2c9381b4",
+    "research/coordination/task-events-v6.jsonl": "7b764f08208637856a2a0984f31a71609463dfe250d608e508d9b14e3d8f205b",
+    "tools/graph_plan.py": "5ff6dc98ee9bc92e676df6b8be82ae470b07e2922f2310e09f1d34ccec133e2a",
+    "tools/engine_plan.py": "15decdfc669c568f65d9e3bd2984e4607f745f00ba4748fa88932accc4d8e1b1",
+    "tools/preflight.py": "79daf16b6ec3dcf7dc021019ca9821feef8ccf6377fba5b071032ebfef5d90a9",
+    "research/reviews/G15.06.md": "4e069092789bcf5f8f065d03d05092da3176eca955f2d29a277ea53b66fd93ab",
+    "research/reviews/G04.03.md": "1e40042cb505aeeb8e5de71af6e13809d4a2775076a284b6d22fc9710a0395cc",
+    "Cargo.toml": "eeddebdb35931d516f1796dcc8a70703431862c6de7ea8c9f4fe42d818b4f1cb",
+    "Cargo.lock": "0906cd93c78fe598e34522ef068f6d4f53e03033cd94f62dbad6e2b92b1fd740",
+    "src/bin/harmony.rs": "732d9695ebf3a1bb0375c302c61a3a0c4d90447ab523fb40fd5816bf630c183c"
+  }
+}

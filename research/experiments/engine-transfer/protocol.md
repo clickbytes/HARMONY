@@ -1,0 +1,19 @@
+# HARMONY · G15.07 · Transfer to a selective outlet
+
+Freeze 2026-12-13 10:43 UTC. HARMONY `9640464509cfe17fab659be6fe6620161ec2ca5c`. Writer /root. Independent reviewer /root/score_audit. Parent G15.06. The [iteration](../../iterations/2026-12-13-G15.07.md) records the source pins, freeze digests, scope, commands and disposition. No external data or qualified gap is claimed.
+
+## Prediction and falsifier
+
+Can the same initial total predict the amount collected at 30 s when material leaves only the right compartment? Use two starting preparations with the same initial total T = 10⁻¹⁸ mol, entirely in A or B. Preserve G08.01 exchange rates a = 0.01 and b = 0.005 s⁻¹. The new synthetic regime adds a single unidirectional transfer B → C at assigned rate q. C stores every outgoing amount. No feed, return, reactions or external sink. Assume constant linear rates in a laboratory frame. The internal sum A+B+C is conserved. The visible amount is C, with A and B initially hidden from the pooled predictor.
+
+Freeze a rapid-mixing baseline using the equilibrium fraction B/(A+B) = 2/3 of the original closed pair. Its prediction is C(t) = T [1 − exp(−2qt/3)] for either preparation. No fit or update is allowed. Predict the total-only approximation will fail in at least one held-out case. **Transfer criterion** — absolute error of the pooled baseline at 30 s at most 10⁻²⁰ mol for every valid held-out case. Report each score. A separation above 2 × 10⁻²⁰ mol proves that no single prediction using only T and q can meet that tolerance for both preparations.
+
+## Fixed assignments and independent check
+
+The [eight assignments](cases.json) include both preparations at q = 0 (closed controls), 0.02 and 0.15 s⁻¹ (four held-out challenges), and 0.26 s⁻¹ (two out-of-domain controls). All inputs are assigned exact decimals with no statistical interpretation. No calibration set or random numbers. These are prospective synthetic comparisons, with no empirical generalization claim.
+
+Use the reviewed three-stock CPU model through the existing CLI. Sample every integer second from 0 to 30. Run 16 and 32 classical RK4 steps/s without adapting. Primary discretization is 32. Report the 16-step errors as a refinement check. Compare all stocks independently at 80 decimal digits. With S = A+B, solve S″+(a+b+q)S′+aqS=0, S(0)=T, S′(0)=−qB(0). For q>0 recover B=−S′/q, A=S−B and C=T−S. For q=0 use the original two-stock exponential and C=0. Cross-check at 60 digits by an independent matrix exponential. Require agreement within 10⁻⁵⁰ mol. Preserve the observed preparation split only for the full-state comparator and assessor. Never feed it into the pooled baseline.
+
+**Numerical criterion** — Score each 32-step case independently against 2 × 10⁻³¹ mol maximum stock error and the same absolute tolerance for total and component balances, including cumulative transfers. Report numerical failures independently of the analytical transfer verdict. Require both closed controls to reproduce the original left readings on shared timestamps within 2 × 10⁻³¹ mol. Require exit 2 with no trajectory at both resolutions for both invalid inputs. Swapping the two initial labels must change the sign of the paired difference. Removing the selective outlet must restore identical zero collection. An altered assignment must be refused.
+
+Record every score, input and stdout digest and command cost. Use unoptimized Python with mpmath and the locked local binaries. Each measured command has two CPU build jobs, one BLAS thread, 120 s and 2 GiB sampled process-tree memory. Stop for test leakage, parameter adjustment, inconsistent independent references, invalid acceptance, false controls, budget breach or domain changes. Retain all bounded failures locally. The result decides whether a pooled prediction can replace the split for these cases. No acceptance for life, materials, devices or unseen schedules.

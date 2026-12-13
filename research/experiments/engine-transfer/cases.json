@@ -1,0 +1,97 @@
+{
+  "version": "harmony.transfer/1",
+  "scope": "synthetic",
+  "forward_per_s": 0.01,
+  "reverse_per_s": 0.005,
+  "return_per_s": 0,
+  "feed_mol_s": 0,
+  "total_mol": 1e-18,
+  "horizon_s": 30,
+  "period_s": 1,
+  "steps_per_s": [
+    16,
+    32
+  ],
+  "assignments": [
+    {
+      "id": "closed_left",
+      "group": "control",
+      "initial_mol": [
+        1e-18,
+        0,
+        0
+      ],
+      "outlet_per_s": 0
+    },
+    {
+      "id": "closed_right",
+      "group": "control",
+      "initial_mol": [
+        0,
+        1e-18,
+        0
+      ],
+      "outlet_per_s": 0
+    },
+    {
+      "id": "slow_left",
+      "group": "held_out",
+      "initial_mol": [
+        1e-18,
+        0,
+        0
+      ],
+      "outlet_per_s": 0.02
+    },
+    {
+      "id": "slow_right",
+      "group": "held_out",
+      "initial_mol": [
+        0,
+        1e-18,
+        0
+      ],
+      "outlet_per_s": 0.02
+    },
+    {
+      "id": "fast_left",
+      "group": "held_out",
+      "initial_mol": [
+        1e-18,
+        0,
+        0
+      ],
+      "outlet_per_s": 0.15
+    },
+    {
+      "id": "fast_right",
+      "group": "held_out",
+      "initial_mol": [
+        0,
+        1e-18,
+        0
+      ],
+      "outlet_per_s": 0.15
+    },
+    {
+      "id": "outside_left",
+      "group": "invalid",
+      "initial_mol": [
+        1e-18,
+        0,
+        0
+      ],
+      "outlet_per_s": 0.26
+    },
+    {
+      "id": "outside_right",
+      "group": "invalid",
+      "initial_mol": [
+        0,
+        1e-18,
+        0
+      ],
+      "outlet_per_s": 0.26
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "format": "harmony.task-state/1-proposal",
+  "graph_revision": "engine-7",
+  "tasks": {
+    "G15.07": {
+      "status": "accepted",
+      "outcome": "bounded_negative",
+      "reviewer": "/root/score_audit",
+      "review_ref": "research/reviews/G15.07.md",
+      "reviewed_revision": "sha256:2a6bc296687af6634c7e28a49cc3edeb6c4c714cb6b317bd7b50e5b613430366",
+      "evidence_refs": [
+        "research/experiments/engine-transfer/score.py",
+        "research/experiments/engine-transfer/protocol.md",
+        "research/experiments/engine-transfer/cases.json",
+        "research/experiments/engine-transfer/scores.json",
+        "research/results/engine-transfer.md",
+        "tools/engine_plan.py",
+        "tools/test_engine_plan.py",
+        "research/coordination/adoption-v7.json",
+        "research/coordination/ACTIVE.md",
+        "research/coordination/active.mmd",
+        "research/reviews/G15.07-scope.md",
+        "research/iterations/2026-12-13-G15.07.md",
+        "research/evidence/G15.07/checks.jsonl"
+      ]
+    }
+  }
+}
