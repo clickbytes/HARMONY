@@ -1,0 +1,98 @@
+{
+  "format": "harmony.generator-test/1",
+  "baseline": "d068c858231e7602a8cac4af3d20229217527cb4",
+  "owner": "HARMONY",
+  "graph": "0.2-proposed",
+  "case_count": 65,
+  "levels": [
+    1,
+    2,
+    4,
+    8
+  ],
+  "literal": "7.2973525643e-3",
+  "routes": {
+    "direct": {
+      "m": "m",
+      "alpha": "α",
+      "selection": [],
+      "energy_encoded": false,
+      "energy_passes": 65,
+      "joint_passes": 65
+    },
+    "spectral": {
+      "m": "m",
+      "alpha": "sqrt div mul mul 2 h R mul m c",
+      "selection": [],
+      "energy_encoded": true,
+      "energy_passes": 65,
+      "joint_passes": 65
+    },
+    "moment": {
+      "m": "m",
+      "alpha": "div 1 mul pow add 6 pow 6 div Euler pow 4 5 2 p",
+      "selection": [
+        "alpha",
+        "tab_p"
+      ],
+      "energy_encoded": false,
+      "energy_passes": 17,
+      "joint_passes": 17
+    },
+    "pair": {
+      "m": "m",
+      "alpha": "div 1 mul pow add 6 pow 6 div Euler pow 4 5 2 sqrt sub 8 div pow 2 pow div 2 9 7 5",
+      "selection": [
+        "alpha",
+        "tab_p"
+      ],
+      "energy_encoded": false,
+      "energy_passes": 33,
+      "joint_passes": 33
+    },
+    "lookup": {
+      "m": "m",
+      "alpha": "literal",
+      "selection": [
+        "alpha"
+      ],
+      "energy_encoded": false,
+      "energy_passes": 33,
+      "joint_passes": 33
+    },
+    "compensated": {
+      "m": "div mul mul 2 h R mul c pow div 1 mul pow add 6 pow 6 div Euler pow 4 5 2 sqrt sub 8 div pow 2 pow div 2 9 7 5 2",
+      "alpha": "div 1 mul pow add 6 pow 6 div Euler pow 4 5 2 sqrt sub 8 div pow 2 pow div 2 9 7 5",
+      "selection": [
+        "alpha",
+        "tab_p"
+      ],
+      "energy_encoded": true,
+      "energy_passes": 65,
+      "joint_passes": 33
+    }
+  },
+  "pins_lf": {
+    "research/graph-plan.json": "49dc714059788bcb3139b3f3f573d26987545405199c6e96dd54ff4efb08f5b8",
+    "research/seed-audit/sources.json": "bc27a7b55435c6527de9934f81ba4de0a78b6821510c0fd23156f30ad700ab3e",
+    "research/seed-audit/account.py": "3c7bfbb092f904e2f373baca892124e88e95923129950c4ecac7d60d5697e9c2",
+    "research/evidence/G10.02/audit.json": "156f77b25858f9a24d1ad83f74a6739e76a0e1e71809252cb922beca61527220",
+    "registry/generator-candidates.json": "f684651cacdced70012632c68daa50fd37d2a2feece381382f9af024cdab7484",
+    "registry/models.lock.json": "73b0b92090fbd767d6b7c10e107d228e8038a05dd8725f760b8d93f9dab02374",
+    "crates/harmony-registry/src/lib.rs": "319e84b063ff27871a3092cfd9ad63412a1a2f76495364d2d22e3a487fc15d0f",
+    "crates/harmony-observe/src/lib.rs": "d48ac6ad6da7093376fc18eb41c1900dfa4e7fa0767e7af26e10e5d286d28608",
+    "knowledge/constants/si.json": "86b45aa14f0362d6dc1b872d59fc8b2dd212b3526b816de5a57c34aab068da19",
+    "knowledge/constants/codata.json": "5e9f2b5dbf913b25db178e361ad26bb18f9f40430618097f3a68b794de846b8d",
+    "knowledge/decoders/reference/src/lib.rs": "042a4bed1558b8eadeefbfa8320afd83038e824fe98de87877e53372eb4ab8e7",
+    "knowledge/decoders/reference/Cargo.toml": "753431a4e0906687aa32d32833ebd0381ef4e7aea720aa8f793a5e49ed1e51c3",
+    "crates/harmony-knowledge/src/lib.rs": "717c6a1ad0046bf4f750e7d573e8d9ead55f54b7b84306d83938317540f076c0",
+    "research/evidence/G10.03/checks.jsonl": "670b712610530575cc9369f1abc48d72c67abc1fcac054f48bdd69484e1d347c",
+    "research/experiments/R-GENERATOR/controls.py": "06f115eedd02bc1b815f096354d213a321ea7f22b19e9a5f1e21ba0bcfd43252",
+    "research/experiments/R-GENERATOR/protocol.md": "e37347206fb4efe9e7abc6c8ff934801ce60dc78e4c1b92f2d9737a6616d0370",
+    "sdk/generator/.gitignore": "306fd52e74fca6746e12acc750f232de15e71da917756a1270d74c91f5eb7368",
+    "sdk/generator/Cargo.lock": "0a8a5da63dddf824a1787b527bb1728980eb6a09fb18cd3d893b0e85eafa8d51",
+    "sdk/generator/Cargo.toml": "1375ab025d5759ddb53b9589050a55e7540836b0e8dc51941dd69c2f08470e10",
+    "sdk/generator/src/lib.rs": "177432bdd9c020075465bf6617a1cdfdabe932a934f46ffb0d6a37bab3671bd3",
+    "sdk/generator/src/main.rs": "fd4e64d3bb482c64dd22f935b6b880a638001ce2d4401e1e968750c8f2bd32ae"
+  }
+}

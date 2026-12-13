@@ -47,6 +47,7 @@
     "G07.02": ["applications/amperes/design/", "research/experiments/R-CELL-SEARCH/"],
     "G07.03": ["research/ecosystem/EI-AMPERES/", "research/results/battery.md"],
     "G10.01": ["knowledge/models/quantum/", "tests/quantum/", "research/protocols/quantum.md"],
-    "G10.02": ["research/seed-audit/", "registry/generator-candidates.json"]
+    "G10.02": ["research/seed-audit/", "registry/generator-candidates.json"],
+    "G10.03": ["sdk/generator/", "research/experiments/R-GENERATOR/"]
   }
 }
