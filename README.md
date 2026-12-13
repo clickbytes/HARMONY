@@ -74,6 +74,8 @@ HARMONY is a long-term application and research ecosystem, not a finished univer
 
 [Which predictions qualify for adoption?](research/results/generator.md) · [Test a source withdrawal](research/ecosystem/EI-FUNDAMENTAL/README.md)
 
+[Explore orbit accuracy](research/benchmarks/gravity/orbits.html) · [See the gravity benchmark](research/benchmarks/gravity/README.md)
+
 [Follow the iteration tree](docs/ITERATIONS.md) for the routes from the first transfer test to shared physical chemistry, the application and the independent research branches. The live queue comes from the [reviewed state](research/task-state.json).
 
 ## One framework, three connected products

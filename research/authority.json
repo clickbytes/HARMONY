@@ -51,6 +51,7 @@
     "G10.03": ["sdk/generator/", "research/experiments/R-GENERATOR/"],
     "G10.04": ["adapters/high_energy/", "research/experiments/R-RG/"],
     "G10.05": ["research/experiments/R-TIME/", "registry/experimental-models.json"],
-    "G10.06": ["research/ecosystem/EI-FUNDAMENTAL/", "research/results/generator.md"]
+    "G10.06": ["research/ecosystem/EI-FUNDAMENTAL/", "research/results/generator.md"],
+    "G09.03": ["knowledge/models/gravity/", "tests/orbits/", "research/benchmarks/gravity/"]
   }
 }

@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'">
+<title>Orbit replay · HARMONY</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f4f6f1;color:#122f38;font:16px/1.48 system-ui,sans-serif}
+main{max-width:1070px;margin:auto;padding:28px 30px}
+header,.toolbar,.line,.legend,nav{display:flex;align-items:center;justify-content:space-between;gap:12px}
+header{padding-bottom:18px;border-bottom:1px solid #c7d7d4;font-size:.88rem;color:#465e64}
+header b,small{font:700 .8rem/1.4 ui-monospace,monospace;text-transform:uppercase;letter-spacing:.1em;color:#006956}
+header b{font-size:.92rem;color:#122f38;letter-spacing:.14em}
+h1,h2,p{margin:0}
+h1{font:500 clamp(2.15rem,4.7vw,3.8rem)/1.07 Georgia,serif;letter-spacing:-.04em;margin:28px 0 12px}
+h2{font-size:1.16rem;letter-spacing:-.025em;margin:5px 0}
+p,footer{max-width:84ch;color:#465e64}
+section{background:white;border:1px solid #cbd9d5;border-radius:16px;margin:22px 0 16px;overflow:hidden}
+.toolbar{background:#e2eee8;padding:18px 22px;gap:14px;align-items:flex-end}
+label{display:grid;gap:5px;font-weight:600;font-size:.86rem;flex:1}
+select{appearance:auto;min-width:0;background:#fff;border:1px solid #aebfba;border-radius:7px;color:inherit;padding:9px;font:inherit;width:100%}
+input{width:100%;margin:0;accent-color:#007461;cursor:pointer}
+.line{padding:16px 0 0;gap:12px}
+.line label{display:flex;align-items:center;gap:12px;white-space:nowrap}
+output{min-width:5ch;text-align:right;font-size:1rem;font-weight:700;font-variant-numeric:tabular-nums}
+svg{display:block;width:100%;overflow:hidden;margin:12px 0 0;border-radius:10px;background:#102e39}
+.wrap{display:grid;grid-template-columns:1.55fr 1fr;gap:28px;padding:22px 24px}
+figure{margin:0;min-width:0}
+.legend{font-size:.875rem;flex-wrap:wrap;justify-content:flex-start;gap:6px 20px}
+.legend span:before{content:"";display:inline-block;width:10px;height:10px;border-radius:100%;background:#c15d13;vertical-align:baseline;margin-right:6px}
+.legend span+span:before{border:2px solid #347a7c;background:none;width:8px;height:8px}
+.legend span+span+span:before{content:"+";border:none;font-weight:bold}
+h2{display:flex;justify-content:space-between;align-items:center;gap:6px}
+h2 span{border-radius:12px;padding:4px 10px;font-size:.81rem;background:#fff0e4;color:#963809}
+h2 span.good{background:#e1f4ec;color:#045946}
+dl{margin:8px 0 12px}
+dt{display:flex;justify-content:space-between;font-size:.82rem;font-weight:650;color:#385663;margin-top:8px}
+dt b{color:#973709}
+dt b.good{color:#006956}
+dd{margin:2px 0 0;padding-bottom:7px;border-bottom:1px solid #dce5df;font:500 1.45rem/1.26 Georgia,serif;font-variant-numeric:tabular-nums}
+dd span{font:400 .84rem/1.2 system-ui,sans-serif;color:#465e64}
+aside p{font-size:.9rem}
+footer{margin:14px 0 22px}
+nav{border-top:1px solid #cbd9d5;padding-top:15px;font-size:.9rem;flex-wrap:wrap}
+a{color:#006956}
+@media(max-width:770px){main{padding:18px 14px}header{font-size:.79rem}.toolbar{padding:14px;display:grid;grid-template-columns:1.2fr 1fr;gap:9px}.toolbar label{min-width:0;font-size:.81rem}.wrap{grid-template-columns:minmax(0,1fr);padding:14px;gap:20px}.legend{gap:4px 12px;font-size:.79rem}.line label{font-size:.81rem}p,footer{font-size:.94rem}h1{margin-top:20px}header b{letter-spacing:.07em}}
+</style>
+<main>
+<header><b>HARMONY / G09.03</b><span>Gravity · Two periods</span></header>
+<h1>Back to the starting point?</h1>
+<p>Track the same bodies for two ideal periods. Change the step count to see where the numerical orbit misses its target. The mass ratios and eccentricities are synthetic.</p>
+<section>
+<div class="toolbar">
+<label>Mass ratio and orbit<select id="case">
+<option>1 ∶ 1 · circle</option><option>1 ∶ 1 · e = 0.50</option><option>1 ∶ 1 · e = 0.75</option>
+<option>7 ∶ 1 · circle</option><option>7 ∶ 1 · e = 0.50</option><option selected>7 ∶ 1 · e = 0.75</option>
+<option>1 ∶ 1 ∶ 1 · triangle</option><option>3 ∶ 2 ∶ 1 · triangle</option></select></label>
+<label>Steps per period<select id="rate"><option>512</option><option>2,048</option><option>8,192</option><option>32,768</option><option>131,072</option></select></label>
+</div>
+<div class="wrap">
+<figure>
+<div class="legend"><span>Computed</span><span>Analytic</span><span>Barycenter</span></div>
+<svg id="plot" viewBox="0 0 600 420" role="img" aria-label="Planar positions of all bodies with the same scale on both axes"></svg>
+<div class="line"><label>Periods<input type="range" min="0" max="256" value="256" id="tick"></label><output id="time" for="tick"></output></div>
+</figure>
+<aside>
+<small>Full trajectory</small>
+<h2>Accuracy check <span id="status" aria-live="polite"></span></h2>
+<dl>
+<dt>Position error <b></b></dt><dd><output id="dx"></output> <span>m · limit 2,000</span></dd>
+<dt>Velocity component error <b></b></dt><dd><output id="dv"></output> <span>m/s · limit 0.2</span></dd>
+<dt>Period error <b></b></dt><dd><output id="dt"></output> <span>s · limit π</span></dd>
+<dt>Relative energy drift <b></b></dt><dd><output id="de"></output> <span>limit 10⁻⁶</span></dd>
+</dl>
+<p id="note"></p>
+</aside>
+</div>
+</section>
+<footer>Position and velocity show the largest sampled coordinate errors. Period uses the first return. Energy covers every step. Dots show positions at the selected time. Marker sizes are illustrative.</footer>
+<nav><a href="README.md">Study results</a><a href="protocol.md">Frozen limits</a><a href="../../../tests/orbits/README.md">Reproduce</a><a href="../../evidence/G09.03/audit.json">Full audit</a></nav>
+</main>
+<script type="application/json" id="data">%%DATA%%</script>
+<script>
+const el=id=>document.getElementById(id);
+const db=JSON.parse(el("data").textContent),svg=el("plot");
+function node(tag,attrs,label){
+ const p=document.createElementNS("http://www.w3.org/2000/svg",tag);
+ for(const [a,b] of Object.entries(attrs))p.setAttribute(a,b);
+ if(label)p.textContent=label;
+ svg.appendChild(p);
+}
+function draw(){
+ const c=el("case").selectedIndex,j=el("rate").selectedIndex,t=+el("tick").value;
+ const record=db.rows[5*c+j], x=db.paths[5*c+j], y=db.geometry[c];
+ const write=(id,value)=>el(id).textContent=value;
+ write("time",(t/128).toFixed(3));
+ const all=x.concat(y).flat(),xs=all.map(p=>p[0]),ys=all.map(p=>p[1]);
+ const x0=Math.min(...xs),x1=Math.max(...xs),y0=Math.min(...ys),y1=Math.max(...ys);
+ const scale=Math.min(540/(x1-x0),346/(y1-y0));
+ const X=x=>300+scale*(x-(x1+x0)/2), Y=y=>199-scale*(y-(y1+y0)/2);
+ svg.replaceChildren();
+ node("path",{d:"M0 "+Y(0)+"H600M"+X(0)+" 0V420",stroke:"#31505a"});
+ for(const [path,color,dash] of [[y,"#a4dfd0","5 5"],[x,"#f9ac6c","none"]]){
+   for(let i=0;i<path[0].length;i++)node("polyline",{points:path.map(p=>[X(p[i][0]),Y(p[i][1])].join(",")).join(" "),fill:"none",stroke:color,"stroke-width":1.6,"stroke-dasharray":dash});
+ }
+ node("path",{d:"M"+(X(0)-7)+" "+Y(0)+"h14M"+X(0)+" "+(Y(0)-7)+"v14",stroke:"white","stroke-width":2});
+ for(const [a,b] of y[t])node("circle",{cx:X(a),cy:Y(b),r:10,fill:"none",stroke:"#a4dfd0","stroke-width":2.4});
+ for(const [a,b] of x[t])node("circle",{cx:X(a),cy:Y(b),r:6,fill:"#ffab68",stroke:"#102e39","stroke-width":1});
+ node("path",{d:"M22 386v8h"+(scale*.25)+"v-8",stroke:"#a4dfd0","stroke-width":2,fill:"none"});
+ node("text",{x:30+scale*.25,y:399,fill:"#e4f3ef","font-size":18},"25,000 km");
+ write("dx",(record.position*1e8).toPrecision(5));write("dv",(record.velocity*2000).toPrecision(5));
+ write("dt",(record.period_error*1e5*Math.PI).toPrecision(5));write("de",record.energy.toExponential(3));
+ write("status",record.qualified?"Within limits":"Outside limits");
+ el("status").className=record.qualified?"good":"";
+ document.querySelectorAll("dt b").forEach((item,i)=>{item.textContent=record.passes[i]?"Pass":"Miss";item.className=record.passes[i]?"good":""});
+ write("note",record.qualified?"This grid meets all four error limits for these two periods. Longer runs have no such guarantee.":record.passes[3]?"Energy stays within tolerance while the trajectory misses its target. Try a finer time step.":"Near closest approach the bodies move faster. Fewer, longer steps struggle to follow the turn.");
+}
+for(const id of ["case","rate","tick"])el(id).addEventListener(id==="tick"?"input":"change",draw);
+draw();
+</script>
+</html>

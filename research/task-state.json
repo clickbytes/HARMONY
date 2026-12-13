@@ -1202,6 +1202,36 @@
         "research/evidence/G10.06/sensitivity.json",
         "research/results/generator.md"
       ]
+    },
+    "G09.03": {
+      "status": "accepted",
+      "outcome": "engineering_only",
+      "review_ref": "research/reviews/G09.03.md",
+      "reviewer": "/root/review_baseline",
+      "reviewed_revision": "sha256:2da182552ad3046ddcdc766d52446f9256acc003c444a691101da83fe99c431e",
+      "evidence_refs": [
+        "research/authority.json",
+        "knowledge/models/gravity/.gitignore",
+        "knowledge/models/gravity/Cargo.lock",
+        "knowledge/models/gravity/Cargo.toml",
+        "knowledge/models/gravity/README.md",
+        "knowledge/models/gravity/src/lib.rs",
+        "knowledge/models/gravity/src/main.rs",
+        "research/benchmarks/gravity/README.md",
+        "research/benchmarks/gravity/orbits.html",
+        "research/benchmarks/gravity/orbits.html.in",
+        "research/benchmarks/gravity/protocol.md",
+        "research/evidence/G09.03/audit.json",
+        "research/evidence/G09.03/checks.jsonl",
+        "research/evidence/G09.03/initial.diff",
+        "research/evidence/G09.03/reduced.json",
+        "tests/orbits/README.md",
+        "tests/orbits/_babe.py",
+        "tests/orbits/audit.py",
+        "tests/orbits/browser.py",
+        "tests/orbits/reduced.py",
+        "tests/orbits/report.py"
+      ]
     }
   }
 }

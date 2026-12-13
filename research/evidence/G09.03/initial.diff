@@ -1,0 +1,8 @@
+--- a/tests/orbits/audit.py
++++ b/tests/orbits/audit.py
+@@ -154 +154 @@
+-    angular = w @ (x[:, 0] * v[:, 1] - x[:, 1] * v[:, 0])
++    l = w @ (x[:, 0] * v[:, 1] - x[:, 1] * v[:, 0])
+@@ -156 +156 @@
+-    assert abs(angular - finite(frame["angular"])) <= 2e-12
++    assert abs(l - finite(frame["angular"])) <= 2e-12
