@@ -733,6 +733,41 @@
         "tests/external/stability.py",
         "tests/external/test_adapter.py"
       ]
+    },
+    "G06.02": {
+      "status": "accepted",
+      "outcome": "engineering_only",
+      "review_ref": "research/reviews/G06.02.md",
+      "reviewer": "/root/review_baseline",
+      "reviewed_revision": "sha256:9c4d909d9017ceb49e9f902a16ccbcb85578a616ff963903c39ae661071d56f0",
+      "evidence_refs": [
+        "research/authority.json",
+        "knowledge/models/transport/.gitignore",
+        "knowledge/models/transport/Cargo.lock",
+        "knowledge/models/transport/Cargo.toml",
+        "knowledge/models/transport/README.md",
+        "knowledge/models/transport/src/lib.rs",
+        "knowledge/models/transport/src/main.rs",
+        "research/benchmarks/diffusion/README.md",
+        "research/benchmarks/diffusion/column.html",
+        "research/benchmarks/diffusion/extent-check.md",
+        "research/benchmarks/diffusion/protocol.md",
+        "research/evidence/G06.02-supplement/checks.jsonl",
+        "research/evidence/G06.02-supplement/extent.json",
+        "research/evidence/G06.02-supplement/verified.json",
+        "research/evidence/G06.02/audit.json",
+        "research/evidence/G06.02/checks.jsonl",
+        "research/evidence/G06.02/original-audit.diff",
+        "tests/reaction_diffusion/.gitignore",
+        "tests/reaction_diffusion/README.md",
+        "tests/reaction_diffusion/audit.py",
+        "tests/reaction_diffusion/browser.py",
+        "tests/reaction_diffusion/contract.rs",
+        "tests/reaction_diffusion/controls.py",
+        "tests/reaction_diffusion/extent.py",
+        "tests/reaction_diffusion/external.py",
+        "tests/reaction_diffusion/oracle.py"
+      ]
     }
   }
 }

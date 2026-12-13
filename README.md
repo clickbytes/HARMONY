@@ -42,6 +42,8 @@ HARMONY is a long-term application and research ecosystem, not a finished univer
 
 **[Replay an external solver result](adapters/external/README.md)** for a sealed column. The [comparison table](tests/external/README.md) shows how a nearly exact global inventory hid local errors.
 
+**[Inspect a diffusion column](research/benchmarks/diffusion/column.html)** by opening the file locally. Choose a cell to compare its two face transfers with its reaction. [Accuracy and cost](research/benchmarks/diffusion/README.md) · [Rust commands](knowledge/models/transport/README.md)
+
 [Follow the iteration tree](docs/ITERATIONS.md) for the routes from the first transfer test to shared physical chemistry, the application and the independent research branches. The live queue comes from the [reviewed state](research/task-state.json).
 
 ## One framework, three connected products

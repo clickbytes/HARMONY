@@ -1,0 +1,10 @@
+--- a/tests/reaction_diffusion/audit.py
++++ b/tests/reaction_diffusion/audit.py
+@@ -30,7 +29,0 @@
+-    from extent import check_extents
+-    errors = fields_and_balances(key, run, live)
+-    errors["cell_extent_mol"] = check_extents(key, run)
+-    return errors
+-
+-
+-def fields_and_balances(key, run, live=None):

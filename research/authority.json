@@ -35,6 +35,7 @@
     "G05.01": ["sdk/scale_bridge/", "knowledge/scale/", "tests/scale/"],
     "G05.02": ["crates/harmony-coupling/", "tests/coupling/"],
     "G06.01": ["knowledge/models/chemistry/", "knowledge/thermo/", "tests/chemistry/"],
-    "G05.04": ["adapters/external/", "docs/EXTERNAL_SOLVERS.md", "tests/external/"]
+    "G05.04": ["adapters/external/", "docs/EXTERNAL_SOLVERS.md", "tests/external/"],
+    "G06.02": ["knowledge/models/transport/", "tests/reaction_diffusion/", "research/benchmarks/diffusion/"]
   }
 }
