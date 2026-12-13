@@ -6,7 +6,7 @@ Branch main, graph `0.2-proposed`. The [initial cycle](research/iterations/2026-
 
 | Scope | Accepted | Frozen total | Meaning |
 |---|---:|---:|---|
-| Core | 31 | 38 | G00.01–04, G01.01–04, G02.01–07, G03.01–06, G04.01–04, G05.01–02, G05.04 and G06.01–03, engineering only |
+| Core | 32 | 38 | G00.01–04, G01.01–04, G02.01–07, G03.01–06, G04.01–04, G05.01–02, G05.04 and G06.01–04, engineering only |
 | Extension | 0 | 28 | No acceptance |
 | Partner | 0 | 18 | No upstream modification or permission |
 
@@ -39,13 +39,14 @@ The [reviewed state](research/task-state.json) replays against [task events](res
 - [External solver adapter](docs/EXTERNAL_SOLVERS.md) reproduced 20 sealed columns through the pinned SciPy process. [Five local failures](tests/external/README.md) survived a global inventory check. A step cap corrected them at higher measured cost. See the [technical review](research/reviews/G05.04.md).
 - [Native diffusion and reaction](knowledge/models/transport/README.md) cover 165 admitted plans with ten unstable combinations refused. [Compare the errors](research/benchmarks/diffusion/README.md) or [inspect each cell](research/benchmarks/diffusion/column.html). Only the finest grid met both smooth spatial thresholds. [Review](research/reviews/G06.02.md).
 - [Ion transport](knowledge/models/electrochemistry/) distinguishes 112 equilibria from 24 open circuits with salt flow. The [interactive replay](research/evidence/G06.03/ions.html) shows the contributions to flux, current and dissipated free energy for ideal steady profiles.
+- [Molecular pilot](research/experiments/R-MD/) transfers an OpenMM estimate to the Rust solver for three times at one wavelength. The [interactive comparison](research/evidence/G06.04/dimer.html) includes a short-wave failure and the limits of sampling uncertainty.
 - [Three-compartment transport](knowledge/models/networks/README.md) includes two internal edges and a changing source. The [offline report](research/evidence/G03.02/network.html) shows six resolutions. Both fixtures meet the stock error target at 16 and 32 steps per second. A larger control fails even at 32. See the [iteration log](research/iterations/2026-12-12-G03.02.md).
 
 ### Verification and next task
 
 The [integration log](research/evidence/integration-2026-12-12/checks.jsonl) records 24 successful commands. The [clean replay](research/evidence/integration-2026-12-12/clean-replay.jsonl) covered 11 commands in a new directory with cached packages. See [startup](docs/AGENT_HANDOFF.md) and [ledger instructions](research/LEDGER.md).
 
-Recompute readiness with `python tools/graph_plan.py --state research/task-state.json --ready`. G06.04 can now be investigated alongside G05.03, G04.05 and G12.01. G06.05 still needs G06.04 and G05.03. Review local scope before proceeding. No upstream writes are authorized by readiness. GERG remains immutable.
+Recompute readiness with `python tools/graph_plan.py --state research/task-state.json --ready`. G05.03 can now be investigated alongside G04.05 and G12.01. G06.05 still needs G05.03. Review local scope before proceeding. No upstream writes are authorized by readiness. GERG remains immutable.
 
 General composition, cross-family execution, automatic scale changes, measured biochemical systems, prediction of emergence, an interactive scenario editor and accelerator backends remain open. No repository-wide license was found. Check rights before redistribution.
 

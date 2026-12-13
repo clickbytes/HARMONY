@@ -46,6 +46,8 @@ HARMONY is a long-term application and research ecosystem, not a finished univer
 
 [When does zero current mean equilibrium?](tests/ion_transport/) Compare a single carrier with two mobile ions in the [offline ion experiment](research/evidence/G06.03/ions.html).
 
+[Where does diffusion work?](research/experiments/R-MD/) The [offline replay](research/evidence/G06.04/dimer.html) compares molecular displacement, the Rust diffusion forecast and a reference with inertia.
+
 [Follow the iteration tree](docs/ITERATIONS.md) for the routes from the first transfer test to shared physical chemistry, the application and the independent research branches. The live queue comes from the [reviewed state](research/task-state.json).
 
 ## One framework, three connected products

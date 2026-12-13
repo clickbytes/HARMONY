@@ -1,0 +1,51 @@
+{
+  "as_of": "2026-12-13 00:22:35 UTC",
+  "base": "b0ccfb365bb982a01ca8b66916f77e1559c54d5b",
+  "generated_utc_file_stdout_sha256": [
+    [
+      "2026-12-13T00:19:57+00:00",
+      "train.json",
+      "ebfc72249a643696d232f0612e163d281e7389d0107c98c4248178fc2d33a7f1"
+    ],
+    [
+      "2026-12-13T00:20:09+00:00",
+      "small.json",
+      "c63f1400d8ed228642f37aef112a5d5208c95eb0a48363cc67f9dbecb7b94c3a"
+    ],
+    [
+      "2026-12-13T00:20:10+00:00",
+      "fine.json",
+      "8f0a47f0cb6b89d444129e1b5ac9cee8d0fb0b351d0e5326755f758831506107"
+    ],
+    [
+      "2026-12-13T00:20:57+00:00",
+      "calibration.json",
+      "e35a63f77fb7bb3ab8a9f96c007b98231f1ec2b97a05b4d6bad0fc3cf8e86ca2"
+    ],
+    [
+      "2026-12-13T00:22:28+00:00",
+      "forecast.json",
+      "f2112aa458e9b38289298ce13444a1eb44f404d327d49782adf97242bd31d9fe"
+    ]
+  ],
+  "sha256_lf": {
+    "adapters/md/.gitignore": "32dae3052f331ee34d628ef535709b301259a45df7c7522c4d35dcf49873f00b",
+    "adapters/md/dimer.py": "8fd017554ee04074105c31fdd78ac79534fbf0a4e2bcb1a617980352b701d84a",
+    "knowledge/closures/.gitignore": "02e7b40893c74a993a139de7b0f85d8cf2eaea57d544effd576920a514872af4",
+    "knowledge/closures/Cargo.lock": "9d29b20c6773252874700c5ff985e2000898e14f002d86db2bac04f9df7006ef",
+    "knowledge/closures/Cargo.toml": "427bcb1c18495502580d00ff010a2ca85698a47b6e37b7b53b1a3ae0b2a9cfef",
+    "knowledge/closures/dimer.json": "f23cc9508e6b2766771fd005ab9a8aeb3373b581c0c2930dc6dc0d9374c9dbe2",
+    "knowledge/closures/src/lib.rs": "9309bb86a2895c58e7da666f85a7af4b482f7a987b4264680405e81cf5a0a7e8",
+    "knowledge/closures/src/main.rs": "d43d1c7dce6b565313ffe7cdfab58c13ba020bdb0255cefd269fb474c6508552",
+    "research/evidence/G06.04/calibration.json": "f69349f32def26b56c0d25968d19d41897d81a8ec9a191a46bb238e3fb3eefa6",
+    "research/evidence/G06.04/fine.json": "1b3832952f4a6c9c92847500194e4dd0166077d553840d6d4e23d1d68bcaf661",
+    "research/evidence/G06.04/forecast.json": "2cfe910029b449d34455b6862524e2a4d5caafe7c7f6d3999c24b2f4d8961b89",
+    "research/evidence/G06.04/small.json": "542d4040514b2ea7a9dfb46ead873c4a560e0404f5c7fb61f6bdf0a5a61ecdd4",
+    "research/evidence/G06.04/train.json": "799bc1197203a585051966b2bcc478c2049a86d138a59a446753394c057068b4",
+    "research/experiments/R-MD/.gitignore": "32dae3052f331ee34d628ef535709b301259a45df7c7522c4d35dcf49873f00b",
+    "research/experiments/R-MD/closure.rs": "d086923aa8aa1202c0340d87defa2d1d88ce068c4c358cf968e35e9948648d91",
+    "research/experiments/R-MD/fit.py": "bc554f5ec5d3f36643a0f9bec260cba884a1a00b05aaac1dc4dde4a5fe91f13e",
+    "research/experiments/R-MD/forecast.py": "6b9d46ef8c17a6f43a746292da510a7effc1bd1e47fad8756a308b194736c132",
+    "research/experiments/R-MD/protocol.md": "224cc573888ee1f21b517f82fa9eac19634e0b5f4898142443d4830cc672ccf2"
+  }
+}

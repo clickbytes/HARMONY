@@ -1,0 +1,42 @@
+{
+  "column": {
+    "closure_sha256_lf": "f23cc9508e6b2766771fd005ab9a8aeb3373b581c0c2930dc6dc0d9374c9dbe2",
+    "column_cells": 64,
+    "column_duration_s": 2.0,
+    "diffusive_ratio": 0.8209012516959946,
+    "forecasts": [
+      {
+        "attenuation": 0.6122607407896009,
+        "persistence": 1.0,
+        "sampling_95": [
+          0.6074334723507808,
+          0.6171263714880613
+        ],
+        "time_ps": 4
+      },
+      {
+        "attenuation": 0.37486321471223094,
+        "persistence": 1.0,
+        "sampling_95": [
+          0.3689754233321268,
+          0.3808449583860206
+        ],
+        "time_ps": 8
+      },
+      {
+        "attenuation": 0.14052242974438817,
+        "persistence": 1.0,
+        "sampling_95": [
+          0.13614286302312217,
+          0.1450428823280498
+        ],
+        "time_ps": 16
+      }
+    ],
+    "static_ratio": 1.0,
+    "steps_per_s": 800
+  },
+  "peak_projection_error": 7.387142490772325e-05,
+  "short_probe_excluded": 0.6753282221933646,
+  "stdout_sha256": "8312b46546a7ec29c174d3df82904250b05530506adb5484cd733dcc1c1eac94"
+}

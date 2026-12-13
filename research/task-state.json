@@ -795,6 +795,45 @@
         "tests/ion_transport/oracle.py",
         "tests/ion_transport/protocol.md"
       ]
+    },
+    "G06.04": {
+      "status": "accepted",
+      "outcome": "engineering_only",
+      "review_ref": "research/reviews/G06.04.md",
+      "reviewer": "/root/review_baseline",
+      "reviewed_revision": "sha256:9309bb86a2895c58e7da666f85a7af4b482f7a987b4264680405e81cf5a0a7e8",
+      "evidence_refs": [
+        "research/authority.json",
+        "adapters/md/.gitignore",
+        "adapters/md/README.md",
+        "adapters/md/dimer.py",
+        "knowledge/closures/.gitignore",
+        "knowledge/closures/Cargo.lock",
+        "knowledge/closures/Cargo.toml",
+        "knowledge/closures/README.md",
+        "knowledge/closures/dimer.json",
+        "knowledge/closures/src/lib.rs",
+        "knowledge/closures/src/main.rs",
+        "research/evidence/G06.04/audit.json",
+        "research/evidence/G06.04/calibration.json",
+        "research/evidence/G06.04/checks.jsonl",
+        "research/evidence/G06.04/dimer.html",
+        "research/evidence/G06.04/fine.json",
+        "research/evidence/G06.04/forecast.json",
+        "research/evidence/G06.04/holdout.json",
+        "research/evidence/G06.04/small.json",
+        "research/evidence/G06.04/train.json",
+        "research/experiments/R-MD/.gitignore",
+        "research/experiments/R-MD/README.md",
+        "research/experiments/R-MD/audit.py",
+        "research/experiments/R-MD/browser.py",
+        "research/experiments/R-MD/closure.rs",
+        "research/experiments/R-MD/controls.py",
+        "research/experiments/R-MD/fit.py",
+        "research/experiments/R-MD/forecast-lock.json",
+        "research/experiments/R-MD/forecast.py",
+        "research/experiments/R-MD/protocol.md"
+      ]
     }
   }
 }

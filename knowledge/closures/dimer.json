@@ -1,0 +1,28 @@
+{
+  "bath_k": 300,
+  "composition": "pure",
+  "diffusion_m2_s": 1.2429463837878709e-8,
+  "evidence": "synthetic_md",
+  "friction_per_ps": 5,
+  "id": "closure:HARMONY/gaussian-dimer/1",
+  "interactions": "intramolecular_only",
+  "kind": "diffusion_coefficient",
+  "observable": "center_of_mass_first_mode_attenuation",
+  "owner": "HARMONY",
+  "particle_da": 20,
+  "particles_per_dimer": 2,
+  "period_nm": 2,
+  "rest_nm": 0,
+  "sampling_95_m2_s": [
+    1.22289195846074e-8,
+    1.2630008091150017e-8
+  ],
+  "spring_kj_mol_nm2": 1000,
+  "times_ps": [
+    4,
+    8,
+    16
+  ],
+  "training_sha256": "ebfc72249a643696d232f0612e163d281e7389d0107c98c4248178fc2d33a7f1",
+  "uncertainty": "approximate_student_11df_across_12_seed_means"
+}
