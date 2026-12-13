@@ -140,3 +140,47 @@ class Reader(unittest.TestCase):
             (moved / "index.html").write_bytes(b"tamper")
             with self.assertRaisesRegex(ValueError, "checksum"):
                 pkg.verify(moved)
+
+    def test_publication_requires_review_and_preserves_history(self):
+        from handbook_site import install, navigation, archive_state
+
+        files, report = pkg.make("all")
+        with tempfile.TemporaryDirectory() as d:
+            base = Path(d).resolve()
+            bundle = base / "bundle"
+            site = base / "site"
+            record = base / "review.json"
+            for name, data in files.items():
+                target = bundle / name
+                target.parent.mkdir(parents=True, exist_ok=True)
+                target.write_bytes(data)
+            approval = dict(
+                revision=report["revision"],
+                bundle_sha256=e.sha(files["checksums.sha256"]),
+                reviewer="test reviewer",
+                disposition="pending",
+                owner_scope="handbook-only",
+            )
+            record.write_bytes(pkg.encode(approval))
+            with self.assertRaisesRegex(ValueError, "approval"):
+                install(site, bundle, record)
+            approval["disposition"] = "approved"
+            record.write_bytes(pkg.encode(approval))
+            install(site, bundle, record)
+            with self.assertRaisesRegex(ValueError, "immutable"):
+                install(site, bundle, record)
+            state = archive_state(site)
+            first = state["current"]
+            with self.assertRaisesRegex(ValueError, "unknown"):
+                navigation(site, state, "0" * 40, "rollback")
+            # Exercise the pointer in isolation. No second edition is attributed to the project.
+            state["current"] = "0" * 40
+            navigation(site, state, first, "rollback")
+            self.assertEqual(archive_state(site)["current"], first)
+            self.assertEqual(
+                (site / "editions" / first / "index.html").read_bytes(),
+                files["index.html"],
+            )
+            (site / "editions" / first / "guide.pdf").write_bytes(b"tamper")
+            with self.assertRaisesRegex(ValueError, "changed publication"):
+                archive_state(site)
