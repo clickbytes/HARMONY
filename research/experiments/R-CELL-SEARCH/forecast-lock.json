@@ -1,0 +1,8 @@
+{
+  "research/evidence/G07.02/forecast.json": "9edfc14488d02803d87981a6e580b264db9c8612652f4f5f8cf7c438f2e887ac",
+  "research/evidence/G07.02/development.json": "6b7e5a03499c8958da2592e1f9e30ae9605011d6a9810b6a90c40724fe2fc7eb",
+  "applications/amperes/design/src/lib.rs": "2be2b3520a8647625f177b9cf2506d574e92d2e8c5f3b73a9fb06ff58dd105c2",
+  "applications/amperes/design/src/bin/forecast.rs": "fe185b8ce21d4e9e474147a25b28fcd521674bd201abd7b4ac3c03066b5d84a0",
+  "research/experiments/R-CELL-SEARCH/live.py": "d0e4f3f831c7cfd98bb71857f24a1a35d4e79dc7fb6089cc434ae6885012cc59",
+  "research/experiments/R-CELL-SEARCH/protocol.md": "cde17af73a054efef9e0f6846149156139042bb7a01442cea20ce71cc5d124b4"
+}

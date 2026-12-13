@@ -1,0 +1,6 @@
+{
+  "models/full_battery_models/lithium_ion/spme.py": "3a5a1b870be8f88cdd510f3dc131731029d89b304c68b5d2f4b7084781304543",
+  "models/submodels/electrolyte_conductivity/composite_conductivity.py": "027d8529b0a110c5217cac4e3ad149dc7f6d27ce9f87d7d37a1a55a12b9863d3",
+  "models/submodels/electrolyte_diffusion/full_diffusion.py": "9892f95fc0d6e55a23961f61eb60d37bc562b29f262f28f4106cfd44432f55c7",
+  "models/submodels/electrode/ohm/composite_ohm.py": "6c5da5b206a33103499bf64c6cc8a236b4792fc11d4fdc2f96bb288350f8870e"
+}

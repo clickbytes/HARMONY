@@ -43,6 +43,7 @@
     "G06.05": ["research/ecosystem/EI-0002/", "knowledge/packages/transport/"],
     "G04.05": ["crates/harmony-research/impact/", "tests/invalidation/", "registry/consumers.json"],
     "G12.01": ["apps/cockpit/", "tests/cockpit/"],
-    "G07.01": ["applications/amperes/reference/", "research/experiments/R-CELL/"]
+    "G07.01": ["applications/amperes/reference/", "research/experiments/R-CELL/"],
+    "G07.02": ["applications/amperes/design/", "research/experiments/R-CELL-SEARCH/"]
   }
 }

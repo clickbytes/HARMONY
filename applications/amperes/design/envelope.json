@@ -1,0 +1,58 @@
+{
+  "id": "study:HARMONY/cell-policy/0.1.0",
+  "cell": "LG INR21700 M50 / Chen2020",
+  "diameter_um": 21100,
+  "height_um": 70150,
+  "mass_ranges_mg": [
+    [
+      67000,
+      69000
+    ],
+    [
+      67500,
+      69500
+    ]
+  ],
+  "development_mw": [
+    2160,
+    4000,
+    6000,
+    8000,
+    10000
+  ],
+  "holdout_mw": [
+    3000,
+    5000,
+    7000,
+    9000
+  ],
+  "cutoff_mv": [
+    3000,
+    3200,
+    3400
+  ],
+  "baseline": [
+    2160,
+    3000
+  ],
+  "models": [
+    "SPM",
+    "SPMe"
+  ],
+  "meshes": [
+    40,
+    80
+  ],
+  "min_wh_l": 700,
+  "min_wh_kg": 245,
+  "max_sampled_mk": 303150,
+  "cycle_screen": "500 cycles at >=80% of initial delivered Wh under the selected duty",
+  "qualification_unknown": [
+    "matched_measurements",
+    "cycle_life",
+    "material_cost",
+    "availability",
+    "independent_safety",
+    "manufacturability"
+  ]
+}
