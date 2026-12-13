@@ -1,0 +1,115 @@
+{
+  "id": "knowledge:HARMONY/cell-uniform/0.1.0",
+  "source": "pybamm==25.10.2/Chen2020",
+  "area_sides_m": [
+    0.065,
+    1.58
+  ],
+  "cell_volume_m3": 0.0000242,
+  "cooling_area_m2": 0.00531,
+  "h_w_m2_k": 10,
+  "bath_k": 298.15,
+  "initial_k": 298.15,
+  "nominal_ah": 5,
+  "electrolyte_mol_m3": 1000,
+  "lower_v": 2.5,
+  "upper_v": 4.2,
+  "layers": [
+    "negative collector",
+    "negative coating",
+    "separator",
+    "positive coating",
+    "positive collector"
+  ],
+  "thickness_m": [
+    0.000012,
+    0.0000852,
+    0.000012,
+    0.0000756,
+    0.000016
+  ],
+  "density_kg_m3": [
+    8960,
+    1657,
+    397,
+    3262,
+    2700
+  ],
+  "heat_j_kg_k": [
+    385,
+    700,
+    700,
+    700,
+    897
+  ],
+  "porosity": [
+    0,
+    0.25,
+    0.47,
+    0.335,
+    0
+  ],
+  "negative": {
+    "active": 0.75,
+    "radius_m": 0.00000586,
+    "max_mol_m3": 33133,
+    "initial_mol_m3": 29866,
+    "prefactor": 6.48e-7,
+    "activation_j_mol": 35000,
+    "offset_v": 0.2482,
+    "slope_v": 0,
+    "exp_v": [
+      1.9793,
+      -39.3631
+    ],
+    "steps": [
+      [
+        -0.0909,
+        29.8538,
+        0.1234
+      ],
+      [
+        -0.04478,
+        14.9159,
+        0.2769
+      ],
+      [
+        -0.0205,
+        30.4444,
+        0.6103
+      ]
+    ]
+  },
+  "positive": {
+    "active": 0.665,
+    "radius_m": 0.00000522,
+    "max_mol_m3": 63104,
+    "initial_mol_m3": 17038,
+    "prefactor": 0.00000342,
+    "activation_j_mol": 17800,
+    "offset_v": 4.4875,
+    "slope_v": -0.809,
+    "exp_v": [
+      0,
+      0
+    ],
+    "steps": [
+      [
+        -0.0428,
+        18.5138,
+        0.5542
+      ],
+      [
+        -17.7326,
+        15.789,
+        0.3117
+      ],
+      [
+        17.5842,
+        15.9308,
+        0.312
+      ]
+    ]
+  },
+  "regularization_v": 0.000001
+}

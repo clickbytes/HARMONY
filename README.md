@@ -56,6 +56,8 @@ HARMONY is a long-term application and research ecosystem, not a finished univer
 
 [Preview which experiments need replay](crates/harmony-research/impact/) after a source changes or a calibration is withdrawn.
 
+[Explore the cell comparison](research/evidence/G07.01/cell.html) offline. Compare predicted energy and voltage at equal discharge times. [Model](applications/amperes/reference/README.md) · [Results and controls](research/experiments/R-CELL/README.md)
+
 [Follow the iteration tree](docs/ITERATIONS.md) for the routes from the first transfer test to shared physical chemistry, the application and the independent research branches. The live queue comes from the [reviewed state](research/task-state.json).
 
 ## One framework, three connected products

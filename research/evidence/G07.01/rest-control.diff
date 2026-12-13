@@ -1,0 +1,7 @@
+--- a/research/experiments/R-CELL/audit.py
++++ b/research/experiments/R-CELL/audit.py
+@@ -198,3 +198 @@
+-        # Rest also rejects any nonzero cumulative work at the earlier stationarity check.
+-        if args[0] != "rest":
+-            assert error.args and error.args[0][2] == "primitive_J", error
++        assert error.args[0][2] == "primitive_J", error

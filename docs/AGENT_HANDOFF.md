@@ -51,6 +51,7 @@ cargo test --manifest-path knowledge/packages/transport/Cargo.toml --offline --l
 cargo test --manifest-path crates/harmony-research/impact/Cargo.toml --offline --locked
 python -I -B apps/cockpit/report.py
 python -I -B tests/cockpit/audit.py --published
+cargo test --manifest-path applications/amperes/reference/Cargo.toml --offline --locked
 cargo test --manifest-path knowledge/decoders/reference/Cargo.toml --locked --offline
 cargo test --locked --offline
 cargo run --locked --offline --example exchange

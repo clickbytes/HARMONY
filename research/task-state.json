@@ -952,6 +952,39 @@
         "tests/cockpit/browser.py",
         "tests/cockpit/protocol.md"
       ]
+    },
+    "G07.01": {
+      "status": "accepted",
+      "outcome": "engineering_only",
+      "review_ref": "research/reviews/G07.01.md",
+      "reviewer": "/root/review_baseline",
+      "reviewed_revision": "sha256:f4f4d272aa6eda678b4680812905499d313e2a1a509d67c21dcba7e85640f8cd",
+      "evidence_refs": [
+        "research/authority.json",
+        "applications/amperes/reference/.gitignore",
+        "applications/amperes/reference/Cargo.lock",
+        "applications/amperes/reference/Cargo.toml",
+        "applications/amperes/reference/NOTICE.md",
+        "applications/amperes/reference/README.md",
+        "applications/amperes/reference/parameters.json",
+        "applications/amperes/reference/src/lib.rs",
+        "applications/amperes/reference/src/main.rs",
+        "applications/amperes/reference/src/parameters.rs",
+        "research/evidence/G07.01/audit.json",
+        "research/evidence/G07.01/cell.html",
+        "research/evidence/G07.01/checks.jsonl",
+        "research/evidence/G07.01/pybamm.json",
+        "research/evidence/G07.01/rest-control.diff",
+        "research/experiments/R-CELL/README.md",
+        "research/experiments/R-CELL/audit.py",
+        "research/experiments/R-CELL/browser.py",
+        "research/experiments/R-CELL/confirm.py",
+        "research/experiments/R-CELL/environment.txt",
+        "research/experiments/R-CELL/external.py",
+        "research/experiments/R-CELL/protocol.md",
+        "research/experiments/R-CELL/pybamm-files.json",
+        "research/experiments/R-CELL/work-check.md"
+      ]
     }
   }
 }
