@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="414" viewBox="0 0 960 414" role="img" aria-labelledby="title desc">
+  <title id="title">Independent research projects contribute to HARMONY</title>
+  <desc id="desc">Thirteen optional source repositories are grouped by scientific topic. HARMONY checks a selected result from a specific revision and records what remains unknown. Evidence gaps lead back to research questions. Arrows show scientific relationships, not automatic transfers.</desc>
+  <rect x="1" y="1" width="958" height="412" rx="18" fill="#f3f8f6" stroke="#cfddda" stroke-width="2"/>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#112d3d" text-anchor="middle">
+    <text x="480" y="45" font-size="29" font-weight="700">Independent research projects</text>
+    <path d="M37 67H923M322 88V171M636 88V171" fill="none" stroke="#baced0" stroke-width="1.5"/>
+    <g font-size="23" font-weight="bold" fill="#08695b">
+      <text x="166" y="103">Quantities and laws</text>
+      <text x="479" y="103">Time and observation</text>
+      <text x="786" y="103">Matter and scale</text>
+    </g>
+    <g font-size="21">
+      <text x="166" y="140">SEED · SEED-G</text>
+      <text x="166" y="170">AVED · dessert</text>
+      <text x="479" y="140">Objectivity · time-matters</text>
+      <text x="479" y="170">PRISM · ASAP · TRUTH</text>
+      <text x="786" y="140" font-size="19">MATTER · FRACTALS · BABE</text>
+      <text x="786" y="170" font-size="20">origins-of-organization</text>
+    </g>
+    <g fill="none" stroke="#087b6e" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M166 194V197Q166 213 182 213H768Q786 213 786 197V194M479 194V239m-9-9 9 9 9-9"/>
+    </g>
+    <g fill="#087b6e">
+      <circle cx="166" cy="194" r="5"/><circle cx="479" cy="194" r="5"/><circle cx="786" cy="194" r="5"/>
+    </g>
+    <rect x="38" y="248" width="884" height="101" rx="14" fill="#102b3c"/>
+    <text x="480" y="289" font-size="31" font-weight="bold" letter-spacing="2" fill="#ffffff">HARMONY</text>
+    <text x="480" y="327" font-size="23" fill="#9beadb">Trace the source · Test the prediction · Record the limits</text>
+    <path d="M166 349V368Q166 381 180 381H233M735 381H922Q941 381 941 362V108l-8 9m8-9 8 9" stroke="#a84422" fill="none" stroke-linejoin="round" stroke-width="2.5"/>
+    <text x="483" y="389" font-size="23" font-weight="bold" fill="#963d1b">What evidence would resolve the gap?</text>
+  </g>
+</svg>

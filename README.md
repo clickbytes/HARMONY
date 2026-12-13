@@ -6,7 +6,7 @@ HARMONY is a scientific workbench for tracing predictions back to their assumpti
 
 A **physical decoder** is a calculation that turns inputs into a prediction using explicit rules. Follow the rules forward to predict how a system behaves. Work backwards from an observation to find out which explanations still fit.
 
-[Explore diffusion](#follow-a-decoder) · [Test an explanation](#work-backwards-from-observations) · [Compare descriptions](#what-stays-the-same) · [Run locally](#what-runs-today) · [Project status](STATUS.md)
+[Explore diffusion](#follow-a-decoder) · [Test an explanation](#work-backwards-from-observations) · [Compare descriptions](#what-stays-the-same) · [Research projects](#independent-research-shared-experiments) · [Run locally](#what-runs-today) · [Project status](STATUS.md)
 
 ![SEED asks which inputs are needed, SEED-G maps dependencies, and HARMONY tests predictions. Observations then constrain the possible inputs.](docs/figures/decoder-map.svg)
 
@@ -72,6 +72,18 @@ A useful description of a phenomenon specifies the system, the law, the conditio
 | Evidence | [How closely does a battery model match measured voltages?](research/results/battery.md) |
 
 **Where does the diffusion approximation break down?** In the [molecular comparison](research/evidence/G06.04/dimer.html), the absolute error in predicted wave attenuation stayed below 0.04 at all three tested times for a 2 nm wavelength. The [protocol](research/experiments/R-MD/protocol.md) also specified a counterexample at 0.5 nm and 0.2 ps. It predicted a discrepancy greater than 0.10. The simulation gave **0.190**. Varying time and wavelength separately would help locate the boundary.
+
+## Independent research, shared experiments
+
+**HARMONY is where the projects come together.** Each team develops its models, tests and claims in its own repository. HARMONY records the exact version used, checks a specific prediction and documents what the available evidence leaves unresolved.
+
+![Thirteen independent sources grouped by topic feed HARMONY. A gap in a prediction leads back to a scientific question.](docs/figures/research-network.svg)
+
+The [research source guide](docs/RESEARCH_SOURCES.md) connects every project in the figure to a file at a specific commit and to the study that used it. The arrows show how research informs an experiment. A project may contribute a method, a dataset or just a limit on what we can conclude.
+
+For example, [MATTER](research/interop/matter.md) helps distinguish a temperature from a temperature difference. [BABE](research/benchmarks/gravity/README.md) supplies a force calculation for checking orbits. [PRISM](research/ecosystem/EI-0001/README.md) helps us ask what a measurement can actually determine. The same discipline applies downstream. The [AMPERES battery case](research/results/battery.md) remains unresolved because the available measurements do not match the proposed operating conditions.
+
+**All 13 Git submodules are optional.** The examples work without downloading them. To inspect a source, [check out just the project you need](docs/RESEARCH_SOURCES.md#inspect-an-optional-submodule). Independent projects can continue developing while a published experiment keeps its original inputs.
 
 ## What runs today
 
@@ -200,7 +212,7 @@ Four goals connect the studies. **Compression** asks whether we can remove indep
 
 The **knowledge library** records quantities, laws and decoders with their sources and limits. The **SDK** lets a model declare the inputs it needs. The **Rust runtime** calculates a result. The **application** displays saved runs and their evidence. The **research feedback process** turns a discrepancy into a question that can be tested and replayed.
 
-[Project vision](docs/VISION.md) · [Research strategy](docs/RESEARCH_STRATEGY.md) · [Application design](docs/APPLICATION.md) · [Repository map](docs/ECOSYSTEM_MAP.md)
+[Project vision](docs/VISION.md) · [Research strategy](docs/RESEARCH_STRATEGY.md) · [Application design](docs/APPLICATION.md) · [Current sources](docs/RESEARCH_SOURCES.md) · [Wider research map](docs/ECOSYSTEM_MAP.md)
 
 <details>
 <summary>Research directions and tests of generality</summary>
@@ -233,7 +245,7 @@ Select an ID from the current queue and use `python tools/graph_plan.py --state 
 | [Canonical task DAG](research/graph-plan.json) / [Mermaid](research/graph.mmd) / [Task state](research/task-state.json) | Task dependencies and reviewed dispositions |
 | [Research strategy](docs/RESEARCH_STRATEGY.md) / [Hypotheses](HYPOTHESIS.md) | Scientific tests and existing H1–H4 |
 | [Knowledge contract](docs/KNOWLEDGE_CONTRACT.md) / [Application](docs/APPLICATION.md) | Local candidate profile and product requirements |
-| [Ecosystem map](docs/ECOSYSTEM_MAP.md) / [References](REFERENCES.md) | Candidate sources and audited reference links |
+| [Ecosystem map](docs/ECOSYSTEM_MAP.md) / [Original references](REFERENCES.md) | Historical sources and candidates. The [current source guide](docs/RESEARCH_SOURCES.md) records later integrations. |
 | [Ecosystem protocol](docs/ECOSYSTEM_PROTOCOL.md) / [Research interface](docs/RESEARCH_INTERFACE.md) | Gap routing, review, permission and replay |
 | [Direction decision](research/decisions/DIR-0001.md) / [Migration map](docs/MIGRATION.md) | Roadmap adoption and previous milestones |
 

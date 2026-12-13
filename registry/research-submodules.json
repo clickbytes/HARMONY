@@ -1,0 +1,109 @@
+{
+  "format": "harmony.research-submodules/1",
+  "sources": [
+    {
+      "project": "SEED",
+      "use": "comparison",
+      "commit": "d52415943c928275dd2272ad2275470bfbcd32da",
+      "file": "experiments/2026-12-07-iter164/short_distance.py",
+      "blob": "46899d9307fb6089ca3a6147c5080d2b1e335339",
+      "record": "research/experiments/R-RG/protocol.md"
+    },
+    {
+      "project": "SEED-G",
+      "use": "adapter",
+      "commit": "c0584e7f0e127f667127c2bdbb1712d8582d86e6",
+      "file": "data/graphs/diffusion.json",
+      "blob": "644deba5d4dba06883d5c650b83c94b71ab4cae5",
+      "record": "research/interop/seed-g.md"
+    },
+    {
+      "project": "AVED",
+      "use": "provenance",
+      "commit": "d17643a4955079bcaeb43b0497193840912726e8",
+      "file": "analysis/closure.py",
+      "blob": "d180faa14ab2356ffd2f081cdd9941c018203ad1",
+      "record": "research/seed-audit/README.md"
+    },
+    {
+      "project": "dessert",
+      "use": "provenance",
+      "commit": "81789b50aebfd56a7cdd445c9676792376217fdf",
+      "file": "src/dessert/sm.py",
+      "blob": "abaf677672577e395bfd372acf4e59bb530ba053",
+      "record": "research/seed-audit/README.md"
+    },
+    {
+      "project": "MATTER",
+      "use": "adapter",
+      "commit": "4c7fbd0b5ddc7f50d860aff07a456f9bc0b302e7",
+      "file": "analysis/q0006/manifest.json",
+      "blob": "ce6d247ec37b119c29624e8abdca20704cc6d5b4",
+      "record": "research/interop/matter.md"
+    },
+    {
+      "project": "BABE",
+      "use": "comparison",
+      "commit": "fe30eb20a5b51e5de2923928cfb40b16d6d9b906",
+      "file": "engine/plugins/gravity_newton.py",
+      "blob": "18fd1d49dd45b321bbb09e3845ab61b1ea27b42a",
+      "record": "research/benchmarks/gravity/protocol.md"
+    },
+    {
+      "project": "time-matters",
+      "use": "comparison",
+      "commit": "d5a13735bbb0a6959e480645c4eba931214e0908",
+      "file": "directions/d5-subsystems/clock-agreement/quantum.csv",
+      "blob": "380d1b54535328c60de23b043490896a56dd669c",
+      "record": "research/experiments/R-TIME/protocol.md"
+    },
+    {
+      "project": "SPECIAL-THEORY-OF-OBJECTIVITY",
+      "use": "method",
+      "commit": "c9946cb371c8ea8a7d79e251bcbbe72737149b00",
+      "file": "proofs/duration.py",
+      "blob": "b38b95bba3556d1401598965a7f582535b40df70",
+      "record": "research/experiments/R-TIME/protocol.md"
+    },
+    {
+      "project": "PRISM",
+      "use": "method",
+      "commit": "0e1f9429df6359a77e59238c7598cd3512f067af",
+      "file": "research/R01-qcd/analytic.py",
+      "blob": "e71c6c02fa1062add01ef786ba32bc711036cc75",
+      "record": "research/protocols/observation.md"
+    },
+    {
+      "project": "FRACTALS",
+      "use": "method",
+      "commit": "f59bb59a7b71c535f92929d85f6b4ef9fb8d7293",
+      "file": "docs/SCALE_BRIDGES.md",
+      "blob": "e4311a44144933f47c2b4b37c66a9d25a96ff1cc",
+      "record": "docs/EXCHANGE.md"
+    },
+    {
+      "project": "TRUTH",
+      "use": "method",
+      "commit": "fd136de73c56f5c652c0d8c9f3189bf4a91003b5",
+      "file": "analysis/P-0029-independent-check.py",
+      "blob": "6945064d0ae9202a5981d514930722b41fad560d",
+      "record": "research/protocols/observation.md"
+    },
+    {
+      "project": "ASAP",
+      "use": "method",
+      "commit": "6d6c13436f10b9c886d2e9b2012d045adb5c9be1",
+      "file": "analysis/nebulae/holdout.py",
+      "blob": "d2d755a1d2684ba06712dc54a9d654f75813e38a",
+      "record": "research/protocols/observation.md"
+    },
+    {
+      "project": "origins-of-organization",
+      "use": "case",
+      "commit": "d70736dcb35847bbc6f27a1c825be9a5d55b1ef1",
+      "file": "simulations/pulse-wash/scenario.json",
+      "blob": "0fa6c3a22f5bc2412c892abcacf815e0bde8b3c3",
+      "record": "research/ecosystem/EI-0002/protocol.md"
+    }
+  ]
+}

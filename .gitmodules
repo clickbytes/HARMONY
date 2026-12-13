@@ -1,0 +1,39 @@
+[submodule "related/ASAP"]
+	path = related/ASAP
+	url = https://github.com/clickbytes/ASAP.git
+[submodule "related/AVED"]
+	path = related/AVED
+	url = https://github.com/clickbytes/AVED.git
+[submodule "related/BABE"]
+	path = related/BABE
+	url = https://github.com/clickbytes/BABE.git
+[submodule "related/FRACTALS"]
+	path = related/FRACTALS
+	url = https://github.com/clickbytes/FRACTALS.git
+[submodule "related/MATTER"]
+	path = related/MATTER
+	url = https://github.com/clickbytes/MATTER.git
+[submodule "related/PRISM"]
+	path = related/PRISM
+	url = https://github.com/clickbytes/PRISM.git
+[submodule "related/SEED"]
+	path = related/SEED
+	url = https://github.com/clickbytes/SEED.git
+[submodule "related/SEED-G"]
+	path = related/SEED-G
+	url = https://github.com/clickbytes/SEED-G.git
+[submodule "related/SPECIAL-THEORY-OF-OBJECTIVITY"]
+	path = related/SPECIAL-THEORY-OF-OBJECTIVITY
+	url = https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY.git
+[submodule "related/TRUTH"]
+	path = related/TRUTH
+	url = https://github.com/clickbytes/TRUTH.git
+[submodule "related/dessert"]
+	path = related/dessert
+	url = https://github.com/clickbytes/dessert.git
+[submodule "related/origins-of-organization"]
+	path = related/origins-of-organization
+	url = https://github.com/clickbytes/origins-of-organization.git
+[submodule "related/time-matters"]
+	path = related/time-matters
+	url = https://github.com/clickbytes/time-matters.git
