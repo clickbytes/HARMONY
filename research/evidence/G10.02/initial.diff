@@ -1,0 +1,28 @@
+--- a/research/seed-audit/audit.py
++++ b/research/seed-audit/audit.py
+@@ -114,9 +114,4 @@
+-    cases = [row for row in evidence["comparisons"] if row["model"] == "diffusion"]
+-    # The archived fourth row reuses the rms_nm label for a zero-displacement control.
+-    for case, key in zip(
+-        cases, ["baseline", "rms_nm", "diffusivity_um2_per_s", "zero"], strict=True
+-    ):
+-        require(
+-            case["changed"] == ("rms_nm" if key == "zero" else key),
+-            "intervention label",
+-        )
++    for case in evidence["comparisons"]:
++        if case["model"] != "diffusion":
++            continue
++        key = case["changed"]
+@@ -130,2 +124,0 @@
+-        if key == "zero":
+-            x = D(0)
+@@ -136 +129 @@
+-        delta = abs(D.from_float(float(case["actual"]["seconds"])) - expected)
++        delta = abs(D.from_float(case["actual"]["seconds"]) - expected)
+@@ -139,4 +132 @@
+-    require(
+-        set(result) == {"baseline", "rms_nm", "diffusivity_um2_per_s", "zero"},
+-        "case set",
+-    )
++    require(set(result) == {"baseline", "rms_nm", "diffusivity_um2_per_s"}, "case set")

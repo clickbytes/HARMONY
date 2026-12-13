@@ -1079,6 +1079,26 @@
         "tests/quantum/audit.py",
         "tests/quantum/browser.py"
       ]
+    },
+    "G10.02": {
+      "status": "accepted",
+      "outcome": "engineering_only",
+      "review_ref": "research/reviews/G10.02.md",
+      "reviewer": "/root/review_baseline",
+      "reviewed_revision": "sha256:f684651cacdced70012632c68daa50fd37d2a2feece381382f9af024cdab7484",
+      "evidence_refs": [
+        "research/authority.json",
+        "registry/generator-candidates.json",
+        "research/evidence/G10.02/audit.json",
+        "research/evidence/G10.02/checks.jsonl",
+        "research/evidence/G10.02/initial.diff",
+        "research/seed-audit/README.md",
+        "research/seed-audit/account.py",
+        "research/seed-audit/audit.py",
+        "research/seed-audit/check_sources.py",
+        "research/seed-audit/protocol.md",
+        "research/seed-audit/sources.json"
+      ]
     }
   }
 }

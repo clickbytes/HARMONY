@@ -1,0 +1,490 @@
+{
+  "format": "harmony.generator-candidates/1",
+  "owner": "HARMONY",
+  "revision": 1,
+  "sources": "research/seed-audit/sources.json",
+  "sources_sha256_lf": "bc27a7b55435c6527de9934f81ba4de0a78b6821510c0fd23156f30ad700ab3e",
+  "admitted_providers": [],
+  "calibration": "All CODATA-2022 rows share one adjustment. No statistical independence assumed.",
+  "selection": "Count selection even when the outcome is stored in the program. Other screened targets, nulls and grammar are additional campaign context, outside the two recovered fits.",
+  "computation": "Decimal arithmetic, 70 significant digits, zero local solver calls. Archived selection used binary64. No upstream code executed.",
+  "groups": {
+    "atomic": {
+      "status": "reference_arithmetic",
+      "outputs": [
+        "mass_from_MeV",
+        "E_h",
+        "R_inf",
+        "E_h_eV"
+      ],
+      "domain": "Vacuum low-energy constants. Infinite nuclear mass scale. SI 2019. Rest frame for mass energy.",
+      "premise": "Positive adjusted values. Hartree equals twice h c times R_inf. Electronvolt uses exact elementary charge.",
+      "source": "SEED ledger plus explicit SI conversions and CODATA 2022 definitions",
+      "missing": [
+        "joint covariance",
+        "unrounded adjustment",
+        "independent empirical validation"
+      ]
+    },
+    "selected": {
+      "status": "retrospective_only",
+      "outputs": [
+        "A",
+        "B",
+        "selected_p",
+        "alpha_p",
+        "alpha_pair"
+      ],
+      "domain": "Two positive dimensionless iteration 107 matches only. exp(1) is Euler's number.",
+      "premise": "Positive ratio branch, real powers, target-dependent discrete choice of formula, no continuous fit at replay.",
+      "source": "SEED iter107 k=6 and iter10 w3. Search history in sources.json. One archived GPU run for this k, no local enumeration.",
+      "missing": [
+        "full machine cost",
+        "independent prediction",
+        "physical mechanism",
+        "joint covariance"
+      ]
+    },
+    "lookup": {
+      "status": "negative_control",
+      "outputs": [
+        "alpha_copy"
+      ],
+      "domain": "One archived decimal literal",
+      "premise": "Copy all digits of the adjustment into a table.",
+      "source": "HARMONY CODATA-2022 alpha",
+      "missing": [
+        "generalization rule",
+        "independent prediction"
+      ]
+    },
+    "diffusion": {
+      "status": "synthetic_reference",
+      "outputs": [
+        "time"
+      ],
+      "domain": "Unbounded one-dimensional coordinate, SI elapsed time, no drift",
+      "premise": [
+        "law.continuity",
+        "law.fick",
+        "condition.constant_d",
+        "condition.smooth",
+        "condition.no_sources",
+        "unbounded_coordinate",
+        "no_drift",
+        "displacement_from_initial_position",
+        "mean_square_equals_two_D_t"
+      ],
+      "source": "SEED-G diffusion plus HARMONY G02.06 binding, one scalar Rust call per archived time",
+      "missing": [
+        "measured diffusivity",
+        "measured displacement",
+        "field initial and boundary values"
+      ]
+    }
+  },
+  "nodes": {
+    "c": {
+      "kind": "root",
+      "value": "299792458",
+      "unit": "m s^-1",
+      "origin": "definition",
+      "u": "0",
+      "source": "SI-2019"
+    },
+    "h": {
+      "kind": "root",
+      "value": "6.62607015e-34",
+      "unit": "J s",
+      "origin": "definition",
+      "u": "0",
+      "source": "SI-2019"
+    },
+    "e": {
+      "kind": "root",
+      "value": "1.602176634e-19",
+      "unit": "C",
+      "origin": "definition",
+      "u": "0",
+      "source": "SI-2019"
+    },
+    "m_e": {
+      "kind": "root",
+      "value": "9.1093837139e-31",
+      "unit": "kg",
+      "origin": "measurement_adjustment",
+      "u": "2.8e-40",
+      "source": "CODATA-2022"
+    },
+    "alpha": {
+      "kind": "root",
+      "value": "7.2973525643e-3",
+      "unit": "1",
+      "origin": "measurement_adjustment",
+      "u": "1.1e-12",
+      "source": "CODATA-2022"
+    },
+    "tab_p": {
+      "kind": "root",
+      "value": "2.79284734463",
+      "u": "8.2e-10",
+      "unit": "1",
+      "origin": "measurement_adjustment",
+      "source": "CODATA-2022"
+    },
+    "tab_me_energy": {
+      "kind": "root",
+      "value": "0.51099895069",
+      "u": "1.6e-10",
+      "unit": "MeV",
+      "origin": "measurement_adjustment",
+      "source": "CODATA-2022"
+    },
+    "tab_R_inf": {
+      "kind": "root",
+      "value": "10973731.568157",
+      "u": "0.000012",
+      "unit": "m^-1",
+      "origin": "measurement_adjustment",
+      "source": "CODATA-2022"
+    },
+    "tab_E_h": {
+      "kind": "root",
+      "value": "4.3597447222060e-18",
+      "u": "4.8e-30",
+      "unit": "J",
+      "origin": "measurement_adjustment",
+      "source": "CODATA-2022"
+    },
+    "tab_E_h_eV": {
+      "kind": "root",
+      "value": "27.211386245981",
+      "u": "3.0e-11",
+      "unit": "eV",
+      "origin": "measurement_adjustment",
+      "source": "CODATA-2022"
+    },
+    "rms_nm": {
+      "kind": "root",
+      "value": "2000",
+      "unit": "nm",
+      "origin": "synthetic",
+      "u": null,
+      "source": "G02.06"
+    },
+    "diffusivity_um2_per_s": {
+      "kind": "root",
+      "value": "1000",
+      "unit": "um^2 s^-1",
+      "origin": "synthetic",
+      "u": null,
+      "source": "G02.06"
+    },
+    "mass_from_MeV": {
+      "kind": "operation",
+      "unit": "kg",
+      "equation": "tab_me_energy * 10^6 * e / c^2",
+      "uses": [
+        "tab_me_energy",
+        "e",
+        "c"
+      ],
+      "selected_by": []
+    },
+    "E_h": {
+      "kind": "operation",
+      "unit": "J",
+      "equation": "m_e * (alpha * c)^2",
+      "uses": [
+        "m_e",
+        "alpha",
+        "c"
+      ],
+      "selected_by": []
+    },
+    "R_inf": {
+      "kind": "operation",
+      "unit": "m^-1",
+      "equation": "E_h / (2 * h * c)",
+      "uses": [
+        "E_h",
+        "h",
+        "c"
+      ],
+      "selected_by": []
+    },
+    "E_h_eV": {
+      "kind": "operation",
+      "unit": "eV",
+      "equation": "E_h / e",
+      "uses": [
+        "E_h",
+        "e"
+      ],
+      "selected_by": []
+    },
+    "A": {
+      "kind": "operation",
+      "unit": "1",
+      "equation": "(6+6^(exp(1)/(4^5)))^2",
+      "uses": [],
+      "selected_by": [
+        "alpha",
+        "tab_p"
+      ]
+    },
+    "B": {
+      "kind": "operation",
+      "unit": "1",
+      "equation": "8-(2^((2/9)^7))/5",
+      "uses": [],
+      "selected_by": [
+        "tab_p"
+      ]
+    },
+    "selected_p": {
+      "kind": "operation",
+      "unit": "1",
+      "equation": "positive sqrt(B)",
+      "uses": [
+        "B"
+      ],
+      "selected_by": []
+    },
+    "alpha_p": {
+      "kind": "operation",
+      "unit": "1",
+      "equation": "1 / (A * tab_p)",
+      "uses": [
+        "A",
+        "tab_p"
+      ],
+      "selected_by": []
+    },
+    "alpha_pair": {
+      "kind": "operation",
+      "unit": "1",
+      "equation": "1 / (A * selected_p)",
+      "uses": [
+        "A",
+        "selected_p"
+      ],
+      "selected_by": []
+    },
+    "alpha_copy": {
+      "kind": "operation",
+      "unit": "1",
+      "equation": "stored target digits",
+      "uses": [],
+      "selected_by": [
+        "alpha"
+      ]
+    },
+    "time": {
+      "kind": "operation",
+      "unit": "s",
+      "equation": "(rms_nm / 10^9)^2 / (2 * diffusivity_um2_per_s / 10^12)",
+      "uses": [
+        "rms_nm",
+        "diffusivity_um2_per_s"
+      ],
+      "selected_by": []
+    }
+  },
+  "paths": {
+    "mass_from_MeV": {
+      "online": [
+        "c",
+        "e",
+        "tab_me_energy"
+      ],
+      "selection": [],
+      "all_required": [
+        "c",
+        "e",
+        "tab_me_energy"
+      ],
+      "nodes": [
+        "c",
+        "e",
+        "mass_from_MeV",
+        "tab_me_energy"
+      ]
+    },
+    "E_h": {
+      "online": [
+        "alpha",
+        "c",
+        "m_e"
+      ],
+      "selection": [],
+      "all_required": [
+        "alpha",
+        "c",
+        "m_e"
+      ],
+      "nodes": [
+        "E_h",
+        "alpha",
+        "c",
+        "m_e"
+      ]
+    },
+    "R_inf": {
+      "online": [
+        "alpha",
+        "c",
+        "h",
+        "m_e"
+      ],
+      "selection": [],
+      "all_required": [
+        "alpha",
+        "c",
+        "h",
+        "m_e"
+      ],
+      "nodes": [
+        "E_h",
+        "R_inf",
+        "alpha",
+        "c",
+        "h",
+        "m_e"
+      ]
+    },
+    "E_h_eV": {
+      "online": [
+        "alpha",
+        "c",
+        "e",
+        "m_e"
+      ],
+      "selection": [],
+      "all_required": [
+        "alpha",
+        "c",
+        "e",
+        "m_e"
+      ],
+      "nodes": [
+        "E_h",
+        "E_h_eV",
+        "alpha",
+        "c",
+        "e",
+        "m_e"
+      ]
+    },
+    "A": {
+      "online": [],
+      "selection": [
+        "alpha",
+        "tab_p"
+      ],
+      "all_required": [
+        "alpha",
+        "tab_p"
+      ],
+      "nodes": [
+        "A",
+        "alpha",
+        "tab_p"
+      ]
+    },
+    "B": {
+      "online": [],
+      "selection": [
+        "tab_p"
+      ],
+      "all_required": [
+        "tab_p"
+      ],
+      "nodes": [
+        "B",
+        "tab_p"
+      ]
+    },
+    "selected_p": {
+      "online": [],
+      "selection": [
+        "tab_p"
+      ],
+      "all_required": [
+        "tab_p"
+      ],
+      "nodes": [
+        "B",
+        "selected_p",
+        "tab_p"
+      ]
+    },
+    "alpha_p": {
+      "online": [
+        "tab_p"
+      ],
+      "selection": [
+        "alpha",
+        "tab_p"
+      ],
+      "all_required": [
+        "alpha",
+        "tab_p"
+      ],
+      "nodes": [
+        "A",
+        "alpha",
+        "alpha_p",
+        "tab_p"
+      ]
+    },
+    "alpha_pair": {
+      "online": [],
+      "selection": [
+        "alpha",
+        "tab_p"
+      ],
+      "all_required": [
+        "alpha",
+        "tab_p"
+      ],
+      "nodes": [
+        "A",
+        "B",
+        "alpha",
+        "alpha_pair",
+        "selected_p",
+        "tab_p"
+      ]
+    },
+    "alpha_copy": {
+      "online": [],
+      "selection": [
+        "alpha"
+      ],
+      "all_required": [
+        "alpha"
+      ],
+      "nodes": [
+        "alpha",
+        "alpha_copy"
+      ]
+    },
+    "time": {
+      "online": [
+        "diffusivity_um2_per_s",
+        "rms_nm"
+      ],
+      "selection": [],
+      "all_required": [
+        "diffusivity_um2_per_s",
+        "rms_nm"
+      ],
+      "nodes": [
+        "diffusivity_um2_per_s",
+        "rms_nm",
+        "time"
+      ]
+    }
+  }
+}

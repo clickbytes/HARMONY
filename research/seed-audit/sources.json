@@ -1,0 +1,110 @@
+{
+  "format": "harmony.seed-sources/1",
+  "owner": "HARMONY",
+  "baseline": "a986b2719be623f2543640f9102be25879c0dbe6",
+  "repositories": {
+    "SEED": "d52415943c928275dd2272ad2275470bfbcd32da",
+    "SEED-G": "c0584e7f0e127f667127c2bdbb1712d8582d86e6",
+    "AVED": "d17643a4955079bcaeb43b0497193840912726e8",
+    "dessert": "81789b50aebfd56a7cdd445c9676792376217fdf"
+  },
+  "gitlinks": {
+    "AVED/related/dessert": "4e3de7d7e1b0ae34121e2cc9ee18f341d4452ee8",
+    "dessert/upstream/seed": "b99c7def539b2debf4b8f06317c2ac0a571b9d4a"
+  },
+  "sha256_lf": {
+    "SEED/LICENSE": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+    "SEED/src/seed/ledger.py": "c9c2bb5156c5d67be57be2fce050f6b178fd454fe8d606665b1ee1ce8c167883",
+    "SEED/src/seed/codata.py": "a534b028578c3c3750ae8872bbaadb8eaf73d1d609393b75f513d028351c287a",
+    "SEED/src/seed/meter.py": "9091a0c2c017afe23b36329aedaa6ce2b6a7a722358b1e8e25df33198529aa8a",
+    "SEED/data/codata-2022/allascii.txt": "77fb90e66c40db3e6eb16630bc9c88e4c7c8beddbe5e71be406f2f26e3f67e67",
+    "SEED/experiments/2026-12-06-iter10/iter10.py": "8a34ce318624dd7e98d7eb9d863855b0e23689dbbdbf1eda102865125d7f3306",
+    "SEED/experiments/2026-12-07-iter107/README.md": "080a86d86f21f701371dd38768b8ce6298c8dac2dc72d31382045602eea3a4f4",
+    "SEED/experiments/2026-12-07-iter107/run107.py": "96c0c1b79465875552c2bab52af4009e28997eda142f64b53bfd0133e9a5003f",
+    "SEED/experiments/2026-12-07-iter107/meter_gpu.cu": "7d1e42e1f5aed0b74ea87afd0b8189256df352acb04b9498ed1d9702bb38cccd",
+    "SEED/experiments/2026-12-07-iter107/gpumeter.py": "419f032df2a7adf3cef8699e5a9b7ff76bd21af8fd4370fd25c44e8060d3543f",
+    "SEED/experiments/2026-12-07-iter107/results-k6.json": "7a39c37862e32b1a50ae5d58f5a57f5f582a8710ea88c9e47c66fa9df92ad0bf",
+    "SEED/experiments/2026-12-07-iter107/output-k6.txt": "e8891ba93f749f0f775deab342e623c9499f90779be22b5771dcf14d14735a10",
+    "SEED/experiments/2026-12-07-iter107/decode107.py": "84c961cf3b5ba3dbe5567f7ae834f32eca896bd42940a90f06980f5c41116d98",
+    "SEED/experiments/2026-12-07-iter107/output-decode.txt": "edd61b5b33139fdf539afbc95fc8db856ea1ffc1df6d27e4c6e1db74434446ef",
+    "SEED/experiments/2026-12-07-iter107/output-precise.txt": "e8bd26e18c97a8fec08e644e73212eb02fa02437e34dda653ba9c7e6e9ccf4c3",
+    "SEED-G/LICENSE": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+    "SEED-G/data/graphs/diffusion.json": "8993be987f15f25ff3cb060d1f9bfae283d78551fcb22ec3a7b2d94e4e0f5995",
+    "SEED-G/src/seed_g/graph.py": "2e2a7455e4476323d883c60755ed5467cf70c80ed1f663f9c1530acfd80520a7",
+    "AVED/LICENSE": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+    "AVED/analysis/closure.py": "84c715e06c6231dd04e99d02bddb478cd48b1683ea497eca2fe83a41dba48772",
+    "AVED/AGENTS.md": "49a918d7cdb7ef9acf1f8253a32cdc226e109ae426d583d32e8349463827f565",
+    "dessert/src/dessert/sm.py": "6940c935cd87156af936576661e0305e2273e147ff512e87316b79d6a12dc174",
+    "dessert/RULES.md": "b1b5a444f0c8013fd3c3a1098bf64a50f51833c3c6a81c16e19a9d7cf31106e1",
+    "dessert/CLAUDE.md": "a409692ea29bc47b377d5d3f11a744827c6910d1b2bb2e4bb5771eb23e6105a5"
+  },
+  "local_lf": {
+    "research/graph-plan.json": "49dc714059788bcb3139b3f3f573d26987545405199c6e96dd54ff4efb08f5b8",
+    "knowledge/constants/si.json": "86b45aa14f0362d6dc1b872d59fc8b2dd212b3526b816de5a57c34aab068da19",
+    "knowledge/constants/codata.json": "5e9f2b5dbf913b25db178e361ad26bb18f9f40430618097f3a68b794de846b8d",
+    "registry/sources.lock.json": "fe4758e594638af29b3c1613f294d3533ef5f7f0dfa6de1d9358087ec7a6964f",
+    "research/inventory.md": "1d9f855130f224f5a9749246c8e11c390af5541fdb183746c3e1cf88caf8adbd",
+    "knowledge/decoders/reference/src/lib.rs": "042a4bed1558b8eadeefbfa8320afd83038e824fe98de87877e53372eb4ab8e7",
+    "adapters/seed_g/bridge.py": "31b8d1f757b93b4849f909990a5ab00fda4110ac8db22446238bb5fa6c2b5d3e",
+    "adapters/seed_g/upstream/data/graphs/diffusion.json": "8993be987f15f25ff3cb060d1f9bfae283d78551fcb22ec3a7b2d94e4e0f5995",
+    "adapters/seed_g/examples/diffusion.json": "808eb48502bc3d446baffe60ce29e87cfe2ddb528f99e17b35b68b86d6419a80",
+    "adapters/seed_g/bindings.py": "988dad0e27e5adf879d084a9e3762d2dce6742521abaa9d4eade9649b2f9b594",
+    "research/evidence/G02.06/audit.json": "92049047f20b7f22a95194c1b1ab1df25f0dc81c4a03a69e3d6e9cc420afc06e"
+  },
+  "codata2022": {
+    "p": [
+      "2.79284734463",
+      "8.2e-10",
+      "1"
+    ],
+    "me_energy": [
+      "0.51099895069",
+      "1.6e-10",
+      "MeV"
+    ],
+    "R_inf": [
+      "10973731.568157",
+      "0.000012",
+      "m^-1"
+    ],
+    "E_h": [
+      "4.3597447222060e-18",
+      "4.8e-30",
+      "J"
+    ],
+    "E_h_eV": [
+      "27.211386245981",
+      "3.0e-11",
+      "eV"
+    ]
+  },
+  "search": {
+    "campaign": "SEED iter107 k=6",
+    "targets": 50,
+    "nulls_per_target": 4000,
+    "precise_subset": 22,
+    "gpu_reported_s": "51.1",
+    "grammar": "1..9, pi, Euler e and binary + - * / ^",
+    "level5_values": 25503172,
+    "comparisons": [
+      {
+        "name": "1/alpha / mu_p/mu_N",
+        "target": "49.06677031277011",
+        "u_relative_native": "3.3004180937992306e-10",
+        "error_relative_native": "9.18684925124624e-11",
+        "native_corrected_p": "0.06325",
+        "display": "49.066770308262",
+        "formula": "(6+6^(exp(1)/(4^5)))^2"
+      },
+      {
+        "name": "(mu_p/mu_N)^2",
+        "target": "7.799996290406843",
+        "u_relative_native": "5.872143363486518e-10",
+        "error_relative_native": "4.994559849512544e-11",
+        "native_corrected_p": "0.003",
+        "display": "7.799996290017",
+        "formula": "8-(2^((2/9)^7))/5"
+      }
+    ]
+  }
+}
