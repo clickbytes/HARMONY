@@ -20,6 +20,8 @@ Explore [24 questions across eight volumes](docs/HANDBOOK.md). Try [one hydrogen
 
 > **Try the examples offline.** Open [the research cockpit](apps/cockpit/index.html) or a linked HTML experiment in your browser from a local copy of this repository. The saved views need no server or installation. GitHub displays the HTML source.
 
+[Proposed moving calorimeter benchmark](docs/moving-calorimeter.md) separates bulk motion, local heating and clock rates.
+
 ## Follow a decoder
 
 **How long does it take a cloud of freely diffusing particles to spread by 2 micrometres?** We measure spread by the root-mean-square displacement from each particle's starting point along one axis.
