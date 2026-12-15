@@ -341,3 +341,5 @@ HARMONY owns execution and reproducibility. Each contributing programme owns its
 ## Related research intake (2026-12-15)
 
 [Middle Ground / Pressure](research/experiments/R-MIDDLE-GROUND/README.md) — external exploratory calculations, static scalar representation and limitations; no accepted theory or capability.
+
+[Physical property inheritance and emergence](research/experiments/R-PROPERTY-INHERITANCE/README.md) includes the external study, reproducible code and limits of the scalar descriptions.
