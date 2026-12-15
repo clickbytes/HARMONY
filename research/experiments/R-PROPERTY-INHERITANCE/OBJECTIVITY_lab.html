@@ -1,0 +1,239 @@
+<!doctype html>
+<html lang="pl">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>OBJECTIVITY · Relativity lab</title>
+<style>
+*{box-sizing:border-box} :root{--ink:#10293e;--mut:#485f70;--green:#006e68;--soft:#dfefeb;--line:#c8d7dc;--orange:#a3481c}
+body{margin:0;border-top:6px solid var(--green);font:16px/1.53 system-ui,Arial,sans-serif;background:#f8fbfb;color:var(--ink)}
+main{max-width:1110px;margin:auto;padding:0 32px 38px}
+[hidden]{display:none!important}
+header,.row,.tabs,.spread,footer{display:flex;align-items:center;justify-content:space-between;gap:12px}
+header{height:74px;border-bottom:1px solid var(--line);font-size:13px;font-weight:700;color:var(--green);letter-spacing:.08em}
+header span{font-size:11px;color:var(--mut);margin-left:18px;font-weight:500;letter-spacing:.04em}
+button{color:var(--ink);font:inherit;font-weight:600;background:white;border:1px solid var(--line);padding:10px 16px;cursor:pointer;border-radius:4px}
+button:hover{border-color:var(--green);color:var(--green)}
+button:focus-visible,input:focus-visible{outline:3px solid #c7652b;outline-offset:3px}
+button[aria-pressed=true]{color:white;border-color:var(--green);background:var(--green)}
+.tabs{flex-wrap:wrap;justify-content:flex-start;gap:10px;margin-top:24px}
+h1{font-size:clamp(29px,4.35vw,48px);line-height:1.07;letter-spacing:-.04em;margin:28px 0 16px}
+.intro{font-size:18px;max-width:900px;color:var(--mut);margin:0 0 22px}
+.split{display:grid;grid-template-columns:1.07fr 1fr;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.view{padding:16px 27px 19px 0;border-right:1px solid var(--line)}
+.controls{padding:22px 0 20px 30px}
+svg{display:block;width:100%;height:auto;overflow:visible}
+.label,svg text{font:15px system-ui,Arial,sans-serif;fill:var(--ink)}
+.eq{font:italic 20px/1.55 Georgia,serif;text-align:center;padding:8px 0}
+.caption,.hint{color:var(--mut);font-size:14px;line-height:1.5;margin:6px 0 12px}
+.range{margin:2px 0 12px}.range label,.row strong{font-weight:620}
+output,b,.number{font-variant-numeric:tabular-nums}
+output{white-space:nowrap;color:var(--green);font-size:19px;font-weight:700}
+input[type=range]{width:100%;margin:12px 0;accent-color:var(--green)}
+.pills{display:flex;flex-wrap:wrap;gap:8px;padding:2px 0 12px}
+.pills button{padding:7px 12px;font-size:14px}
+.lcd{padding:18px 20px;background:var(--ink);color:white;margin-top:17px}
+.lcd span{color:#cae3e7;font-size:14px}.lcd b{display:block;color:#a6f1dc;font-size:clamp(24px,3vw,34px);line-height:1.4;margin-top:2px}
+.metric{display:flex;justify-content:space-between;gap:14px;padding:9px 0;border-bottom:1px solid var(--line);font-size:15px}
+.metric b{white-space:nowrap}
+.callout{font-size:16px;background:var(--soft);padding:14px 20px;margin-top:20px;line-height:1.6;border-left:3px solid var(--green)}
+details{margin:20px 0;color:var(--mut);font-size:15px}summary{font-weight:650;cursor:pointer;color:var(--ink)}
+footer{flex-wrap:wrap;margin-top:24px;font-size:12px;color:var(--mut);border-top:1px solid var(--line);padding:18px 0}
+table{width:100%;text-align:right;font-size:14px;border-collapse:collapse;font-variant-numeric:tabular-nums}
+th,td{border-bottom:1px solid var(--line);padding:6px}
+th:first-child,td:first-child{text-align:left}
+tbody tr:last-child{background:var(--soft);font-weight:bold}
+@media(max-width:735px){main{padding:0 16px 28px}.split{display:block}.controls,.view{padding:15px 0;border:0}.controls{border-top:1px solid var(--line)}.intro{font-size:16px}.tabs button{padding:9px 13px;font-size:15px}header{height:60px}.tabs{gap:7px}.tabs button{padding:9px 10px}.eq{font-size:18px}.range label{font-size:15px}header span{display:none}.pills{gap:7px}.pills button{font-size:13px;padding:7px 9px}.metric{font-size:14px}.callout{font-size:15px}th,td{font-size:12px;padding:6px 3px}}
+@media(max-width:400px){.tabs{display:grid;grid-template-columns:1fr 1fr}.tabs button{padding:9px 5px;font-size:14px}.tabs #t2{grid-column:span 2}}
+</style>
+<main>
+<header><div>OBJECTIVITY <span>MATTER &nbsp; / &nbsp; FRACTALS &nbsp; / &nbsp; HARMONY</span></div><button id="lang" aria-label="English">English</button></header>
+<nav class="tabs"><button id="t0" aria-pressed="true" data-en="Relative motion">Ruch względny</button><button id="t1" aria-pressed="false" data-en="Four particles">Cztery ciała</button><button id="t2" aria-pressed="false" data-en="Acceleration">Przyspieszenie</button></nav>
+<section id="s0">
+<h1 data-en="Zero acceleration. How much energy?">Zero przyspieszenia. Ile energii?</h1>
+<p class="intro" data-en="Two free bodies of equal mass m each move at 0.6c in the lab. Change the direction of one velocity or choose a different inertial observer. Both accelerometers keep reading zero.">Dwa swobodne ciała o równych masach m poruszają się w laboratorium z prędkością 0,6c. Zmień kierunek jednej prędkości albo wybierz innego obserwatora inercjalnego. Oba akcelerometry nadal wskazują zero.</p>
+<div class="split">
+<div class="view">
+<svg id="vel" viewBox="0 0 460 291" role="img" aria-labelledby="velTitle"></svg>
+<div class="eq">Q = (M − 2m)c²</div>
+<p class="caption" data-en="The arrows show velocities in the lab, drawn from a common origin. M is the invariant mass of the pair. Every slider position represents a separate preparation or observer.">Strzałki pokazują prędkości w laboratorium, narysowane od wspólnego początku. M to masa niezmiennicza pary. Każde ustawienie opisuje osobną konfigurację lub innego obserwatora.</p>
+</div>
+<div class="controls">
+<div class="range"><div class="row"><label for="angle" data-en="Angle between velocities">Kąt między prędkościami</label><output id="deg"></output></div><input id="angle" type="range" min="0" max="180" value="180"></div>
+<div class="pills"><button class="angle0" data-en="Parallel">Zgodnie</button><button class="angle90" data-en="Perpendicular">Prostopadle</button><button class="angle180" data-en="Opposite">Przeciwnie</button></div>
+<div class="range"><div class="row"><label for="observer" data-en="Observer velocity along x">Prędkość obserwatora wzdłuż x</label><output id="speed"></output></div><input type="range" id="observer" value="0" min="-90" max="90"></div>
+<div class="pills"><button id="lab" data-en="Lab">Laboratorium</button><button id="onA" data-en="Rest frame of body 1">Układ ciała 1</button></div>
+<div class="metric"><span data-en="Sum of kinetic energies">Suma energii kinetycznych</span><b id="total"></b></div>
+<div class="metric"><span data-en="Bulk kinetic energy">Energia ruchu całości</span><b id="bulk"></b></div>
+<div class="lcd" aria-live="polite"><span data-en="Kinetic energy in the zero-momentum frame">Energia kinetyczna w układzie zerowego pędu</span><b id="Q"></b></div>
+</div></div>
+<div class="callout" data-en="Keep the velocities opposite and switch between observers. The two energy readings change by the same amount. Their difference Q stays fixed. Then change the angle to change Q.">Ustaw przeciwne kierunki i przełączaj obserwatorów. Obie energie zmienią się o tę samą wartość. Ich różnica Q pozostanie stała. Teraz zmień kąt, żeby zmienić Q.</div>
+<details><summary data-en="Equations and assumptions">Równania i założenia</summary>
+<p data-en="In units of mc² the energy of the pair measured by an observer moving at βc along x is γ[2.5 − 0.75β(1 + cos θ)]. The bulk term is this energy minus Mc². The result requires no interaction or assumption that the bodies meet.">W jednostkach mc² energia pary u obserwatora poruszającego się z prędkością βc wzdłuż x wynosi γ[2,5 − 0,75β(1 + cos θ)]. Energia ruchu całości jest różnicą między energią pary a Mc². Rachunek nie wymaga oddziaływania ani założenia, że ciała się spotkają.</p>
+<div class="eq">M/m = √(6.25 − 1.125(1 + cos θ))</div></details>
+</section>
+<section id="s1" hidden>
+<h1 data-en="One sign changes the result">Jeden znak zmienia wynik</h1>
+<p class="intro" data-en="Compare two arrangements. Only the location of stationary particle 2 differs. All four masses are 4 and c = 1. Particles 3 and 4 move right and up, respectively, at speed 0.6.">Porównaj dwa układy. Zmienia się tylko położenie nieruchomego ciała 2. Wszystkie cztery masy wynoszą 4, a c = 1. Ciała 3 i 4 poruszają się odpowiednio w prawo i w górę z prędkością 0,6.</p>
+<div class="split"><div class="view">
+<svg id="geo" viewBox="0 0 460 320" role="img" aria-labelledby="geoTitle"></svg>
+<p class="caption" data-en="The arrows are lab velocities. All four bodies have zero intrinsic spin and move freely. The two spatial layouts are separate preparations.">Strzałki oznaczają prędkości w laboratorium. Wszystkie ciała poruszają się swobodnie i mają zerowy spin własny. Porównujemy dwa niezależnie przygotowane układy.</p>
+</div>
+<div class="controls">
+<div class="pills"><button id="bplus" aria-pressed="true" data-en="A · Body 2 on right">A · Ciało 2 z prawej</button><button id="bminus" aria-pressed="false" data-en="B · Body 2 on left">B · Ciało 2 z lewej</button></div>
+<div class="metric"><span data-en="Subsets with matching mass and |J*|">Podukłady o zgodnej masie i |J*|</span><b id="match"></b></div>
+<div class="metric"><span data-en="Squared mass of all four">Kwadrat masy czwórki</span><b id="S"></b></div>
+<div class="metric"><span data-en="Contribution from pair 13">Wkład pary 13</span><b id="w13"></b></div>
+<div class="metric"><span data-en="Contribution from pair 24">Wkład pary 24</span><b id="w24"></b></div>
+<div class="metric"><span data-en="Sum of all signed contributions">Suma wkładów ze znakami</span><b id="w"></b></div>
+<div class="lcd" aria-live="polite"><span data-en="Internal orbital angular momentum |J*|">Wewnętrzny moment pędu |J*|</span><b id="J"></b></div>
+</div></div>
+<div class="callout" data-en="Each triple contains exactly one of the two contributing pairs. Its absolute value cannot tell us whether the two contributions add or cancel when all four bodies are considered.">Każda trójka zawiera tylko jedną z dwóch par o niezerowym wkładzie. Z samej wartości bezwzględnej nie dowiemy się, czy w całej czwórce te wkłady dodadzą się, czy zniosą.</div>
+<details><summary data-en="Check every subset and the full system">Sprawdź wszystkie podukłady i całość</summary>
+<p data-en="For a subset, M² = E² − |p|², w = E Lz − [(Σ Eᵢrᵢ) × p]z, |J*| = |w|/M. Here w is the component of the Pauli–Lubanski vector normal to the plane. The table is calculated directly from the positions and momenta.">Dla podukładu M² = E² − |p|², w = E Lz − [(Σ Eᵢrᵢ) × p]z, |J*| = |w|/M. Wielkość w to składowa wektora Pauliego–Lubańskiego prostopadła do płaszczyzny. Tabelę oblicza skrypt z położeń i pędów.</p>
+<table><thead><tr><th data-en="Bodies">Ciała</th><th>M²</th><th>w (A)</th><th>w (B)</th><th>w² (A)</th><th>w² (B)</th></tr></thead><tbody id="subs"></tbody></table>
+</details>
+</section>
+<section id="s2" hidden>
+<h1 data-en="Can acceleration predict energy?">Czy przyspieszenie pozwala przewidzieć energię?</h1>
+<p class="intro" data-en="A body starts at rest in the lab. Its proper acceleration has the same magnitude for two equal intervals. Keep or reverse the direction in interval two, then observe the body in free motion.">Ciało zaczyna w spoczynku względem laboratorium. Przez dwa równe odcinki czasu własnego przyspieszenie własne ma stałą wartość bezwzględną. W drugim odcinku zachowaj lub odwróć jego zwrot, a potem obserwuj ciało swobodne.</p>
+<div class="split">
+<div class="view">
+<svg id="hist" viewBox="0 0 460 310" role="img" aria-labelledby="historyTitle"></svg>
+<div class="eq">K₀₂ = K₀₁ + K₁₂ + m (u₁ − u₀) · (u₂ − u₁)</div>
+<p class="caption" data-en="Each Kᵢⱼ uses the inertial frame in which the body was at rest at event i. The cross term accounts for the change of frame when the second interval begins. The uᵢ are four-velocities.">Każde Kᵢⱼ liczymy w układzie inercjalnym, w którym ciało spoczywało w chwili i. Człon mieszany uwzględnia zmianę układu odniesienia na początku drugiego odcinka. Symbole uᵢ oznaczają czteroprędkości.</p>
+</div>
+<div class="controls">
+<div class="range"><div class="row"><label for="impulse" data-en="Rapidity change per interval |α|T/c">Zmiana parametru prędkości |α|T/c</label><output id="imp"></output></div><input id="impulse" type="range" min="0" max="200" value="100" step="1"></div>
+<div class="pills"><button id="keep" aria-pressed="true" data-en="Keep direction">Zachowaj zwrot</button><button id="reverse" aria-pressed="false" data-en="Reverse direction">Odwróć zwrot</button></div>
+<div class="metric"><span data-en="First interval K₀₁">Pierwszy odcinek K₀₁</span><b id="k01"></b></div>
+<div class="metric"><span data-en="Second interval K₁₂">Drugi odcinek K₁₂</span><b id="k12"></b></div>
+<div class="metric"><span data-en="Cross term">Człon mieszany</span><b id="mix"></b></div>
+<div class="metric"><span data-en="Work in interval two, lab frame">Praca w drugim odcinku w laboratorium</span><b id="work"></b></div>
+<div class="metric"><span data-en="Final velocity in the lab">Końcowa prędkość w laboratorium</span><b id="vend"></b></div>
+<div class="lcd" aria-live="polite"><span data-en="Final kinetic energy in the lab">Końcowa energia kinetyczna w laboratorium</span><b id="k02"></b></div>
+</div></div>
+<div class="callout" data-en="Switch the direction. Each interval gives the same positive kinetic energy in its own starting frame when the acceleration is nonzero. The final lab energy can nevertheless be zero. After 2T the acceleration is zero in both runs.">Zmień zwrot. Przy niezerowym przyspieszeniu oba odcinki dają tę samą dodatnią energię kinetyczną we własnym początkowym układzie spoczynkowym. Mimo to końcowa energia kinetyczna w laboratorium może wynosić zero. Po 2T w obu próbach przyspieszenie wynosi zero.</div>
+<details><summary data-en="Why the work still adds">Dlaczego prace nadal się dodają</summary>
+<p data-en="Use the same inertial lab for every energy change. Work in interval one is K₀₁. Work in interval two is K₀₂ − K₀₁ and can be negative. The graph shows two intervals of proper time T followed by one interval of free motion. In each interval with acceleration, the magnitude of the rapidity change is |α|T/c, where v/c = tanh η. The body has constant rest mass m.">Zmiany energii mierzymy w jednym laboratorium inercjalnym. Praca w pierwszym odcinku wynosi K₀₁. W drugim wynosi K₀₂ − K₀₁ i może być ujemna. Wykres przedstawia dwa odcinki czasu własnego T z przyspieszeniem i jeden odcinek ruchu swobodnego. W każdym odcinku z przyspieszeniem parametr η, określony przez v/c = tanh η, zmienia się o |α|T/c co do wartości bezwzględnej. Masa spoczynkowa m jest stała.</p>
+<div class="eq">K₀₁ = K₁₂ = mc² [cosh(|α|T/c) − 1]</div>
+</details></section>
+<footer><span>OBJECTIVITY &nbsp; / &nbsp; MATTER &nbsp; / &nbsp; FRACTALS &nbsp; / &nbsp; HARMONY</span><button id="reset" data-en="Reset">Od początku</button></footer>
+</main>
+<script>
+"use strict";
+const el=id=>document.getElementById(id);
+let en=false,sgn=1;
+document.querySelectorAll("[data-en]").forEach(n=>n.dataset.pl=n.textContent);
+const f=(x,n=3)=>(Math.abs(x)<1e-10?0:x).toFixed(n).replace(".",en?".":",").replace("-","−");
+const txt=(x,y,s,color="#112c41",a="middle")=>'<text x="'+x+'" y="'+y+'" text-anchor="'+a+'" style="font:16px system-ui;fill:'+color+'">'+s+'</text>';
+const line=(x,y,u,v,col="#becfd5",w=1)=>'<line x1="'+x+'" y1="'+y+'" x2="'+u+'" y2="'+v+'" stroke="'+col+'" stroke-width="'+w+'"/>';
+const dot=(x,y,r,col)=>'<circle cx="'+x+'" cy="'+y+'" r="'+r+'" fill="'+col+'"/>';
+const blue="#16597b",orange="#a3481c",teal="#006e68";
+function arrow(x,y,u,v,col){
+ let a=Math.atan2(v-y,u-x),b=a+.44,d=a-.44;
+ return line(x,y,u,v,col,3.8)+line(u,v,u-13*Math.cos(b),v-13*Math.sin(b),col,3.8)+line(u,v,u-13*Math.cos(d),v-13*Math.sin(d),col,3.8);
+}
+function states(b){
+ return [[0,1,4,0,0],[b,0,4,0,0],[2,0,5,3,0],[0,2,5,0,3]];
+}
+function reading(b,mask){
+ let e=0,x=0,y=0,l=0,h=0,k=0,id="";
+ states(b).forEach(([u,v,z,p,q],i)=>{if((mask>>i)&1){id+=i+1;e+=z;x+=p;y+=q;l+=u*q-v*p;h+=z*u;k+=z*v;}});
+ let S=e*e-x*x-y*y,w=e*l-h*y+k*x;return {id,S,w,F:w*w,J:Math.abs(w)/Math.sqrt(S)};
+}
+function four(){
+ let map=x=>182+82*x,up=y=>271-82*y;
+ let g='<title id="geoTitle">'+(en?'Four bodies at lab time zero':'Cztery ciała w chwili zerowej')+'</title>';
+ for(let a=-1;a<=2;a++)g+=line(map(a),29,map(a),285,a?'#dce5e8':'#8fa6b1')+txt(map(a),303,String(a));
+ for(let b=0;b<=2;b++)g+=line(42,up(b),426,up(b),b?'#dce5e8':'#8fa6b1')+(b?txt(154,up(b)+5,String(b)):'');
+ g+=txt(442,276,"x")+txt(157,27,"y");
+ states(sgn).forEach(([u,v,e,x,y],i)=>{
+    let X=map(u),Y=up(v),col=[blue,orange,teal,teal][i];
+    if(x||y)g+=arrow(X,Y,X+25*x,Y-25*y,col);
+    g+=dot(X,Y,15,col)+txt(X,Y+6,i+1,"white");
+ });
+ el("geo").innerHTML=g;
+ let same=0,rows=[];
+ for(let mask=1;mask<=15;++mask){
+   let a=reading(1,mask),b=reading(-1,mask);
+   if(mask!==15&&a.S===b.S&&a.F===b.F)same++;
+   rows.push([a.id,a.S,a.w,b.w,a.F,b.F]);
+ }
+ rows.sort((a,b)=>Number(a[0])-Number(b[0]));
+ el("subs").innerHTML=rows.map(r=>"<tr><td>"+r.join("</td><td>")+"</td></tr>").join("");
+ let z=reading(sgn,15),w=reading(sgn,10).w;
+ el("match").textContent=same+" / 14";el("S").textContent=z.S;
+ el("w13").textContent="+"+reading(sgn,5).w;el("w24").textContent=(w>0?"+":"−")+Math.abs(w);
+ el("w").textContent=z.w;el("J").textContent=f(z.J,5);
+ for(let [id,x] of [["bplus",1],["bminus",-1]])el(id).setAttribute("aria-pressed",sgn===x);
+}
+function update(){
+ historyPlot();
+ let angle=+el("angle").value,beta=el("observer").value/100,a=angle*Math.PI/180,u=Math.cos(a),v=Math.sin(a);
+ let m=Math.sqrt(6.25-1.125*(1+u)),sum=(2.5-.75*beta*(1+u))/Math.sqrt(1-beta*beta);
+ el("deg").textContent=angle+"°";el("speed").textContent=f(beta,2)+" c";
+ for(let [id,h] of [["total",sum-2],["bulk",sum-m],["Q",m-2]])el(id).textContent=f(h)+" mc²";
+ let X=225,Y=200,r=145;
+ let g='<title id="velTitle">'+(en?"Lab velocity vectors":"Wektory prędkości w laboratorium")+'</title>';
+ g+=line(24,Y,426,Y)+line(X,25,X,242)+txt(440,Y+5,"x");
+ g+='<path d="M80 200 A145 145 0 0 1 370 200" stroke="#bfd3d7" fill="none" stroke-dasharray="4 5"/>';
+ if(angle>0)g+='<path d="M277 200 A52 52 0 0 0 '+(X+52*u)+' '+(Y-52*v)+'" stroke="#7899a1" stroke-width="1.8" fill="none"/>';
+ if(angle===0){
+   g+=line(X,Y,X+r,Y,blue,7)+arrow(X,Y,X+r,Y,blue);
+   g+='<line x1="'+X+'" y1="'+Y+'" x2="'+(X+r)+'" y2="'+Y+'" stroke="#f3a570" stroke-width="3.5" stroke-dasharray="9 6"/>';
+ }else g+=arrow(X,Y,X+r,Y,blue)+arrow(X,Y,X+r*u,Y-r*v,orange);
+ g+=dot(X,Y,6,"#10293e");
+ g+=txt(360,227,"1 · "+f(.6,1)+"c",blue)+txt(X+155*u,Y-153*v-14,"2 · "+f(.6,1)+"c",orange);
+ g+=txt(X,274,(en?"Lab velocities":"Prędkości w laboratorium")+"  ·  θ = "+angle+"°");
+ el("vel").innerHTML=g;
+ for(let a of [0,90,180])document.querySelector(".angle"+a).setAttribute("aria-pressed",angle===a);
+ el('lab').setAttribute('aria-pressed',beta===0);el('onA').setAttribute('aria-pressed',beta===.6);
+ four();
+}
+let reversal=false;
+function historyPlot(){
+ const L=Math.LN2*(+el("impulse").value/100),rho=(reversal?0:2*L);
+ const k=x=>2*Math.sinh(x/2)**2;
+ const mid=k(L),end=k(rho);
+ el("imp").textContent=f(L,4);
+ for(const [id,x] of [['k01',mid],['k12',mid],['k02',end],['mix',end-2*mid],['work',end-mid]]){
+   el(id).textContent=f(x,4)+" mc²";
+ }
+ el("vend").textContent=f(Math.tanh(rho),4)+" c";
+ el("keep").setAttribute("aria-pressed",!reversal);el("reverse").setAttribute("aria-pressed",reversal);
+ const scale=Math.max(.1,Math.ceil(k(2*L)*10)/10);
+ const xx=t=>63+t*116,yy=v=>230-165*v/scale;
+ let g='<title id="historyTitle">'+(en?'Kinetic energy versus proper time':'Energia kinetyczna w funkcji czasu własnego')+'</title>';
+ g+='<rect x="295" y="65" width="116" height="165" fill="#e1edf0"/>';
+ g+=txt(63,26,en?"Lab kinetic energy  /  mc²":"Energia kinetyczna w laboratorium  /  mc²",blue,"start");
+ g+=txt(353,52,en?"Free motion":"Ruch swobodny",teal);
+ for(let i=0;i<4;i++)g+=line(xx(i),65,xx(i),230)+txt(xx(i),252,i===0?"0":(i===1?"T":i+"T"));
+ for(let j=0;j<=4;j++){let v=j*scale/4;g+=line(63,yy(v),411,yy(v))+txt(54,yy(v)+5,f(v,3),blue,"end");}
+ for(let i=0;i<3;i++){
+     let p="";
+     for(let j=0;j<=60;j++){
+       let t=i+j/60;
+       let h=L*(reversal?Math.max(0,Math.min(t,2-t)):Math.min(t,2));
+       p+=(j===0?"M":" L")+xx(t)+" "+yy(k(h));
+     }
+     let col=i===0?blue:(reversal?orange:teal);
+     g+='<path d="'+p+'" stroke="'+col+'" stroke-width="3.5" fill="none"/>';
+ }
+ g+=dot(xx(1),yy(mid),5,blue)+dot(xx(2),yy(end),5,reversal?orange:teal);
+ g+=txt(237,289,en?"Proper time":"Czas własny");
+ el("hist").innerHTML=g;
+}
+el("impulse").oninput=historyPlot;
+el("keep").onclick=()=>{reversal=false;historyPlot()};
+el("reverse").onclick=()=>{reversal=true;historyPlot()};
+for(let i of [0,1,2])el("t"+i).onclick=()=>{for(let k of [0,1,2]){el("s"+k).hidden=k!==i;el("t"+k).setAttribute("aria-pressed",k===i);}};
+for(let a of [0,90,180])document.querySelector(".angle"+a).onclick=()=>{el("angle").value=a;update()};
+el("observer").oninput=el("angle").oninput=update;
+el("lab").onclick=()=>{el("observer").value=0;update()};
+el("onA").onclick=()=>{el("observer").value=60;update()};
+el("bplus").onclick=()=>{sgn=1;update()};el("bminus").onclick=()=>{sgn=-1;update()};
+el("lang").onclick=()=>{en=!en;document.documentElement.lang=en?'en':'pl';el('lang').textContent=en?'Polski':'English';el('lang').setAttribute("aria-label",el('lang').textContent);document.querySelectorAll("[data-en]").forEach(n=>n.textContent=n.dataset[en?"en":"pl"]);update()};
+el("reset").onclick=()=>{el("impulse").value=100;reversal=false;el('observer').value=0;el("angle").value=180;sgn=1;update()};
+update();
+</script>
+</html>
