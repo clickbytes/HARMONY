@@ -29,3 +29,7 @@ Use the unrounded reference equations for tests. Verify 2(EΔE − pc·cΔp) + �
 - Before a scored run freeze tolerances based on precision, grid refinement and input uncertainty. Reject nonconvergence, frame disagreement or unexplained conservation residuals. Keep worldline time, detector arrival times and local reaction counts separate. Any biological interpretation requires its own calibrated observable and independent evidence.
 
 A future implementation must enter the normal HARMONY review process. The comparison above supplies neither benchmark timings nor a validation of new physics.
+
+### Related external research intake (2026-12-15)
+
+[Middle Ground / Pressure research note](../research/experiments/R-PRESSURE/README.md): exploratory external evidence, constraints, negative results and proposed follow-up; no new native claim or completed gate.

@@ -337,3 +337,7 @@ python tools/graph_plan.py --state research/task-state.json --summary
 </details>
 
 HARMONY owns execution and reproducibility. Each contributing programme owns its scientific claims, sources, research decisions and release authority. Knowledge exchange is explicit, versioned and reviewable. The reference profile remains usable when speculative research fails.
+
+## Related research intake (2026-12-15)
+
+[Middle Ground / Pressure](research/experiments/R-MIDDLE-GROUND/README.md) — external exploratory calculations, static scalar representation and limitations; no accepted theory or capability.
